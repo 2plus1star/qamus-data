@@ -1,0 +1,744 @@
+{
+ "regions": [
+  {
+   "code": "arq",
+   "nameAr": "العربية الجزائرية",
+   "countries": [
+    "Algeria",
+    "Morocco",
+    "Tunisia"
+   ],
+   "bbox": [
+    -2.4,
+    33,
+    8.9,
+    37.2
+   ],
+   "basis": "Northern Algeria only — Mediterranean coast and Tell Atlas from Marsa Ben M'Hidi/Tlemcen east to El Kala, plus the high plateaus (Sidi Bel Abbes, Tiaret, Djelfa, M'Sila, Setif, Batna, Constantine); Sahara deliberately excluded. Corrected from the reviewed box: east edge moved 8.7 -> 8.9 because the claimed Tunisian spill (Tabarka 8.76E, Jendouba 8.78E, Le Kef 8.72E) fell outside it, and west edge -2.3 -> -2.4 to actually contain the eastern Moroccan towns cited (Berkane -2.32E, Saidia -2.23E; Oujda -1.9E). North edge 37.2 clears Cap Bougaroun (37.09N). South edge held at 33.0 (Touggourt 33.1N); the 33.0-33.6 band is shared with aao and is a gradient, not a line.",
+   "confidence": "high"
+  },
+  {
+   "code": "ary",
+   "nameAr": "العربية المغربية",
+   "countries": [
+    "Morocco",
+    "W. Sahara",
+    "Algeria"
+   ],
+   "bbox": [
+    -10.2,
+    29,
+    -1,
+    35.95
+   ],
+   "basis": "Atlantic plains and northern Morocco: Tangier/Tetouan and the Ceuta-Melilla enclaves, down the coast through Rabat, Casablanca, Safi, Essaouira, Agadir, Tiznit and Sidi Ifni (-10.18E, the west edge), inland over Fes-Meknes, Marrakesh, Tafilalt and the middle Draa, east to Oujda and Figuig (Morocco's easternmost point, ~-1.0E). Box verified against those coordinates and left unchanged. Southern limit ~29.0N at Guelmim/Oued Noun where the Tekna zone and Hassaniya take over. Berber-majority pockets (Rif, Middle Atlas, Souss) lie inside the box. W. Sahara and Algeria are kept in 'countries' (Glottolog lists both) but deliberately left outside the box: Darija in Laayoune/Dakhla is post-1975 settler speech, and boxing it would swallow the Hassaniya area.",
+   "confidence": "high"
+  },
+  {
+   "code": "aeb",
+   "nameAr": "العربية التونسية",
+   "countries": [
+    "Tunisia",
+    "Algeria",
+    "Libya"
+   ],
+   "bbox": [
+    7.5,
+    32,
+    11.6,
+    37.4
+   ],
+   "basis": "Populated Tunisia plus continuum spill: Cap Angela (37.35N) and the northern Tell, Tunis, Bizerte, the Sahel (Sousse, Monastir, Sfax), the interior (Kairouan, Kasserine, Gafsa), the Jerid/Nefzaoua oases (Tozeur, Nefta 7.88E, Kebili, Douz), and Gabes, Djerba, Medenine, Tataouine and Zarzis in the south-east; west edge 7.5E also covers the north-eastern Algerian strip (Annaba, Souk Ahras, Tebessa) where Glottolog puts aeb. Correction: south edge 32.3 -> 32.0, because the reviewed box cut off Dehiba (32.01N), an inhabited border town, while claiming only the empty Borj El Khadra tail was excluded. That tail (30.2N) is still out.",
+   "confidence": "high"
+  },
+  {
+   "code": "ayl",
+   "nameAr": "العربية الليبية",
+   "countries": [
+    "Libya",
+    "Egypt",
+    "Tunisia",
+    "Niger"
+   ],
+   "bbox": [
+    9.4,
+    25.5,
+    28.5,
+    33.2
+   ],
+   "basis": "Inhabited Libyan belt, not the country: Tripolitanian coast and Jefara (Zuwara, Tripoli, Zawiya, Misrata, Khoms), Sirte, and Cyrenaica (Benghazi, Al Bayda, Derna, Tobruk), plus the Fezzan oases (Sabha, Ubari, Brak, Murzuq 25.9N), which Ethnologue treats as a southern ayl dialect. Two corrections: west edge 10.3 -> 9.4, since the reviewed box excluded Ghadames (9.5E) and the whole western Libyan tip while claiming the Fezzan; east edge 27.5 -> 28.5 to cover the full Awlad Ali / north-west-coast Egyptian area (Salloum 25.15E, Sidi Barrani, Marsa Matruh 27.24E, east to about El Dabaa), which Ethnologue credits with ~1M speakers. This is a hull: the sand seas between coast and Fezzan are empty, and Ghat, Kufra and the Niger-border communities fall outside it. Glottolog lists only Libya, Egypt and Niger; Tunisia is retained because the Ben Guerdane/Dehiba/Remada strip is transitional, but that is a continuum claim, not a database one. Medium confidence: the Fezzan/Sahara cut-off is a judgement call.",
+   "confidence": "medium"
+  },
+  {
+   "code": "aao",
+   "nameAr": "العربية الصحراوية الجزائرية",
+   "countries": [
+    "Algeria",
+    "Morocco",
+    "Niger",
+    "Libya",
+    "W. Sahara"
+   ],
+   "bbox": [
+    -2.8,
+    26,
+    7,
+    33.6
+   ],
+   "basis": "Algerian Sahara core as Ethnologue frames it — Saharan Atlas on the north, oases to the south, Moroccan border west, Ouargla east: Bechar, Abadla and Beni Abbes; the Touat, Gourara and Tidikelt oases (Adrar, Timimoun, Reggane 26.72N, In Salah, Aoulef); El Menia, Ghardaia and the Mzab; Ouargla, Hassi Messaoud, Touggourt and El Oued (6.86E). South edge nudged 26.3 -> 26.0 to keep the southernmost Touat/Tidikelt oases clear of the boundary. Confidence dropped high->medium->LOW: this code's extent is genuinely unsettled. Ethnologue's alternate name for aao is 'Tamanrasset Arabic', which would push the limit ~700 km south to 22.8N, yet the Hoggar is Tamahaq-speaking; Wikipedia gives 100,000 speakers 'along the Moroccan border' against 310,000 total and adds unlisted minorities in Mauritania and Mali (Glottolog lists only the five countries above). The northern edge overlaps arq (33.0-33.6) because the Saharan Atlas and the Souf are transition zones; the western part of the box also underlies the mey box, a bounding-box artifact, not a claim that both are spoken at every point.",
+   "confidence": "low"
+  },
+  {
+   "code": "mey",
+   "nameAr": "العربية الحسّانية",
+   "countries": [
+    "Mauritania",
+    "W. Sahara",
+    "Morocco",
+    "Algeria",
+    "Mali",
+    "Senegal",
+    "Niger"
+   ],
+   "bbox": [
+    -17.2,
+    14.9,
+    0.5,
+    29.3
+   ],
+   "basis": "Union of the Beni Hassan speech area, matching Glottolog's seven countries exactly: all of Mauritania (Nouakchott, Nouadhibou, Atar, Nema) and Western Sahara (Laayoune, Dakhla, Bir Lehlou); the Tekna/Oued Noun zone of southern Morocco (Guelmim, Assa, Tan-Tan, Tarfaya) as the northern limit; Tindouf and the Sahrawi camps in south-west Algeria; the Timbuktu-Gao regions and Azawad in northern Mali (Gao 0.04E sets the east edge) ; and the north bank of the Senegal river as the southern limit. Correction: south edge 15.2 -> 14.9, which had cut off the Selibaby/Gouraye corner of Mauritania (to 14.72N) and the Bakel reach of the Senegal valley (14.9N). Eastern edge in Mali is the least certain part; the ~10,000 Niger speakers and the ~4,000 in north-west Burkina Faso (no Natural Earth entry available in this schema) lie outside the box, as does the dated 1985 figure of 40,000 in Libya. The box necessarily overlies the south-western Algerian Sahara, which is aao/Tamasheq country — a rectangle artifact of joining Tindouf to the Niger bend.",
+   "confidence": "high"
+  },
+  {
+   "code": "arz",
+   "nameAr": "العربية المصرية (اللهجة المصرية)",
+   "countries": [
+    "Egypt"
+   ],
+   "bbox": [
+    29.5,
+    29.9,
+    32.7,
+    31.6
+   ],
+   "basis": "Nile Delta plus Cairo/Giza and the Canal cities. West edge moved to 29.5 to take in Borg el-Arab and western Alexandria, which the previous 29.7 clipped; north edge trimmed from 31.7 to 31.6, the actual northern limit of Delta land at the Burullus spit and Baltim, so the box no longer sits in open sea. East at Suez/Port Said (32.55E), south set just below Helwan so it abuts and does not overlap Saidi. Excludes Marsa Matruh (Awlad Ali, Libyan-type) and the Saidi south; Cairene is the national spoken lingua franca far beyond this box, and Red Sea resort towns are Egyptian-speaking by migration only.",
+   "confidence": "high"
+  },
+  {
+   "code": "aec",
+   "nameAr": "العربية الصعيدية (اللهجة الصعيدية)",
+   "countries": [
+    "Egypt"
+   ],
+   "bbox": [
+    30.3,
+    23.9,
+    33,
+    29.9
+   ],
+   "basis": "Upper Egypt Nile valley from south of Giza to Aswan. West edge moved from 30.5 to 30.3 because the previous box cut off the Fayyum depression it claimed (Qasr Qarun 30.42E). Confidence lowered from high to medium: Behnstedt and Woidich do not treat Beni Suef-Asyut as Saidi proper but as a separate Middle Egypt zone, with Fayyumi transitional again, so the northern boundary drawn at Giza is a real dialectological dispute rather than a settled line. As a rectangle over a narrow river strip it necessarily encloses empty desert and the New Valley oases (Kharga, Dakhla), which have their own dialects. Saidi communities in Cairo are outside the box.",
+   "confidence": "medium"
+  },
+  {
+   "code": "apd",
+   "nameAr": "العربية السودانية (اللهجة السودانية)",
+   "countries": [
+    "Sudan",
+    "Eritrea"
+   ],
+   "bbox": [
+    28,
+    10.4,
+    38,
+    22
+   ],
+   "basis": "Riverine and central Sudan: Nile valley from the Egyptian border through Dongola, Atbara and Shendi to Khartoum, then Gezira, White Nile, Sennar, Blue Nile, Gedaref and Kassala to the Red Sea, plus Kordofan westward. East edge extended from 37.5 to 38.0 because the old box listed Eritrea but stopped short of Barentu (37.59E), so the claimed western Eritrean lowlands were never inside it. South edge 10.4 reaches Kurmuk. Confidence lowered to medium: the envelope encloses substantial non-Arabic territory (Nobiin and Dongolawi Nubian in the far-north valley, Beja in the Red Sea Hills, the Nuba Mountains), and the 28-30E band in Kordofan is a genuine transition where riverine and Baggara speech coexist, so it overlaps the shu box on purpose. Darfur excluded as Baggara/Chadian type.",
+   "confidence": "medium"
+  },
+  {
+   "code": "avl",
+   "nameAr": "عربية شمال غرب الجزيرة (البدوية المصرية الشرقية)",
+   "countries": [
+    "Egypt",
+    "Israel",
+    "Palestine",
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    31.5,
+    26,
+    39,
+    31.6
+   ],
+   "basis": "Northwest Arabian bedouin type despite the 'Eastern Egyptian' label. West edge moved from 32.0 to 31.5: the Ma'aza hold the Eastern Desert from the Nile scarp east to the Red Sea, and since the Nile runs near 31.2E through Middle Egypt the old edge amputated the western half of their range. Covers Sinai, the Eastern Desert north of the Beja Ababda, the Negev and Gaza fringe, southern Jordan around Ma'an and Aqaba, and northwest Saudi Arabia through Tabuk, Tayma and Al-'Ula. Eastern limit toward Al-Jawf is a gradient into Najdi, not a line, hence medium confidence.",
+   "confidence": "medium"
+  },
+  {
+   "code": "shu",
+   "nameAr": "العربية التشادية (عربية غرب السودان)",
+   "countries": [
+    "Chad",
+    "Sudan",
+    "Nigeria",
+    "Cameroon",
+    "Niger"
+   ],
+   "bbox": [
+    11,
+    9,
+    30,
+    16.5
+   ],
+   "basis": "The Sahelian Baggara/Shuwa belt: Chad from Kanem and Batha through N'Djamena, Ati and Abeche, western Sudan across Darfur into southern Kordofan, northeast Nigeria (Borno and Yobe, west to about Gashua), far north Cameroon and southeast Niger around Diffa. South edge raised from 8 to 9 - the old value reached into Adamawa and the CAR forest where no Arabic is spoken; Sarh at 9.15N is the true southern anchor. North edge raised to 16.5 for the Kanem/Bahr el-Ghazal and north Darfur camel nomads. 'Central African Rep.' dropped from the country list because it is not among the sanctioned Natural Earth names; a marginal Salamat Arab presence in Vakaga is real but undrawable, and the small footprint over the Sudan-South Sudan border reflects seasonal Baggara transhumance, not settled communities. Medium confidence also because Glottolog assigns shu only to Chad, Cameroon, Niger and Nigeria - the Darfur/Kordofan attribution follows Owens and Manfredi and is a live classificatory dispute. Union envelope, genuinely discontinuous inside.",
+   "confidence": "medium"
+  },
+  {
+   "code": "pga",
+   "nameAr": "العربية السودانية الكريولية (عربي جوبا)",
+   "countries": [
+    "S. Sudan"
+   ],
+   "bbox": [
+    24,
+    3.5,
+    34.6,
+    10
+   ],
+   "basis": "Arabic-lexified creole centred on Juba and the three Equatorias, from Yambio and Tambura west to Kapoeta and Boma east, extending north as an urban lingua franca to Wau, Rumbek, Bentiu and Malakal. East edge pulled from 35 to 34.6: the Ilemi salient beyond Boma is Toposa country with no Juba Arabic use. Native speakers are concentrated in Juba; most of the box is second-language use, which is why it is an envelope of the inhabited south and centre rather than a heartland. Refugee and displaced use in Khartoum and northern Uganda is deliberately excluded per the pre-emigration rule.",
+   "confidence": "medium"
+  },
+  {
+   "code": "kcn",
+   "nameAr": "النوبي (كي‑نوبي)",
+   "countries": [
+    "Uganda",
+    "Kenya"
+   ],
+   "bbox": [
+    30.8,
+    -1.4,
+    37,
+    3.5
+   ],
+   "basis": "Approximate envelope only. Ki-Nubi is spoken in scattered urban enclaves by descendants of nineteenth-century Sudanese soldiers, not across a contiguous region: Bombo and Kampala, the West Nile around Arua, Koboko and Gulu, and in Kenya at Kibera in Nairobi and around Kisumu. North edge raised from 3.2 to 3.5 to include the Koboko/Yumbe enclaves; south edge tightened from -1.6 to -1.4 since Nairobi sits at -1.29. Glottolog additionally lists DR Congo (Aru/Ituri, just over the Ugandan border) and South Sudan; the former has no sanctioned Natural Earth name here and the latter is the community's nineteenth-century origin rather than a current Ki-Nubi speech area, so neither is listed. Most of the box interior is not Nubi-speaking - that, not lack of evidence about the communities, is why confidence is low.",
+   "confidence": "low"
+  },
+  {
+   "code": "apc",
+   "nameAr": "العربية الشامية (اللهجة الشامية)",
+   "countries": [
+    "Syria",
+    "Lebanon",
+    "Israel",
+    "Palestine",
+    "Jordan",
+    "Turkey"
+   ],
+   "bbox": [
+    34.15,
+    29.45,
+    39,
+    37.1
+   ],
+   "basis": "Levantine speech area: the Arabic-speaking (largely Alawite/Nusayri) villages of Hatay–Antakya and the Çukurova/Mersin–Adana strip in southern Turkey (north edge raised to 37.1 to actually contain Adana at 37.0 and Tarsus), south through Aleppo, Idlib, Latakia, Hama, Homs, Damascus and the Hawran, all of Lebanon, all of Palestine including the Negev, and the populated western strip of Jordan to Karak, Ma'an and Aqaba (south edge pulled up to 29.45, just below Aqaba/Eilat at 29.53 — the old 29.3 reached into the Gulf of Aqaba for no speakers). Eastern edge runs through the Palmyra steppe and the Jordanian panhandle (Azraq, Ruwaished) and deliberately stops short of the Euphrates at Raqqa and Deir ez-Zor, which is Mesopotamian in type. Approximate; the box absorbs the retired ajp South Levantine area, and as a rectangle its SW corner unavoidably clips Sinai and its SE corner clips NW Saudi Arabia, neither of which is apc-speaking.",
+   "confidence": "high"
+  },
+  {
+   "code": "acm",
+   "nameAr": "عربية بلاد الرافدين (العراقية — مجموعة گِلِت)",
+   "countries": [
+    "Iraq"
+   ],
+   "bbox": [
+    41,
+    29.8,
+    48.5,
+    35.6
+   ],
+   "basis": "The gelet area — Baghdad and everything south: Karbala, Najaf, Hilla, Kut, Diwaniyah, Samawa, Nasiriyah, Amara, Basra and the Fao peninsula — plus the mid- and upper-Euphrates through Fallujah, Ramadi, Haditha, Anah and Qaim (west edge moved from 41.5 to 41.0, since 41.5 cut off Anah at 41.95's hinterland and Qaim at 41.0). North edge raised from 34.8 to 35.6 because Blanc's line is not a clean latitude: the Muslim population of Kirkuk (35.47) and of Erbil's Arab quarters speaks gelet while the Christian and Jewish dialects of those same towns are qeltu, so gelet and qeltu genuinely interdigitate and this box's overlap with the ayp box between roughly 33.6 and 35.6 N is a real dialectological fact, not a drafting error. Khuzestan, which ISO folds into acm, is boxed separately below to avoid double-counting; the rectangle's eastern corner unavoidably overspills into Iranian territory and its SE corner into Kuwaiti territory that is not acm-speaking.",
+   "confidence": "high"
+  },
+  {
+   "code": "ayp",
+   "nameAr": "عربية شمال بلاد الرافدين (الموصلية — مجموعة قِلْتُو)",
+   "countries": [
+    "Iraq",
+    "Syria",
+    "Turkey"
+   ],
+   "bbox": [
+    38.5,
+    33.6,
+    44.5,
+    38.8
+   ],
+   "basis": "The qeltu area — Mosul and the Iraqi Jazira up to Tal Afar, Zakho and Aqrah, with the communal (Christian/Jewish) dialects of Kirkuk and Erbil; the Euphrates qeltu enclaves of Hit (33.64), Anah and Rawa, which sit inside otherwise gelet country and are what the southern edge at 33.6 is there to catch; the Syrian Jazira at Hasakah, Qamishli, Raqqa, Deir ez-Zor and Abu Kamal; and the Anatolian enclaves at Mardin, Siirt, Diyarbakır, Şanlıurfa/Harran, Hasankeyf, Kozluk, Sason, Muş and Bitlis. Approximate: the Anatolian side is scattered villages rather than a continuous area, the Syrian Euphrates dialects are transitional and variously classified, the western fringe around Manbij and Birecik is contested between this group and the Syro-Mesopotamian Bedouin type, and the surviving Christian qeltu of Baghdad (33.34) is an enclave deliberately left just outside this box.",
+   "confidence": "medium"
+  },
+  {
+   "code": "acy",
+   "nameAr": "العربية القبرصية المارونية",
+   "countries": [
+    "Cyprus"
+   ],
+   "bbox": [
+    32.85,
+    34.6,
+    33.7,
+    35.45
+   ],
+   "basis": "Union of the historic Maronite villages on the north coast west of Kyrenia — Kormakitis/Koruçam, Asomatos, Karpasha and Ayia Marina Skyllouras, around 32.9–33.05 E / 35.15–35.4 N, in the area Natural Earth draws as the separate polygon 'N. Cyprus' (not an allowed value in this schema, hence 'Cyprus') — together with the post-1974 displaced community in Nicosia, Limassol and Larnaca in the south. Confidence lowered from high to medium because most of the boxed area is displacement geography rather than a speech territory: only Kormakitis was ever the real speech centre, the southern towns hold a dispersed community rather than an Arabic-speaking district, and the remaining fluent speakers are elderly with no children acquiring it.",
+   "confidence": "medium"
+  },
+  {
+   "code": "",
+   "nameAr": "العربية الخوزستانية (الأحوازية)",
+   "countries": [
+    "Iran"
+   ],
+   "bbox": [
+    47.4,
+    29.9,
+    50,
+    32.3
+   ],
+   "basis": "Arab-majority western and southern Khuzestan — Ahvaz, Hoveyzeh, Susangerd, Khorramshahr/Muhammara, Abadan, Shadegan/Falahiyeh — plus the Gulf coastal strip east to Mahshahr and Hendijan, and the Karkheh villages north to about Shush. West edge moved from 47.6 to 47.4 to reach the Hawizeh marshes on the Iraqi border, which 47.6 cut off; north edge pulled from 32.4 to 32.3 so the box stops below Dezful and Andimeshk, which are Persian/Luri-speaking, as the basis claims. Approximate; has no ISO code of its own and is subsumed under acm, and the dialect continuum runs straight across the border into Basra so the western limit is political rather than linguistic.",
+   "confidence": "medium"
+  },
+  {
+   "code": "acw",
+   "nameAr": "العربية الحجازية",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    37.8,
+    20,
+    41,
+    25.3
+   ],
+   "basis": "Hijaz proper: Yanbu (38.06E/24.09N), Medina (39.61E/24.47N), Jeddah, Mecca, Taif (40.42E/21.27N), south to al-Lith (~20.2N). West edge pulled in from 37.2 to 37.8 — Yanbu is the westernmost settlement in the set, so 37.2 was only adding open Red Sea. Northern limit kept at 25.3: al-'Ula and Tabuk are Northwest Arabian, not Hijazi; the Asir/Tihama south is also excluded. Approximate.",
+   "confidence": "high"
+  },
+  {
+   "code": "ars",
+   "nameAr": "العربية النجدية",
+   "countries": [
+    "Saudi Arabia",
+    "Kuwait",
+    "Iraq",
+    "Jordan",
+    "Syria"
+   ],
+   "bbox": [
+    36,
+    20,
+    48.5,
+    35.5
+   ],
+   "basis": "Core is the central plateau: Riyadh (46.72E/24.63N), Qassim/Buraydah, Ha'il (41.69E/27.52N), south to Wadi al-Dawasir (20.5N). Ethnologue and this project's dialects.tsv line 16 also assign ars to the Shammar/Anaza belt through western Kuwait and the Iraqi, Jordanian and Syrian badia toward Deir ez-Zor (35.3N), so the union runs northwest. CORRECTED: east edge cut 50.5 -> 48.5, at the Dahna/Summan. The old edge swallowed Qatif, al-Ahsa and the whole Saudi Gulf coast and double-claimed the afb and abv areas. Caveat: even at 48.5 the rectangle unavoidably covers the Hijaz and the Nafud, where Najdi is not the local dialect — that is a rectangle artifact over a diagonal belt, not a claim. Medium, not high: whether the Syro-Jordanian badia is 'Najdi' or 'Northwest Arabian Bedouin' is a live classification dispute.",
+   "confidence": "medium"
+  },
+  {
+   "code": "afb",
+   "nameAr": "العربية الخليجية",
+   "countries": [
+    "Kuwait",
+    "Iraq",
+    "Saudi Arabia",
+    "Bahrain",
+    "Qatar",
+    "United Arab Emirates",
+    "Oman",
+    "Iran"
+   ],
+   "bbox": [
+    46.6,
+    23,
+    57,
+    31
+   ],
+   "basis": "Gulf littoral only, not the Najdi interior: Kuwait and Basra at the head, Saudi Eastern Province coast, Bahrain, Qatar, the UAE coast and Liwa (23.1N), the Omani Batinah to Sohar (56.7E), and the Iranian shore through Bushehr to Bandar Lengeh/Qeshm. CORRECTED: east edge 57.6 -> 57.0, which is what 'as far as Sohar' actually means — 57.6 was reaching toward Muscat, which is acx. West edge 46.4 -> 46.6, Kuwait's western border. North kept at 31.0 so it takes coastal Khuzestan (Abadan, Khorramshahr) but stops short of Ahvaz (31.3N) and Amarah, which are Mesopotamian gelet and belong to acm, not here. Iranian and Omani edges remain the fuzziest part.",
+   "confidence": "medium"
+  },
+  {
+   "code": "abv",
+   "nameAr": "العربية البحرانية",
+   "countries": [
+    "Bahrain",
+    "Saudi Arabia",
+    "Oman"
+   ],
+   "bbox": [
+    49.3,
+    25.1,
+    50.8,
+    26.8
+   ],
+   "basis": "Baharna sedentary Shi'i communities: Bahrain island villages and parts of Manama, Qatif (50.02E/26.56N) and Ras Tanura on the Saudi coast, and the al-Ahsa/Hofuf oasis inland (49.59E/25.36N). Box unchanged — it is tight and correct for the core. CORRECTED: Oman added to 'countries'. Both Ethnologue and this project's dialects.tsv line 19 record a Baharna community in Oman's Dhahirah and Batinah; omitting it made the country list wrong even though the box deliberately does not stretch across the Gulf to reach it.",
+   "confidence": "high"
+  },
+  {
+   "code": "acx",
+   "nameAr": "العربية العُمانية",
+   "countries": [
+    "Oman",
+    "United Arab Emirates"
+   ],
+   "bbox": [
+    55.4,
+    20.1,
+    59.9,
+    24.8
+   ],
+   "basis": "Northern and interior Oman: the Hajar, the Dakhiliyah (Nizwa 57.53E/22.93N, Ibri, Adam), the Batinah coast to Shinas (24.75N), Muscat, the Sharqiyah to Sur and Ras al-Hadd (59.79E/22.52N), plus the Buraimi/Al Ain corridor into the UAE. CORRECTED: south edge 22.0 -> 20.1 to take in Masirah Island (58.6-58.9E, 20.15-20.7N, ~13,000 Arabic-speaking Omanis), which the old box silently cut off. The interior it adds is genuinely thin (Jiddat al-Harasis is Harsusi-speaking) — that emptiness is a rectangle artifact. Confidence lowered to medium: where acx ends and afb begins on the Batinah is a classification call, not a surveyed line. Zanzibar/East African relics deliberately excluded.",
+   "confidence": "medium"
+  },
+  {
+   "code": "adf",
+   "nameAr": "العربية الظفارية",
+   "countries": [
+    "Oman"
+   ],
+   "bbox": [
+    53,
+    16.6,
+    55.6,
+    18.3
+   ],
+   "basis": "Dhofar governorate: Salalah plain (54.09E/17.02N), the coast from Dhalkut and Rakhyut west through Mirbat and Sadah east to Shuwaymiyah, the Qara mountains, and the Nejd steppe to Thumrait (54.02E/17.66N). CORRECTED: west edge 52.8 -> 53.0. The Oman-Yemen coastal border sits near 53.1E (Dhalkut ~53.25E, Hawf on the Yemeni side ~53.05E), so 52.8 pushed the box into Yemeni Mahra while listing Oman as the only country. Note the Qara population is largely Jibbali/Shehri-dominant with Dhofari Arabic alongside it.",
+   "confidence": "high"
+  },
+  {
+   "code": "ssh",
+   "nameAr": "العربية الشحّية",
+   "countries": [
+    "Oman",
+    "United Arab Emirates"
+   ],
+   "bbox": [
+    55.7,
+    25.5,
+    56.6,
+    26.4
+   ],
+   "basis": "Shihuh/Habus/Dhahuriyin homeland in Ru'us al-Jibal: Musandam (Khasab 56.24E/26.19N, Bukha, north to Ras Musandam 26.39N) plus Ras al-Khaimah and its mountain wadis and Dibba (56.27E/25.62N). CORRECTED: east edge 56.5 -> 56.6 to clear the peninsula's eastern shore (Lima/Sibi, ~56.5E) and the tip itself, which 56.5 clipped. Nothing south of the RAK boundary. Kumzari (Indo-Iranian) is a separate language and is not the basis of any edge here.",
+   "confidence": "high"
+  },
+  {
+   "code": "ayn",
+   "nameAr": "اللهجة الصنعانية (عربية اليمن الشمالية)",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    43.4,
+    14.3,
+    45.4,
+    17.8
+   ],
+   "basis": "Northern Yemeni highlands: Sa'dah (16.94N), Hajjah, 'Amran, Sana'a, Al Mahwit, Dhamar, Rada'. CORRECTED from the submitted box on three points. (a) North edge raised 17.5 -> 17.8: Saudi Arabia is in the country list, and the Najran / Zahran al-Janub border continuum sits at 17.5-17.7N, i.e. entirely outside the old box, so the listing had no geographic support. (b) West edge 43.0 -> 43.4 so it stops at the highland escarpment and no longer overruns the Tihami box (Bajil 43.28 and Bayt al-Faqih 43.32 are Tihami; Hajjah 43.60 and Al Mahwit 43.55 stay here). (c) South edge 14.2 -> 14.3 to abut, not overlap, the Ta'izzi-Adeni box; the real bundle runs at the Sumara pass near Yarim, which is transitional. Confidence dropped high -> medium: the ISO three-way carve-up of Yemeni Arabic is much coarser than Behnstedt's Sprachatlas, and the eastern desert fringe toward Marib and the Jawf is Bedouin and unsurveyed for this purpose.",
+   "confidence": "medium"
+  },
+  {
+   "code": "acq",
+   "nameAr": "اللهجة التعزية العدنية",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia",
+    "Eritrea"
+   ],
+   "bbox": [
+    43.5,
+    12.5,
+    46.5,
+    14.3
+   ],
+   "basis": "Southern highlands and south coast: Ibb, Ta'izz, Ad Dali', Lahij, Aden, Abyan/Zinjibar and Lawdar. Country list verified against Glottolog, which gives exactly Yemen, Saudi Arabia and Eritrea (no Djibouti) — the submitted list was right, so it is kept; the Saudi and Eritrean (Assab, Massawa) communities are migrant/old-trading and are deliberately not boxed. CORRECTED: east edge 46.0 -> 46.5 because the submitted box cut off eastern Abyan (Lawdar 45.87, and the Ahwar coast beyond); 46.5 is now a shared, non-overlapping edge with Hadrami rather than the two boxes fighting over Shabwa. West edge 43.4 -> 43.5 to stop double-claiming the Mocha coastal strip, which is Tihami. North edge 14.5 -> 14.3: at 14.5 it swallowed Dhamar and Rada', which are Sanaani-side. Yarim (14.30) is left sitting on the line because it genuinely is transitional. Confidence dropped high -> medium: the eastern boundary with Hadrami across Abyan/Shabwa is a gradient, not a line.",
+   "confidence": "medium"
+  },
+  {
+   "code": "ayh",
+   "nameAr": "اللهجة الحضرمية",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    46.5,
+    13.5,
+    51.5,
+    16.6
+   ],
+   "basis": "Wadi Hadhramaut (Shibam 48.63, Seiyun 48.79, Tarim 49.00) plus the Mukalla and Ash Shihr coast, west into Shabwa around Ataq (46.83), east to the Mahra fringe near Sayhut/Qishn where Mehri takes over; northern limit is the empty edge of the Rub' al-Khali. Countries verified on Glottolog: Yemen and Saudi Arabia (Hadrami emigrant community in the Hejaz, not boxed). CORRECTED: south edge 13.9 -> 13.5, since at 13.9 the Abyan-Shabwa coastal towns (Ahwar 13.53N) fell into no box at all once the Ta'izzi-Adeni box was trimmed east to 46.5; that strip is transitional between the two and is now covered here. Western and eastern edges remain genuinely fuzzy, hence medium.",
+   "confidence": "medium"
+  },
+  {
+   "code": "",
+   "nameAr": "اللهجة التهامية",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    42.4,
+    12.9,
+    43.4,
+    17.2
+   ],
+   "basis": "The Red Sea coastal plain: Al Luhayyah, Hodeidah, Bayt al-Faqih, Zabid, Hays, Mocha, with the inland limit at the foot of the escarpment. No ISO code — Tihami is not separately coded and is usually swallowed by ayn/acq, which is why it is worth keeping as its own entry. CORRECTED on the audit's 'missing countries' point: the submitted entry itself said the same coastal dialect type continues north into Saudi Jizan and then listed Yemen only. Saudi Arabia added and north edge raised 16.7 -> 17.2 to reach the Jizan/Sabya lowland; that northern edge is a continuum, not a boundary, and the box stops well short of the Asir highlands. South edge 13.1 -> 12.9: the plain runs past Mocha to Dhubab and Bab al-Mandab. East edge 44.0 -> 43.4 because at 44.0 the box was climbing into the Sana'a and Ta'izz highlands and overlapping both. Medium, not high: the Yemeni side is well described by Behnstedt, the Saudi continuation is not.",
+   "confidence": "medium"
+  },
+  {
+   "code": "abh",
+   "nameAr": "عربية طاجيكستان (العربية الآسيوية الوسطى)",
+   "countries": [
+    "Tajikistan",
+    "Uzbekistan",
+    "Afghanistan"
+   ],
+   "bbox": [
+    67.5,
+    36.9,
+    70,
+    38.3
+   ],
+   "basis": "Scattered Arab villages of southwestern Tajikistan — Qabodiyon/Shahrituz (~68.1E), the Vakhsh valley near Bokhtar, pockets near Kulob — boxed as a settlement scatter, not a contiguous speech area. CORRECTED twice. (a) Afghanistan added: Glottolog lists abh for Afghanistan, Tajikistan and Uzbekistan, and the submitted entry named the Balkh/Jowzjan Arabs in its own prose while omitting the country, which is the exact 'missing country' failure; they are largely shifted to Dari and are not boxed. (b) 'البخارية / Bukhara Arabic' removed from the Arabic name: the Bukhara-oasis variety belongs to the Uzbekistan entry below, and having both entries claim Bukhara made the two indistinguishable. Approximate, a few hundred speakers at most, moribund.",
+   "confidence": "low"
+  },
+  {
+   "code": "auz",
+   "nameAr": "عربية قشقداريا وبخارى (عربية أوزبكستان)",
+   "countries": [
+    "Uzbekistan"
+   ],
+   "bbox": [
+    64.3,
+    38.4,
+    67.2,
+    40.3
+   ],
+   "basis": "Union of two separate village pockets with empty steppe between them: Qashqadaryo (Jeynau and Qamashi, east of Qarshi) and the Bukhara-oasis Arab villages around Gijduvan and Vobkent north of Bukhara. Countries verified on Glottolog: Uzbekistan only. Caveat added that the submitted entry lacked — Glottolog matches ISO auz to Qashqa-Darya Arabic alone and treats Bukharan Arabic as a separate languoid, so this box is a deliberate Ethnologue-style lump of two varieties that some sources keep apart; scattered Surxondaryo Arabs further south are essentially shifted and are not included. Moribund, speakers going over to Uzbek and Tajik. Low confidence is correct and is kept.",
+   "confidence": "low"
+  },
+  {
+   "code": "sqr",
+   "nameAr": "العربية الصقلية",
+   "countries": [
+    "Italy",
+    "Malta"
+   ],
+   "bbox": [
+    11.9,
+    35.75,
+    15.7,
+    38.4
+   ],
+   "basis": "Historical, roughly 9th-13th century: Sicily under Muslim then Norman rule, together with Malta and Gozo, Pantelleria, and the Calabrian toe around Reggio; extinct in Sicily by about the 14th century, surviving only through its descendant Maltese. CORRECTED: south edge 35.5 -> 35.75. The old edge existed only to reach Lampedusa, which had no settled population in the medieval period and is toponymic evidence at best, not a speech area; 35.75 is the true southern limit of continuous speech at Malta/Filfla. Kept at medium rather than high because the inland extent and the date of extinction in Sicily are reconstructed from charters and toponymy, not observed.",
+   "confidence": "medium"
+  },
+  {
+   "code": "xaa",
+   "nameAr": "العربية الأندلسية",
+   "countries": [
+    "Spain",
+    "Portugal"
+   ],
+   "bbox": [
+    -9.5,
+    36,
+    4.4,
+    42.2
+   ],
+   "basis": "Al-Andalus at its durable 8th-15th century extent: Guadalquivir valley, Granada, Murcia and Valencia, Toledo, Extremadura, the Ebro up to Zaragoza and Tudela, the Gharb (Algarve, Alentejo, Lisbon/Santarem) and the Balearics — not the brief early maximum north of the Ebro into Septimania. CORRECTED: north edge 41.8 -> 42.2. The submitted basis named Tudela (42.06N) as an anchor while the box stopped at 41.8, so its own key town fell outside; 42.2 also brings in Tarazona and the rest of the Upper March. West edge -9.4 -> -9.5 for the Lisbon peninsula (Cabo da Roca -9.50). Rectangle caveat stated explicitly: any box wide enough for the Ebro and the Gharb also sweeps in Galicia, Leon and Catalonia, which were Christian-held and never Andalusi-speaking. Portugal is kept and is not an error even though it is absent from the schema's example list — Natural Earth's NAME value for it is exactly 'Portugal', and al-Gharb (Silves, Mertola, Evora, Lisbon) is not optional; Glottolog lists only Spain, which is a Glottolog gap, not a geographic fact. Morocco and Tunisia are deliberately not listed: the 1609-1614 Morisco refugees in Tetouan, Sale, Fez and Testour were absorbed into local Maghrebi speech within a generation or two, leaving substrate features rather than a continuing Andalusi speech community.",
+   "confidence": "medium"
+  },
+  {
+   "code": "aju",
+   "nameAr": "العربية اليهودية المغربية",
+   "countries": [
+    "Morocco"
+   ],
+   "bbox": [
+    -9.9,
+    29,
+    -1.2,
+    35.9
+   ],
+   "basis": "Historical mellah network before the 1948–1967 emigration, not the residual community. Northern anchors Tangier–Tetouan (35.6–35.8N) and Oujda–Figuig on the Algerian border (-1.9 to -1.23W); Atlantic cities Rabat-Salé, Casablanca, Essaouira (-9.77W), Agadir; Fez–Sefrou–Meknes; Marrakesh; and the pre-Saharan oases of the Draa, Tafilalt and the Anti-Atlas. CORRECTED: the southern edge was raised to 29.0N because 29.5N cut off two well-attested southern communities — Ifrane of the Anti-Atlas / Oufrane (~29.2N) and Guelmim/Goulimine (~29.0N). Deep Sahara south and east of the Draa/Tafilalt still excluded, so this remains well inside the Moroccan country outline. Almost all speakers are now in Palestine, France and Canada, which the box deliberately does not show. Code aju is still active in ISO 639-3.",
+   "confidence": "high"
+  },
+  {
+   "code": "ajt",
+   "nameAr": "العربية اليهودية التونسية",
+   "countries": [
+    "Tunisia"
+   ],
+   "bbox": [
+    8,
+    33.1,
+    11.3,
+    37.3
+   ],
+   "basis": "Pre-1950s Tunisian Jewish community area: Tunis and suburbs, Bizerte (37.27N, the northern edge), Nabeul and Cap Bon, Sousse, Mahdia, Moknine, Sfax, Le Kef, Béja and Testour inland, then Gabès, Djerba (Houmt Souk / Hara Kbira / Hara Sghira) and the Zarzis–Ben Gardane coast in the south, with Gafsa and Tozeur in the Jerid setting the southwest. CORRECTED: south edge lowered 33.4→33.1 and east edge 11.2→11.3, because the old box clipped the Zarzis (33.50N/11.11E) and Ben Gardane (33.14N/11.22E) communities and left almost no margin on Djerba. West edge held at 8.0 (Tozeur 8.13E); Nefta was not asserted as a separate anchor. Saharan south (Tataouine, Douz, the chotts' hinterland) excluded, so this is far short of the Tunisian outline. Verified: ajt was retired 2022-01-20 (CR 2021-020) and merged into aeb Tunisian Arabic; speakers today are in Palestine and France.",
+   "confidence": "high"
+  },
+  {
+   "code": "yhd",
+   "nameAr": "العربية اليهودية العراقية",
+   "countries": [
+    "Iraq"
+   ],
+   "bbox": [
+    41.8,
+    29.9,
+    48,
+    36.6
+   ],
+   "basis": "Pre-1951 (Operation Ezra and Nehemiah) community area along the Tigris–Euphrates: Baghdad as the centre, Mosul (36.34N) and Kirkuk in the north, Hilla, Karbala, Najaf, Amara and Basra/Fao to the south, and the Euphrates towns Hit (42.83E) and Ana (41.95E) in the west. CORRECTED: west edge 42.0→41.8, because Ana at 41.95E fell outside the old box that its own basis text cited; east edge 48.3→48.0, which is the Shatt al-Arab/Iran border and stops the box spilling into Khuzestan; north edge 36.7→36.6, tight to Mosul and its Nineveh-plain satellites. The Kurdish far north (Zakho, Amadiya, Dohuk) remains excluded because those Jewish communities spoke Neo-Aramaic, not Arabic. The small Iraqi-Jewish colonies in Abadan/Khorramshahr (Iran), Bombay/Calcutta and Manama are diaspora offshoots and are not boxed. Nearly all speakers are now in Palestine. Code yhd is still active.",
+   "confidence": "high"
+  },
+  {
+   "code": "yud",
+   "nameAr": "العربية اليهودية الطرابلسية",
+   "countries": [
+    "Libya"
+   ],
+   "bbox": [
+    11.9,
+    31.8,
+    15.4,
+    33
+   ],
+   "basis": "Tripolitania before the 1948–1951 and 1967 departures: Tripoli and its quarters (13.19E), Tajura, Amrus, Zawiya, Zuwara (12.08E), Msallata, Khoms, Zliten and Misrata (15.09E) on the coast, with the Jebel Nafusa communities Gharyan, Yefren and Jadu (~31.95–32.2N) setting the southern edge. CORRECTED: west edge 10.8→11.9, because the old edge rested on Nalut, which I could not confirm as a Jewish-community site — the westernmost sites I can defend are Zuwara and Jadu, both near 12.0E; north edge 33.2→33.0, since 33.2N is open Mediterranean; south edge 31.7→31.8, tight to the Nafusa villages. Fezzan has no documented 20th-century community. Boxed as Tripolitania per the variety's name; the Benghazi/Cyrenaica community (20.1E, the second-largest in Libya and often counted with this variety) is ~4.7° further east and is deliberately not included, which is the main reason confidence is not high. Speakers are now in Palestine and Italy.",
+   "confidence": "medium"
+  },
+  {
+   "code": "jye",
+   "nameAr": "العربية اليهودية اليمنية",
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "bbox": [
+    42.6,
+    12.6,
+    47.6,
+    17.6
+   ],
+   "basis": "Community area before the 1949–50 airlift (Operation Magic Carpet): the northern highlands (Sanaa, Amran, Saada, Haydan, Hajjah), the Tihama foothills (Bajil, Zabid, Bayt al-Faqih, ~43.0–43.3E), the central plateau (Dhamar, Radaa, Ibb, Taiz, al-Bayda), Aden on the coast (12.79N), and the eastern outlier at Habban in Shabwa (47.33E). CORRECTED: north edge 17.4→17.6 and Saudi Arabia added to countries, because the Najran community (17.49N, 44.13E) was Yemeni territory until 1934, spoke the same Judeo-Yemeni Arabic, and left with the same 1949–50 airlift — omitting it made a trans-national variety look single-country; east edge 47.5→47.6 for a little margin on Habban. Empty Quarter, the far Hadhramaut coast and the Mahra are excluded, so this is well short of the Yemeni outline. Code jye is still active; speakers are now overwhelmingly in Palestine.",
+   "confidence": "high"
+  },
+  {
+   "code": "arb",
+   "nameAr": "العربية الفصحى الحديثة (المعيارية)",
+   "countries": [
+    "Morocco",
+    "W. Sahara",
+    "Algeria",
+    "Tunisia",
+    "Libya",
+    "Egypt",
+    "Sudan",
+    "Mauritania",
+    "Chad",
+    "Syria",
+    "Lebanon",
+    "Israel",
+    "Palestine",
+    "Jordan",
+    "Iraq",
+    "Saudi Arabia",
+    "Kuwait",
+    "Qatar",
+    "Bahrain",
+    "United Arab Emirates",
+    "Oman",
+    "Yemen",
+    "Djibouti",
+    "Eritrea"
+   ],
+   "bbox": [
+    -17.2,
+    8.5,
+    60,
+    37.5
+   ],
+   "basis": "Unchanged from the entry under review; I could not refute it. West edge -17.2 is Cap Blanc/Nouadhibou, east edge 60.0 is Ras al-Hadd in Oman, north 37.5 is the Syrian/Iraqi northern border, south 8.5 is the Sudan–South Sudan line and the Chadian Sahel. This is a written and formal-register domain with no native speakers, so it is deliberately a domain box, not a speech-community box, and its overlap with every dialect box is by construction rather than an error. Outliers left outside for honesty and correspondingly absent from 'countries': Somalia and Comoros (Arab League, Arabic official, far to the south), South Sudan, and the Arabic-teaching minorities of Turkey, Iran and Central Asia. All country names verified against the Natural Earth spellings in the schema.",
+   "confidence": "high"
+  },
+  {
+   "code": "",
+   "nameAr": "العربية الفصحى التراثية (الكلاسيكية)",
+   "countries": [
+    "Morocco",
+    "W. Sahara",
+    "Algeria",
+    "Tunisia",
+    "Libya",
+    "Egypt",
+    "Sudan",
+    "Mauritania",
+    "Chad",
+    "Syria",
+    "Lebanon",
+    "Israel",
+    "Palestine",
+    "Jordan",
+    "Iraq",
+    "Saudi Arabia",
+    "Kuwait",
+    "Qatar",
+    "Bahrain",
+    "United Arab Emirates",
+    "Oman",
+    "Yemen",
+    "Djibouti",
+    "Eritrea"
+   ],
+   "bbox": [
+    -17.2,
+    8.5,
+    60,
+    37.5
+   ],
+   "basis": "No separate ISO 639-3 code; subsumed under arb and boxed identically to it — the modern Arab world as the region where Classical Arabic is the liturgical, Quranic and classical-literary register. CORRECTED: confidence lowered high→medium. The box is a stand-in, not a measured extent: the register's liturgical reach covers the whole Muslim world (Turkey, Iran, Central and South Asia, Indonesia, West Africa), which is too large and discontinuous to rectangle, while its historical codification area included al-Andalus (Cordoba, -4.78E/37.88N) and Norman Sicily, both outside this box. The codification centres that are inside it are the Hijaz, Basra and Kufa, Damascus, Baghdad, Cairo and Kairouan. Duplicating the arb rectangle is intentional, not a copy-paste slip.",
+   "confidence": "medium"
+  },
+  {
+   "code": "ajp",
+   "nameAr": "العربية الشامية الجنوبية (الفلسطينية الأردنية)",
+   "countries": [
+    "Palestine",
+    "Israel",
+    "Jordan",
+    "Syria"
+   ],
+   "bbox": [
+    34.2,
+    30.1,
+    36.9,
+    33.3
+   ],
+   "basis": "فلسطين والأردن المأهول وحوران — من ساحل غزة غربًا إلى واحة الأزرق شرقًا، ومن الجليل الأعلى والجولان شمالًا إلى معان جنوبًا. البادية الأردنية شرق الأزرق مستثناة (نجديّة)، ولبنان مستثنى كليًّا. أزال ISO الرمز ajp سنة ٢٠٢٣ بدمجه في apc، فالحدود هنا اصطلاح لهجيّ لا سجلّيّ.",
+   "confidence": "medium"
+  },
+  {
+   "code": "",
+   "nameAr": "العربية الخراسانية (عربية خراسان الإيرانية)",
+   "countries": [
+    "Iran"
+   ],
+   "bbox": [
+    59.2,
+    32.05,
+    60,
+    33.3
+   ],
+   "basis": "جيوب قرويّة في خراسان الجنوبية — عرب‌خانه وزيركوه شرقيّ بيرجند، قرب الحدود الأفغانية. لا رمز ISO مستقلًّا.",
+   "confidence": "medium"
+  }
+ ]
+}
