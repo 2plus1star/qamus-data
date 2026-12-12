@@ -1,6 +1,6 @@
 # qamus-data
 
-The open data behind **قاموس (qamus)**, a free dictionary of Arabic dialects and of
+The open data behind **قاموسنا (qamusna)**, a free dictionary of Arabic dialects and of
 every language written in Arabic script.
 Browse it at **https://qamusna.pages.dev**, where you can also add a word.
 
