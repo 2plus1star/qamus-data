@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-anthr",
+  "rasm": "انتحر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْتَحَر",
+      "pos": "verb",
+      "root": "ن ح ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "commit suicide; toil very much in a way that affects sb's health",
+            "arb": "يَنْتِحِر؛ يكدح بالعمل إِلى أن تتأثر صحته"
+          },
+          "examples": [
+            {
+              "text": "اذا بيِنْتِحِر بيموت كافر. عادي عنده يموت كافِر!"
+            },
+            {
+              "text": "ياباي اِنْتَحَرت شغل يوم الاثنين والله هلكت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْتَحَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِحِر، يِنْتَحِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتِحِر، اِنْتَحِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انتحر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

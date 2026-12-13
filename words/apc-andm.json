@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-andm",
+  "rasm": "انضم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْضَمّ",
+      "pos": "verb",
+      "root": "ض م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "get involved",
+            "arb": "يَنْضَم"
+          },
+          "examples": [
+            {
+              "text": "ليش ما تِنْضَم معنا بالفريق؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْضَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْضَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْضَمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انضم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

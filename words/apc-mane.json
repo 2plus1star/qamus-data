@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-mane",
+  "rasm": "مانع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَانِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "hindrance; contraceptive method"
+          },
+          "examples": [
+            {
+              "text": "تخيلي إنها حملت فوق المانِع!"
+            },
+            {
+              "text": "عندك مانِع إنك تزورني بكرة عالعصرية؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مَوَانِع"
+      }
+    },
+    {
+      "form": "مَانِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "م ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "refusing; objecting",
+            "arb": "رافض"
+          },
+          "note": {
+            "eng": "Source: جنين > قرى و أبوديس"
+          },
+          "examples": [
+            {
+              "text": "شو بعرفني عنه مانع فكرة الجيزة من الاساس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَانَع",
+      "pos": "verb",
+      "root": "م ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "mind; object",
+            "arb": "يُمانِع"
+          },
+          "examples": [
+            {
+              "text": "أبوك بيمانِع تيجي معنا بكرة عالشطحة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَانَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَانِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَانِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مانع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

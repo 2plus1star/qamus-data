@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-hqr",
+  "rasm": "حقر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِقِر",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "very short",
+            "arb": "قصير جدا"
+          },
+          "examples": [
+            {
+              "text": "يا حرام أختها كثير حِقْرَة"
+            },
+            {
+              "text": "مش أمه كانت حِقْرَة وشوي ملانة؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَقَّر",
+      "pos": "verb",
+      "root": "ح ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "devalue; underestimate",
+            "arb": "يُقَلِّل قيمة شيء"
+          },
+          "examples": [
+            {
+              "text": "أنا ما حَقَّرِت من أصلهم وفصلهم بالعكس كل الناس خير وبركة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَقَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَقِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَقِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حقر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

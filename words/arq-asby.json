@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-asby",
+  "rasm": "اسبي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اسبي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اسبي كلمة خطير لتعبير عن شئ فضيع"
+          },
+          "examples": [
+            {
+              "text": "علاش اسبي علاش"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اسبي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

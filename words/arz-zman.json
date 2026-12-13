@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-zman",
+  "rasm": "زمان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَمَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(long) time; period",
+            "deu": "(lange) Zeit"
+          },
+          "examples": [
+            {
+              "text": "بَآلِي زَمَانْ مُرُحْتْشْ هِنَاكْ.",
+              "tr": {
+                "eng": "I have not gone there for a long time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zamaːn",
+      "root": "ز م ن"
+    },
+    {
+      "form": "زَمَانْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "before; in the past",
+            "deu": "früher; vor langer Zeit"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة زَمَانْ كَانْ تَاجِرْ.",
+              "tr": {
+                "eng": "Before he was a merchant.",
+                "deu": "Früher war er ein Händler."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "should (by now); ought (by now)"
+          },
+          "examples": [
+            {
+              "text": "زَمَنْهَة مِشْيِتْ.",
+              "tr": {
+                "eng": "She should be gone by now."
+              }
+            },
+            {
+              "text": "أَكِيدْ زَمَنْهَا جَيَّة دِلْوَأْتِي.",
+              "tr": {
+                "eng": "She must have come by now."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zamaːn",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ز م ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zamaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

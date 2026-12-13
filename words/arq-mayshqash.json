@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mayshqash",
+  "rasm": "مايشقاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مايشقاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الجزائرية تعني : لا داع .\nترجمتها الحرفية = لا يشقى أي لا داع للشقاء و تجشم العناء .\nمرادف أخر : مَاكَانْلَاهْ\nأنظر : ماكانلاه"
+          },
+          "examples": [
+            {
+              "text": "مَايَشْقَاشْ تْطَيَّبْ القَهْوَة جِيتَكْ عْلَى دْقِيقَة = لا داع لتحضير القهوة, اريدك للحظة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مايشقاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

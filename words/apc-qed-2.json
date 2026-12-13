@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-qed-2",
+  "rasm": "قعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sit; to sit down",
+            "deu": "sitzen; sich setzen",
+            "spa": "sentarse"
+          }
+        }
+      ],
+      "ipa": "ʔaʕad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْعُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَعَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to seat sb.",
+            "deu": "j-n setzen",
+            "spa": "sentar (a alguien)"
+          }
+        }
+      ],
+      "ipa": "ʔaʕʕad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَعَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَعِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.acad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-antkh",
+  "rasm": "أنتخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْتَخ",
+      "pos": "verb",
+      "root": "ء ن ت خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "relax"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْتَخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَنْتِخ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَنْتَخ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "relax",
+            "arb": "يَرْتاح؛ يَسْتَرْخِي"
+          },
+          "examples": [
+            {
+              "text": "حكى بده يأنتخله شوي بعد الغدا فمحدش يزعجه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "المضارع",
+            "forms": [
+              "يأَنْتِخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنتخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

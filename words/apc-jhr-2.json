@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-jhr-2",
+  "rasm": "جهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَهِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being said or read loudly"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جِهِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "a cave or a tunnel in mountain where rainwater can be found"
+          },
+          "examples": [
+            {
+              "text": "بدك تقنعني إِنه حضرتك مُلِم بكل الجْهورَة بالضفة والداخل"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْهُورَة"
+      }
+    },
+    {
+      "form": "جَهَر",
+      "pos": "verb",
+      "root": "ج ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make a proclamation loudly; talk openly",
+            "arb": "يُعلِن أو يتحدَّث بصوت عال"
+          },
+          "examples": [
+            {
+              "text": "كانوا عزمن الرسول صلى الله عليه وسلم يخافوا يِجْهَروا بالصلاة خوف ما إِنه يمسكوهم الكفار ويعذبوهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَهَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْهَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْهَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جهر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

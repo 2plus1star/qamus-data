@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-shawr",
+  "rasm": "شاور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَاوَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ask for advice",
+            "deu": "um Rat fragen; um e-n Rat bitten",
+            "fra": "demander conseil"
+          }
+        }
+      ],
+      "ipa": "ʃaːwarˤ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ش و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَاوَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَاوَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 380 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaawir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "arz-shl-2",
+  "rasm": "سهل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make easy"
+          },
+          "examples": [
+            {
+              "text": "يِسَهِّلْ اِسْتِخْدَامْ الأُمْعْ عَمَلِيِّءَ صَبّ السَّوَائِلْ فِالأَوَانِي.",
+              "tr": {
+                "eng": "Using a funnel makes it easy to pour liquids into containers."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sahhil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَهِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَهْلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "easy",
+            "deu": "leicht; einfach"
+          },
+          "examples": [
+            {
+              "text": "أَهْلَنْ( وَسَهْلَنْ) يَؤُسْتَازْ مَجْدِي! أَهْلَنْ بِيكْ!",
+              "tr": {
+                "eng": "Hallo Mr Magdi! - Hallo!",
+                "deu": "Hallo Herr Magdi! - Hallo!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sahl",
+      "root": "س ه ل",
+      "noun": {
+        "plural": "سَهْلِينْ"
+      }
+    },
+    {
+      "form": "سِهِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become easy",
+            "deu": "leicht werden"
+          }
+        }
+      ],
+      "ipa": "sihil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِهِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْهَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sahhil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

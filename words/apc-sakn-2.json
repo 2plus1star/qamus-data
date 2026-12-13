@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "apc-sakn-2",
+  "rasm": "ساكن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاكِنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "inhabitant",
+            "deu": "Einwohner",
+            "spa": "habitante"
+          }
+        }
+      ],
+      "ipa": "saːken",
+      "root": "س ك ن",
+      "noun": {
+        "plural": "سِكَّانْ"
+      }
+    },
+    {
+      "form": "سَاكِنْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "living",
+            "deu": "wohnend; wohnhaft sein",
+            "spa": "que vive"
+          }
+        },
+        {
+          "def": {
+            "eng": "quiet",
+            "deu": "ruhig; still",
+            "spa": "quieto"
+          }
+        }
+      ],
+      "ipa": "saːken",
+      "root": "س ك ن",
+      "noun": {
+        "plural": "سَاكْنِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000104",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-badn",
+  "rasm": "بادن",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بادن",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "رجل بادن يعني سمين وامرأة بادنة يعني صاحبة سمنة.\nالكلمة ما عادت تستعمل في أكثر اللهجات الجزائرية أو أنها نادرة جدا."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بادن",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

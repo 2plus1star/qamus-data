@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-khf",
+  "rasm": "خف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَفّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become light",
+            "deu": "leicht werden"
+          }
+        }
+      ],
+      "ipa": "xaff",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 56 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "slug": "arz-rbe",
+  "rasm": "ربع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رُبْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "quarter",
+            "deu": "Viertel"
+          },
+          "examples": [
+            {
+              "text": "الوَسَاءْقِي يِسْتَعْرِضْ رُبْعْ قَرْنْ مِنْ اِحْتِفَلِيَاتْ مَهْرَجَانْ بَعْلْبَكْ الدَّوْلِي.",
+              "tr": {
+                "eng": "The documentary explores a quarter century of Baalbek International Festival celebrations."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rubʕ",
+      "pos_note": {
+        "eng": "fraction"
+      },
+      "root": "ر ب ع",
+      "noun": {
+        "plural": "اَرْبَاعْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rubc_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

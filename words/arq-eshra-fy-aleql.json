@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-eshra-fy-aleql",
+  "rasm": "عشرة في العقل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عشرة في العقل",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عشرة في العقل، هي مقولة اطلقها الإسبان إيام احتلالهم لسواحل مراكش على المغاربة او العياشة بصفة خاصة.\nلماذا يا ترى؟\nلأن المغاربة يثرثرون كثيراا، كما انهم يصنفون في المراتب الأولى من حيث الغباء. فهم يصذقون قصص كان يستعملها العلويون من اجل الحفاظ على الحكم، مثلا: كا قصة ان المغاربة شهذو المالك الحسن 2 في القمر وصذقوها، و قصة محمد 6 الذي يذعي ان جذه رسول اللّه(ص).\nاخر ذراسة اقيمت على مستوى العالم، صنفت المغاربة كأثر الشعوب ممارسة للكذب و التضليل.(المرتبة 2)"
+          },
+          "examples": [
+            {
+              "text": "جذي رسول الله\n. الحسن الثانى في القمر\nكرستوف كلومبس مغربي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عشرة في العقل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

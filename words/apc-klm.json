@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-klm",
+  "rasm": "كلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلَّم",
+      "pos": "verb",
+      "root": "ك ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "talk to sb; speak with sb",
+            "arb": "يَتَحدَّث إِلى"
+          },
+          "examples": [
+            {
+              "text": "كَلِّم أهلك خليهم يساعدوك ولو شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَلِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

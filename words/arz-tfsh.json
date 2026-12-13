@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arz-tfsh",
+  "rasm": "طفش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَفِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drive away; to make run away"
+          },
+          "examples": [
+            {
+              "text": "كَانْ عَاوِزْ يِطَفِّشْنِي عَشَانْ يِخْلَة بِيهَة.",
+              "tr": {
+                "eng": "He wanted to drive me away to be alone with here."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤaffiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ف ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَفِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَفِّشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طِفِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to run away",
+            "deu": "weglaufen"
+          }
+        }
+      ],
+      "ipa": "tˤifiʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ف ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِفِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْفَشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taffish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

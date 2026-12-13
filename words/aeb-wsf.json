@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-wsf",
+  "rasm": "وصف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Beschreiben; Beschreibung"
+          }
+        }
+      ],
+      "ipa": "wasˤf",
+      "root": "و ص ف"
+    },
+    {
+      "form": "وْصِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to describe",
+            "deu": "beschreiben",
+            "fra": "décrire"
+          }
+        }
+      ],
+      "ipa": "wsˤif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْصِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوصِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 355 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wasf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

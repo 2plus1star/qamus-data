@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "arz-ghlb",
+  "rasm": "غلب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to overcome"
+          }
+        }
+      ],
+      "ipa": "ɣalab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلِبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غِلِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be defeated (by); to suffer hardship (from)"
+          },
+          "examples": [
+            {
+              "text": "غِلِبْ حُمَارِي.",
+              "tr": {
+                "eng": "I am done."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣilib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غِلِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suffer"
+          }
+        }
+      ],
+      "ipa": "ɣilib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.galab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

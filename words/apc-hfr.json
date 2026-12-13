@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-hfr",
+  "rasm": "حفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَفَر",
+      "pos": "verb",
+      "root": "ح ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "dig; hollow out vegetables; such as, zucchini or eggplants; drive a wedge between sb and the people around him",
+            "arb": "يَحْفُر؛ يُفَرِّغ خضار مثل كوسا أو باذنجان؛ يتسبب بمشكلة بين شخص ومن حوله"
+          },
+          "examples": [
+            {
+              "text": "إِمِّي بْتِحْفِر كوسا أناديلِك إِياها؟"
+            },
+            {
+              "text": "احفريلها وشوفي ربنا كيف رح ينتقم منك"
+            },
+            {
+              "text": "حَفَرْنا جورة كبيرة جنب البيت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَفَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْفِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْفِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَفَّر",
+      "pos": "verb",
+      "root": "ح ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "dig",
+            "arb": "يَحْفُر"
+          },
+          "examples": [
+            {
+              "text": "حَفَّر الباكورة كلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

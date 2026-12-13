@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrth",
+  "rasm": "حرث",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرْثْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ploughing",
+            "deu": "Pflügen",
+            "fra": "labour; labourage"
+          }
+        }
+      ],
+      "ipa": "ħarˤθ",
+      "root": "ح ر ث"
+    },
+    {
+      "form": "حْرَثْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plough",
+            "deu": "pflügen",
+            "fra": "labourer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cram",
+            "deu": "intensiv lernen; büffeln; pauken",
+            "fra": "étudier avec acharnement; bosser"
+          }
+        }
+      ],
+      "ipa": "ħraθ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ر ث",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْرَثْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْرِثْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hart_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

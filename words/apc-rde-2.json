@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-rde-2",
+  "rasm": "رضع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِضِع",
+      "pos": "verb",
+      "root": "ر ض ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "suckle; nurse",
+            "arb": "يَرْضَع"
+          },
+          "examples": [
+            {
+              "text": "ما قبل يِرْضَع مني عشان هيك صرت أعطيه حليب صناعي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِضِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْضَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْضَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَضَّع",
+      "pos": "verb",
+      "root": "ر ض ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "breast-feed",
+            "arb": "يُرْضِع"
+          },
+          "examples": [
+            {
+              "text": "رَضَّعته مرتين قبل ما نيجي عندكم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَضَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَضِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَضِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رضع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

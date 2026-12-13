@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-shtha-2",
+  "rasm": "شتها",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شْتْهَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to desire sth.; avoir une grande envie; désirer qc.",
+            "deu": "nach etwas verlangen; heftig begehren/wünschen"
+          }
+        }
+      ],
+      "ipa": "ʃthaː",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ش ه ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْتْهَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْتْهِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 367 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shthaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

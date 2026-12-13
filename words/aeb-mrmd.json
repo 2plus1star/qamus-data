@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "aeb-mrmd",
+  "rasm": "مرمد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرْمِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to annoy",
+            "deu": "ärgern",
+            "fra": "embêter; casser les pieds"
+          }
+        },
+        {
+          "def": {
+            "eng": "to roll in dust",
+            "deu": "im Staub wälzen/herumziehen",
+            "fra": "rouler dans la poussière"
+          }
+        },
+        {
+          "def": {
+            "eng": "to make sb. suffer; to make sb. do dirty work",
+            "deu": "leiden lassen; Dreckarbeit verrichten lassen",
+            "fra": "laisser souffrir; laisser faire le boulot de merde"
+          }
+        },
+        {
+          "def": {
+            "eng": "to torment animals (children)",
+            "deu": "Tiere quälen/herumziehen (Kinder)",
+            "fra": "martyriser des animaux (enfants)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to give sb. an earful (in public)",
+            "deu": "(öffentlich) zusammenstauchen",
+            "fra": "engueuler (publiquement)"
+          }
+        }
+      ],
+      "ipa": "marmid",
+      "root": "م ر م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرْمِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَرْمِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَّرْمِدْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "schlecht; schlampig gearbeitet"
+          }
+        }
+      ],
+      "ipa": "mmarmid",
+      "pos_note": {
+        "eng": "participle"
+      },
+      "root": "م ر م د",
+      "noun": {
+        "plural": "مَّرْمْدِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 400sq. (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 417 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.marmid_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

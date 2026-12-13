@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ky",
+  "rasm": "كي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "لها عدة إ ستعمالات :\n1- عندما , حين , لمّا .\n2- كيف .\n3- مثل , كاف التشبيه ."
+          },
+          "examples": [
+            {
+              "text": "1- كِي تَلْحَقْ عَيَطْلِي = عندما تصل هاتفني .\n2- كِي رَاكْ ؟ = كيف حالك ؟\n3- يَجْرِي كِي العَوْدْ = يجري كالحصان ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

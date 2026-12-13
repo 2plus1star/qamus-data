@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-dayr-ky-zby",
+  "rasm": "داير كي زبي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "داير كي زبي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي عبارة اهانه بمعنى انك تشبه قضيبي.\nوقد تقال للصاحب التفكير التافه ايضا."
+          },
+          "examples": [
+            {
+              "text": "خليك منو، هاذاك داير كي زبي حاشاك.\nدعك منه، انه يشبه قضيبي اكرمك الله. او بمعنى عام: دعك منه فانه تافه."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:داير كي زبي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-dada-nana",
+  "rasm": "دادا نانا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دادا نانا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "دَادَّا = الجد . من التركية : dede\nنَانَّا = الجدة . من التركية : nene"
+          },
+          "examples": [
+            {
+              "text": "رُوحْ طُلْ عْلَى نَانَّاكْ وْ دَادَّاكْ = إذهب الى زيارة جدتك و جدك ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دادا نانا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

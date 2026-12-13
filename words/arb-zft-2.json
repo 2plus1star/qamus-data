@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-zft-2",
+  "rasm": "زفت",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَفَّتَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to smear with pitch; to pitch",
+            "deu": "mit Pech beschmieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to asphalt",
+            "deu": "asphaltieren"
+          }
+        }
+      ],
+      "ipa": "zaffata",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز ف ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَفَّتَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُزَفِّتُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sid_14874",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

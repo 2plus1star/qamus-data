@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-rshh",
+  "rasm": "رشح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَشَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to nominate"
+          },
+          "examples": [
+            {
+              "text": "الأَمِيرْ اِعْتَزَرْلُو عَنْ قُبُولْ المَنْصَبْ وِرَشَحْ بَدَلْ عَنُّو أَخُوهْ الشِّئِيئْ.",
+              "tr": {
+                "eng": "The Prince apologized to him for accepting the position and nominated his brother instead."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "raʃʃaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَشَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَشَّحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِرَشَّحْ",
+          "اسم الفاعل": "مِرَشَّحْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rashshah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "aeb-frz",
+  "rasm": "فرظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "obligation; duty",
+            "deu": "Pflicht",
+            "fra": "obligation"
+          }
+        }
+      ],
+      "ipa": "farˤðˤ",
+      "root": "ف ر ض",
+      "noun": {
+        "plural": "فُرُوظْ"
+      }
+    },
+    {
+      "form": "فْرُظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suppose",
+            "deu": "annehmen",
+            "fra": "supposer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to demand sb. to do sth.; to order sb. to do sth.; to command sb. to do sth.; to make sb. do sth.",
+            "deu": "von j-m verlangen etw. zu tun; j-n anweisen etw. zu tun; j-m vorschreiben etw. zu tun",
+            "fra": "exiger de qn. de faire qc.; prescrire à qn. de faire qc.; ordonner à qn. de faire qc."
+          }
+        }
+      ],
+      "ipa": "frˤuðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْرُظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفْرُظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fardh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

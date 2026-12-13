@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-fwr",
+  "rasm": "فور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "immediately; at once"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَوَّر",
+      "pos": "verb",
+      "root": "ف و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "boil; make sth boil (intensely)"
+          },
+          "examples": [
+            {
+              "text": "استنى لحديت ما القهوة تفوِّر عالنار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَوِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَوِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

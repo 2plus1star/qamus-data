@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-eq",
+  "rasm": "عق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَقّ",
+      "pos": "verb",
+      "root": "ع ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "disobey sb's parents; sacrifice an animal on the occasion of a child's birth in an Islamic way"
+          },
+          "examples": [
+            {
+              "text": "ولك عِقّ عن ابنك صار بده يصير عمره 6 سنين"
+            },
+            {
+              "text": "اللهم عافينا كبر وصار يعِقّ إمه وأبوه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

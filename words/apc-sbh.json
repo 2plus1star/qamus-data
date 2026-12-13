@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-sbh",
+  "rasm": "سبح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِبِح",
+      "pos": "verb",
+      "root": "س ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "swim",
+            "arb": "يَسْبَع"
+          },
+          "examples": [
+            {
+              "text": "رايحين نِسْبَح بالواحَة ايش رأيك تيجي معنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِبِح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْبَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْبَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَبَّح",
+      "pos": "verb",
+      "root": "س ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "say SubhanaAllah (Praise be to Allah); make sb swim (causative)"
+          },
+          "examples": [
+            {
+              "text": "الواحد بيسَبِّح ربه بعد الصلاة مش بيقهد يترقوص"
+            },
+            {
+              "text": "أخذت الولاد للبركة وسَبَّحتهم وبعدين رحنا أكلنا بوظة عصر الفضاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَبِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَبِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سبح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

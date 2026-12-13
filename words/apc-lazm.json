@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-lazm",
+  "rasm": "لازم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَازِم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "necessary",
+            "arb": "ضروري"
+          },
+          "examples": [
+            {
+              "text": "مش لازِم تروح عرام الله كل آخر أسبوع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَازَم",
+      "pos": "verb",
+      "root": "ل ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "stick to sb; adhere to sb",
+            "arb": "يُلاَزِم"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَازَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَازِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَازِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لازم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

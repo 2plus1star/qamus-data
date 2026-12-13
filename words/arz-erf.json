@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "slug": "arz-erf",
+  "rasm": "عرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let know; to inform",
+            "deu": "wissen lassen; informieren"
+          },
+          "examples": [
+            {
+              "text": "إَيشْ عَرَّفَكْ؟",
+              "tr": {
+                "eng": "How do you know this?",
+                "deu": "Woher weißt du das?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕarˤrˤaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَرَّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِرِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to know",
+            "deu": "wissen; kennen"
+          },
+          "examples": [
+            {
+              "text": "مُعْظَمْ الأَجَانِبْ اِلِّي بْيِيجُو مَصْرْ مِنْ بِلَادْ بَرَّى مَبْيِعْرَفُشْ عَرَبِي.",
+              "tr": {
+                "eng": "Most of the foreigners that come to Egypt from abroad don't know Arabic."
+              }
+            },
+            {
+              "text": "هُمَّة فَينْ؟ مِشْ عَارِفْ.",
+              "tr": {
+                "eng": "Where are they? - I don’t know.",
+                "deu": "Wo sind sie? - Ich weiß es nicht."
+              }
+            },
+            {
+              "text": "هُوَّة رَايِحْ فَينْ؟ مِشْ عَرْفَة.",
+              "tr": {
+                "eng": "Where is he going? - I don't know."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get to know; to learn",
+            "deu": "erfahren"
+          },
+          "examples": [
+            {
+              "text": "فِالفِدْيُو دَى هَنِعْرَفْ اِزَّايْ الدِّبْرِيَاجْ بِيِشْتَغَلْ وِكَمَانْ تَكْوِينُو وَجْزَاؤُو الدَّخْلِيَّة.",
+              "tr": {
+                "eng": "In this video, we will learn how the clutch works, its composition and internal parts."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be able to; can",
+            "deu": "können"
+          },
+          "examples": [
+            {
+              "text": "تِعْرَفْ تِلْعَبْ شَطْرَنْجْ؟ أَيْوَة.",
+              "tr": {
+                "eng": "Can you play chess? – Yes."
+              }
+            },
+            {
+              "text": "النَّاسْ دَولْ الوَاحِدْ مُشْ عَارِفْ يِكَلِّمْهُمْ خَالِصْ.",
+              "tr": {
+                "eng": "These people, you can't talk with them."
+              }
+            },
+            {
+              "text": "مِشْ عَارِفْ أَشْتَغَلْ عَشَانْ الدَّوْشَة اِلِّي عَنْدَكْ.",
+              "tr": {
+                "eng": "I can't work because of your noise."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕirif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِرِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.carraf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "apc-dyn",
+  "rasm": "دين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "religion",
+            "arb": "دِين"
+          },
+          "examples": [
+            {
+              "text": "أهلك مستحيل يرضوا يجوزوك وحدة من غير دِين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَدْيَان"
+      }
+    },
+    {
+      "form": "دَين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "debt",
+            "arb": "دِين"
+          },
+          "examples": [
+            {
+              "text": "علي دْيُون لهلا مش قادر أسِدها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دْيُون"
+      }
+    },
+    {
+      "form": "دَيَّن",
+      "pos": "verb",
+      "root": "د ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "lend",
+            "arb": "يُقْرِض"
+          },
+          "examples": [
+            {
+              "text": "دَيِّني 200 شيكل بردلك إِياهم أول ما ينزل راتبي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

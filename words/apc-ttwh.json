@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ttwh",
+  "rasm": "تطوح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْطَوَّح",
+      "pos": "verb",
+      "root": "ط و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "sway",
+            "arb": "يَـتَمايَل"
+          },
+          "examples": [
+            {
+              "text": "مالك بتِتطَوَّح يا حزين؟ شو اللي جرالك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْطَوَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْطَوَّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْطَوَّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تطوح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

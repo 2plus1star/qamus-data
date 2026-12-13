@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-shfa-3",
+  "rasm": "شفى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَفَى",
+      "pos": "verb",
+      "root": "ش ف ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "heal",
+            "arb": "يَشْفِي"
+          },
+          "examples": [
+            {
+              "text": "يارب يِشْفِيه ويعافيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَفَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْفِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْفِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَفَّى",
+      "pos": "verb",
+      "root": "ش ف ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "remove fat from the meat",
+            "arb": "يزيل الدهون من اللحم"
+          },
+          "examples": [
+            {
+              "text": "خليت اللحام يشَفِّيلي اياها عشان بعرفش أشفِّيها لحالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَفَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَفِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَفِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شفى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

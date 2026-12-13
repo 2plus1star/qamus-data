@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "acm-fat",
+  "rasm": "فات",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enter; to go in",
+            "deu": "eintreten; betreten; hineingehen",
+            "spa": "entrar"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pass by (time)",
+            "deu": "vergehen (Zeit)"
+          }
+        }
+      ],
+      "ipa": "faːt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفُوتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.faat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

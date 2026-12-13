@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tswl",
+  "rasm": "تسول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَسَوُّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "begging",
+            "arb": "تَسَوُّل"
+          },
+          "examples": [
+            {
+              "text": "البلدرية من زمان بتحاول تكافح ظاهرة التَسَوُّل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْسوَّل",
+      "pos": "verb",
+      "root": "س و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "beg",
+            "arb": "يَتَسوَّل"
+          },
+          "examples": [
+            {
+              "text": "صار يتْسوَّل الحب والاهتمام من مرة ثانية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتْسوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسوَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

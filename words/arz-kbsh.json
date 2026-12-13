@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-kbsh",
+  "rasm": "كبش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take a handful"
+          }
+        },
+        {
+          "def": {
+            "eng": "to clench; to clutch"
+          }
+        }
+      ],
+      "ipa": "kabaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ب ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْبِشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَبْشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ram; male sheep"
+          }
+        }
+      ],
+      "ipa": "kabʃ",
+      "root": "ك ب ش",
+      "noun": {
+        "plural": "كِبَاشْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kabash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

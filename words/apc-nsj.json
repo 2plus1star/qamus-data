@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-nsj",
+  "rasm": "نسج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسِج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن س ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "weave",
+            "arb": "نَسْج"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَسَج",
+      "pos": "verb",
+      "root": "ن س ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "weave; make up",
+            "arb": "يَنْسِج"
+          },
+          "examples": [
+            {
+              "text": "حاول يِنْسِج قصة من خياله بس ماضبطتش معه"
+            },
+            {
+              "text": "ستي الله يرحمها نَسَجتلي شال عالنول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسِج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسِج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tnasa",
+  "rasm": "تناسى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْنَاسَى",
+      "pos": "verb",
+      "root": "ن س ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pretend to forget sth",
+            "arb": "يتظاهر باالنسيان"
+          },
+          "examples": [
+            {
+              "text": "أنت نسيت عنجد ولا تْناسِيت عشان ما أدفعك حق الكرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَاسَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَاسَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَاسَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تناسى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

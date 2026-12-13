@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-rysh",
+  "rasm": "ريش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَيِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pluck",
+            "deu": "rupfen (Geflügel)",
+            "fra": "déplumer"
+          }
+        }
+      ],
+      "ipa": "rajjiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ي ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَيِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَيِّشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِيشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "feathers; plumage",
+            "deu": "Federn; Gefieder",
+            "fra": "plumes; plumage"
+          }
+        }
+      ],
+      "ipa": "riːʃ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ر ي ش"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 174, p. 506 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rayyish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

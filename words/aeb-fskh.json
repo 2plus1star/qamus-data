@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-fskh",
+  "rasm": "فسخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to delete",
+            "deu": "löschen",
+            "fra": "effacer"
+          }
+        }
+      ],
+      "ipa": "fassax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف س خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَسَّخْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْسَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "schießen (Farbe; Stoff)"
+          }
+        }
+      ],
+      "ipa": "fsax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف س خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْسَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسَخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 337 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fassax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

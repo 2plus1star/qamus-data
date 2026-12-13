@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-trh-2",
+  "rasm": "طرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرَح",
+      "pos": "verb",
+      "root": "ط ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "raise; moot; subtract; abort",
+            "arb": "يَطْرَح (سؤال أو موضوع)؛ يطرح (رياضيات)؛ يُجهِض"
+          },
+          "examples": [
+            {
+              "text": "خليه يِطْرَح من الناتج 15 حق التوصيل للبيتين"
+            },
+            {
+              "text": "اِطْرَح فكرة المشروع عالمدير واذا ماوافق بنشوف غيره"
+            },
+            {
+              "text": "المسكينة حملة بعد 10 سنين وهلا جديد سمعت انها طِرْحَت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْرَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْرَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَرَّح",
+      "pos": "verb",
+      "root": "ط ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "abort",
+            "arb": "يُجْهِض"
+          },
+          "examples": [
+            {
+              "text": "أمانة الله مش هي اللي طَرَّحت حالها ولا جوزها طرَّحها؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَرِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَرِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طرح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

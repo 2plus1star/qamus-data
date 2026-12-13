@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-abda",
+  "rasm": "ابدا",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَبَدًا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "never; not ever",
+            "deu": "niemals"
+          },
+          "examples": [
+            {
+              "text": "مَجَاشْ هِنَة أَبَدَنْ.",
+              "tr": {
+                "eng": "He never came here."
+              }
+            },
+            {
+              "text": "دِي أَفْكَارْ مَتَخْطُرْشْ عَلَة بَالْ حَدّ أَبَدَنْ.",
+              "tr": {
+                "eng": "These are ideas that no one would ever think of."
+              }
+            },
+            {
+              "text": "هَيْكُونْ فَاضِي اِمْتَة؟ مِشْ هَيْكُونْ فَاضِي أَبَدَنْ.",
+              "tr": {
+                "eng": "Will he have time tomorrow? - No, he will never be free.",
+                "deu": "Hat er morgen Zeit? - Er wird nie Zeit haben."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "not at all; no way",
+            "deu": "überhaupt nicht; auf keinen Fall"
+          },
+          "examples": [
+            {
+              "text": "لَا، أَبَدَنْ!",
+              "tr": {
+                "eng": "Not at all!; No way!",
+                "deu": "Auf keinen Fall!"
+              }
+            },
+            {
+              "text": "لِيكِي حَأّ. مِشْ بِعِيدْ أَبَدَنْ.",
+              "tr": {
+                "eng": "You are right. That is not improbable at all."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔabadan",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ء ب د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.abad_an_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

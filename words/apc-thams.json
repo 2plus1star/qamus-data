@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thams",
+  "rasm": "تهامس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْهَامَس",
+      "pos": "verb",
+      "root": "ه م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "whisper (repeatedly)",
+            "arb": "يَهْمِس بشكل مُتكرِّر"
+          },
+          "examples": [
+            {
+              "text": "في ناس بالصف بيتْهامَسوا وعاملين دوشة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْهَامَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْهَامَس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْهَامَس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تهامس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

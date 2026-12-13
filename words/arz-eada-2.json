@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-eada-2",
+  "rasm": "عادى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَادَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to oppose; to be against"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ الحُكُومَة بِتْعَادِي الاِمْبِرْيَلِيَّة وِالاِسْتِعْمَارْ وِكَانِءَ بِتْشَجَّعْ حَرَكَاتْ الاِسْتِقْلَالْ وِتَحَرُّرْ.",
+              "tr": {
+                "eng": "The government opposed imperialism and colonialism and encouraged independence and liberation movements."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːda",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَادَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَادِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِعَادِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

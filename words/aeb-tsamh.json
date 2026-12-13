@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-tsamh",
+  "rasm": "تسامح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَامَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reconcile with sb.",
+            "deu": "sich mit j-m versöhnen",
+            "fra": "se réconcilier avec qn."
+          }
+        }
+      ],
+      "ipa": "tsaːmaħ",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "س م ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَامَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَامَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tsaamah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

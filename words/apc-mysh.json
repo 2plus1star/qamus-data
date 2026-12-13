@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-mysh",
+  "rasm": "ميش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَيش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "dip-dye"
+          },
+          "examples": [
+            {
+              "text": "القص والمِيش والتسريحة كلهم عبعضهم كلفوا 500 شيكل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَيَّش",
+      "pos": "verb",
+      "root": "م ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "dip-dye one's hair"
+          },
+          "examples": [
+            {
+              "text": "زهوة مَيَّشتلي شعري ب100 شيكل بس أنا مش عاجبني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَيَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَيِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَيِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ميش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-adhae",
+  "rasm": "أذاع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَذَاع",
+      "pos": "verb",
+      "root": "ذ ي ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "broadcast",
+            "arb": "يُذِيِع"
+          },
+          "examples": [
+            {
+              "text": "عفكرة قناة الفجر أَذاعت الخبر من الصبح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَذَاع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذِيع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذِيِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أذاع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

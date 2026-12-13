@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-dhwq",
+  "rasm": "ذوق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَوق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ذ و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "courtesy"
+          },
+          "note": {
+            "eng": "Non-Count"
+          },
+          "examples": [
+            {
+              "text": "شكراً الك كلك ذَوق."
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "taste"
+          },
+          "examples": [
+            {
+              "text": "ذَوقَك بالنسوان بيخزي!"
+            },
+            {
+              "text": "الناس أذْْواق وأكيد إِلا مايكون فيه ناس بتحب توكل من عندهم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَذْوَاق"
+      }
+    },
+    {
+      "form": "ذَوَّق",
+      "pos": "verb",
+      "root": "ذ و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb taste; make sb try; make sb experience (causative)"
+          },
+          "examples": [
+            {
+              "text": "الله يذَوقك حرقة القلب اللي ذَوِّقتني اياها يا عصام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَوَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَوِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَوِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذوق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

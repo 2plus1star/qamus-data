@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ya-dra-2",
+  "rasm": "يا درى",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يا درى",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"يَا دْرَى\" أو \"يَا مَنْ دْرَى\" = يا ترى , يا هل ترى .."
+          },
+          "examples": [
+            {
+              "text": "يَا دْرَى إِيلَا سَمْعُو بَالخْبَرْ وْلَّا لَالَا = يا ترى هل سمعوا الخبر أم لا ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يا درى",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

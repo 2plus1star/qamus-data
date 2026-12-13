@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qabsa",
+  "rasm": "قابسة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قابسة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "القَابْسَة كلمة جزائرية تعني العُلْبَة."
+          },
+          "examples": [
+            {
+              "text": "- اشتريت قَابْسَة حلويات ، أي اشتريت علبة حلويات.\n- أين قَابْسَتِّي ؟ أي أين عُلْبَتي ؟\n- أفرغ هذه القَابْسَة أي أفرغ هذه العلبة من محتوياتها.\n- ضع القْوَابَسْ في الخزانة أي ضع العُلَبْ في الخزانة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قابسة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

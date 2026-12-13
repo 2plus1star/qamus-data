@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tmsht",
+  "rasm": "تمشط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَشَّط",
+      "pos": "verb",
+      "root": "م ش ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be combed"
+          },
+          "examples": [
+            {
+              "text": "ليش ما تْمَشَّط شعر بنتك لهلا يختي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَشَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَشَّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَشَّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمشط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

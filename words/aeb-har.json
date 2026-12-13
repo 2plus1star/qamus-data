@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "aeb-har",
+  "rasm": "حار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hesitate",
+            "deu": "zögern",
+            "fra": "hésiter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to have difficulties in doing something",
+            "deu": "Schwierigkeiten haben etw. zu tun",
+            "fra": "avoir des difficultés à faire quelque chose"
+          }
+        },
+        {
+          "def": {
+            "eng": "to worry about",
+            "deu": "sich Sorgen machen um",
+            "fra": "se faire du souci pour"
+          }
+        }
+      ],
+      "ipa": "ħaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحِيرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَارّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "hot",
+            "deu": "heiß",
+            "fra": "chaud"
+          }
+        },
+        {
+          "def": {
+            "eng": "spicy; fervent",
+            "deu": "scharf gewürzt; stark gewürzt; pikant",
+            "fra": "épicé; piquant"
+          }
+        }
+      ],
+      "ipa": "ħaːrˤrˤ",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ح ر ر",
+      "noun": {
+        "plural": "حَارِّينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 407, p. 467, p. 519 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

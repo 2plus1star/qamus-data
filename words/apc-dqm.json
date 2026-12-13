@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-dqm",
+  "rasm": "دقم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَقَم",
+      "pos": "verb",
+      "root": "د ق م",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit",
+            "arb": "يرتطم"
+          },
+          "examples": [
+            {
+              "text": "دَقَمِت اصباع إِجري بالغلط فيه"
+            },
+            {
+              "text": "لما دَقَم اصباع رجلي الصغير ولَّعِت صرت أنطْنِط من الوجع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَقَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْقُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْقُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دقم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

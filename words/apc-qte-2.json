@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-qte-2",
+  "rasm": "قطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut; to cross",
+            "deu": "schneiden; überqueren",
+            "spa": "cortar"
+          }
+        }
+      ],
+      "ipa": "ʔatˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْطَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَطْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut; amputation",
+            "deu": "Schnitt; Amputation",
+            "spa": "corte; amputación"
+          }
+        }
+      ],
+      "ipa": "ʔatˤʕ",
+      "root": "ق ط ع",
+      "noun": {
+        "plural": "قَطْعَاتْ"
+      }
+    },
+    {
+      "form": "قَطَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut into pieces",
+            "deu": "in Stücke schneiden",
+            "spa": "cortar en pedazos"
+          }
+        }
+      ],
+      "ipa": "ʔatˤtˤaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَطِّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.atac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

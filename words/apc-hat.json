@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "apc-hat",
+  "rasm": "هات",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَات",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "bring; fetch",
+            "arb": "أحضر"
+          },
+          "note": {
+            "eng": "Command Only"
+          },
+          "examples": [
+            {
+              "text": "هات الصحون من النملية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَات"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هات",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

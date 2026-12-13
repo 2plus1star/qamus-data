@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tyn-2",
+  "rasm": "طين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "mud",
+            "arb": "طِين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَيَّن",
+      "pos": "verb",
+      "root": "ط ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be caked with mud; stain sth with mud"
+          },
+          "examples": [
+            {
+              "text": "تفوتش بالبوت هلا بيطَيِّن الدار قبل شوي شطفت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

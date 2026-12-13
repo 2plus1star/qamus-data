@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-eyt",
+  "rasm": "عيط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عيَّط",
+      "pos": "verb",
+      "root": "ع ي ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "cry; call; shout",
+            "arb": "يَبْكِي؛ ينادي؛ يصرخ"
+          },
+          "examples": [
+            {
+              "text": "عشو كانت بتعيِّط؟"
+            },
+            {
+              "text": "عيِّط عليه خليه يجي يفطر معنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عيَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعيِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عيِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عيط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

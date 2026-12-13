@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tqbl",
+  "rasm": "تقبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَقَبُّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "acceptance",
+            "arb": "تَقَبُّل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْقَبَّل",
+      "pos": "verb",
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "accept",
+            "arb": "يَتَقَبَّل"
+          },
+          "examples": [
+            {
+              "text": "مش قادرة أتْقَبَّل الفكرة أبداً من شان الله اعفيني من الموضوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَبَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-hadth",
+  "rasm": "حادث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَادِث",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح د ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "accident",
+            "arb": "حادِث"
+          },
+          "examples": [
+            {
+              "text": "افتح عصفحة الحَوادِث تلاقيهم كاتبين عنه أول خبر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حَوَادِث"
+      }
+    },
+    {
+      "form": "حَادَث",
+      "pos": "verb",
+      "root": "ح د ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "converse with; talk to",
+            "arb": "يَتَحدَّث مع"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَادَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَادِث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَادِث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حادث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

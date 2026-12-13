@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-jls",
+  "rasm": "جلس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَلَس",
+      "pos": "verb",
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "sit",
+            "arb": "يَجْلِس"
+          },
+          "examples": [
+            {
+              "text": "جَلَسْنا سوا صافنين ببعض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْلِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْلِس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَلَّس",
+      "pos": "verb",
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "calm down",
+            "arb": "يَهْدَأ"
+          },
+          "examples": [
+            {
+              "text": "جَلِّس ولا شو مالك انبحتت فرد بحتة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَلِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَلِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جلس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

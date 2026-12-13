@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-andb",
+  "rasm": "اندب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَبّ",
+      "pos": "verb",
+      "root": "د ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "fall down",
+            "arb": "يَسْقُط"
+          },
+          "examples": [
+            {
+              "text": "يا حرام البوبُّو اندَب من عالتخت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدَبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اندب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

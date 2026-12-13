@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-bdy",
+  "rasm": "بدي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَدَي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to begin; to start"
+          },
+          "examples": [
+            {
+              "text": "الحِكَايَة دِي بِتْوَضَّحْ اِزَّايْ النَّاسْ بَدَؤُو يِهْتَمُّو بِالتَّرِيخْ.",
+              "tr": {
+                "eng": "This story shows how the people started to get interested in history."
+              }
+            },
+            {
+              "text": "الرَّئِيسْ بَدَة جَوْلَة فِالشَّرْقْ الأَوْسَطْ فِمُحَوْلَة لِتَحْرِيكْ السَّلَامْ.",
+              "tr": {
+                "eng": "The president began a tour of the Middle East in an attempt to advance the peace process."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَدَي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْدَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

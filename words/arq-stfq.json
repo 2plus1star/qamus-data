@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-stfq",
+  "rasm": "ستفق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ستفق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يستفق أو يسطفق يعني يرتعش"
+          },
+          "examples": [
+            {
+              "text": "- وعلاه راك تستفق ؟ = لماذا ترتعش ؟\n- كنت تستفق من الخوف = كنتَ ترتعش من الخوف\n- راني نستفق من البرد = أنا أرتعش من البرد"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ستفق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ghnm",
+  "rasm": "غنم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَنَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ن م",
+      "senses": [
+        {
+          "def": {
+            "eng": "sheep",
+            "arb": "خواريف"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "بقى الغَنَم مهود تحت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غِنِم",
+      "pos": "verb",
+      "root": "غ ن م",
+      "senses": [
+        {
+          "def": {
+            "eng": "win",
+            "arb": "يفوز"
+          },
+          "examples": [
+            {
+              "text": "والله الواحد بيِغْنَم لما يبعد عنهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِنِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْنَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْنَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غنم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

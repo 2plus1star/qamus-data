@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-rqa-2",
+  "rasm": "رقى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَقَّى",
+      "pos": "verb",
+      "root": "ر ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "promote; raise; elevate",
+            "arb": "يُرَقِّى"
+          },
+          "examples": [
+            {
+              "text": "ما رضيت الشركة ترقِّيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَقِّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَقِّى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَقَى",
+      "pos": "verb",
+      "root": "ر ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "recite some verses from the Quraan to sb in order to protect him from devil and other illnesses"
+          },
+          "examples": [
+            {
+              "text": "لما سمعنا إِنه محجوبله ومعموله عمل جبناله شيخ يِرْقِيه"
+            },
+            {
+              "text": "اِرْقِي حالك من حالك وان شاء الله ما بصيبكش أي أذى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْقِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْقِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رقى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-hsb",
+  "rasm": "حسب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَبْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "according to",
+            "deu": "gemäß"
+          }
+        }
+      ],
+      "ipa": "ħasab",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ح س ب"
+    },
+    {
+      "form": "حَسَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reckon; to calculate"
+          },
+          "examples": [
+            {
+              "text": "الكَتَتِيبْ هِيَّة مَدَارِسْ صُغَيَّرَة لِتَعْلِيمْ الأَطْفَالْ مَبَادِئْ الإِرَايَة وِالكِتَابَة وِالحِسَابْ وِالدِّينْ أَبْلْ مَى يِدْخُلُو المَدْرَسَة.",
+              "tr": {
+                "eng": "Qur'an schools are small schools that teach children the basics of reading, writing, arithmetic and religion before they enter school."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħasab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْسِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hasab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

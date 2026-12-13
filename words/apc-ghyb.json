@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-ghyb",
+  "rasm": "غيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَيب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "unknown; the future"
+          },
+          "examples": [
+            {
+              "text": "ماحدا بيعلم بالغِيب غير ربنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَيَّب",
+      "pos": "verb",
+      "root": "غ ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "absent sb; faint; black out; lose consciousness",
+            "arb": "يجعل شخص يَغِيبُ؛ يفقد وعيه"
+          },
+          "examples": [
+            {
+              "text": "أهله بقوا بدهم يغَيبوه عالمدرسة يوم الاثنين"
+            },
+            {
+              "text": "والله شافلك هالشوفة وبعدها غيب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَيِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَيِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

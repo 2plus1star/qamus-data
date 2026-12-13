@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-atklm",
+  "rasm": "اتكلم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْكَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak; to talk",
+            "deu": "sprechen"
+          },
+          "examples": [
+            {
+              "text": "الأُسْتَازْ اِتْكَلِّمْ فِي تَصْبِيرْ المَيِّتِينْ فِمَصْرْ الأَدِيمَة.",
+              "tr": {
+                "eng": "The professor talked about embalming of the dead in Old Egypt."
+              }
+            },
+            {
+              "text": "الرَّئِيسْ اِكَّلِّمْ عَنْ المَشْرُعَاتْ اِجِّدَادَة.",
+              "tr": {
+                "eng": "The president talked about the new plans."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itkallim",
+      "root": "ك ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْكَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكَلِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itkallim_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

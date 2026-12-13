@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-hms-2",
+  "rasm": "حمص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حُمُّص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح م ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "Hummus is a dish made from cooked, mashed chickpeas blended with tahini, lemon juice, and garlic"
+          },
+          "examples": [
+            {
+              "text": "خالي فاتح مطعم حُمُّص وفلافل وفول بطولكرم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَمَّص",
+      "pos": "verb",
+      "root": "ح م ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "roast",
+            "arb": "يُحَمِّص"
+          },
+          "examples": [
+            {
+              "text": "خلي البياع يحمِّصلك البُنّات منيح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَمِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَمِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-stslm",
+  "rasm": "ستسلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَسْلِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give up; to capitulate",
+            "deu": "aufgeben; sich ergeben; kapitulieren",
+            "fra": "renoncer; capituler"
+          }
+        },
+        {
+          "def": {
+            "eng": "to convert to Islam",
+            "deu": "zum Islam übertreten; zum Islam konvertieren",
+            "fra": "convertir à l'Islam"
+          }
+        }
+      ],
+      "ipa": "staslim",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "س ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَسْلِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَسْلِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.staslim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

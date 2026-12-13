@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-fshkh",
+  "rasm": "فشخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَشَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hit; to beat up",
+            "deu": "schlagen; verprügeln; vermöbeln; verdreschen",
+            "fra": "frapper; passer à tabac; tabasser"
+          }
+        }
+      ],
+      "ipa": "faʃʃax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ش خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَشَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَشَّخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fashshax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

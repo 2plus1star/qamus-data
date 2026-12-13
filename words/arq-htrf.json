@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-htrf",
+  "rasm": "هترف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هترف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nهَذَى يَهْذِي هَذَيَانٌ، كلام غير معقول. وتقال عادة لمن يهذي أو يتمتم أو يرى كوابيساً خلال نومه.\nأصلها:\nفصيحة: من هَرَفَ يَهْرِفُ ، هَرْفًا. يقال: هرَف الشَّخصُ هذَى وخلَط في كلامه (معجم اللغة العربية المعاصر)."
+          },
+          "examples": [
+            {
+              "text": "نَاضْ يْهَتْرَفْ مِنْ الرّْقَادْ.\nنهض/استيقظ يهذي من النوم."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:هترف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

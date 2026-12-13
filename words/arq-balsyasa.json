@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balsyasa",
+  "rasm": "بالسياسة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالسياسة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في اللهجة الجزائرية تأتي بمعنى : بالهداوة , بالرفق , بالأخذ و العطاء .\nمن الفعل : يْسَايَسْ = يهادن .\nمرادف آخر في الجزائرية : بَالمْسَاعْفَة , بَالعْقَلْ ."
+          },
+          "examples": [
+            {
+              "text": "الأُمُورْ تَنْحَلْ بَالسْيَاسَة مَاشِي بَالعْفَارْ = الأمور تحل بالرفق و الأخذ و العطاء ليس بالخصام .\nبَالسْيَاسَة عْلَى الطْفَلْ رَاكْ خْلَجْتُو = بالرفق على الولد انت ترعبه ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالسياسة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dbe",
+  "rasm": "دبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَبَع",
+      "pos": "verb",
+      "root": "د ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "fall down; black out",
+            "arb": "يسقُط؛ يفقِد الوعي"
+          },
+          "examples": [
+            {
+              "text": "وينتا دَبَعْتي امبارح وأنو إِجى يساعدك من النساوين؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْبَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

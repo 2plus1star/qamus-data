@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arz-sha-3",
+  "rasm": "سهى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِهِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become careless; to overlook"
+          }
+        }
+      ],
+      "ipa": "sihi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِهِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْهَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "سَهْيَانْ"
+        }
+      }
+    },
+    {
+      "form": "سُهِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to slip"
+          },
+          "examples": [
+            {
+              "text": "المَعَادْ سُهِي عَلَيهْ.",
+              "tr": {
+                "eng": "The appointment slipped his mind."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "suhi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سُهِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْهَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sihi_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

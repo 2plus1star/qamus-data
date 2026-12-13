@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-twyza",
+  "rasm": "تويزا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تويزا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عمل جماعي تطوعي . شبه واجب على كل فرد في الحي قادر على العمل . يلجى اليه عند الحاجة . او في حالة الطوارئ . معروف في منطقة اقليم توات جنوب الجزائر."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تويزا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-ewd",
+  "rasm": "عود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوَّد",
+      "pos": "verb",
+      "root": "ع و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "condition sb to sth; make sb get used to sth (causative)",
+            "arb": "يجعل شخص يَعْتاد على شيء"
+          },
+          "examples": [
+            {
+              "text": "بديش أعَوِّد حدا عالهدايا والدلال"
+            },
+            {
+              "text": "أنت عَوَّدتني عالفقر والقِلَّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَوِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَوِّد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُود",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "stick",
+            "arb": "عود"
+          },
+          "examples": [
+            {
+              "text": "عندك عِيدان خشب بدكاش اياهم؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْوَاد، عِيدَان"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عود",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

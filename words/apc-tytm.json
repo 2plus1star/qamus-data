@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tytm",
+  "rasm": "تيتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْيَتَّم",
+      "pos": "verb",
+      "root": "ي ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be orphaned"
+          },
+          "examples": [
+            {
+              "text": "إِمي تْيَتَّمت وهي أشهر وبترضع من ستي لسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْيَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْيَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْيَتَّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تيتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

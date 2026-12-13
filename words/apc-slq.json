@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-slq",
+  "rasm": "سلق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلِق",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "س ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "quickly",
+            "arb": "بسرعة"
+          },
+          "examples": [
+            {
+              "text": "بصلي الصلاة سَلِق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَلِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "boiling; poaching",
+            "arb": "سَلْق"
+          },
+          "examples": [
+            {
+              "text": "سَلِق الجاج بوخذش شي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَلَق",
+      "pos": "verb",
+      "root": "س ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "boil; poach",
+            "arb": "يَسْلُق"
+          },
+          "examples": [
+            {
+              "text": "اِسْلُقي البيض خمس دقايق وبس يخلص ناديني أقشِّرهم"
+            },
+            {
+              "text": "سَلَقتلي بيض معك ولا أقوم أسلقلي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْلُق، يُسْلُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْلُق، اُسْلُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

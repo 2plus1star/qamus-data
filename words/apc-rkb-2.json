@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-rkb-2",
+  "rasm": "ركب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to install; to let s-o get on a vehicle (bus; taxi)",
+            "deu": "installieren; einsteigen lassen",
+            "spa": "instalar"
+          }
+        }
+      ],
+      "ipa": "rakkab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَكِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِكِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ride; to mount; to get on (a vehicle); to go by (bus; tram; etc.)",
+            "deu": "reiten; besteigen (Fahrzeug); einsteigen (in ein Fahrzeug); fahren (mit Bus; Straßenbahn usw.)",
+            "spa": "montar (en coche; autobús; etc.)"
+          }
+        }
+      ],
+      "ipa": "rəkeb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِكِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.rakkab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

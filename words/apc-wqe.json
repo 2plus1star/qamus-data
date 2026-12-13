@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-wqe",
+  "rasm": "وقع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِقِع",
+      "pos": "verb",
+      "root": "و ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "fall",
+            "arb": "يسقط"
+          },
+          "examples": [
+            {
+              "text": "اوقَع الله لايردك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِقِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوقَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوقَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَقَّع",
+      "pos": "verb",
+      "root": "و ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "dropp; sign; involve sb in a bad situation",
+            "arb": "يُسْقِط؛ يُوقِّع"
+          },
+          "examples": [
+            {
+              "text": "المدير من كثر ما كان يكرهني حاول كثير يوَقِِّعني بس الله ستر ولطف"
+            },
+            {
+              "text": "وقَّع هون جنب اسمك لو سمحت"
+            },
+            {
+              "text": "أحمد وَقَّع الصحن وانكسر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَقَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَقِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَقِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وقع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

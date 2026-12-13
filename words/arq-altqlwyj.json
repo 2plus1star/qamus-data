@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-altqlwyj",
+  "rasm": "التقلويج",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "التقلويج",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "التقلويج هي كلمة جزائرية و تعني شخص يفعل كل شئ من اجل شخص اخر وهذا كله من اجل المصلحة"
+          },
+          "examples": [
+            {
+              "text": "شفت هذاك العطاي يقلوج لصاحب الدراهم ياسر يتناك عليهم انمي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:التقلويج",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bsh",
+  "rasm": "بصح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بصح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى :\n1- لكن ، إلّا أن ..\nمرادف : مي\n2- حقا! ، بِجِديّة، بواقعية."
+          },
+          "examples": [
+            {
+              "text": "1- زَاوَالِي بْصَّحْ عْنْدُو النِّيفْ : فقير لكنه شهم .\n2- مْنْكْ بْصَّحْ وْلَّا رَاكْ تْتْمْسْخْرْ؟ : هل انت جاد ام انك تمزح ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بصح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

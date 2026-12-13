@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-qtf",
+  "rasm": "قطف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pick; to harvest; to pluck"
+          },
+          "examples": [
+            {
+              "text": "يِحِبّ يُؤْطُفْ زُهُورْ فِجِّنَينَة.",
+              "tr": {
+                "eng": "He likes to pick flowers in the garden."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔatˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْطُفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qataf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

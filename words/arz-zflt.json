@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-zflt",
+  "rasm": "زفلط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَفْلَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make slippery"
+          },
+          "examples": [
+            {
+              "text": "الرَّغْوَة زَفْلَطِءَ السِّكَّة.",
+              "tr": {
+                "eng": "The foam made the street slippery."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zaflatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَفْلَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَفْلَطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zaflat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

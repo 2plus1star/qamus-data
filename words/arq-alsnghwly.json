@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alsnghwly",
+  "rasm": "السنغولي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "السنغولي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السنغولي هو ثمره اختلاط بعض الأفارقة جنوب الصحراء بالمغاربة مملكة وفي ذالك الوقت كانت سياسة المملكة لتعزيز وجودها في القارة الأفريقية"
+          },
+          "examples": [
+            {
+              "text": "السنغولي البرتوشي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:السنغولي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

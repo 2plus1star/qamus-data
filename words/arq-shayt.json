@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shayt",
+  "rasm": "شايط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شايط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي عبارة جزائرية تطلق على شخص مهووس بالشهوات و ممارسة الجنس"
+          },
+          "examples": [
+            {
+              "text": "شخص شايط: يلتفت إلى موخرة إحدى النساء في الشارع ليك ليك ديك الطرمة أححح\nصديقه: راك شايط نخمخ"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شايط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

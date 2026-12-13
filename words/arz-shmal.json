@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "arz-shmal",
+  "rasm": "شمال",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "north",
+            "deu": "Norden"
+          }
+        }
+      ],
+      "ipa": "ʃamaːl",
+      "root": "ش م ل"
+    },
+    {
+      "form": "شِمَالْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "left",
+            "deu": "link-"
+          },
+          "examples": [
+            {
+              "text": "مُنِيرَة مَسْكَة الكُبَّايَة بِالإِيدْ الشِّمَالْ.",
+              "tr": {
+                "eng": "Munira holds the glass with the left hand.",
+                "deu": "Munira hält das Glas mit der linken Hand."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃimaːl",
+      "root": "ش م ل"
+    },
+    {
+      "form": "شِمَالْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "to the left",
+            "deu": "nach links"
+          },
+          "examples": [
+            {
+              "text": "خُشّ شْمَالْ!",
+              "tr": {
+                "eng": "Drive in on the left side!",
+                "deu": "Fahr links hinein!"
+              }
+            },
+            {
+              "text": "نَاسْ كِتِيرْ بِتِشْتَغَلْ فِالقُوَّاتْ المُصَلَّحَة.",
+              "tr": {
+                "eng": "Many people work in the armed forces."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃimaːl",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ش م ل"
+    },
+    {
+      "form": "شِمَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "left side",
+            "deu": "die linke Seite"
+          },
+          "examples": [
+            {
+              "text": "البَيتْ عَالشِّمَالْ.",
+              "tr": {
+                "eng": "The house is on the left side.",
+                "deu": "Das Haus ist links."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃimaːl",
+      "root": "ش م ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shamaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

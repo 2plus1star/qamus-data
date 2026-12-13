@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "aeb-swt",
+  "rasm": "صوط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَوِّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to vote",
+            "deu": "wählen (polit.); Stimme abgeben",
+            "fra": "voter"
+          }
+        }
+      ],
+      "ipa": "sˤawwitˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَوِّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَوِّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صُوطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "voice; tone; sound",
+            "deu": "Stimme; Ton; Klang",
+            "fra": "voix; ton; suffrage"
+          }
+        }
+      ],
+      "ipa": "sˤuːtˤ",
+      "root": "ص و ت",
+      "noun": {
+        "plural": "صْوَاطْ"
+      }
+    },
+    {
+      "form": "صُوطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "whip",
+            "deu": "Peitsche",
+            "fra": "fouet"
+          }
+        }
+      ],
+      "ipa": "sˤuːtˤ",
+      "root": "س و ط",
+      "noun": {
+        "plural": "صْوَاطْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 89, p. 108, p. 177, p. 510, p. 582 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 510, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sawwit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

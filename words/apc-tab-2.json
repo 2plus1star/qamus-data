@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tab-2",
+  "rasm": "طاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَاب",
+      "pos": "verb",
+      "root": "ط ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "recover",
+            "arb": "يَتَعافَى"
+          },
+          "examples": [
+            {
+              "text": "مطوِّل تيطِيب أخوك؟"
+            },
+            {
+              "text": "طِبِت ولا لسَّة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

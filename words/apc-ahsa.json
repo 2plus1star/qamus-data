@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ahsa",
+  "rasm": "أحصى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحْصَى",
+      "pos": "verb",
+      "root": "ح ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "enumerate; count",
+            "arb": "يُحْصِي"
+          },
+          "examples": [
+            {
+              "text": "تذكر نعم ربنا عليك مارح تقدر تحصيها أبداََ. الحمدلله على كل حال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحْصَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْصِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْصِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحصى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

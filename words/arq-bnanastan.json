@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-bnanastan",
+  "rasm": "بناناستان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بناناستان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح يطلق علي الجزائريين\nكما يطلق عليهم أبناء فرنسا وكوريا."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بناناستان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

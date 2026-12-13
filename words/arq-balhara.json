@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balhara",
+  "rasm": "بالحارة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالحارة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تستعمل للإستدراك بمعنى : لكن .\nأصلها عربي من عبارة : بالأَحرى ."
+          },
+          "examples": [
+            {
+              "text": "جَاتْ الشُرْبَة بْنِينَة, بَالحَارَة مَخْصُوصَة مَلْحْ = كان طبق الشوربة لذيذا, لكنه يحتاج بعض الملح.\nشَافْنِي, بَالحَارَة مَا هْدَرْشْ مْعَايَا = لقد رآني, غير أنّه لم يتحدث معي."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالحارة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "arz-khrt",
+  "rasm": "خرط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chop up"
+          }
+        }
+      ],
+      "ipa": "xarˤatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْرُطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَرَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chop; to cut up; to mince",
+            "deu": "zerhacken; zerkleinern"
+          }
+        }
+      ],
+      "ipa": "xarˤrˤatˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخَرَّطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xarat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

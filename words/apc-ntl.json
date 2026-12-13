@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ntl",
+  "rasm": "نتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pulling; holding; carrying"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَتَل",
+      "pos": "verb",
+      "root": "ن ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pull; hold; carry"
+          },
+          "examples": [
+            {
+              "text": "لو شفت كيف نَتَل الولد والله عدنه ناتِل جاجة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

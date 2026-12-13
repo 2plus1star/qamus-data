@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "slug": "arz-qte",
+  "rasm": "قطع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be torn; to be cut up; to be cut off"
+          },
+          "examples": [
+            {
+              "text": "كُلّ الزَّرَايِرْ اِتْأَطَعِتْ.",
+              "tr": {
+                "eng": "All the buttons have come off."
+              }
+            },
+            {
+              "text": "اِتْأَطَعِءَ رَاسُو بِتُهْمِءَ الهَرْطَقَة بِوَسْطِءَ الاِمْبَرَاطَورْ المُغُولِي.",
+              "tr": {
+                "eng": "He was beheaded for heresy by the Mongol emperor."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be disconnected"
+          },
+          "examples": [
+            {
+              "text": "الكَهْرَبَة تْأَطَعِتْ.",
+              "tr": {
+                "eng": "The electricity was cut off."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be bought"
+          },
+          "examples": [
+            {
+              "text": "التَّزَاكِرْ اِتْأَطَعِءَ اِمْبَارِحْ.",
+              "tr": {
+                "eng": "The tickets were bought yesterday."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʔatˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَطَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tear; to cut up",
+            "deu": "aufreißen; zerreißen; abbrechen; abreißen; abschneiden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cut short; to interrupt"
+          },
+          "examples": [
+            {
+              "text": "كَانْ لَازِمْ يِئْطَعْ الأَجَازَة.",
+              "tr": {
+                "eng": "He had to cut interrupt the vacation."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to buy",
+            "deu": "kaufen; lösen"
+          },
+          "examples": [
+            {
+              "text": "أَطَعْتْ التَّزَاكِرْ اِمْبَارِحْ.",
+              "tr": {
+                "eng": "I bought the tickets yesterday."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔatˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْطَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْطُوعْ",
+          "اسم الفاعل": "قاطِعْ"
+        }
+      }
+    },
+    {
+      "form": "قَطْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "breaking-off"
+          },
+          "examples": [
+            {
+              "text": "قَطْعْ العِلَقَاتْ الدِّبْلُمَسِيَّة سَبِّبْ أَزْمَة سِيَسِيَّة.",
+              "tr": {
+                "eng": "The severance of diplomatic relations causes a political crisis."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "qatˤʕ",
+      "root": "ق ط ع"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itqatac_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

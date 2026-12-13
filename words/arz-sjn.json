@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "slug": "arz-sjn",
+  "rasm": "سجن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِجْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "prison"
+          },
+          "examples": [
+            {
+              "text": "اِتْحَكَمْ عَلَيهْ بِالسِّجْنْ المُؤَبَّدْ.",
+              "tr": {
+                "eng": "He was sentenced to life imprisonment.."
+              }
+            },
+            {
+              "text": "طَلَّعُوهْ مِنْ السِّجْنْ بِشَرْطْ اِنُّو يِمْشِي، مِشْ مِنْ بَرِيسْ بَسّ لَاكِنْ مِنْ فَرَنْسَة بِحَلْهَة.",
+              "tr": {
+                "eng": "They released hium from prison on the condition that he leaves, not just Paris but France as a whole."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sign",
+      "noun": {
+        "plural": "سُجُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sign_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

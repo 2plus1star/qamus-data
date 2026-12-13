@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-lqn",
+  "rasm": "لقن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَقَن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ق ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "a copper bowel; Metal container used for hand washing and bathing",
+            "arb": "وعاء نحاسي؛ إِناء معدني كان يستخدم للغسيل اليدوي والاستحمام"
+          },
+          "note": {
+            "eng": "Source: الشمال"
+          },
+          "examples": [
+            {
+              "text": "جيبي اللقن عشان نعجن"
+            },
+            {
+              "text": "الغسالة خربانة، رح اغسل اليوم في لجن وبكرة بنصلحها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "لْقُونِة"
+      }
+    },
+    {
+      "form": "لَقَّن",
+      "pos": "verb",
+      "root": "ل ق ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "instruct; teach; dictate"
+          },
+          "examples": [
+            {
+              "text": "سمر هاي جننتني. كا مابجكي معها بتكون وحدة من بناتها بتلَقِّن فيها شو تحكي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَقَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَقِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَقِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لقن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

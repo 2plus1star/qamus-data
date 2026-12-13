@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zdaj",
+  "rasm": "زداج",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زداج",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nزجاج.\nأصلها:\nفصيحة: من زجاج ؛ حيث تم في الدارجة إبدال الجيم دالاً، كحال: الجزائر ودْزَايَرْ."
+          },
+          "examples": [
+            {
+              "text": "كَسَّرْ الزّْدَاجْ تَاعْ الطّاقَة\nكسر زجاج النافذة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زداج",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

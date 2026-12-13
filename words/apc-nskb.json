@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nskb",
+  "rasm": "نسكب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْسَكَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be poured out; to pour; to run",
+            "deu": "ausgegossen werden; herausfließen",
+            "spa": "ser vertido; ser servido"
+          }
+        }
+      ],
+      "ipa": "nsakab",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "س ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْسَكَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسِكِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nsakab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

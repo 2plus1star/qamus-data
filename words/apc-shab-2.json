@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-shab-2",
+  "rasm": "شاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَابّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "a young person; youth",
+            "arb": "شاب"
+          },
+          "examples": [
+            {
+              "text": "يا شَباب من شان الله اتحمموا كل يوم والله هيك بتئذوا المصلين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "شَبَاب"
+      }
+    },
+    {
+      "form": "شَاب",
+      "pos": "verb",
+      "root": "ش ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "start to have gray hair; become gray-haired",
+            "arb": "يبدأ الشِّيب بالظهور عليه"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

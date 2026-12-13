@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-hda-5",
+  "rasm": "هدى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give (as a present); to donate",
+            "deu": "schenken",
+            "spa": "regalar"
+          }
+        }
+      ],
+      "ipa": "hada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْدِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000808",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

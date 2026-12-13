@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wazn",
+  "rasm": "وازن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَازَن",
+      "pos": "verb",
+      "root": "و ز ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "make balance",
+            "arb": "يُوازِن"
+          },
+          "examples": [
+            {
+              "text": "وازِن بين حياتك الشخصية مع خطيبتك وأهلك وشغلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَازَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَازِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَازِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وازن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

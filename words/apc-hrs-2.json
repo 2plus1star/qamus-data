@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hrs-2",
+  "rasm": "حرص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِرْص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "thrift",
+            "arb": "توفير"
+          },
+          "examples": [
+            {
+              "text": "أنا هاد بسميهوش بخُل بالعكس بسميه حِرْص"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حِرِص",
+      "pos": "verb",
+      "root": "ح ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "be careful; be thrifty",
+            "arb": "يَحذَر؛ يَحْرِص"
+          },
+          "examples": [
+            {
+              "text": "بعرفه من أيام الجامعة هو بيِحْرِص منيح عالقرش"
+            },
+            {
+              "text": "احْرِص على إِنه كل شي يكون جاهز قبل الموعد بنص ساعة بلاش تنفلم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِرِص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرِص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرِص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَرَّص",
+      "pos": "verb",
+      "root": "ح ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "warn; advise sb in advance to be careful",
+            "arb": "يُحّذِّر؛ ينصح شخص"
+          },
+          "examples": [
+            {
+              "text": "بس اجت عنا امبارح حَرَّصَت علي إِني ما أجيبش سيرة لأهلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَرِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَرِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

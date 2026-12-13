@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khse",
+  "rasm": "خسع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خِسِع",
+      "pos": "verb",
+      "root": "خ س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "be very tired; become pale; wither away; wilt",
+            "arb": "يَتْعَب؛ يَذْبَل"
+          },
+          "examples": [
+            {
+              "text": "مالك خسِعِت يما زي هيك. شو صاير معك خبرني؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِسِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْسَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْسَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خسع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

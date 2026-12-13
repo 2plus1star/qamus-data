@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-kafh",
+  "rasm": "كافح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَافَح",
+      "pos": "verb",
+      "root": "ك ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "struggle",
+            "arb": "يُكافِح"
+          },
+          "examples": [
+            {
+              "text": "طول عمري بكافِح ومن ثم ساكِت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَافَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَافِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَافِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كافح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

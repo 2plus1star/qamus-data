@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "aeb-zwz",
+  "rasm": "زوز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَوِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "hineinbringen; -führen"
+          }
+        }
+      ],
+      "ipa": "zawwiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَوِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزَوِّزْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زُوزْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "two",
+            "deu": "zwei",
+            "fra": "deux"
+          }
+        }
+      ],
+      "ipa": "zuːz",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ز و ج"
+    },
+    {
+      "form": "زُوزْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "husband; spouse",
+            "deu": "Ehemann; Ehegatte",
+            "fra": "mari; époux"
+          }
+        },
+        {
+          "def": {
+            "eng": "pair",
+            "deu": "Paar",
+            "fra": "paire"
+          }
+        }
+      ],
+      "ipa": "zuːz",
+      "root": "ز و ج",
+      "noun": {
+        "plural": "زْوَازْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 510, p. 608 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 244, p. 510 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zawwiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

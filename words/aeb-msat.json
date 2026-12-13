@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-msat",
+  "rasm": "مصاط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْصَاطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go bad; to become bad; to turn bad",
+            "deu": "schlecht werden",
+            "fra": "devenir mauvais"
+          }
+        }
+      ],
+      "ipa": "msˤaːtˤ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "م ص ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مْصَاطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْصَاطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.msaat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

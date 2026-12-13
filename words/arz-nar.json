@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-nar",
+  "rasm": "نار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fire",
+            "deu": "Feuer"
+          },
+          "examples": [
+            {
+              "text": "هَبِّءَ النَّارْ فَجْأَة.",
+              "tr": {
+                "eng": "Suddenly, the fire started."
+              }
+            },
+            {
+              "text": "حَجَرْ الصَّوَّانْ مِتْوَفَّرْ فِالطَّبِيعَة وِبْتُسْتَخْدَمْ مِنْ أَلَافْ السِّنِينْ الاِشْعَالْ النَّارْ.",
+              "tr": {
+                "eng": "Flint is a naturally occurring stone and has been used for thousands of years to kindle fire."
+              }
+            },
+            {
+              "text": "مَفِيشْ دُخَّانْ مِنْ غَيرْ نَارْ.",
+              "tr": {
+                "eng": "There's no smoke without fire."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "fire; shooting"
+          },
+          "examples": [
+            {
+              "text": "العَسَاكِرْ أَطْلَقُو النَّارْ عَلَيهْ.",
+              "tr": {
+                "eng": "The soldiers opened fire on him.",
+                "deu": "Die Soldaten schossen auf ihn."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naːrˤ",
+      "root": "ن و ر",
+      "noun": {
+        "plural": "نِيرَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-tme",
+  "rasm": "طمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَمَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "greediness",
+            "arb": "طَمَع؛ جَشَع"
+          },
+          "examples": [
+            {
+              "text": "ماخرب اقتصادنا غير طَمَع التجار وقلة ضميرهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طِمِع",
+      "pos": "verb",
+      "root": "ط م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "covet",
+            "arb": "يَطْمَع"
+          },
+          "examples": [
+            {
+              "text": "هي وأهلها طِمْعُوا فيه إِنه غني وعنده أراضي وعماير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِمِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْمَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْمَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَمَّع",
+      "pos": "verb",
+      "root": "ط م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb covet (causative)",
+            "arb": "يُطْمِع"
+          },
+          "examples": [
+            {
+              "text": "لما صار يتفشخر بسياراته طَمَّع الناس فيه الهبيلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَمِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

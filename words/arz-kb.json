@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-kb",
+  "rasm": "كب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pour; to spill",
+            "deu": "schütten; verschütten"
+          },
+          "examples": [
+            {
+              "text": "البُويَة تْكَبِّءَ عَالأَرْضْ.",
+              "tr": {
+                "eng": "The paint was spilled on the ground.",
+                "deu": "Die Farbe wurde auf den Boden geschüttet."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكُبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kabb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

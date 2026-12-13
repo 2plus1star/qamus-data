@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "arz-hml",
+  "rasm": "حمل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to carry",
+            "deu": "tragen"
+          },
+          "examples": [
+            {
+              "text": "مِرَاتُو جَلْهَة وَلَدْ يِحْمِلْ اِسْمْ العَيلَة.",
+              "tr": {
+                "eng": "His wife got a son that carries the name of the family"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to bear; to tolerate",
+            "deu": "ertragen aushalten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become pregnant",
+            "deu": "schwanger werden"
+          }
+        }
+      ],
+      "ipa": "ħamal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to load"
+          },
+          "examples": [
+            {
+              "text": "نِضْغَطْ عَالسَّهْمْ دَى عَشَانْ نِحَمِّلْ الصُّورَة عَلْ جِهَزْنَة.",
+              "tr": {
+                "eng": "We click on this arrow to download the image to our device."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħammil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَمِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حِمْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "load; burden"
+          }
+        }
+      ],
+      "ipa": "ħiml",
+      "noun": {
+        "plural": "حُمُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hamal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

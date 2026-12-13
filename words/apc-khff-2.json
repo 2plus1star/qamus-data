@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-khff-2",
+  "rasm": "خفف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَفَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lighten; to trim (hair)",
+            "deu": "erleichtern; ein wenig kürzen (Haare)",
+            "spa": "aligerar; recortar (pelo; barba)"
+          }
+        }
+      ],
+      "ipa": "xaffaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَفِّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.xaffaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

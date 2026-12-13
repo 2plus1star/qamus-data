@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tqst",
+  "rasm": "تقسط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَسَّط",
+      "pos": "verb",
+      "root": "ق س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be amortized; be paid for sth in instalments"
+          },
+          "examples": [
+            {
+              "text": "خليه يِتْقَسَّط براحته انت شو مأثِّر عليك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَسَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَسَّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَسَّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقسط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

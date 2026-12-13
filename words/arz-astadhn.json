@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-astadhn",
+  "rasm": "استأذن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَأْذِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ask permission",
+            "deu": "um Erlaubnis fragen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to take leave",
+            "deu": "sich verabschieden"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ أَسْتَأْزِنْ دِلْوَأْتِي. مَعَة السَّلَامَة.",
+              "tr": {
+                "eng": "I have to leave. - Good bye.",
+                "deu": "Ich muss gehen. - Auf Wiedersehen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaʔzin",
+      "root": "ء ذ ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَأْذِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَأْذِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ista_zin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

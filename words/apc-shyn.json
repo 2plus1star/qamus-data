@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-shyn",
+  "rasm": "شين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَين",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "ugly",
+            "arb": "قَبيح"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "أعمالك كلها شِينَة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَيَّن",
+      "pos": "verb",
+      "root": "ش ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb or sth look ugly",
+            "arb": "يجعل من شيء أو شخص قَبيح"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "المرقبة أحيانا تشَيِّن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

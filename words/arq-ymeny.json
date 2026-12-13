@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ymeny",
+  "rasm": "يمعني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يمعني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يْمَعْنِي في اللهجة الجزائرية تعني الكلام بالمعاني أو أن يتم التلميح عن شيء ما ، أي أن يعبر شخصا ما عن قصده بطريقة غير مباشرة و غامضة، بهدف التهكم أو خوفا من ردة فعل المتلقي. و نقول هو يْمَعْنِي هيتْمَعْنِي ، هم يْمَعْنُو."
+          },
+          "examples": [
+            {
+              "text": "- فهمت شاراهيْمَعْنِي ؟\nأي هل فهمت ماذا يقصد و يلمح ؟\n- أهدر نيشان شاراك تْمَعْنِي ؟\nأي تكلّم بوضوح عن ماذا تلمح ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يمعني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

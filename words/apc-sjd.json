@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sjd",
+  "rasm": "سجد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَجَد",
+      "pos": "verb",
+      "root": "س ج د",
+      "senses": [
+        {
+          "def": {
+            "eng": "prostrate",
+            "arb": "يَسْجُد"
+          },
+          "examples": [
+            {
+              "text": "اسْجُد زي النّاس!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَجَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْجُد، يِسْجُد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْجُد، اُسْجُد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سجد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

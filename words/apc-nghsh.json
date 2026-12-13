@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-nghsh",
+  "rasm": "نغش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِغِش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن غ ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "funny",
+            "arb": "مضحك"
+          },
+          "examples": [
+            {
+              "text": "عاملي حاله نِغِش نهفة أمه, البين يطسه ويطسها انشالله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَغَّش",
+      "pos": "verb",
+      "root": "ن غ ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "be funny; tell jokes"
+          },
+          "examples": [
+            {
+              "text": "أحلى شي لمّا يصير ينَغِّش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَغَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَغِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَغِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نغش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

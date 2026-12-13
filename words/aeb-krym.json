@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-krym",
+  "rasm": "كريم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْرَيِّمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Diminutiv vom Eigennamen ʕabd ᵊl-krīm"
+          }
+        }
+      ],
+      "ipa": "krajjim",
+      "root": "ك ر م"
+    },
+    {
+      "form": "كْرِيمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "generous",
+            "deu": "freigebig; großzügig",
+            "fra": "généreux"
+          }
+        }
+      ],
+      "ipa": "kriːm",
+      "root": "ك ر م",
+      "noun": {
+        "plural": "كْرِيمِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 487 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 458 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.krayyim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-hajr",
+  "rasm": "هاجر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاجِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ه ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "abandoning; deserting; leaving"
+          },
+          "examples": [
+            {
+              "text": "أنت هاجِرني بالسنين ومتوز علي بنت شوارع وهلا حليت بعينك بس طلبت الطلاق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَاجَر",
+      "pos": "verb",
+      "root": "ه ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "emigrate to; immigrate into",
+            "arb": "يُهاجِر"
+          },
+          "examples": [
+            {
+              "text": "شو رأيك نحاول نهاجِر لأوروبا بدل ما نضلما فاعدين عطالين بطالين بالبلاد"
+            },
+            {
+              "text": "اسمع مني وهاجِر برة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاجَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَاجِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَاجِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هاجر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

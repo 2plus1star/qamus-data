@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-msaha",
+  "rasm": "مساحة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسَّاحَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Putzlumpen; Wischtuch"
+          }
+        }
+      ],
+      "ipa": "massaːħa",
+      "root": "م س ح"
+    },
+    {
+      "form": "مِسَاحَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "area; space; surface",
+            "deu": "Fläche; Oberfläche",
+            "fra": "surface; superficie"
+          }
+        }
+      ],
+      "ipa": "misaːħa",
+      "root": "م س ح",
+      "noun": {
+        "plural": "مِسَاحَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 539 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.massaaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

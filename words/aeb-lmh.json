@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-lmh",
+  "rasm": "لمح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to insinuate",
+            "deu": "andeuten",
+            "fra": "insinuer"
+          }
+        }
+      ],
+      "ipa": "lammaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل م ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَمَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lammah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-dwsh",
+  "rasm": "دوش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَوَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bother; to trouble",
+            "deu": "stören"
+          }
+        }
+      ],
+      "ipa": "dawaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د و ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْوِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dawash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

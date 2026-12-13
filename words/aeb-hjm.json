@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "aeb-hjm",
+  "rasm": "حجم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَجِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut hair; to shave",
+            "deu": "Haare schneiden; rasieren",
+            "fra": "couper les cheveux; raser"
+          }
+        },
+        {
+          "def": {
+            "deu": "sich rasieren; frisieren; die Haare schneiden lassen"
+          }
+        }
+      ],
+      "ipa": "ħaʒʒim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ج م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَجِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَجِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 13, p. 370 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hazhzhim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

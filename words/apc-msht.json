@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-msht",
+  "rasm": "مشط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مُشُط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ش ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "comb",
+            "arb": "مِشْط"
+          },
+          "examples": [
+            {
+              "text": "انتو ماعندكمش مشوطة في الدار؟ ليش دايماً شعوركم مكنفشة؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مْشُوط، مْشُوطَة، مْشَاط"
+      }
+    },
+    {
+      "form": "مِشْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ش ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "comb",
+            "arb": "مِشْط"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَشَّط",
+      "pos": "verb",
+      "root": "م ش ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "comb",
+            "arb": "يُسَرِّح"
+          },
+          "examples": [
+            {
+              "text": "بدي اياه يمشط شعره منيح قبل ما يجي لعنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَشَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَشِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَشِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مشط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

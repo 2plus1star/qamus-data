@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-mrgh",
+  "rasm": "مرغ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to roll in the dust",
+            "deu": "im Staub wälzen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to dilly-dally; to dawdle",
+            "deu": "trödeln; bummeln"
+          }
+        },
+        {
+          "def": {
+            "eng": "to talk nonsense",
+            "deu": "Blödsinn reden"
+          }
+        }
+      ],
+      "ipa": "maraɣ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْرُغْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maragh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

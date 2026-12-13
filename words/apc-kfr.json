@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "slug": "apc-kfr",
+  "rasm": "كفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كُفُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "blasphemy",
+            "arb": "كُفْر"
+          }
+        },
+        {
+          "def": {
+            "eng": "kafr meaning the village"
+          },
+          "examples": [
+            {
+              "text": "العروس أصلها من كُفُر عبُّوش مش كُفُر جمّال"
+            },
+            {
+              "text": "لَفِّيت عكل كَفْرِيّات الضفة وما كنت ألاقي زي هالنافورة اللي عندكم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "كَفْرِيَّات"
+      }
+    },
+    {
+      "form": "كَفَر",
+      "pos": "verb",
+      "root": "ك ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "convert from Islam; become blasphemous"
+          },
+          "examples": [
+            {
+              "text": "أعوذ بالله تخيِّل انه كَفَر بهيك حكي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكْفُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُكْفُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَفَّر",
+      "pos": "verb",
+      "root": "ك ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "consider sb as blasphemous; expiate for one's sins; atone; let out a stream of invectives and blasphemous talk"
+          },
+          "examples": [
+            {
+              "text": "اللهم عافينا أول يوم برمضان صار يسبسِب ويكَفِّر"
+            },
+            {
+              "text": "ضلك كَفِّر بهالعالم خلينا نشوف آخرتها شو"
+            },
+            {
+              "text": "هو عمل اللي عليه وكَفَّر عن سيِّئاته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

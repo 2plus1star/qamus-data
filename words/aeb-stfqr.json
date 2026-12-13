@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-stfqr",
+  "rasm": "ستفقر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَفْقِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become poor; to become poorer",
+            "deu": "arm werden; ärmer werden",
+            "fra": "devenir pauvre; devenir plus pauvre; s'appauvrir"
+          }
+        }
+      ],
+      "ipa": "stafqir",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "ف ق ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَفْقِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَفْقِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.stafqar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

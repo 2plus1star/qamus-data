@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-lwlb",
+  "rasm": "لولب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَولَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل و ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "Intrauterine device (IUD)"
+          },
+          "examples": [
+            {
+              "text": "حملت فوق اللولَب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَولَب",
+      "pos": "verb",
+      "root": "ل و ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth into a loop"
+          },
+          "examples": [
+            {
+              "text": "لما يِفْتَحوا موضوع الخلفة والولادة والرضاعة بلولِب اجري وبحط ايدي عصدري بحس حالي تشجنت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَولَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَولِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَولِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لولب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

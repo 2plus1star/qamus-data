@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tswq",
+  "rasm": "تسوق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَسَوُّق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "shopping",
+            "arb": "تَسَوُّق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْسَوَّق",
+      "pos": "verb",
+      "root": "س و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "do shopping",
+            "arb": "يَتَسَوَّق"
+          },
+          "examples": [
+            {
+              "text": "أبوي بيتسوَّقِش من الحسبة عشانهم أحياناً بيكونوا غشّاشين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَوَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَوَّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَوَّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسوق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-adrb-alnh",
+  "rasm": "اضرب النح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اضرب النح",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "اضرب النح بالأمازيغية : اوث النح\nمثل بمعنى لا تخبر احدا\nاضرب=دق النح=مدق الباب"
+          },
+          "examples": [
+            {
+              "text": "انت : شفت عمر يهدر مع علجية = رايت عمر يتحدث مع علجية\nصديقك : اضرب النح ماعندك مادخلك = لا تخبر احد لا تتدخل في شؤنه"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اضرب النح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

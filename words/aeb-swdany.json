@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-swdany",
+  "rasm": "سوداني",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُودَانِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Sudanese",
+            "deu": "Sudanese",
+            "fra": "Soudanais"
+          }
+        }
+      ],
+      "ipa": "suːdaːni",
+      "root": "س و د",
+      "noun": {
+        "plural": "سُودَانِيِّينْ"
+      }
+    },
+    {
+      "form": "سُودَانِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "Sudanese",
+            "deu": "sudanesisch",
+            "fra": "sudanais"
+          }
+        }
+      ],
+      "ipa": "suːdaːni",
+      "root": "س و د",
+      "noun": {
+        "plural": "سُودَانِيِّينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.suudaani_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

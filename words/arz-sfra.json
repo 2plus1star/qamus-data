@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "slug": "arz-sfra",
+  "rasm": "صفرة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bile"
+          }
+        }
+      ],
+      "ipa": "sˤafrˤa"
+    },
+    {
+      "form": "صُفْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dining table",
+            "deu": "Eßtisch"
+          }
+        }
+      ],
+      "ipa": "sˤufrˤa",
+      "root": "س ف ر",
+      "noun": {
+        "plural": "صُفَرْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.safra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

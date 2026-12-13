@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shq",
+  "rasm": "سحق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَحَق",
+      "pos": "verb",
+      "root": "س ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "crush; smash",
+            "arb": "يَسْحَق"
+          },
+          "examples": [
+            {
+              "text": "اِسْحَقهم بإِيدك هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَحَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْحَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْحَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سحق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

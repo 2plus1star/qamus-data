@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-fkk",
+  "rasm": "فكك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِكَك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "juice powder",
+            "arb": "مسحوق العصير"
+          },
+          "examples": [
+            {
+              "text": "عملتلك فِكك بشهي تعال ذوق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَكَّك",
+      "pos": "verb",
+      "root": "ف ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "dismantle (gradually piece by piece)"
+          },
+          "examples": [
+            {
+              "text": "حاولت أفَكِّك المكعبات بس ماقدرتش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَكِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَكِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فكك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

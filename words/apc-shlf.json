@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-shlf",
+  "rasm": "شلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَلَّف",
+      "pos": "verb",
+      "root": "ش ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away; elope",
+            "arb": "يَهرُب"
+          },
+          "examples": [
+            {
+              "text": "مش أنت كنتي بدك تشَلْفِي معه"
+            },
+            {
+              "text": "هيه شافك بسرعة شَلِّف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

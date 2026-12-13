@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-tal",
+  "rasm": "طال",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be/become long; to drag on",
+            "deu": "lang werden/sein; sich in die Länge ziehen",
+            "fra": "être/devenir long; s'éterniser"
+          }
+        }
+      ],
+      "ipa": "tˤaːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

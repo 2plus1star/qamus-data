@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "aeb-lsq",
+  "rasm": "لسق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَسِّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to glue (on); to stick (on)",
+            "deu": "(auf)kleben; anheften; haften machen",
+            "fra": "coller (sur); afficher"
+          }
+        }
+      ],
+      "ipa": "lassiq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ص ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَسِّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَسِّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لْسَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stick; to cling; to glue",
+            "deu": "haften; anhaften; kleben",
+            "fra": "adhérer; coller"
+          }
+        }
+      ],
+      "ipa": "lsaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ص ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْسَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْسَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 370 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lassiq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

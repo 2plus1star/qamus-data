@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "aeb-hq",
+  "rasm": "حق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "right",
+            "deu": "Recht; Anrecht",
+            "fra": "droit"
+          }
+        },
+        {
+          "def": {
+            "eng": "duty",
+            "deu": "Pflicht",
+            "fra": "devoir"
+          }
+        }
+      ],
+      "ipa": "ħaqq",
+      "root": "ح ق ق",
+      "noun": {
+        "plural": "حْقُوقْ"
+      }
+    },
+    {
+      "form": "حَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "truth",
+            "deu": "Wahrheit",
+            "fra": "verité"
+          }
+        }
+      ],
+      "ipa": "ħaqq",
+      "root": "ح ق ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 70, p. 142, p. 148, p. 316, p. 500, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 148 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

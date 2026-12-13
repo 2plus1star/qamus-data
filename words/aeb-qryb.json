@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-qryb",
+  "rasm": "قريب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْرَيِّبْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "ganz nahe"
+          }
+        }
+      ],
+      "ipa": "qrajjib",
+      "root": "ق ر ب"
+    },
+    {
+      "form": "قْرِيبْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "near; close (to); related",
+            "deu": "nahe; in der Nähe (von); verwandt",
+            "fra": "près (de); être parent (de qn.)"
+          }
+        }
+      ],
+      "ipa": "qriːb",
+      "root": "ق ر ب",
+      "noun": {
+        "plural": "قْرَابْ"
+      }
+    },
+    {
+      "form": "قْرِيبْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "almost; nearly",
+            "deu": "fast; beinahe",
+            "fra": "presque"
+          }
+        },
+        {
+          "def": {
+            "eng": "near",
+            "deu": "nahe; in der Nähe",
+            "fra": "près"
+          }
+        },
+        {
+          "def": {
+            "eng": "soon",
+            "deu": "bald",
+            "fra": "bientôt"
+          }
+        }
+      ],
+      "ipa": "qriːb",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق ر ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 487 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 583 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 642, p. 659, p. 667 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qrayyib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

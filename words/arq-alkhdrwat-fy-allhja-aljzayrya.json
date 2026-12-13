@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alkhdrwat-fy-allhja-aljzayrya",
+  "rasm": "الخضروات في اللهجة الجزائرية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الخضروات في اللهجة الجزائرية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "الدنجال هو الباذنجان\nطوماطيش أو طوماطيس هي الطماطم\nالكابوية أو القرعة هي اليقطين أو القرع\nالكورجات أو الكابوية هي الكوسة\nالسلاطة هي الخس\nالسلق هو السبانخ\nالبيطراف هو الشمندر أو البنجر\nالزرودية أو الكروطة هي الجزر\nالجلبان هو البازلاء\nالفلفلة هي الفلفل الحلو\nالحار أو الجعبوط هو الفلفل الحار\nاللوبيا هي الفاصولياء\nالسكنجبيل هو الزنجبيل"
+          },
+          "examples": [
+            {
+              "text": "في حال لم تجد الخضروات التي تبحث عنها إما نسيت أن أكتبها ، أو لم أكتبها لأن نطقها نفسه مثل العربية\nمثل : الملفوف ، الخيار ، الحمص ، الثوم ، البصل ، البطاطا ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الخضروات في اللهجة الجزائرية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

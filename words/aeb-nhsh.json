@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "aeb-nhsh",
+  "rasm": "نهش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْهِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bite sb./sth.; to snap sb./sth.",
+            "deu": "j-n/ etw. beißen; nach j-m/etw. schnappen",
+            "fra": "mordre qn./qc.; chercher à mordre qn./qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to devour sb./sth.",
+            "deu": "j-n/etw. fressen; j-n/etw. verschlingen",
+            "fra": "dévorer qn./qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to tear to pieces",
+            "deu": "in Stücke reißen",
+            "fra": "déchiqueter"
+          }
+        }
+      ],
+      "ipa": "nhiʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ه ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْهِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْهِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nhish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-artkb",
+  "rasm": "ارتكب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَكَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to commit"
+          },
+          "examples": [
+            {
+              "text": "المُهَنْدِسْ اِرْتَكَبْ جَرِيمَة.",
+              "tr": {
+                "eng": "The engineer committed a crime.",
+                "deu": "DerIngenieur hat ein Verbrechen begangen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "irtakab",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَكَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتِكِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.irtakab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

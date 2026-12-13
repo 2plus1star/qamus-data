@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-fnd",
+  "rasm": "فند",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَنَّد",
+      "pos": "verb",
+      "root": "ف ن د",
+      "senses": [
+        {
+          "def": {
+            "eng": "refute",
+            "arb": "يُفَنِّد"
+          },
+          "examples": [
+            {
+              "text": "هاي النظرية فَنَّدوها من زمان وصاروا يعتمدوا نظرية جديدة اسمها النظرية النسبية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَنَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَنِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَنِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فند",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

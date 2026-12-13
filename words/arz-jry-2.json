@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-jry-2",
+  "rasm": "جري",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرْيْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "running"
+          },
+          "examples": [
+            {
+              "text": "الجَرْيْ نُصّ الشَّطَارَة.",
+              "tr": {
+                "eng": "Running is half of the cleverness.; It is better to run away."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garj"
+    },
+    {
+      "form": "جَرْيْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "running"
+          },
+          "examples": [
+            {
+              "text": "أَهُو حِلْمِي جَيّ جَرْيْ عَشَانْ يِسَلِّمْ عَلَيكْ.",
+              "tr": {
+                "eng": "Hilmi is coming running to great you."
+              }
+            },
+            {
+              "text": "دَخَلْ البَيتْ جَرْيْ.",
+              "tr": {
+                "eng": "He entered the house running."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garj",
+      "pos_note": {
+        "eng": "adverb"
+      }
+    },
+    {
+      "form": "جِرِي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to run",
+            "deu": "laufen"
+          },
+          "examples": [
+            {
+              "text": "أَهْ الأَيَّامْ عَمَّالَة تِجْرِي.",
+              "tr": {
+                "eng": "The days are passing quickly."
+              }
+            },
+            {
+              "text": "البَيَّاعْ جِرِي وَرَاهْ وِضَرَبُو.",
+              "tr": {
+                "eng": "The salesman ran after him and hit him."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to flow",
+            "deu": "fließen"
+          }
+        }
+      ],
+      "ipa": "giri",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِرِي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرِي"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "جَارِي"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gary_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

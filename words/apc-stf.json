@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-stf",
+  "rasm": "ستف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَتَّف",
+      "pos": "verb",
+      "root": "س ت ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "stack",
+            "arb": "يُكَدِّس"
+          },
+          "examples": [
+            {
+              "text": "سَتِّف اللحافات بالقوس بيفيدوك بس يجوا ضيوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَتَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَتِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَتِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ستف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

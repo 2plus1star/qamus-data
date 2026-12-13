@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-wld-alghaba",
+  "rasm": "ولد الغابة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ولد الغابة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "وَلـد الـغَـابَـة ، كناية في بعض الأرياف الجزائرية عـن الخنزير ، أو الحَلوف ، في التسمية الشعبية .\nيقولون : ولد الغابة ، أو الـمـڨـدر ( el megueder) ، أو خَـلـوف ( بالخاء ) . . .\nوهم يَلجؤون إلى التلميح والكناية ، تجنبا لذكر حيوان قذر ، أو محرم لحمه ، خصوصا إذا كان في الحاضرين مَـن يُقدره الناس ويحترمونه .\nالكنايات أعلاه التي ذكرتُها ، متداولة في الشرق الجزائري ، ربما هناك كنايات أخرى ، في جهات أخرى ، يمكن لمن يعرفها من القراء إضافتها ، في التعليقات ."
+          },
+          "examples": [
+            {
+              "text": "ـــ اشكون اللي فـسَّـد لك الزرع ؟\nـــ الـمـڨـدر ( حاشاك ) . . المفسد ف الأرض !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ولد الغابة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

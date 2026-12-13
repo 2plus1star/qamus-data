@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "arb-qbl-2",
+  "rasm": "قبل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَبَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kiss",
+            "deu": "küssen"
+          }
+        }
+      ],
+      "ipa": "qabbala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقَبِّلُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَبِلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to accept (sth/sb)",
+            "deu": "akzeptieren; annehmen"
+          }
+        }
+      ],
+      "ipa": "qabila",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبِلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْبَلُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَبْلَ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "before",
+            "deu": "vor (temporal)"
+          }
+        }
+      ],
+      "ipa": "qabla",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ق ب ل"
+    },
+    {
+      "form": "قَبْلُ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "before; previously; formerly; earlier"
+          }
+        }
+      ],
+      "ipa": "qablu",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق ب ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qabbala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

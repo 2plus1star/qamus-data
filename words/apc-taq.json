@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-taq",
+  "rasm": "طاق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَاق",
+      "pos": "verb",
+      "root": "ط و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "endure; tolerate; accept; love",
+            "arb": "يَنَحمَّل؛ يُطيق؛ يحب؛ يتقبَّل"
+          },
+          "examples": [
+            {
+              "text": "والله أنا مابطِيق الحم ولا الرطوبة يا خيتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَاق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطِيق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طِيق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طاق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

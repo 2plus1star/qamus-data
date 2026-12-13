@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-dwsh",
+  "rasm": "دوش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَوِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shower",
+            "deu": "duschen",
+            "fra": "prendre une douche"
+          }
+        }
+      ],
+      "ipa": "dawwiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د و ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَوِّشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دُوشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shower",
+            "deu": "Dusche (Bad)",
+            "fra": "douche"
+          }
+        }
+      ],
+      "ipa": "duːʃ",
+      "root": "د و ش",
+      "noun": {
+        "plural": "دْوَاشْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 176, p. 509sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dawwish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

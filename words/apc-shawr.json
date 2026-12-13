@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shawr",
+  "rasm": "شاور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَاوَر",
+      "pos": "verb",
+      "root": "ش و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "seek advice",
+            "arb": "يبحث عن نصيحة"
+          },
+          "examples": [
+            {
+              "text": "يا عمي شاوِرني لشو أنا شريك معك بنص الدكان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَاوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَاوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَاوِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شاور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

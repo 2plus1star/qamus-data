@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ajrb",
+  "rasm": "اجرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِجْرَب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "having scabs; inferior",
+            "arb": "مصاب بالجَرَب؛ وَضِيع"
+          },
+          "examples": [
+            {
+              "text": "مش رايحين تناسبوا غير هالناس الجُرُب"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جُرُب"
+      }
+    },
+    {
+      "form": "اِجْرَبّ",
+      "pos": "verb",
+      "root": "ج ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "have scabs",
+            "arb": "يُصاب بالجرب"
+          },
+          "examples": [
+            {
+              "text": "حتى سمعت انه اللهم عافينا الزلمة اِجْرَبّ من بعد القصة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِجْرَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْرَبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اجرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-qds",
+  "rasm": "قدس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قُدْس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ق د س",
+      "senses": [
+        {
+          "def": {
+            "eng": "Jerusalem",
+            "arb": "القُدس"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَدَّس",
+      "pos": "verb",
+      "root": "ق د س",
+      "senses": [
+        {
+          "def": {
+            "eng": "hold sth sacred; sanctify; venerate",
+            "arb": "يُقَدِّس"
+          },
+          "examples": [
+            {
+              "text": "بدي رجال يقَدِّس الحياة الزوجية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَدِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَدِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قدس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

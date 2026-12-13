@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-samh-2",
+  "rasm": "سامح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَامَحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to forgive (sb. sth.)",
+            "deu": "verzeihen (j-m etw.)"
+          }
+        }
+      ],
+      "ipa": "saːmaħa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س م ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَامَحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَامِحُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saamaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

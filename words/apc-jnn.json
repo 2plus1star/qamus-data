@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jnn",
+  "rasm": "جنن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَنَّن",
+      "pos": "verb",
+      "root": "ج ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "drive sb crazy; drive sb mad; bother sb with repeated requests",
+            "arb": "يدفع شخص للجنون؛ يزعج شخص بطلباته المتكررة"
+          },
+          "examples": [
+            {
+              "text": "جَنَّني من كثر ما طلب مني أعيره المذراة عشان القش المكوم عند باب داره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَنَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَنِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَنِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جنن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-sqa",
+  "rasm": "سقى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَقَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to water"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ نِسْئِي الزُّهُورْ كُلّ يَومْ.",
+              "tr": {
+                "eng": "We need to water the flowers every day."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to irrigate"
+          },
+          "examples": [
+            {
+              "text": "النِّيلْ بِيْسِئِي الأَرَاضِي عَلَة مَدَارْ العَامْ.",
+              "tr": {
+                "eng": "The Nile irrigates the land throughout the year."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saʔa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَقَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْقِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَسْقِى",
+          "اسم الفاعل": "سَاقِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

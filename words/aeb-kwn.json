@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-kwn",
+  "rasm": "كون",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَوْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "universe; cosmos",
+            "deu": "Universum; Kosmos",
+            "fra": "univers; cosmos"
+          }
+        }
+      ],
+      "ipa": "kawn",
+      "root": "ك و ن"
+    },
+    {
+      "form": "كَوِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to form; to create; to produce",
+            "deu": "formen; kreieren; schaffen",
+            "fra": "former; créer; constituer"
+          }
+        }
+      ],
+      "ipa": "kawwin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَوِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَوِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kawn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "afb-tfhm-erby",
+  "rasm": "تفهم عربي",
+  "dialects": [
+    "afb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تفهم عربي؟",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "Do you understand Arabic?"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "واش كاتفهم العربية؟"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "بتفهم عربي؟"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "هل تفهم العربية؟"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "afb:تفهم عربي",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

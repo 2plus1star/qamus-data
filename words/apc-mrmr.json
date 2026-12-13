@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mrmr",
+  "rasm": "مرمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرْمَر",
+      "pos": "verb",
+      "root": "م ر م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "torment sb; torture sb; to make sb traumatized by ill-treatment and disrespect",
+            "arb": "يُعذب شخص"
+          },
+          "examples": [
+            {
+              "text": "ويله من الله مَرْمَر عيشتها للمسكينة وهي ساكته الها ثم ياكل مالا ثم يحكي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرْمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرْمِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرْمِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

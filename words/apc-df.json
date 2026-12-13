@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-df",
+  "rasm": "دف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُفّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "tambourine",
+            "arb": "دُف"
+          },
+          "examples": [
+            {
+              "text": "بدك اياني أستقبلها بالدْفوف والأغاني"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دْفُوف"
+      }
+    },
+    {
+      "form": "دَفّ",
+      "pos": "verb",
+      "root": "د ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "push",
+            "arb": "يَدْفَع"
+          },
+          "examples": [
+            {
+              "text": "الحيوان بس دَفني خلعلي كتفي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

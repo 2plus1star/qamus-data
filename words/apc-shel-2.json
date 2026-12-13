@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-shel-2",
+  "rasm": "شعل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to light; to ignite; to kindle",
+            "deu": "anzünden",
+            "spa": "encender"
+          }
+        }
+      ],
+      "ipa": "ʃaʕʕal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ع ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَعِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.shaccal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

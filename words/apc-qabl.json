@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-qabl",
+  "rasm": "قابل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَابِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "susciptible; subject to"
+          },
+          "examples": [
+            {
+              "text": "بديش جاط قابِل للكسر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَابَل",
+      "pos": "verb",
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "meet; meet up; interview; be interviewed"
+          },
+          "examples": [
+            {
+              "text": "يابا في شب بده يقابلك بكرة عند الدوار عشان مصاري أيمن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَابَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَابِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَابِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قابل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

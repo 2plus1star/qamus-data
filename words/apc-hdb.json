@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-hdb",
+  "rasm": "حدب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِدِب",
+      "pos": "verb",
+      "root": "ح د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "become hunchbacked",
+            "arb": "يصبح أحدَب"
+          },
+          "examples": [
+            {
+              "text": "بلش يِحْدِب شوي إِذا انتبهت عليه وهو واقف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِدِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْدِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْدِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَدَّب",
+      "pos": "verb",
+      "root": "ح د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth or make oneself hunchbacked",
+            "arb": "يجَعل نفسه أحدب"
+          },
+          "examples": [
+            {
+              "text": "تحدِّبش حالك ولا. أقعد منيح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَدِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَدِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حدب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

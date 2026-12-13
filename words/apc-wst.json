@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-wst",
+  "rasm": "وسط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَسَط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "middle; field",
+            "arb": "وَسَط"
+          },
+          "examples": [
+            {
+              "text": "الوَسَط الفني وَسَط وسخ"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْسَاط"
+      }
+    },
+    {
+      "form": "وِسْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "waist",
+            "arb": "خُصُور"
+          }
+        }
+      ]
+    },
+    {
+      "form": "وَسَّط",
+      "pos": "verb",
+      "root": "و س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "ask sb to as as an intermediary"
+          },
+          "examples": [
+            {
+              "text": "حالو يوَسِّط وجاهات القرية عشان أرجعله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَسِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَسِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وسط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "apc-hyda-akhr-ser",
+  "rasm": "هيدا آخر سعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هيدا آخر سعر؟",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "Is this the final price?"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "واش هادا هو السعر اللخر؟"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "هذا آخر سعر؟"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "هل هذا السعر النهائي؟"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:هيدا آخر سعر",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

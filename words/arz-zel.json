@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "arz-zel",
+  "rasm": "زعل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَعَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "anger; sadness; distress"
+          }
+        }
+      ],
+      "ipa": "zaʕal",
+      "root": "ز ع ل"
+    },
+    {
+      "form": "زَعَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to anger; to upset; to distress"
+          },
+          "examples": [
+            {
+              "text": "هَدْمْ البَيتْ زَعَّلْهَا أَوِي.",
+              "tr": {
+                "eng": "The destruction of the house grieved her a lot."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zaʕʕal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز ع ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَعَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَعَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زِعِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get angry; to get irritated",
+            "deu": "böse werden; ärgerlich sein"
+          }
+        }
+      ],
+      "ipa": "ziʕil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ع ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زِعِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْعَلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "زَعْلَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zacal_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

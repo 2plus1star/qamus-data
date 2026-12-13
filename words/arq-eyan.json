@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-eyan",
+  "rasm": "عيان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عيان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى :\n1- متعب و مرهق .\n2- سيء / غير جيد."
+          },
+          "examples": [
+            {
+              "text": "1- لْيُومْ خْدْمْتْ صْبَحْ وْ عْشِيَّة رَانِي عَيَّانْ : اليوم اشتغلت صباحا و مساءا انني مرهق (متعب).\n2- دَارْلِي ڃَاسْتْ عَيَّانْ : تصرف تصرف سيء و غير متوقع معي (خيبني/ غدر بي)."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عيان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

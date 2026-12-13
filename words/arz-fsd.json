@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-fsd",
+  "rasm": "فسد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ʕorrupt"
+          }
+        }
+      ],
+      "ipa": "fasad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِسِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become corrupt"
+          }
+        }
+      ],
+      "ipa": "fisid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِسِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fasad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

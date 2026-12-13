@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-rqe",
+  "rasm": "رقع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَقَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to patch; to mend",
+            "deu": "ausbessern; flicken (Kleidung)",
+            "fra": "rapiécer; coudre"
+          }
+        }
+      ],
+      "ipa": "raqqaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ق ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَقَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raqqac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

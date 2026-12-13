@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qhs",
+  "rasm": "قحص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَحَص",
+      "pos": "verb",
+      "root": "ق ح ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away; go in a hurry",
+            "arb": "يُسْرِع؛ يَنْطلق"
+          },
+          "examples": [
+            {
+              "text": "سرق الشنتة وقَحَص ما قدرنا نمسكه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَحَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْحَص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْحَص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قحص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

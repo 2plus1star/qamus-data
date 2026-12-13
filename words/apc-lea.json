@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-lea",
+  "rasm": "لعى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَعَّى",
+      "pos": "verb",
+      "root": "ل ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb suffer from nausea"
+          },
+          "examples": [
+            {
+              "text": "ريحة الزهرة لَعَّتلي نفسي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَعَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَعِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَعِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لعى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

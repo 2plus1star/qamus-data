@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-dar-3",
+  "rasm": "دار",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "house",
+            "deu": "Hаus"
+          }
+        }
+      ],
+      "ipa": "daːr",
+      "root": "د و ر",
+      "noun": {
+        "plural": "دُورْ"
+      }
+    },
+    {
+      "form": "دَارَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn",
+            "deu": "sich drehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to happen; to take place",
+            "deu": "passieren; sich ereignen"
+          }
+        }
+      ],
+      "ipa": "daːra",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَارَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَدُورُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.daar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-safh",
+  "rasm": "صافح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَافِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "see phrase"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صَافَح",
+      "pos": "verb",
+      "root": "ص ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "shake hands",
+            "arb": "يُصافِح باليد"
+          },
+          "examples": [
+            {
+              "text": "أنا يختي بصافِحش الزلام بالايد عزا ما أحلاني وأنا ماسكة ايد زلمة غريب عني شو الناس بدها تحكي عني!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَافَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَافِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَافِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صافح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-tmen",
+  "rasm": "تمعن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَعَّن",
+      "pos": "verb",
+      "root": "م ع ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "scrutinize; examine sth closely"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَعَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَعَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَعَّن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَمَعُّن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ع ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "close examination; scrutiny"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمعن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

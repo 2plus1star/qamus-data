@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "slug": "apc-dhk-2",
+  "rasm": "ضحك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضِحِك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ح ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "laughing",
+            "arb": "ضَحِك"
+          }
+        }
+      ]
+    },
+    {
+      "form": "ضُحُك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ح ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "laughing",
+            "arb": "ضَحِك"
+          },
+          "note": {
+            "eng": "Source: القدس"
+          },
+          "examples": [
+            {
+              "text": "لشو الضُّحُك يعني؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ضِحِك",
+      "pos": "verb",
+      "root": "ض ح ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "laugh",
+            "arb": "يَضْحَك"
+          },
+          "examples": [
+            {
+              "text": "تخيَل غني بفرجيه بالتقرير الطبي تبعي صار يِضْحَك بصوت عالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضِحِك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْحَك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِضْحَك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضَحَّك",
+      "pos": "verb",
+      "root": "ض ح ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb laugh",
+            "arb": "يُضْحِك"
+          },
+          "examples": [
+            {
+              "text": "صار بده يْضَحِّك الناس علي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَحَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْضَحِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَحِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضحك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

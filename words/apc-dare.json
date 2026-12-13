@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-dare",
+  "rasm": "دارع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَارَع",
+      "pos": "verb",
+      "root": "د ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "burp",
+            "arb": "يتجشَّأ"
+          },
+          "note": {
+            "eng": "Source: القدس"
+          },
+          "examples": [
+            {
+              "text": "قرف يقرفه بضل يدارِع واحنا قاعدين بناكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَارَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَارِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَارِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دارع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

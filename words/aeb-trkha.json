@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-trkha",
+  "rasm": "ترخا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِرْخَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to soften; to get/go soft; to become loose/limp",
+            "deu": "sich erweichen; weich werden; schlaff werden",
+            "fra": "se ramollir; devenir mou; devenir flasque"
+          }
+        }
+      ],
+      "ipa": "tirxaː",
+      "root": "ر خ ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِرْخَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتِّرْخَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tirxaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

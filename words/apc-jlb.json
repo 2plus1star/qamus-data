@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jlb",
+  "rasm": "جلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَلَب",
+      "pos": "verb",
+      "root": "ج ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "bring",
+            "arb": "يَجْلِب"
+          },
+          "examples": [
+            {
+              "text": "عفكرة موضوع الأرض رح يِجْلِب مصائب لا حصر لها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْلِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْلِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

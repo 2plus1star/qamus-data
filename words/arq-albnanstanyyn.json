@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-albnanstanyyn",
+  "rasm": "البنانستانيين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "البنانستانيين",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "البنانستانيين هو مصطلح جزائري يطلقه الجزائريون على سكان مملكة حديثة أسستها فرنسا في 1956 و يتميزون بتقديسهم المذهل للموز"
+          },
+          "examples": [
+            {
+              "text": "يظن البنانستانيين انهم الوحيدون الذين يمتلكون الموز"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:البنانستانيين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

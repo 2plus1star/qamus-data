@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ahya",
+  "rasm": "أحيا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحيَا",
+      "pos": "verb",
+      "root": "ح ي ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "enliven; sing in a party",
+            "arb": "يُحيِي؛ يغني في الحفل"
+          },
+          "examples": [
+            {
+              "text": "المرة هي اللي بتحيي الدار"
+            },
+            {
+              "text": "اجا عنا عالجامعة أدهم النابلسي وأحيا حفل التخرج"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحيَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحيي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحيي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحيا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

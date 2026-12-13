@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tej",
+  "rasm": "طعج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَعَج",
+      "pos": "verb",
+      "root": "ط ع ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "bend"
+          },
+          "examples": [
+            {
+              "text": "تطعجِش حالك زي هيك ولا بيجيك الدسك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَعَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْعَج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْعَج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طعج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

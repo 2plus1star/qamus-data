@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dala",
+  "rasm": "دالة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دالة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دَالَة (الدال و اللام تنطقان رقيقتين) بالجزائرية تعني : الدور , النوبة ."
+          },
+          "examples": [
+            {
+              "text": "اليُومْ دَالْتِي نْخَرَّجْ الزْبَلْ = اليوم دوري في اخراج القمامة .\nأرْوَاحُو بَ الدَالَة = تعالو واحدا بواحد (بالدور) .\nكِي تَلْحَقْ دَالْتَكْ نْعَيَطْلَكْ = عندما يصل دورك سأناديك .\nلَحْقَتْ دَالَتِي = حان دوري ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دالة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

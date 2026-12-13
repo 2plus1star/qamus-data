@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-rwa",
+  "rasm": "روا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْوَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "tränken; getränkt werden"
+          }
+        }
+      ],
+      "ipa": "rˤwaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْوَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 40, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rwaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

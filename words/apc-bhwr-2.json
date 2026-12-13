@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bhwr-2",
+  "rasm": "بهور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَهْوَر",
+      "pos": "verb",
+      "root": "ب ه و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "scream hysterically",
+            "arb": "يصرُخ بطريقة هستيرية"
+          },
+          "examples": [
+            {
+              "text": "تضلكيش تبَهْوِرِي ولِك. هلا الناس بتجتلق علينا!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَهْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَهْوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَهْوِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بهور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

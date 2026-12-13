@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mthwf",
+  "rasm": "متحوف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "متحوف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني :\nمتناسق, متّسق, متجانس, متقن الصنع .\nالفعل يَتْحَفْ = ينسّق, يجمّل, يصقل. مرادف : يْفِينِي من الفرنسية : finition."
+          },
+          "examples": [
+            {
+              "text": "خَدْمَة مَتْحُوفَة = عمل متقن.\nلَبْسَة مَتْحُوفَة = لباس متناسق."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:متحوف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-byn",
+  "rasm": "بين",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reveal; to show",
+            "deu": "zeigen"
+          }
+        }
+      ],
+      "ipa": "bajjin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَيِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَينْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "between; among",
+            "deu": "zwischen; unter"
+          },
+          "examples": [
+            {
+              "text": "وُجُودَكْ مَعَانَة رَمْزْ الالصَّدَاءَة بَينْ مَصْرْ وِالصِّينْ.",
+              "tr": {
+                "eng": "Your presence with us is a symbolof the friendship between Egypt and China."
+              }
+            },
+            {
+              "text": "اِزَّايْ تْفَرَّأْ بَينْ الأَصْلِي وِالمَغْشُوشْ؟",
+              "tr": {
+                "eng": "How do you differentiate between original and fake?"
+              }
+            },
+            {
+              "text": "هُوَّة الكَبْلْ الأَصْلِي يِسْوَة فَرْءْ السِّعْرْ مَبِنْهُمْ؟",
+              "tr": {
+                "eng": "is the original cable worth the difference in price between the two?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "beːn",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ي ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

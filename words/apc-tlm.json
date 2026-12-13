@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-tlm",
+  "rasm": "تلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِلِم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "sharp",
+            "arb": "حاد"
+          },
+          "examples": [
+            {
+              "text": "عندي مسن تِلِم مليح أذا بدك خذه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تِلِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "a slit made by the plow rail on the ground",
+            "arb": "شق تحدثه سكة المحراث في الأرض"
+          },
+          "note": {
+            "eng": "for plants"
+          },
+          "examples": [
+            {
+              "text": "بدنا نقطف البندوزة تلم تلم اليوم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تَلَّم",
+      "pos": "verb",
+      "root": "ت ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "plow",
+            "arb": "يَحْرُث"
+          },
+          "examples": [
+            {
+              "text": "سيدك بقى يتَلِّم كل هالأرض بساعتين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَلِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

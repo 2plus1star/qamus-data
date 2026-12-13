@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-atay-2",
+  "rasm": "أتاي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أتاي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أتاي أو تاي أو التاي هو الشاي.\nفي المشرق يقال الشاي بالشين لأنه كان يؤتى به عبر طريق الحرير من شمال الصين حيث يعرف باسم 茶 (اتشي chá).\nبينما في المغرب يقال التاي بالتاء لأنه كان يجلب عبر البحر من موانئ جنوب الصين حيث يعرف في لهجة آموي باسم 茶 (تي té)."
+          },
+          "examples": [
+            {
+              "text": "• شربت تاي بالنعناع.\n• أتاي الدار احسن من أتاي الزنقة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:أتاي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-tmn-3",
+  "rasm": "طمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَمَّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reassure sb.",
+            "deu": "j-n beruhigen",
+            "spa": "tranquilizar"
+          }
+        }
+      ],
+      "ipa": "tˤamman",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَمَّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَمِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.tamman_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

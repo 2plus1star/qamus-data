@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-klm-2",
+  "rasm": "كلم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلَّمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak (to sb); to address (sb); to talk (to sb); to converse (with sb)",
+            "deu": "sprechen (zu/mit j-m); anreden (j-n)"
+          }
+        }
+      ],
+      "ipa": "kallama",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلَّمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكَلِّمُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.kallama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-hmr-2",
+  "rasm": "همر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمَّر",
+      "pos": "verb",
+      "root": "ه م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "hum; growl (repeatedly)",
+            "arb": "يُحْدِث صوت همهمة"
+          },
+          "examples": [
+            {
+              "text": "هو اللي هَمَّر مثل الدّابة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَمِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَمِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَمَر",
+      "pos": "verb",
+      "root": "ه م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "hum; growl",
+            "arb": "يُهَمْهِم؛ يُزَمْجِر"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْمَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:همر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

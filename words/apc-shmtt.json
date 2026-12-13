@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shmtt",
+  "rasm": "شمطط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمْطَط",
+      "pos": "verb",
+      "root": "ش م ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "displace sb",
+            "arb": "يُشَرِّد"
+          },
+          "examples": [
+            {
+              "text": "شَمْطَطني من أول السنة الله لايباركله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمْطَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَمْطِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَمْطِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمطط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

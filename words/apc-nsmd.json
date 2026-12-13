@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "apc-nsmd",
+  "rasm": "نصمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْصَمَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be exposed; to be sat at a special place",
+            "deu": "ausgestellt werden; an einen besonderen Platz setzen"
+          }
+        }
+      ],
+      "ipa": "nsˤamad",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "ص م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْصَمَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْصِمِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nsamad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

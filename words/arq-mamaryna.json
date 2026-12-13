@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mamaryna",
+  "rasm": "مامارينا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مامارينا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "المامارينا هي كلمة اسبانية قالها البحارة قديما وهي سمكة تصطاد في الوديان القحلة"
+          },
+          "examples": [
+            {
+              "text": "صيدت مامارينا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مامارينا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

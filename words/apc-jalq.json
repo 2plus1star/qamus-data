@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-jalq",
+  "rasm": "جالق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَالِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ج ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "grimacing at sb"
+          },
+          "examples": [
+            {
+              "text": "مالك جالِق ثمك هيك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَالَق",
+      "pos": "verb",
+      "root": "ج ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "grimace at sb",
+            "arb": "يَلْوِي تعبيرات وجهه بطريقة مضحكة"
+          },
+          "examples": [
+            {
+              "text": "صارن يجالْقِن عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَالَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَالِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَالِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جالق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

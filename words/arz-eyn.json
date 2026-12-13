@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "arz-eyn",
+  "rasm": "عين",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to determine"
+          }
+        },
+        {
+          "def": {
+            "eng": "to appoint"
+          }
+        }
+      ],
+      "ipa": "ʕajjin",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَيِّنْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِعَيِّنْ",
+          "اسم الفاعل": "مِعَيِّنْ"
+        }
+      }
+    },
+    {
+      "form": "عَينْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "eye",
+            "deu": "Auge"
+          },
+          "examples": [
+            {
+              "text": "مِنْ عِنَيَّة!",
+              "tr": {
+                "eng": "With pleasure!",
+                "deu": "Gerne!"
+              }
+            },
+            {
+              "text": "مُمْكِنْ تِتَرْجِمْلِي كَلَامْ الأُسْتَازْ؟ مِنْ عِنَيَّة!",
+              "tr": {
+                "eng": "Can you translate for me what the gentleman said? - With pleasure.",
+                "deu": "Können Sie mir übersetzen; was der Herr gesagt hat? - (Aber) gerne."
+              }
+            },
+            {
+              "text": "شُفْنَة الحَدْسَة بِعْنَينَة.",
+              "tr": {
+                "eng": "We saw the accident with our own eyes."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "spring",
+            "deu": "Quelle"
+          }
+        }
+      ],
+      "ipa": "ʕeːn",
+      "root": "ع ي ن",
+      "noun": {
+        "plural": "عُيُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-qbl",
+  "rasm": "قبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَبِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "before",
+            "arb": "قَبْل"
+          },
+          "examples": [
+            {
+              "text": "اقلُط بسرعة قبل ما تيجي سيارة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَبِل",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "before",
+            "arb": "قَبْل"
+          },
+          "examples": [
+            {
+              "text": "جيت عندهم قبل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قِبِل",
+      "pos": "verb",
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "agree; aacept; accept an offer",
+            "arb": "يَقْبَل"
+          },
+          "examples": [
+            {
+              "text": "فش شي بجبرك تقبل هيط وضع كله بهدلة وقلة قيمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِبِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْبَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

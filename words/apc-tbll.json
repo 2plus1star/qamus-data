@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tbll",
+  "rasm": "تبلل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَلَّل",
+      "pos": "verb",
+      "root": "ب ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be wet"
+          },
+          "examples": [
+            {
+              "text": "يا الله قاعدة بتمطر! هلا شعري بيِتْبَلَّل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَلَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبلل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

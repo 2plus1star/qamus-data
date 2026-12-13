@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-ewd-2",
+  "rasm": "عوض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوَض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع و ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "compensation; substitute",
+            "arb": "تَعويض"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَوَّض",
+      "pos": "verb",
+      "root": "ع و ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "compensate",
+            "arb": "يَعَوِّض"
+          },
+          "examples": [
+            {
+              "text": "الله يعَوِّضهم خير ويبعث لكل واحد فيهم نصيب بيجنن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَوِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَوِّض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عوض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

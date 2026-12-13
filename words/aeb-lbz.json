@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-lbz",
+  "rasm": "لبز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scribble; to soil",
+            "deu": "vollschmieren; beschmieren; verschmieren; kleckern; beflecken; beschmutzen",
+            "fra": "salir; souiller; faire des taches"
+          }
+        }
+      ],
+      "ipa": "lˤabˤbˤiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ب ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَبِّزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.labbiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

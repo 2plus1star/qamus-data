@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-kysh",
+  "rasm": "كيش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَيَّش",
+      "pos": "verb",
+      "root": "ك ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "cash (check)"
+          },
+          "examples": [
+            {
+              "text": "بدي اياك تكَيِّشلي هالشِّيك عالسريع مستعجل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَيَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَيِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَيِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كيش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

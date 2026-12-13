@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-fe",
+  "rasm": "فع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَعّ",
+      "pos": "verb",
+      "root": "ف ع ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "yell at sb; tell sb off",
+            "arb": "يصرخ على شخص؛ يوبِّخ شخص"
+          },
+          "examples": [
+            {
+              "text": "ماعملتله شي. ليش صار يفِع فيني؟"
+            },
+            {
+              "text": "فُعِّي بوجهه والله هاد الناقص يتنفتر فيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَعّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِعّ، يفُعّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فُعّ، فِعّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

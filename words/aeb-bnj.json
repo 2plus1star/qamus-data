@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-bnj",
+  "rasm": "بنج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَنِّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to anaesthetize",
+            "deu": "anästhesieren; in Narkose versetzen",
+            "fra": "anesthésier"
+          }
+        }
+      ],
+      "ipa": "banniʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ن ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَنِّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَنِّجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بُنْجْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "narcosis; anesthesia",
+            "deu": "Narkose",
+            "fra": "narcose; anesthésie"
+          }
+        }
+      ],
+      "ipa": "bunʒ",
+      "root": "ب ن ج"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bannizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

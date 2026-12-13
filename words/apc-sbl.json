@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-sbl",
+  "rasm": "سبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wheat spike"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سَبَّل",
+      "pos": "verb",
+      "root": "س ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "blink; straighten (hair)",
+            "arb": "يرَمِّش؛ يُنَعِّم (شعر)"
+          },
+          "examples": [
+            {
+              "text": "ما بتشوف شباب هالأيام وهمي يسَبْلُوا شعورهم مثل البنات"
+            },
+            {
+              "text": "صار يسبِّل بعيونه زي العاشق الولهان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَبِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-hsn-2",
+  "rasm": "حصن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِصِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ص ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "fort",
+            "arb": "حِصِن"
+          },
+          "examples": [
+            {
+              "text": "أول ماتفوت قلعة البرقاوي كإِنها حِصِن كبير"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حْصُونِة"
+      }
+    },
+    {
+      "form": "حَصَّن",
+      "pos": "verb",
+      "root": "ح ص ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "fortify; protect",
+            "arb": "يُحَصِّن؛ يَحمي"
+          },
+          "examples": [
+            {
+              "text": "حَصِّن حالك بالأذكار"
+            },
+            {
+              "text": "حَصَّنوا المدينة كلها بالاسمنت وقتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَصَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَصِّْن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَصِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حصن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

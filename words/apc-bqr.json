@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-bqr",
+  "rasm": "بقر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَقَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cows",
+            "arb": "بَقَر"
+          },
+          "note": {
+            "eng": "collective noun"
+          },
+          "examples": [
+            {
+              "text": "ببيت ليد احنا بنربِّي بَقَر عادي بس بنخاف نربِّي ثيران"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَقَّر",
+      "pos": "verb",
+      "root": "ب ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "gain weight",
+            "arb": "يَكْتَسِب وزناً زائدا"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "بَقَّرِت كثير بعد العيد من كثر ما أكلت كعك ومعمول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَقَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَقِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَقِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بقر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

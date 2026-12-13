@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-twh",
+  "rasm": "توه",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَوَّه",
+      "pos": "verb",
+      "root": "ت ي ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "evade; make sb lost",
+            "arb": "يراوِغ؛ يضيع طريق شخص"
+          },
+          "examples": [
+            {
+              "text": "الطريق بتتوِّه"
+            },
+            {
+              "text": "لما يسألك عن إِمك والورثه حاوِل تَوِّه الموضوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَوَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَوِّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَوِّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:توه",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

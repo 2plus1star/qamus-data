@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-stghaz",
+  "rasm": "ستغاظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتْغَاظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "in Zorn geraten"
+          }
+        }
+      ],
+      "ipa": "stɣaːðˤ",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "غ ي ظ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتْغَاظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتْغَاظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 391 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.stghaadh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

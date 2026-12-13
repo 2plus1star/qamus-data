@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-syh",
+  "rasm": "سيح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَيَّح",
+      "pos": "verb",
+      "root": "س ي ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "melt (causative)",
+            "arb": "يذَوِّب"
+          },
+          "examples": [
+            {
+              "text": "بدهاش تسيِّح السمنة قبل الطبيخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَيَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَيِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَيِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سيح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

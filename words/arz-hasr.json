@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-hasr",
+  "rasm": "حاصر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاصِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to encircle; to surround; to besiege"
+          },
+          "examples": [
+            {
+              "text": "اِجَّيشْ كَانْ مِحَاصِرْ البَلَدْ الصُّغَيَّرَة.",
+              "tr": {
+                "eng": "The army encircled the small village."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħaːsˤir",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ح ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاصِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَاصِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُحَاصَرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haasir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

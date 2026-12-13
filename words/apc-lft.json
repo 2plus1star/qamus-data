@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-lft",
+  "rasm": "لفت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِفِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ف ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "turnip",
+            "arb": "لِفْت"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "يما خلليلي لِفِت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَفَت",
+      "pos": "verb",
+      "root": "ل ف ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "draw sb's attention to"
+          },
+          "examples": [
+            {
+              "text": "طول الوقت بيحاول يِلْفِت الانتباه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَفَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْفِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْفِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لفت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

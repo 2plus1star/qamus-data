@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shml",
+  "rasm": "شمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِمِل",
+      "pos": "verb",
+      "root": "ش م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "include",
+            "arb": "يَشْمَل"
+          },
+          "examples": [
+            {
+              "text": "ال200 شيكل اللي رح تدفعوها ما بتشْمَل الغداء والعشاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِمِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْمَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْمَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

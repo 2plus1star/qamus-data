@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-bshr-2",
+  "rasm": "بشر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَشَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "human kind; humanity",
+            "deu": "Menschheit",
+            "spa": "humanidad"
+          }
+        }
+      ],
+      "ipa": "baʃar",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ب ش ر"
+    },
+    {
+      "form": "بَشَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring good news",
+            "deu": "eine Frohbotschaft bringen",
+            "spa": "dar buenas noticias"
+          }
+        }
+      ],
+      "ipa": "baʃʃar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ش ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَشَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَشِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.bashar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-ert",
+  "rasm": "عرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَط",
+      "pos": "verb",
+      "root": "ع ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "lie",
+            "arb": "يَكذِب"
+          },
+          "examples": [
+            {
+              "text": "يا زلمة قد ما بيعرط هالبني ادم"
+            },
+            {
+              "text": "اُعْرُط عليه عادي ماهو هبيلة بينضحك عليه بسهولة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْرُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُعْرُط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَرَّط",
+      "pos": "verb",
+      "root": "ع ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "lie repeatedly"
+          },
+          "examples": [
+            {
+              "text": "لو شفتيها كيف كانت بتعرِّط علينا طول القعدة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَرِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَرِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عرط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

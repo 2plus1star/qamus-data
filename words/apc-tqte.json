@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-tqte",
+  "rasm": "تقطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَطَّع",
+      "pos": "verb",
+      "root": "ق ط ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "be torn off; be cut into pieces; suffer a lot"
+          },
+          "examples": [
+            {
+              "text": "بدك كل اللحمة تِتْقَطَّع؟"
+            },
+            {
+              "text": "كنت بتْقَطَّع من جواتي متت عياط امبارح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَطَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَطَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَطَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقطع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

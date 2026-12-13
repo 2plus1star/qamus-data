@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-enf",
+  "rasm": "عنف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُنْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ن ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "violence",
+            "arb": "عُنْف"
+          },
+          "examples": [
+            {
+              "text": "إِذا عرفت تثبت للقاضي استخدام جوزها للعُنْف معها سواء لفظي أو جسدي بطلقِّها من أول جلسة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَنَّف",
+      "pos": "verb",
+      "root": "ع ن ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "be harsh on sb; reprimand sb; beat sb severely",
+            "arb": "يتعامل بعُنْف"
+          },
+          "examples": [
+            {
+              "text": "أنت مش زلمة لأنك عَنَّفتها قدام أولادها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَنَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَنِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَنِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عنف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

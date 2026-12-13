@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-kyma-kan-alhal",
+  "rasm": "كيما كان الحال",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كيما كان الحال",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية ترجمتها الحرفية : مثلما كان الأمر, و حسب سياق الجملة تستعمل بمعنى :\n1- كذلك كان الأمر, هكذا تماما سارت الأمور.\n2- مهما كان الوضع, مهما كان الأمر.\n3- كيف ما كان الوضع, بحلوه و مرّه, كما كان مقدرا له."
+          },
+          "examples": [
+            {
+              "text": "1- دَرْنَا حْسَابْنَا نَوَّصْلُو عْلَى الخَمْسَة و كِيمَا كَانْ الحَال وْصَلْنَا الخَمْسَة غِيرْ عَشْرَة = خططنا للوصول على الساعة الخامسة و كذلك كان الأمر حيث وصلنا الخامسة إلّا عشر دقائق.\n2-مَاكَاشْ كْيفَاشْ, تَرِيقَلْهَا كِيمَا كَانْ الحَالْ = لا يمكن ذلك, يجب أن تحل المشكلة مهما كان الأمر.\n3- وَقْتْ صْعِيبْ جَوَّزْنَاهْ كِيمَا كَانْ الحَالْ وَ الحَمْدُ لِلَّه = كانت فترة عصيبة مرّت كما كان مقدر لها و الحمد لله."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كيما كان الحال",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

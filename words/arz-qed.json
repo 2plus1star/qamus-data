@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "slug": "arz-qed",
+  "rasm": "قعد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sit; to sit down",
+            "deu": "sitzen; sich setzen"
+          },
+          "examples": [
+            {
+              "text": "كَانْ آعِدْ جَنْبْ الخُرُوجْ الاِضْطِرَارِي.",
+              "tr": {
+                "eng": "He was sitting next to the emergency exit.",
+                "deu": "Er saß neben dem Notsusgang."
+              }
+            },
+            {
+              "text": "كُنَّة أَعْدِينْ فِالأَهْوَة وِحْنَة بِنْدَرْدِشْ.",
+              "tr": {
+                "eng": "We were sitting the caffé chatting."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to stay; to remain",
+            "deu": "bleiben"
+          },
+          "examples": [
+            {
+              "text": "أَعَدْ عَالشَّاطِئْ سَعَاتْ طَوِيلَة.",
+              "tr": {
+                "eng": "He stayed on the beach for hours on end."
+              }
+            },
+            {
+              "text": "أُؤْعُدْ كَمَانْ شُوَيَّة!",
+              "tr": {
+                "eng": "Stay a little longer!"
+              }
+            },
+            {
+              "text": "مِشْ لَازِمْ يُؤْعُدُو فِالبَيتْ طُولْ النَّهَارْ.",
+              "tr": {
+                "eng": "He need not stay in the house all day."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to do repeatedly; to keep (doing)"
+          },
+          "examples": [
+            {
+              "text": "أَعَدْ يِرُوحْ البَلَدْ.",
+              "tr": {
+                "eng": "He kept going to the town."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaʕad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْعُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to do repeatedly; to keep (doing)"
+          },
+          "examples": [
+            {
+              "text": "أَعَدْ يِرُوحْ البَلَدْ.",
+              "tr": {
+                "eng": "He kept going to the town."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaʕad",
+      "pos_note": {
+        "eng": "modal verb"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْعُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَعَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sit"
+          },
+          "examples": [
+            {
+              "text": "أَعَّدْ الطِّفْلْ عَكُّرْسِي عَشَانْ يِوَكِّلُو.",
+              "tr": {
+                "eng": "He placed the child on the chair to feed him."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaʕʕad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَعَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَعَّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qacad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

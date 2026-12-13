@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-athm",
+  "rasm": "اتهم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتَّهَم",
+      "pos": "verb",
+      "root": "ت ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "accuse",
+            "arb": "يَتَّهِم"
+          },
+          "examples": [
+            {
+              "text": "نور اتَّهَمت أختها بالسرقة وراحت قطيعة بينهم لأبد الآبدين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتَّهَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَّهِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتَّهِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اتهم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

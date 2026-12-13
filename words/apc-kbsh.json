@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-kbsh",
+  "rasm": "كبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبْش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "goat; sheep"
+          },
+          "examples": [
+            {
+              "text": "ذبحوا كَبْش مربرب عشان النذر اللي نذرته ستهم قبل عشر سنين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "كْبُوش"
+      }
+    },
+    {
+      "form": "كَبَش",
+      "pos": "verb",
+      "root": "ك ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "take a handful of sth"
+          },
+          "note": {
+            "eng": "Denasalization"
+          },
+          "examples": [
+            {
+              "text": "اِكْبِشلك كَبْشِة مرتبة عشان أبعث الصحن للزلام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

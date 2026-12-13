@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tbrte",
+  "rasm": "تبرطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَرْطَع",
+      "pos": "verb",
+      "root": "ب ر ط ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "enjoy life",
+            "arb": "يَستمتع بالحياة"
+          },
+          "examples": [
+            {
+              "text": "والله تْبَرْطَعْنا بيافا هذاك اليوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَرْطَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَرْطَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَرْطَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبرطع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

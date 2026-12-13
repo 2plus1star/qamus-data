@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nfsl",
+  "rasm": "نفصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْفَصَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate; to split up",
+            "deu": "sich trennen; sich aufspalten",
+            "spa": "separarse"
+          }
+        }
+      ],
+      "ipa": "nfasˤal",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْفَصَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفِصِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nfasal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

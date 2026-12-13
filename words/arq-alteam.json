@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alteam",
+  "rasm": "الطعام",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الطعام",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الطّعامْ أو الكُسكُس هو أكلة عريقة تقليدية تحضر في الجزائر و دول شمال إفريقيا يصنع من طحين القمح أو الذرة في شكل حبيبات صغيرة، ويتناول بالملاعق أو باليد. يطبخ بالبخار ويضاف إليه اللحم، أو الخضار ، أو الحليب أو اللبن أو الرايب."
+          },
+          "examples": [
+            {
+              "text": "- تناولت في حفل الزفاف زلافة من الطّعامْ.\n- انتشر طبق الطّعامْ في البلدان الغربية كفرنسا بحكم استعمارها للجزائر."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الطعام",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

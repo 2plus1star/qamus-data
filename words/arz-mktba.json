@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-mktba",
+  "rasm": "مكتبة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَكْتَبَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "library",
+            "deu": "Bibliothek"
+          },
+          "examples": [
+            {
+              "text": "الطَّلَبَة زَحَمُو المَكْتَبَة.",
+              "tr": {
+                "eng": "The students crowded the library."
+              }
+            },
+            {
+              "text": "كَانْ فِيهْ نَاسْ كِتِيرْ أَوِي فِي المَكْتَبَة.",
+              "tr": {
+                "eng": "There were many people in the library."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "book store",
+            "deu": "Buchhandlung"
+          },
+          "examples": [
+            {
+              "text": "بَنَاتُو بِيِشْتَغَلُو فِمَكْتَبَة جْدِيدَة.",
+              "tr": {
+                "eng": "His daughters work in a new bookstore."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maktaba",
+      "root": "ك ت ب",
+      "noun": {
+        "plural": "مَكْتَبَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maktaba_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

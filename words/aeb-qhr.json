@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-qhr",
+  "rasm": "قهر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَهْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "subjugation; oppression",
+            "deu": "Unterwerfung; Unterdrückung",
+            "fra": "assujettissement; soumission; oppression"
+          }
+        }
+      ],
+      "ipa": "qahrˤ",
+      "root": "ق ه ر"
+    },
+    {
+      "form": "قْهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to annoy sb.; to infuriate sb.",
+            "deu": "j-n entnerven; j-n wütend machen; j-n erzürnen",
+            "fra": "énerver qn.; mettre qn. en rage; ulcérer qn."
+          }
+        }
+      ],
+      "ipa": "qharˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْهَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qahr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

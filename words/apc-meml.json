@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "apc-meml",
+  "rasm": "معمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعْمَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "coffee pot",
+            "arb": "اِبريق القهوة"
+          }
+        },
+        {
+          "def": {
+            "eng": "small factory; workshop; lab"
+          },
+          "examples": [
+            {
+              "text": "كل مَعامِل الضفة لو لفيتها بتلاقيش فيها هذا اللي بتحكي عنه"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مَعَامِيل، مَعَامِل"
+      }
+    },
+    {
+      "form": "مَعْمَل",
+      "pos": "verb",
+      "root": "ع م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "play in dirt (transitive)"
+          },
+          "examples": [
+            {
+              "text": "مسك العصفور وصار يمَعْمِل فيه بالتراب لحد ما مات الحزين الله يكسر ايديه"
+            },
+            {
+              "text": "شفته بِعْمِل بالتراب جنب المراجيح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَعْمَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَعْمِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَعْمِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:معمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-sawa",
+  "rasm": "ساوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاوَى",
+      "pos": "verb",
+      "root": "س و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "do; make; equalize"
+          },
+          "examples": [
+            {
+              "text": "ساوِي بين الناس عشان يحبوك"
+            },
+            {
+              "text": "والله ما ساوَيتله شي ما بعرف ايش ماله بالع قندرة هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاوَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَاوِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَاوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ساوى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

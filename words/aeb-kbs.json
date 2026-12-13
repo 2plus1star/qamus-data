@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-kbs",
+  "rasm": "كبس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "anguish; anxiety",
+            "deu": "Angst; Beklemmung",
+            "fra": "angoisse; anxiété"
+          }
+        }
+      ],
+      "ipa": "kabs",
+      "root": "ك ب س"
+    },
+    {
+      "form": "كْبِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to compress; to screw on; to tighten",
+            "deu": "(zusammen)drücken; pressen; festziehen",
+            "fra": "serrer"
+          }
+        }
+      ],
+      "ipa": "kbis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْبِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْبِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kabs_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

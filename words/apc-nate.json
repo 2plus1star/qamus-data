@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-nate",
+  "rasm": "ناتع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاتِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ن ت ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "having; holding; carrying",
+            "arb": "حامل لشيء"
+          },
+          "examples": [
+            {
+              "text": "روح انصرف عهالراس اللي ناتْعُه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَاتَع",
+      "pos": "verb",
+      "root": "ن ت ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "carry heavy stuff and try to walk; have shortness of breath due to asthma"
+          },
+          "examples": [
+            {
+              "text": "صدري بيناتِع مْناتَعَة مش قادرة أتنفَّس"
+            },
+            {
+              "text": "ناتِع لحالك بالشوال اللي جاره الله لايردك مية مرة قلتلكتخليني أساعدك بس أنت بدكاش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاتَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَاتِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاتِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناتع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

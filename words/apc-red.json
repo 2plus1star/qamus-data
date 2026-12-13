@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-red",
+  "rasm": "رعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَعِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "thudner",
+            "arb": "رَعْد"
+          },
+          "examples": [
+            {
+              "text": "سامع الرّعِد برة ما شاء الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَعَد",
+      "pos": "verb",
+      "root": "ر ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "thunder; yell; threaten",
+            "arb": "يَرْعِد"
+          },
+          "examples": [
+            {
+              "text": "صار يهدِّد ويرْعِد"
+            },
+            {
+              "text": "رَعْدَت الدنيا تقالت بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَعَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْعِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْعِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

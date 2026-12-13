@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "aeb-hml-2",
+  "rasm": "حمل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْمِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to endure; to put up with; to bear; to stand; to support",
+            "deu": "Leiden ertragen/ausstehen können",
+            "fra": "porter; endurer; supporter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to like",
+            "deu": "mögen",
+            "fra": "aimer; apprécier"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be in flood (river)",
+            "deu": "Hochwasser führen (Fluss)",
+            "fra": "être en crue (rivière)"
+          }
+        }
+      ],
+      "ipa": "ħmil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْمِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْمِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "charge; load; camel load; burden",
+            "deu": "Last; Ladung; Kamellast; Belastung; Bürde",
+            "fra": "charge; charge du chameau; fardeau"
+          }
+        }
+      ],
+      "ipa": "ħmil",
+      "root": "ح م ل",
+      "noun": {
+        "plural": "حْمُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hmil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

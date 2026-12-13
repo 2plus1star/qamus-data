@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-wst",
+  "rasm": "وصط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصِّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to mediate; to act as an intermediary",
+            "deu": "vermitteln; Mittelsmann sein",
+            "fra": "transmettre; servir d'intermédiaire"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤitˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و س ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصِّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَصِّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وُصْطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "middle; center",
+            "deu": "Mitte",
+            "fra": "milieu; centre"
+          }
+        }
+      ],
+      "ipa": "wusˤtˤ",
+      "root": "و س ط",
+      "noun": {
+        "plural": "وْصَاطْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 146, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wassit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

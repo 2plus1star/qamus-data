@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-sht",
+  "rasm": "شط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَطّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "beach",
+            "arb": "شاطِئ"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَطّ",
+      "pos": "verb",
+      "root": "ش ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "spill; flow; be unable to tolerate the spicy heat"
+          },
+          "examples": [
+            {
+              "text": "ما كان قصده يشُط الحليب هيك"
+            },
+            {
+              "text": "ذقت الفلفل الحار شَطّيت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشُطّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شُطّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

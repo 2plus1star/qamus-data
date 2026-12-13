@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "aeb-trf",
+  "rasm": "طرف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(small) piece; bit; some",
+            "deu": "(kleines) Stück; etwas",
+            "fra": "(petite) pièce; un peu"
+          }
+        }
+      ],
+      "ipa": "tˤarˤf",
+      "root": "ط ر ف",
+      "noun": {
+        "plural": "طْرُوفْ"
+      }
+    },
+    {
+      "form": "طَرْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "end; tail",
+            "deu": "Ende; Zipfel",
+            "fra": "bout"
+          }
+        },
+        {
+          "def": {
+            "eng": "limb",
+            "deu": "Gliedmaße",
+            "fra": "membre (anat.)"
+          }
+        }
+      ],
+      "ipa": "tˤarˤf",
+      "root": "ط ر ف",
+      "noun": {
+        "plural": "طْرَافْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 285, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 285, p. 451, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tarf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

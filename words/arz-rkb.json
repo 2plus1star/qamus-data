@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "slug": "arz-rkb",
+  "rasm": "ركب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to ride; to cause to mount; to cause to board",
+            "deu": "montieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to mount; to fix; to install"
+          }
+        },
+        {
+          "def": {
+            "eng": "to combine; to put together"
+          },
+          "examples": [
+            {
+              "text": "بِتِتْصِنِعْ عُصَة الهَوكِي الحَدِيسَة مِنْ مَدَّة مُرَكَّبَة مِنْ الخَشَبْ أَوْ الأَلْيَافْ الزُّجَجِيَّة أَوْ أَلْيَافْ الكَرْبَونْ.",
+              "tr": {
+                "eng": "Modern hockey sticks are made of a composite material of wood, fiberglass, or carbon fiber."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rakkib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَكِّبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِرَكِّبْ"
+        }
+      }
+    },
+    {
+      "form": "رِكِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ride; to mount",
+            "deu": "reiten; aufsteigen; fahren; besteigen; einsteigen"
+          },
+          "examples": [
+            {
+              "text": "الرَّاجِلْ رِكِبْ حُمَارُو.",
+              "tr": {
+                "eng": "The man mounted his donkey."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to ride",
+            "deu": "fahren"
+          },
+          "examples": [
+            {
+              "text": "نِفْسِي أَرْكَبْ بِسْكِلِتَّة.",
+              "tr": {
+                "eng": "I feel like riding a bike."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get in; to take",
+            "deu": "einsteigen"
+          },
+          "examples": [
+            {
+              "text": "مِشْ عَاوِزْ أَرْكِبْ الأُتُبِيسْ لِئَنّ فِيهْ زَحْمَة.",
+              "tr": {
+                "eng": "I did not take the bus because it was crowded."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be set up; to be fixed; to be attached"
+          },
+          "examples": [
+            {
+              "text": "كَبْلْ البَوِرْ بِيِرْكَبْ فِالفِيشَة بْتَعْتْ الحَيطَة.",
+              "tr": {
+                "eng": "The power cable is inserted into the outlet of the wall."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rikib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِكِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rakkib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

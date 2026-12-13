@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qlawy",
+  "rasm": "قلاوي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قلاوي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة مغربية تعني الخصيتين وتستخدم للنهي او للسخرية"
+          },
+          "examples": [
+            {
+              "text": "مثال :\nمصطفى: يا محمد هل لديك المال\nمحمد: لدي \"القلاوي\"\nمثال2:\nما خطبك يا صديقي = مالك القلاوي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قلاوي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

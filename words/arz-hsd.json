@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-hsd",
+  "rasm": "حصد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَصَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to harvest; to reap"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي تِزْرَعُو تُحْصُدُو.",
+              "tr": {
+                "eng": "What you sow, you reap."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħasˤad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ص د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَصَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْصُدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hasad_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

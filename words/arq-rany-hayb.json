@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rany-hayb",
+  "rasm": "راني حايب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راني حايب",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هذا الجملة تستخدم في اللهجة الجزائرية و معناها انا اريد او انا اتمنى حسب الموقف الذي ستستخدم فيه و هي تستعمل بكثرة ذلك للدلالة على الرغبة في فعل شيء او اكل شيء مثلا."
+          },
+          "examples": [
+            {
+              "text": "اريد الذهاب الى المنزل الان.\nراني حايب نروح للدار دوكا.\nاريد اكل التمر.\nراني حايب ناكل التمر.\nاريد المجيء معك.\nراني حايب نجي معاك."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راني حايب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

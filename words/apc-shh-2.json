@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shh-2",
+  "rasm": "صحح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَحَّح",
+      "pos": "verb",
+      "root": "ص ح ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "correct",
+            "arb": "يُصَحِّح"
+          },
+          "examples": [
+            {
+              "text": "بدي حدا يصَحِّحلي الواجب خايف يطلع عندي اخطاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَحَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَحِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَحِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صحح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-twat",
+  "rasm": "توات",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "توات",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اقليم صحراوي واسع جنوب الجزائر يضم ثلاث هضبات ( هضبة تدمايت ، هضبة تنزروف ، هضبة تيديكلت ) . يتميز بوفرت المياه الجوفية ، وخصوبة التربة الصالحة لمعظم انواع الزراعات ، بالاضافة الى الثروات الباطنية من غاز ونفط ومعادن ،"
+          },
+          "examples": [
+            {
+              "text": "توات بلادي ارضي وارض جدادي\nتوات عليك نغار وطني يا حضار"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:توات",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

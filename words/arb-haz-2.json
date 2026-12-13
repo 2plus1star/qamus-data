@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-haz-2",
+  "rasm": "حاز",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَازْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get (st); to gain (st); to win (st); to obtain; to seize; to achieve",
+            "deu": "erhalten (etw.); gewinnen (etw.)"
+          }
+        }
+      ],
+      "ipa": "ħaːz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَازْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "حُوزُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.haaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

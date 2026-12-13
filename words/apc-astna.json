@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-astna",
+  "rasm": "استنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَنَّى",
+      "pos": "verb",
+      "root": "س ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "wait"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَنَّى علي شوي عبين ما أخلص شغل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَنَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَنَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَنَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

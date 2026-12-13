@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-antha",
+  "rasm": "انتهى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْتَهَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to finish; to come to an end",
+            "deu": "enden; zu Ende gehen"
+          },
+          "examples": [
+            {
+              "text": "وِئِعْ بَينْ الطَّرَفَينْ إِتَالْ عَظِيمْ اِنْتَهَة بِنْتِصَارْ صَلَاحْ الدِّينْ.",
+              "tr": {
+                "eng": "A big battle took place between the two sides, which ended with the victory of Saladin."
+              }
+            },
+            {
+              "text": "اِنْتَهِءَ المَمْلَكَة الوِسْطَنِيَّة بِحَالِءَ اِنْهِيَارْ اِجْتِمَاعِي وِقْتِصَادِي.",
+              "tr": {
+                "eng": "The Middle Kingdom ended in social and economic collapse."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "intaha",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ن ه ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْتَهَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِهِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِنْتِهِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.intaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

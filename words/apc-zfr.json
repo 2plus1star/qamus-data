@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-zfr",
+  "rasm": "زفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِفِر",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "filthy",
+            "arb": "وسخ"
+          },
+          "examples": [
+            {
+              "text": "مستحيل الناس تحب واحد لسانه زِفِر بضل يسبسب ويكفر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَفَّر",
+      "pos": "verb",
+      "root": "ز ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "produce a lot of fat; be filthy and disrespectful; let out a stream of invectives"
+          },
+          "examples": [
+            {
+              "text": "تخلينيش أزَفِّر معك هلا وأندمك إِنَّك حكيتلي"
+            },
+            {
+              "text": "اللحمة زَفَّرت بس نقعتها بمي سخنة كان المفروض أنقعها بمي باردة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

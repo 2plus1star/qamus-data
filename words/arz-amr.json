@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "arz-amr",
+  "rasm": "امر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to order; to command",
+            "deu": "befehlen; Befehl"
+          },
+          "examples": [
+            {
+              "text": "أَمَرِءَ المَحْكَمَة العُلْيَة بِعَادِءَ فَرْزْ الأَصْوَاتْ.",
+              "tr": {
+                "eng": "The Supreme Court ordered a recount of the votes."
+              }
+            },
+            {
+              "text": "أَمَرْهَة تِرُوحْ السُّوؤْ.",
+              "tr": {
+                "eng": "He ordered her to go to the market."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔamarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُاْمُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "order; command",
+            "deu": "Befehl; Auftrag"
+          },
+          "examples": [
+            {
+              "text": "جَاهِزْ، تَحْتْ أَمْرِكْ طَبْعَنْ.",
+              "tr": {
+                "eng": "Ready, I am available of course."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "amrˤ",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "اَوَامِرْ"
+      }
+    },
+    {
+      "form": "اَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "matter; affair",
+            "deu": "Sache; Angelegenheit"
+          },
+          "examples": [
+            {
+              "text": "وَعْيِءَ أُمُورْ العَيلَة.",
+              "tr": {
+                "eng": "She took care of the family affairs."
+              }
+            },
+            {
+              "text": "الكُمْسَرِي مَسْؤُولْ عَنْ كُلّ اِلِّي يِتْعَلَّأْ بِئُمُرْ الرُّكَّابْ وِسَلَمِتْهُمْ.",
+              "tr": {
+                "eng": "The conductor is responsible for all matters relating to passenger affairs and their safety"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "amrˤ",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "اُمُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.amar_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

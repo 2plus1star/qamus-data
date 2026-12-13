@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-adtr",
+  "rasm": "اضطر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِضْطَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be forced"
+          },
+          "examples": [
+            {
+              "text": "رَاحْ طَوَّالِي عَالمَنْصُورَة وِتَمِّءَ مُحَصْرِءَ الجَيشْ الصَّلِيبِي لِّي ضْطَرّ يِهْرَبْ فَطِلِعْ.",
+              "tr": {
+                "eng": "He went straight to Mansoura and the Crusader army was surrounded which forced to flee."
+              }
+            },
+            {
+              "text": "اِضْطَهَدْ النِّظَامْ عُلَمَة وِبَحِسِينْ وِئِضْطَرِّءَ أَعْدَادْ مِنْهُمْ لِالهُرُوبْ.",
+              "tr": {
+                "eng": "The regime persecuted scientists and researchers many of them were forced to flee."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "idˤtˤarˤrˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِضْطَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْطَرّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِضْطَرّ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.idtarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

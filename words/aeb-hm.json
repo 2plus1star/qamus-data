@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-hm",
+  "rasm": "هم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sorrow(s); trouble(s); worry; grief; concern; anxiety; distress; misery",
+            "deu": "Sorge(n); Kummer; Not; Elend; Tragödie",
+            "fra": "souci(s); ennui(s); peine; chagrin; détresse; malheur"
+          }
+        }
+      ],
+      "ipa": "hamm",
+      "root": "ه م م",
+      "noun": {
+        "plural": "هْمُومْ"
+      }
+    },
+    {
+      "form": "هَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to worry; to bother; to matter; to concern",
+            "deu": "j-m Sorgen machen; j-n beschäftigen; wichtig sein; betreffen",
+            "fra": "causer du souci; préoccuper; importer; concerner"
+          }
+        }
+      ],
+      "ipa": "hamm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهِمّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هُمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "their",
+            "deu": "ihr; ihre",
+            "fra": "leur; leurs"
+          }
+        },
+        {
+          "def": {
+            "eng": "them",
+            "deu": "sie; ihnen",
+            "fra": "les; eux"
+          }
+        }
+      ],
+      "ipa": "hum",
+      "pos_note": {
+        "eng": "pronominal suffix"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 251 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hamm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

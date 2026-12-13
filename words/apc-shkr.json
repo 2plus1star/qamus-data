@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-shkr",
+  "rasm": "شكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شُكُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "thanking",
+            "arb": "شُكْر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَكَر",
+      "pos": "verb",
+      "root": "ش ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "thank; praise; compliment",
+            "arb": "يَشْكُر؛ يمدَح"
+          },
+          "examples": [
+            {
+              "text": "لما اجينا نسأل عن الشب وأهله صارت الناس تُشْكُر فيهم وبأخلاقهم"
+            },
+            {
+              "text": "اُشْكُرلي أبوك عالشوال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْكُر، يِشْكُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْكُر، اِشْكُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

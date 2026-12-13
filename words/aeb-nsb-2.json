@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-nsb-2",
+  "rasm": "نصب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْصَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to install; to set out",
+            "deu": "aufstellen; arrangieren; anordnen",
+            "fra": "installer; disposer"
+          }
+        }
+      ],
+      "ipa": "nsˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ص ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْصَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْصُبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nsab_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

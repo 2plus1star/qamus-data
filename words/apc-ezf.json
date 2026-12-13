@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-ezf",
+  "rasm": "عزف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَزِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ز ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "playing (a musical instrument); refraining from; abstaining from"
+          },
+          "examples": [
+            {
+              "text": "لو تسمع عَزفه قديشه حلو"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَزَف",
+      "pos": "verb",
+      "root": "ع ز ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "play (a musical instrument); refrain from; abstain from",
+            "arb": "يَعْزِف على آلة موسيقية؛ يمتنع عن شيء"
+          },
+          "examples": [
+            {
+              "text": "خالي لما كان بروسيا بقى يِعْزِف بيانو تعلَّم من هناك"
+            },
+            {
+              "text": "مصطفى عَزَف عن الزواج بسبب قصص النساوين اللي بنسمعها هاليومين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْزِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْزِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عزف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

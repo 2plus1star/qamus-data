@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-emsh",
+  "rasm": "عمش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "bleariness",
+            "arb": "ضُعْف البصر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَمَش",
+      "pos": "verb",
+      "root": "ع م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "bleary; make sb bleary-eyed"
+          },
+          "examples": [
+            {
+              "text": "عَمَش اللي يِعْمِشك ان شا ء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْمِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عمش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

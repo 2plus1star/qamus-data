@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-tjawz",
+  "rasm": "تجاوز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْجَاوِزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exceed",
+            "deu": "überschreiten",
+            "fra": "dépasser"
+          }
+        }
+      ],
+      "ipa": "tʒaːwiz",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ج و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْجَاوِزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْجَاوِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tzhaawiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

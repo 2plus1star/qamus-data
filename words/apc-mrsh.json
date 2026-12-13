@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-mrsh",
+  "rasm": "مرش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "grating sth; wounding sb"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَرَش",
+      "pos": "verb",
+      "root": "م ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "grate sth; wound sb"
+          },
+          "examples": [
+            {
+              "text": "خلي أختك تُمْرُش الجبنة"
+            },
+            {
+              "text": "الحيوان مَرَشلي إيدي بالقزازة اللي حاملها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْرُش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

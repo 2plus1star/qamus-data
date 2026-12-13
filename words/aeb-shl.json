@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-shl",
+  "rasm": "سهل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to facilitate; to simplify",
+            "deu": "erleichtern; vereinfachen",
+            "fra": "faciliter; simplifier"
+          }
+        }
+      ],
+      "ipa": "sahhil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَهِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْهَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ask",
+            "deu": "fragen",
+            "fra": "demander"
+          }
+        }
+      ],
+      "ipa": "shal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ء ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْهَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْهَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 111, p. 131, p. 136, p. 335 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sahhil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

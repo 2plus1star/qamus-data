@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-shrm",
+  "rasm": "شرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَم",
+      "pos": "verb",
+      "root": "ش ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "trim off the tough ends of sth; cut sth in a disorganized way"
+          },
+          "examples": [
+            {
+              "text": "بخرب بيته شوف كيف شَرَم الكيكة من النص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْرُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

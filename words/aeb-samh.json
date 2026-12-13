@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-samh",
+  "rasm": "سامح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَامَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to excuse; to forgive; to pardon",
+            "deu": "verzeihen; entschuldigen",
+            "fra": "excuser; pardonner"
+          }
+        }
+      ],
+      "ipa": "saːmaħ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س م ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَامَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَامَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 379 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saamah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "slug": "apc-qrs",
+  "rasm": "قرص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرِص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "washing hair; rinsing out hair; cleaning oneself after defecation",
+            "arb": "غَسِل الشعر؛ تَشْطِيف"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قُرُص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "loaf",
+            "arb": "رَغِيف"
+          },
+          "examples": [
+            {
+              "text": "أعطيته خمس قْراص زعتر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "قْرَاص"
+      }
+    },
+    {
+      "form": "قَرَص",
+      "pos": "verb",
+      "root": "ق ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "wash hair; rinse out hair; clean oneself after defecation",
+            "arb": "يغسل الشعر؛ يُشَطِّف"
+          },
+          "note": {
+            "eng": "Source: الخليل; Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "بدي أَقْرُص شعري"
+            },
+            {
+              "text": "ناولني ابريق المي بدر أقرُص"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "pinch",
+            "arb": "يَقْرُص"
+          },
+          "examples": [
+            {
+              "text": "وأنا قعدة جنبه صار يُقْرُص فيني من ورا"
+            },
+            {
+              "text": "قَرْصتني قَرْصَة بقت عيوني لبرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرُص، يُقْرُص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْرُص، اِقْرُص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّص",
+      "pos": "verb",
+      "root": "ق ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "pinch sb repeatedly; cut the dough into small pieces for pastry"
+          },
+          "examples": [
+            {
+              "text": "وأنا قاعدة جنبه ضله يقَرِّص فيني الحيوان وأنا احاول أبيِّن انه أنا عادي ومافيني شي"
+            },
+            {
+              "text": "هياتني قَرَّصت العجين. جهزت الحشوة وحميت الفرن؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

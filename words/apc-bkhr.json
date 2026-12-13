@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bkhr",
+  "rasm": "بخر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَخَّر",
+      "pos": "verb",
+      "root": "ب خ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "light incense",
+            "arb": "يُبَخِّر"
+          },
+          "examples": [
+            {
+              "text": "هو ليش بَخَّر كل الدار الا غرفة إِمي؟ معقول عشان العمل اللي فيها؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَخَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَخِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَخِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بخر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

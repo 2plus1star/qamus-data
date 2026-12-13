@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-athr",
+  "rasm": "أثر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَثَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "trace",
+            "deu": "Spur",
+            "fra": "trace"
+          }
+        }
+      ],
+      "ipa": "aθarˤ",
+      "root": "ء ث ر",
+      "noun": {
+        "plural": "آثَارْ"
+      }
+    },
+    {
+      "form": "أَثِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to affect; to influence",
+            "deu": "betreffen; betroffen machen; sich auswirken auf; beeinflussen",
+            "fra": "affecter; influencer"
+          }
+        }
+      ],
+      "ipa": "aθθirˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ث ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَثِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْأَثِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.atar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

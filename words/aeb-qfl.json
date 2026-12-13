@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "aeb-qfl",
+  "rasm": "قفل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْفَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lock",
+            "deu": "mittels e-s Schlosses ab-; verschließen",
+            "fra": "fermer à clé"
+          }
+        },
+        {
+          "def": {
+            "eng": "to button up",
+            "deu": "zuknöpfen (Kleidungsstück)",
+            "fra": "boutonner"
+          }
+        },
+        {
+          "def": {
+            "deu": "den Kuskusdämpfer mittels der qfīla abdichten"
+          }
+        }
+      ],
+      "ipa": "qfal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ف ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْفَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْفِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْفِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lock; bolt",
+            "deu": "Schloß; Riegel",
+            "fra": "serrure; verrou"
+          }
+        }
+      ],
+      "ipa": "qfil",
+      "root": "ق ف ل",
+      "noun": {
+        "plural": "قْفَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 334, p. 343 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 23 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qfal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

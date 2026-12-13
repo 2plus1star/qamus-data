@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-atzhm",
+  "rasm": "اتزحم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْزَحَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get crowded"
+          },
+          "examples": [
+            {
+              "text": "الصَّالَة زْدَحَمِتْ.",
+              "tr": {
+                "eng": "The hall got crowded."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itzaħam",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْزَحَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْزِحِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itzaham_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-hajr",
+  "rasm": "هاجر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاجِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to migrate"
+          },
+          "examples": [
+            {
+              "text": "البَحِسِينْ دَولْ بْيِعْمِلُو بُحُوسْ فِالطُّيُورْ المِهَجْرَة.",
+              "tr": {
+                "eng": "These researchers conduct research on migratory birds."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "haːgir",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاجِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهَاجِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِهَاجِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haagir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

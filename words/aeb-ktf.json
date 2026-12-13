@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "aeb-ktf",
+  "rasm": "كتف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tie down; to tie up",
+            "deu": "fesseln",
+            "fra": "ligoter"
+          }
+        }
+      ],
+      "ipa": "kattif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ت ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَتِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كْتِفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shoulder",
+            "deu": "Schulter",
+            "fra": "épaule"
+          }
+        },
+        {
+          "def": {
+            "eng": "protection; support; string-pulling; (good) connections; friends in high places (fig.)",
+            "deu": "Schutz; Unterstützung; Schiebung; (Spielenlassen von) Beziehungen; Freunde in hohen Positionen; einflussreiche Freunde (fig.)",
+            "fra": "appui; protection(s); soutien; piston; amis haut placés (fig.)"
+          }
+        }
+      ],
+      "ipa": "ktif",
+      "root": "ك ت ف",
+      "noun": {
+        "plural": "كْتَافْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 152, p. 162, p. 166, p. 507 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kattif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

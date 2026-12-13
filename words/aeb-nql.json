@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-nql",
+  "rasm": "نقل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to write off; to copy; to imitate",
+            "deu": "abschreiben; nachmachen; imitieren",
+            "fra": "copier; singer; imiter"
+          }
+        }
+      ],
+      "ipa": "naqqal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ق ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَقَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَقِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to move; to change residence",
+            "deu": "umziehen; übersiedeln",
+            "fra": "déménager"
+          }
+        }
+      ],
+      "ipa": "naqqil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ق ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَقِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naqqal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

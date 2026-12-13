@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-hnbry",
+  "rasm": "هنبري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هنبري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الذي يقوم بالأشغال الشاقة .\nمن الإسبانية : hombre (رجل) .\nيْهَنّْبَرْ = يقوم بالأشغال الشاقة, يعمل بدون إنقطاع .\nالتْهَنْبِيرْ = الأشغال الشاقة, العمل بدون راحة ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:هنبري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

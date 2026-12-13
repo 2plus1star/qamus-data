@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-darja",
+  "rasm": "دارجة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دارجة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دَارْجَة أو دَارْجَة دْزِيرِيَة : تعني الدارجة الجزائرية.\nو هي لهجة عربية تُستعمل بشكل أساسي في دولة الجزائر و تؤّثر بشكل كبير على بعض لهجات المناطق الحدودية مع الجزائر في دولتي تونس و المملكة المغربية .\nتتبع الدارجة الجزائرية قواعد اللغة العربية في الصرف و القواعد و القاموس الأساسي (الضمائر, الأرقام, الأيام, أسماء العائلة, الأفعال الأساسية) .\nبينما يزخر قاموسها بالدخيل و المدرَّجْ (المعرّب الى الدارجة) من لغات اخرى أهمها : الفرنسية و التركية و الأمازيغية و كلمات من الإسبانية و الإيطالية ."
+          },
+          "examples": [
+            {
+              "text": "نَهْدَرْ بَالدَارْجَة الدْزِيرِيَة =أتكلم باللهجة الجزائرية."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دارجة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

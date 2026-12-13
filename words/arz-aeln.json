@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-aeln",
+  "rasm": "اعلن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَعْلَنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to announce; to declare"
+          },
+          "examples": [
+            {
+              "text": "أَعْلَنُو اِنُّهُمْ مِشْ مِصَدَّئِينْ الكَلَامْ دَى.",
+              "tr": {
+                "eng": "They announced that they did not believe this."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "aʕlan",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَعْلَنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلِنْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُعْلَنْ",
+          "اسم الفاعل": "مُعْلِنْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.aclan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

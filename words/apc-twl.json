@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "apc-twl",
+  "rasm": "طول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طُول",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "length",
+            "arb": "طول"
+          },
+          "examples": [
+            {
+              "text": "طولُه هيك مناسب. تقصريهوش!"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَطْوَال"
+      }
+    },
+    {
+      "form": "طِوِل",
+      "pos": "verb",
+      "root": "ط و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "become tall; become long; take long"
+          },
+          "examples": [
+            {
+              "text": "أوعك تطوِّل الغيبة ولا ولادك بينسوك!"
+            },
+            {
+              "text": "اِطْوَل بالأول وشوف كيف رح أجيبلك أحلى بشت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِوِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْوَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْوَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَوَّل",
+      "pos": "verb",
+      "root": "ط و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "elongate; make sth taller; take so long to do sth",
+            "arb": "يُطِيل"
+          },
+          "examples": [
+            {
+              "text": "طَوِّللي الثوب من تحت بيضل يشمر بس أطلع الدرج"
+            },
+            {
+              "text": "طَوَّلت ترجعت خير ان شاء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَوِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَوِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

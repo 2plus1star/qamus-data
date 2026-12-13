@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-shel",
+  "rasm": "شعل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kindle; to light"
+          },
+          "examples": [
+            {
+              "text": "حَجَرْ الصَّوَّانْ مِتْوَفَّرْ فِالطَّبِيعَة وِبْتُسْتَخْدَمْ مِنْ أَلَافْ السِّنِينْ الاِشْعَالْ النَّارْ.",
+              "tr": {
+                "eng": "Flint is a naturally occurring stone and has been used for thousands of years to kindle fire."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaʕal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْعِلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "شَاعِلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shacal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

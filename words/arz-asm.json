@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-asm",
+  "rasm": "اسم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "name",
+            "deu": "Name"
+          },
+          "examples": [
+            {
+              "text": "اِسْمَكْ إَيهْ؟",
+              "tr": {
+                "eng": "What’s your name?",
+                "deu": "Wie heißt du?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "reputation",
+            "deu": "guter Ruf"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة خَيْفَة عَلَة إِسْمُو.",
+              "tr": {
+                "eng": "She is fearful for his reputation.",
+                "deu": "Sie sorgt sich um seinen guten Ruf."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "noun",
+            "deu": "Substantiv"
+          },
+          "examples": [
+            {
+              "text": "الاِسْمْ دَا مَعْنَاهْ إَيهْ؟",
+              "tr": {
+                "eng": "What does this noun mean?",
+                "deu": "Was bedeutet dieses Substantiv?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ism",
+      "root": "س م ي",
+      "noun": {
+        "plural": "اَسَامِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ism_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

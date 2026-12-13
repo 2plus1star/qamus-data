@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ebk",
+  "rasm": "عبك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَبَك",
+      "pos": "verb",
+      "root": "ع ب ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "mix; knead",
+            "arb": "يَخْلِط؛ يَعْجِن"
+          },
+          "examples": [
+            {
+              "text": "عَبَكنا الطحينات مع الزيتات مليح وبعديها حطيناهن بالطشطة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَبَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْبِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْبِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عبك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

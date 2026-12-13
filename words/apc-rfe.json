@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-rfe",
+  "rasm": "رفع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَفِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "lifting",
+            "arb": "رَفْع"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَفَع",
+      "pos": "verb",
+      "root": "ر ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "lift; elevate",
+            "arb": "يَرْفَع"
+          },
+          "examples": [
+            {
+              "text": "ارْفَع الطاولة شوي خليني أدخل السجادة تحتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْفَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْفَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَفَّع",
+      "pos": "verb",
+      "root": "ر ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "lift; thread; narrow",
+            "arb": "يَرْفَع؛ ينمص الحواجب؛ يجعل شيء رفيع"
+          },
+          "examples": [
+            {
+              "text": "صار يرَفِّع بهالنطلون ومنظره بخزي"
+            },
+            {
+              "text": "رَفِّع الخط اللي رح ترسمه"
+            },
+            {
+              "text": "رَفَّعَت حواجبها كثير فصار المنظر كثير بخوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَفِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَفِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رفع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-skhfa",
+  "rasm": "سخفة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سخفة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : إشتهاء, رغبة.\nأصلها من الأمازيغية الشّاوية (محكية في منطقة الأوراس في الشرق الجزائري) : اَسْخَفْ ⴰⵙⴿⴻⴼ تعني : يشتهى, يرغب في الشيء بقوّة.\nأنظر : يسخف.\nمرادفات أخرى بالجزائرية : شَهْوَة."
+          },
+          "examples": [
+            {
+              "text": "شَهَّاتْنِي هَاذْ البَقْلَاوَة, نَاكُلْ حَبَّة نْنَحِّي بِيهَا السَخْفَة = تبدو هته البقلاوة شهيّة, سآكل حبة لإطفاء الرغبة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سخفة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

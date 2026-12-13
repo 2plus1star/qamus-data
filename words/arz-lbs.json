@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "arz-lbs",
+  "rasm": "لبس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dress"
+          }
+        }
+      ],
+      "ipa": "labbis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلَبِّسْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِلَبِّسْ",
+          "اسم الفاعل": "مِلَبِّسْ"
+        }
+      }
+    },
+    {
+      "form": "لِبِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put on; to wear",
+            "deu": "anziehen; tragen (Kleider)"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ لَبْسَة تَيَّيرْ لُنُو أَحْمَرْ.",
+              "tr": {
+                "eng": "She wore a red suit."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get"
+          },
+          "examples": [
+            {
+              "text": "سِكِءَ وِمَبَآشْ عَارِفْ يِئُولْ إَيهْ، وِلِبِسْ غَرَامَة كْبِيرَة.",
+              "tr": {
+                "eng": "He shut up and did not know what to say any more, and got a huge fine."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "libis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لِبِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْبِسْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَلْبُوسْ",
+          "اسم الفاعل": "لَابِسْ"
+        }
+      }
+    },
+    {
+      "form": "لِبْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "clothing; outfit"
+          }
+        }
+      ],
+      "ipa": "libs"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.labbis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

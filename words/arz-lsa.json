@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-lsa",
+  "rasm": "لسة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِسَّة",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "still; yet",
+            "deu": "noch; noch nicht"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ لِسَّة فِي المُسْتَشْفَة.",
+              "tr": {
+                "eng": "Ahmad is still in hospital.",
+                "deu": "Ahmad ist immer noch im Krankenhaus."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "just now; this moment",
+            "deu": "eben erst; gerade"
+          },
+          "examples": [
+            {
+              "text": "لِسَّة رَاجِعْ مِالمَدْرَسَة.",
+              "tr": {
+                "eng": "He has just returned from school."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "not yet",
+            "deu": "noch nicht"
+          },
+          "examples": [
+            {
+              "text": "آجِي؟ لِسَّة.",
+              "tr": {
+                "eng": "Should I come? - Not yet.",
+                "deu": "Soll ich kommen? - Noch nicht."
+              }
+            },
+            {
+              "text": "اِنْتِي مَخْطُوبَة؟ لَا، لِسَّة.",
+              "tr": {
+                "eng": "Are you (f.) engaged? - No, not yet.",
+                "deu": "Bist du (f.) verlobt? - Nein, noch nicht."
+              }
+            },
+            {
+              "text": "اِنْتَة خَاطِبْ؟ لَا، لِسَّة.",
+              "tr": {
+                "eng": "Are you (m.) engaged? - No, not yet.",
+                "deu": "Bist du (m.) verlobt? - Nein; noch nicht."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "lissa",
+      "pos_note": {
+        "eng": "adverb"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lissa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

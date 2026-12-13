@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "slug": "apc-hz",
+  "rasm": "حز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِزّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "protruding line(s) in clothes",
+            "arb": "الزوايا البارزة من الثياب عند ارتدائها"
+          },
+          "examples": [
+            {
+              "text": "حِزّ البنطلون مبين من تحت الجلباب"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "slice",
+            "arb": "شريحة"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "ناولني حِز بطيخ"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "border",
+            "arb": "حد"
+          },
+          "examples": [
+            {
+              "text": "هاد هو حِز الأرض"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حْزَاز، حْزُوز"
+      }
+    },
+    {
+      "form": "حَزّ",
+      "pos": "verb",
+      "root": "ح ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "slit; butcher",
+            "arb": "يَذْبَح"
+          },
+          "examples": [
+            {
+              "text": "بقى ينده علي بده يْحِزُّه بالسكين"
+            },
+            {
+              "text": "حزه بالسكين شوي شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِزّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

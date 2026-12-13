@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sab-2",
+  "rasm": "صاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَاب",
+      "pos": "verb",
+      "root": "ص و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "touch; do anything",
+            "arb": "يَلمِس"
+          },
+          "examples": [
+            {
+              "text": "تصِيبش اشي بالمرَّة أنا بعمل كل شي لحالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

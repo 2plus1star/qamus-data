@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "aeb-jd",
+  "rasm": "جد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grandfather",
+            "deu": "Großvater",
+            "fra": "grand-père"
+          }
+        }
+      ],
+      "ipa": "ʒadd",
+      "root": "ج د د",
+      "noun": {
+        "plural": "أَجْدَادْ"
+      }
+    },
+    {
+      "form": "جَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take seriously",
+            "deu": "ernst nehmen",
+            "fra": "prendre au sérieux"
+          }
+        }
+      ],
+      "ipa": "ʒadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجِدّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جِدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "seriousness",
+            "deu": "Ernst",
+            "fra": "sérieux"
+          }
+        }
+      ],
+      "ipa": "ʒidd",
+      "root": "ج د د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 145, p. 506 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

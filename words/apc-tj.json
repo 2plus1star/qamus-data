@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tj",
+  "rasm": "طج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَجّ",
+      "pos": "verb",
+      "root": "ط ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; beat sb",
+            "arb": "يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "أخوها طَجَّها قتلة مرتبة عشان كانت تضل تمد راسها من الشباك وتكنكن مع ابن الجيران"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَجّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطُجّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طُجّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

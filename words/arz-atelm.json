@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-atelm",
+  "rasm": "اتعلم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْعَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to learn; to study",
+            "deu": "lernen; studieren; Unterricht"
+          },
+          "examples": [
+            {
+              "text": "اِتْعَلِّمْ الصَّنْعَة مِنْ أَبُوهْ.",
+              "tr": {
+                "eng": "He learned the trade from his father."
+              }
+            },
+            {
+              "text": "بِيْتْعَلِّمُو اللُغَة دِي فِالمَدْرَسَة.",
+              "tr": {
+                "eng": "They learn this language at school."
+              }
+            },
+            {
+              "text": "فِالأَوِّلْ لَأَى صُعُوبَة فِتَعَلُّمْ الاللُغَة العَرَبِيَّة.",
+              "tr": {
+                "eng": "In the beginning, he found learning Arabi difficult."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʕallim",
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْعَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَلِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itcallim_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

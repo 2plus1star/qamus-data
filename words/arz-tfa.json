@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "arz-tfa",
+  "rasm": "طفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَفَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "löschen"
+          }
+        }
+      ],
+      "ipa": "tˤaffa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَفَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَفِّى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to extinguish; to put out",
+            "deu": "auslöschen; abdrehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to turn off; to shut sown"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِطْفِي العَرَبِيَّة فِجَّرَاجْ.",
+              "tr": {
+                "eng": "You have to turn off the car in the garage."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْفِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sid_1295",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

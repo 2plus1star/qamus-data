@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-qarq",
+  "rasm": "قارق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَارِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ق ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "bothering sb; bothering sb with complaints"
+          },
+          "examples": [
+            {
+              "text": "كإِنه في شي قارقك!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَارَق",
+      "pos": "verb",
+      "root": "ق ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "bother sb; bother sb with complaints"
+          },
+          "examples": [
+            {
+              "text": "فِش وقت كل واحد فينا يقارِق الثاني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَارَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَارِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَارِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قارق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

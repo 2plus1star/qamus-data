@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-hfz",
+  "rasm": "حفظ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَفَظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to keep; to store"
+          },
+          "examples": [
+            {
+              "text": "يِحْفَظُو العَيشْ فِئَوْعِيَة زَيّ المِشَنَّة وِالمَآطِفْ وِالأُفَفْ وِالسّبِتَّة.",
+              "tr": {
+                "eng": "They keep the bread in containers such as breadbaskets, palm-fronds baskets, big baskets, and cane baskets."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to learn by heart; to remember",
+            "deu": "auswendig lernen; behalten"
+          }
+        }
+      ],
+      "ipa": "ħafazˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ف ظ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَفَظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْفَظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ihfaz_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

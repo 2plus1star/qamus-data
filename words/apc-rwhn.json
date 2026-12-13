@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rwhn",
+  "rasm": "روحن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوحَن",
+      "pos": "verb",
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "recover; recuperate",
+            "arb": "يتماثل للشِّفاء"
+          },
+          "examples": [
+            {
+              "text": "استنى عليه يرُوحِن وبعدين افتح معه موضوع الورثة وتقسيمة الدار والدكاكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوحَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوحِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوحِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روحن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "aeb-hwa",
+  "rasm": "هوا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هُوَّا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "he",
+            "deu": "er",
+            "fra": "il; lui"
+          }
+        }
+      ],
+      "ipa": "huwwa",
+      "pos_note": {
+        "eng": "personal pronoun"
+      },
+      "root": "ه و"
+    },
+    {
+      "form": "هْوَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "air; breeze",
+            "deu": "Luft(zug)",
+            "fra": "air"
+          }
+        }
+      ],
+      "ipa": "hwaː",
+      "root": "ه و ي"
+    },
+    {
+      "form": "هْوَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "wiederkommen; einen Kranken besuchen"
+          }
+        }
+      ],
+      "ipa": "hwaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْوَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهْوِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هْوَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to feel love (for); to love",
+            "deu": "Liebe empfinden/verspüren (für); lieben",
+            "fra": "ressentir de l'amour (pour); aimer"
+          }
+        }
+      ],
+      "ipa": "hwaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْوَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهْوَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 250 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 438, p. 513 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.huwwa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

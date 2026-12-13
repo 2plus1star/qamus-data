@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "slug": "apc-hrm",
+  "rasm": "حرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرَّم",
+      "pos": "verb",
+      "root": "ح ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "forbid; forbid sth strictly",
+            "arb": "يَمْنَع؛ يمتَنِع"
+          },
+          "examples": [
+            {
+              "text": "أنت بتحرِّم وبتحلِّل عكيفك؟"
+            },
+            {
+              "text": "مش فاهمة كيف كل شي بيحَرمه عكيفه بدون دليل من القرآن أو السنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَرِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَرِّم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَرَم",
+      "pos": "verb",
+      "root": "ح ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "deprive; deny",
+            "arb": "يَحْرِم"
+          },
+          "examples": [
+            {
+              "text": "عمري مارح أحْرِم إِم من ولادها"
+            },
+            {
+              "text": "وفاء مابتخاف الله حَرَمته شوفة أولاده وهاد مابيرضي الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرِم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حِرِم",
+      "pos": "verb",
+      "root": "ح ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "become forbidden"
+          },
+          "examples": [
+            {
+              "text": "حِرمت علي كل النسوان طول ما مرتي عايشة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِرِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

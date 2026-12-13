@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-hs",
+  "rasm": "حس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to feel; to think"
+          },
+          "examples": [
+            {
+              "text": "بَحِسّ اِنّ وِكِپِدْيَة بِاللُغَة المَصْرِي حَاجَة جَمِيلَة جِدَّنْ.",
+              "tr": {
+                "eng": "I think that the Wikipedia in Egyptian language is a nice thing.",
+                "deu": "Ich denke, dass Wikipedia in ägyptischer Sprache eine schöne Sache ist."
+              }
+            },
+            {
+              "text": "اِزَى كَانِءَ لِسَّة حَسَّة بِوَجَعْ لَازِمْ تِرُوحْ لِالدُّكْتَورْ.",
+              "tr": {
+                "eng": "If she still felt a pain, she must go to the doctor."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħass",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح س س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحِسّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hass_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

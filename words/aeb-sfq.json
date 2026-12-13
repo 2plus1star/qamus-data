@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-sfq",
+  "rasm": "صفق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to clap (one’s hands); to applaud",
+            "deu": "(in die Hände) klatschen; applaudieren",
+            "fra": "claquer (les mains); applaudir"
+          }
+        }
+      ],
+      "ipa": "sˤaffaq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَفَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَفَّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saffaq_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

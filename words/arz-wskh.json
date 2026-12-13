@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "arz-wskh",
+  "rasm": "وسخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَسَخْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dirt; filth",
+            "deu": "Schmutz"
+          }
+        }
+      ],
+      "ipa": "wasax",
+      "root": "و س خ",
+      "noun": {
+        "plural": "اَوْسَاخْ"
+      }
+    },
+    {
+      "form": "وَسَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make dirty; to soil"
+          },
+          "examples": [
+            {
+              "text": "وَسَّخْ هُدُومُو بِالطِّينْ.",
+              "tr": {
+                "eng": "He soiled his clothes with clay."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wassax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و س خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَسَّخْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِوَسَّخْ",
+          "اسم الفاعل": "مِوَسَّخْ"
+        }
+      }
+    },
+    {
+      "form": "وِسِخْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "dirty; filthy",
+            "deu": "schmutzig"
+          }
+        }
+      ],
+      "ipa": "wisix",
+      "root": "و س خ",
+      "noun": {
+        "plural": "وِسْخِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wasax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

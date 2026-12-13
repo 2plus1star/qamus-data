@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-fsh-3",
+  "rasm": "فصح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِصِح",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ف ص ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "worldly-wise; hard-bitten",
+            "arb": "له خبرة بالحياة"
+          },
+          "examples": [
+            {
+              "text": "ما شاء الله القاروطة الصغيرة فِصْحَة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَصَّح",
+      "pos": "verb",
+      "root": "ف ص ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb worldly-wise; make sb hard-bitten"
+          },
+          "examples": [
+            {
+              "text": "تجوزها وفَصَّحها بمعرفتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَصِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَصِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فصح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

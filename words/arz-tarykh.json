@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-tarykh",
+  "rasm": "تاريخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَارِيخْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "date",
+            "deu": "Datum"
+          }
+        },
+        {
+          "def": {
+            "eng": "history",
+            "deu": "Geschichte"
+          },
+          "examples": [
+            {
+              "text": "القَاهِرَة مَدِينَة مَلْيَانَة بِالتَّرِيخْ.",
+              "tr": {
+                "eng": "Cairo is a city full of history."
+              }
+            },
+            {
+              "text": "الحِكَايَة دِي بِتْوَضَّحْ اِزَّايْ النَّاسْ بَدَؤُو يِهْتَمُّو بِالتَّرِيخْ.",
+              "tr": {
+                "eng": "This story shows how the people started to get interested in history."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tariːx",
+      "root": "ء ر خ",
+      "noun": {
+        "plural": "تَوَارِيخْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tariix_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

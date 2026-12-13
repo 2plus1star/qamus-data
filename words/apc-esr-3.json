@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-esr-3",
+  "rasm": "عصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَصَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to squeeze; to press out; to juice",
+            "deu": "entsaften; auspressen; pressen (Saft)",
+            "spa": "exprimir"
+          }
+        }
+      ],
+      "ipa": "ʕasˤar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَصَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْصُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَصْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "afternoon prayer",
+            "deu": "Nachmittagsgebet",
+            "spa": "oración de la tarde (antes de la puesta de sol)"
+          }
+        }
+      ],
+      "ipa": "ʕasˤr",
+      "root": "ع ص ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.casar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

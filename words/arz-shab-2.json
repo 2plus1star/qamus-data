@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-shab-2",
+  "rasm": "شاب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn white; to turn grey"
+          }
+        }
+      ],
+      "ipa": "ʃaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشِيبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَابّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "young man"
+          }
+        }
+      ],
+      "ipa": "ʃabb",
+      "noun": {
+        "plural": "شُبَّانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

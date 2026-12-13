@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-khlf",
+  "rasm": "خلف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break; to fail to comply",
+            "deu": "brechen; nicht einhalten"
+          },
+          "examples": [
+            {
+              "text": "خَلَفْ كَلَامُو.",
+              "tr": {
+                "eng": "He broke his word.",
+                "deu": "Er hat sein Wort nicht gehalten."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xalaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَلِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to beget children; to have children",
+            "deu": "Kinder bekommen"
+          },
+          "examples": [
+            {
+              "text": "اِتْجَوِّزْ وِخَلِّفْ.",
+              "tr": {
+                "eng": "He married and got children.",
+                "deu": "Er heiratete und bekam Kinder."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xallif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخَلِّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xalaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

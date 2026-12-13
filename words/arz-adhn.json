@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "arz-adhn",
+  "rasm": "اذن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَذَنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to allow (sb); to grant permission (to)",
+            "deu": "gestatten; erlauben"
+          },
+          "examples": [
+            {
+              "text": "وِبِالفِعْلْ أَزَنِءَ لِيهَة الرَّئِيسَة بِدُخُولْ الدَّيرْ.",
+              "tr": {
+                "eng": "And actually, the abbess gave her permission to enter the monastery."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔazan",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء ذ ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَذَنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِاْذِنْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَأْزُونْ",
+          "اسم الفاعل": "آزِنْ"
+        }
+      }
+    },
+    {
+      "form": "اَذِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to call to prayer",
+            "deu": "zum Gebet rufen"
+          },
+          "examples": [
+            {
+              "text": "بِيِدَّنْ فِي مَلْطَة.",
+              "tr": {
+                "eng": "He is flogging a dead horse.",
+                "deu": "Er predigt tauben Ohren."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to crow"
+          }
+        }
+      ],
+      "ipa": "addin",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَذِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذَّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اِذْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "permission"
+          }
+        }
+      ],
+      "ipa": "izn"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.0azan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

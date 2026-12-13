@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-khwkh",
+  "rasm": "خوخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَوخ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ و خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "peach",
+            "arb": "خَوْخ"
+          },
+          "note": {
+            "eng": "collective noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَوَّخ",
+      "pos": "verb",
+      "root": "خ و خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "be starving",
+            "arb": "يجُوع جداً"
+          },
+          "examples": [
+            {
+              "text": "خَوْخُوا من الجوع الله لايردكم. أنا عملت طبخة المجدرة وانتو مش عاجبكم."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَوَّخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَوِّخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَوِّخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خوخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

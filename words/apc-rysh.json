@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-rysh",
+  "rasm": "ريش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِيش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "feather",
+            "arb": "ريش"
+          },
+          "note": {
+            "eng": "collective noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رِيَش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "lamb chops",
+            "arb": "أضلاع الخروف"
+          },
+          "examples": [
+            {
+              "text": "بدك توكل دوالي عرِيَش ولا خلينا عالعكوب؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَيَّش",
+      "pos": "verb",
+      "root": "ر ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "become rich",
+            "arb": "يصبح غني"
+          },
+          "examples": [
+            {
+              "text": "اشتغل أخرى شهرين غربا وشوف كيف رح تريِّش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَيَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَيِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَيِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ريش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "slug": "arz-drs",
+  "rasm": "درس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to learn; to study",
+            "deu": "lernen"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ بِيِدْرِسْ الأَدَبْ العَرَبِي.",
+              "tr": {
+                "eng": "Ahmad studies Arabic literature.",
+                "deu": "Sie studieren arabische Literatur"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "daras",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْرِسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَرَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to thresh"
+          }
+        }
+      ],
+      "ipa": "daras",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْرِسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَرِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to teach; to instruct",
+            "deu": "unterrichten; lehren"
+          }
+        }
+      ],
+      "ipa": "darris",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَرِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lesson; unit",
+            "deu": "Lektion; Unterricht"
+          }
+        }
+      ],
+      "ipa": "dars",
+      "root": "د ر س",
+      "noun": {
+        "plural": "دُرُوسْ"
+      }
+    },
+    {
+      "form": "دِرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "molar"
+          },
+          "examples": [
+            {
+              "text": "فِيهْ ضِرْسْ بْيِوْجَعْنِي أَوِي.",
+              "tr": {
+                "eng": "There is a molar that hurts me a lot."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dirs",
+      "noun": {
+        "plural": "دُرُوسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daras_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

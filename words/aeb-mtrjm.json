@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-mtrjm",
+  "rasm": "مترجم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْتَرْجِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "translated",
+            "deu": "übersetzt",
+            "fra": "traduit"
+          }
+        }
+      ],
+      "ipa": "mtarʒim",
+      "pos_note": {
+        "eng": "participle"
+      },
+      "root": "ت ر ج م",
+      "noun": {
+        "plural": "مْتَرْجْمِينْ"
+      }
+    },
+    {
+      "form": "مُتَرْجِمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "translator; interpreter",
+            "deu": "Übersetzer; Dolmetscher",
+            "fra": "traducteur"
+          }
+        }
+      ],
+      "ipa": "mutarʒim",
+      "root": "ت ر ج م",
+      "noun": {
+        "plural": "مُتَرْجْمِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.mtarzhim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-btl",
+  "rasm": "بطل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَطَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "hero",
+            "arb": "بَطَل"
+          },
+          "examples": [
+            {
+              "text": "تعال يا بَطَل! خبرني شو أخذتوا اليوم بالمدرسة."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَبْطَال"
+      }
+    },
+    {
+      "form": "بَطَّل",
+      "pos": "verb",
+      "root": "ب ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stop doing sth; refrain from doin sth",
+            "arb": "يتوقَّف عن القيام على شيء؛ يمتنع من القيام على شيء"
+          },
+          "examples": [
+            {
+              "text": "بَطِّل نق عليها عشان ما تطفش من الدار وتتركلك الاولاد تتدبَّس فيهم انت لحالك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَطَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَطِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَطِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بطل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

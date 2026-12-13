@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-jbr",
+  "rasm": "جبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَبَر",
+      "pos": "verb",
+      "root": "ج ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "set broken bones; soothe the broken heart",
+            "arb": "يَجْبُر كسِر؛ يُخَفِّف حزن"
+          },
+          "examples": [
+            {
+              "text": "بده شوية وقت عبين يُجْبِر الكسر اللي بإِيدها"
+            },
+            {
+              "text": "يارب اجْبُر قلبها مسكينة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجْبِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْبُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَبَّر",
+      "pos": "verb",
+      "root": "ج ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "set broken bones",
+            "arb": "يَجْبُر كسِر"
+          },
+          "examples": [
+            {
+              "text": "بتعرف تجَبِّر الأيد بس تكون مكسورة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَبَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَبِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَبِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

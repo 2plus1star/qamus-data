@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tghda",
+  "rasm": "تغدى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْغَدَّى",
+      "pos": "verb",
+      "root": "غ د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "have lunch",
+            "arb": "يَتَناوَل"
+          },
+          "examples": [
+            {
+              "text": "خليني أتْغَدَّى وأرجعلك بعدها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْغَدَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَدَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْغَدَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تغدى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

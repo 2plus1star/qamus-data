@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-khbz",
+  "rasm": "خبز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبِز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ب ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "baking",
+            "arb": "خَبْز"
+          },
+          "examples": [
+            {
+              "text": "عادي اخبزيه خَبِز مش ضروري تقليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خُبِز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ب ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "bread",
+            "arb": "خُبْز"
+          },
+          "note": {
+            "eng": "collective noun"
+          },
+          "examples": [
+            {
+              "text": "الخبز تبع مخبز خليل الرحمن أحسن وأطرا من تبع مخبز الزائر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خُبُز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ب ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "bread",
+            "arb": "خُبْز"
+          },
+          "note": {
+            "eng": "epenthesis- collective noun; Source: رام الله > قرى"
+          },
+          "examples": [
+            {
+              "text": "ناولني كماجتين خُبُز مقحمشات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَبَز",
+      "pos": "verb",
+      "root": "خ ب ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "bake",
+            "arb": "يَخْبِز"
+          },
+          "examples": [
+            {
+              "text": "إِمي بتخبز الخبِز عالطابون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْبِز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْبِز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خبز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

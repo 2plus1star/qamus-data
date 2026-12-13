@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ankr",
+  "rasm": "أنكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْكَر",
+      "pos": "verb",
+      "root": "ن ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "deny",
+            "arb": "يُنْكِر"
+          },
+          "examples": [
+            {
+              "text": "بس يسألك عن المعمولات اِنْكِر إِنك بتعرف بوجودهن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْكِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْكِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

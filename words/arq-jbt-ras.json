@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-jbt-ras",
+  "rasm": "جبت راس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جبت راس",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "جِبْتْ رَاس ، جاب راسي ، جبت راسه\nجبت راسه يعني أتممت عملية الصيد بنجاح\nوتستخدم في سياقات كثيره غير الصيد مثل الـتشبيك او المخادعه او المنافسه.."
+          },
+          "examples": [
+            {
+              "text": "احمد انكر انه سوّا x\nوفتحت معاه سالفة وجبت راسه خليته يزل بالكلام ويفضح نفسه"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جبت راس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

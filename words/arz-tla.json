@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-tla",
+  "rasm": "طلى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to paint"
+          }
+        },
+        {
+          "def": {
+            "eng": "to coat; to plate"
+          },
+          "examples": [
+            {
+              "text": "كَانْ الخَاتِمْ مَطْلِي بِالمِينَة وْمِزَيِّنْ بِالأَحْغَارْ.",
+              "tr": {
+                "eng": "The ring was enameled and decorated with stones."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤala",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَطْلِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَطْلِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "aeb-rtah",
+  "rasm": "رتاح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْتَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to relax; to rest",
+            "deu": "sich ausruhen; sich erholen",
+            "fra": "se reposer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to find relief (illness)",
+            "deu": "Erleichterung finden (Krankheit)",
+            "fra": "trouver un soulagement (maladie)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to have a holiday",
+            "deu": "frei haben",
+            "fra": "être en congé"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get rid of sb./sth.; être débarrassé de qn./qc.; devenir débarassé de qn./qc.; se débarrasser de qn./qc.",
+            "deu": "befreit werden von j-n/etw.; j-n/etw. loswerden"
+          }
+        }
+      ],
+      "ipa": "rtaːħ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ر و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْتَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتَاحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 367, p. 394 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rtaah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

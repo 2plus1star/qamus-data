@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "arz-atbss",
+  "rasm": "اتبصص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْبَصَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to look around furtively",
+            "deu": "sich verstohlen umsehen"
+          }
+        }
+      ],
+      "ipa": "itbasˤsˤasˤ",
+      "root": "ب ص ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْبَصَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَصَّصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itbassas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-tdrdb",
+  "rasm": "تدردب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْدَرْدَب",
+      "pos": "verb",
+      "root": "د ر د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "dribble; trickle"
+          },
+          "note": {
+            "eng": "voicing"
+          },
+          "examples": [
+            {
+              "text": "تْدَرْدَبت مية الخزّان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْدَرْدَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْدَرْدَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْدَرْدَب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تدردب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

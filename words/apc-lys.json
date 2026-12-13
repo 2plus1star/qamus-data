@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-lys",
+  "rasm": "ليس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَيَّس",
+      "pos": "verb",
+      "root": "ل ي س",
+      "senses": [
+        {
+          "def": {
+            "eng": "plaster",
+            "arb": "يُجَصِّص؛ يُمَلِّط"
+          },
+          "examples": [
+            {
+              "text": "عمي هو اللي بقى يليِّس الحيطان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَيَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يليِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ليِّس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَيْسَ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "pseudo-verb"
+      },
+      "root": "ل ي س",
+      "senses": [
+        {
+          "def": {
+            "eng": "not"
+          },
+          "note": {
+            "eng": "MSA"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ليس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

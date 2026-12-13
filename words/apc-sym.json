@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sym",
+  "rasm": "سئم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِئِم",
+      "pos": "verb",
+      "root": "س ء م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be fed up; be weary; bored; betired",
+            "arb": "يَسْأَم"
+          },
+          "examples": [
+            {
+              "text": "أنا سئِمِت من كثر الزَّن والمشاكل اللي عايشين فيها كل يوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِئِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْأَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْأَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سئم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

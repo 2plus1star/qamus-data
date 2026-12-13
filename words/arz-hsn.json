@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-hsn",
+  "rasm": "حسن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Hasan",
+            "deu": "Hasan"
+          }
+        }
+      ],
+      "ipa": "ħasan",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ح س ن"
+    },
+    {
+      "form": "حَسِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to improve"
+          }
+        }
+      ],
+      "ipa": "ħassin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَسِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حُسْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "excellence; perfection; beauty"
+          },
+          "examples": [
+            {
+              "text": "لِحُسْنْ الحَظّ، عَنْدُو طَبِيبْ كُوَيِّسْ.",
+              "tr": {
+                "eng": "Fortunately, he has a good doctor."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħusn"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hasan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-dbq",
+  "rasm": "دبق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِبِق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ب ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "clingy"
+          },
+          "examples": [
+            {
+              "text": "كان في شباب دِبْقين بالمحل ما خلوا بنت حالها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دِبِق",
+      "pos": "verb",
+      "root": "د ب ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "cling to sb; be clingy",
+            "arb": "يتَمَسَّك بشخص"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "أول ما خطبوا دِبِق فيها وضل يتخمخم عندهم طول الوقت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دِبِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْبَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْبَق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَبَّق",
+      "pos": "verb",
+      "root": "د ب ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "be sticky",
+            "arb": "يَلتَصِق"
+          },
+          "examples": [
+            {
+              "text": "في علكة دَبَّقَت بشعري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَبِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَبِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دبق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

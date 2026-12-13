@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ealslama",
+  "rasm": "عالسلامة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عالسلامة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية لإستقبال المسافر أو تحية للعائد بعد غياب لمدة طويلة .\nتعني : الحمد لله على سلامتك .\nصيغة أُخرى : عْلَى سْلَامْتَكْ ."
+          },
+          "examples": [
+            {
+              "text": "عَالسّْلَامَة يَا عْلِي عَاشْ مَنْ شَافَكْ = الحمد لله على سلامتك يا علي لقد غبت طويلا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عالسلامة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

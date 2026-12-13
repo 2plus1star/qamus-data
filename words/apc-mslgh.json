@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mslgh",
+  "rasm": "مسلغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسْلَغ",
+      "pos": "verb",
+      "root": "س ل غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "slip because it is wet or greasy",
+            "arb": "يَنْزَلِق"
+          },
+          "examples": [
+            {
+              "text": "يا الله! مَسْلَغت الصابونة من ايدي ووقعت عالأرض!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسْلَغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَسْلِغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَسْلِغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مسلغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

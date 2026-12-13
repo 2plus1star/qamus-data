@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-mdhds",
+  "rasm": "مدهدص",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مدهدص",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عند ما تنهض من النوم وتبقى جالس على فراش تهس (معنها لا تستطيع التفكير في شيء))"
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مدهدص",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

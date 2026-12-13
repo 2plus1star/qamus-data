@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-mrn",
+  "rasm": "مرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرِن",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "flexible",
+            "arb": "مَرِن"
+          },
+          "examples": [
+            {
+              "text": "مديرنا مَرِن ما أحسنه شو مانطلب منه بخصوص الرِّحل المدرسية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَرَّن",
+      "pos": "verb",
+      "root": "م ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "exercise sth; train sth or sb"
+          },
+          "examples": [
+            {
+              "text": "مَرِّن حالك منيح هالفترة قبل المباراة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

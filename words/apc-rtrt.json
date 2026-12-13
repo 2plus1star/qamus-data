@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "apc-rtrt",
+  "rasm": "رطرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَطْرَط",
+      "pos": "verb",
+      "root": "ر ط ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "become very wet and heavy; become overabundant"
+          },
+          "note": {
+            "eng": "reduplication"
+          },
+          "examples": [
+            {
+              "text": "من النصاحة صار اللحم يرَطْرِط"
+            },
+            {
+              "text": "رَطْرَطت حفاظته تعي غيريها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَطْرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَطْرِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَطْرِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رطرط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

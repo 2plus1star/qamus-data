@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-astlf",
+  "rasm": "استلف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَلَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to borrow"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَلَفْ أَلْفْ جْنَيهْ مِنْ البَنْكْ.",
+              "tr": {
+                "eng": "He borrowed a thousand pounds from the bank."
+              }
+            },
+            {
+              "text": "رَجَّعْ الكِتَابْ اِلِّي سْتَلَفُو مِنْ المَكْتَبَة الاِسْبُوعْ اِلِّي فَاتْ.",
+              "tr": {
+                "eng": "He returned the book which he lent from the library last week."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istalaf",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "س ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَلَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتِلِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istalaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-nghngh",
+  "rasm": "نغنغ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَغْنَغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to moan; to complain insistently",
+            "deu": "herumjammern; sich mit Beharrlichkeit beschweren",
+            "fra": "râler; se plaindre avec insistance"
+          }
+        }
+      ],
+      "ipa": "naɣnaɣ",
+      "root": "ن غ ن غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَغْنَغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَغْنَغْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naghnagh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

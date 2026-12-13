@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-khls-2",
+  "rasm": "خلص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to end; to cease; to finish sth.",
+            "deu": "zu Ende sein; enden (intr.); beenden (trans.)",
+            "spa": "terminar"
+          }
+        }
+      ],
+      "ipa": "xalasˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلُصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَلَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to finish; to terminate; to conclude",
+            "deu": "beenden; zu Ende machen",
+            "spa": "terminar (algo)"
+          }
+        }
+      ],
+      "ipa": "xallasˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَلِّصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000520",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

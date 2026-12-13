@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-qle-ydk",
+  "rasm": "قلع يدك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قلع يدك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "يعني ابعد يديك"
+          },
+          "examples": [
+            {
+              "text": "قلع يدك مني = ابعد يديك مني"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قلع يدك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-brr",
+  "rasm": "برر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَّر",
+      "pos": "verb",
+      "root": "ب ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "justify"
+          },
+          "examples": [
+            {
+              "text": "لا تقعد تبَرِّرله دخيل الله!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَرِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَرِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:برر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

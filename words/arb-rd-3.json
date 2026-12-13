@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-rd-3",
+  "rasm": "رد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to return (sth. to s-b); to take back (s.th. to a place); to send back (s.th. to s.b.); to bring back (s.th. to s.b.)",
+            "deu": "zurückbringen (j-m etw.); zurücknehmen (etw.); zurückschicken; zurückbringen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to answer (s.o.); to reply (to s.o.)",
+            "deu": "antworten (j-m)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to refuse (s.th.); to turn down (s.th.); to oppose (s.o.)",
+            "deu": "ablehnen (etw.); zurückweisen (etw.); entgegentreten (etw.)"
+          }
+        }
+      ],
+      "ipa": "radda",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرُدُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.radda_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

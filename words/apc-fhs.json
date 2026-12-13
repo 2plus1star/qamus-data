@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-fhs",
+  "rasm": "فحص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَحِص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ح ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "scrutiny; test; medical test",
+            "arb": "فَحْص"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَحَص",
+      "pos": "verb",
+      "root": "ف ح ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "examine; test; see a doctor",
+            "arb": "يَفْحَص"
+          },
+          "examples": [
+            {
+              "text": "الميكانيكي بيِفْحَص السيارة بساعة"
+            },
+            {
+              "text": "روح اِفْحَص عند الدكتور أحسن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَحَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْحَص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْحَص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فحص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ystbn",
+  "rasm": "يستبن",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يستبن",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يأتي بمعنى :\n1- يستلذ الأكل و يستطعمه .\n2- يستمتع بالشيء (معنى مجازي) .\nالفعل مشتق من كلمة البَنَّة و تعني الذوق أو الطَعم ."
+          },
+          "examples": [
+            {
+              "text": "يَسْتْبَنّْ المَاكْلَة = يستلذ الطعام .\nيَسْتْبَنّْ القَعْدَة = يستمتع بالجلسة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يستبن",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

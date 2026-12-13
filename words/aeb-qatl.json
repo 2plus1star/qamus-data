@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-qatl",
+  "rasm": "قاتل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاتِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "j-n bekämpfen; zu töten suchen"
+          }
+        }
+      ],
+      "ipa": "qaːtil",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق ت ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاتِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَاتِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَاتِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "murderer",
+            "deu": "Mörder",
+            "fra": "meurtrier"
+          }
+        }
+      ],
+      "ipa": "qaːtil",
+      "root": "ق ت ل",
+      "noun": {
+        "plural": "قَاتْلِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 379 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaatil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-nsh",
+  "rasm": "نش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَشّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "barbecue",
+            "arb": "شِواء"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَشّ",
+      "pos": "verb",
+      "root": "ن ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "swat; drive the flies away; barbecue",
+            "arb": "يضرِب الذبابة؛ يشوي"
+          },
+          "examples": [
+            {
+              "text": "رايحين ننِش بكرة بالسهل"
+            },
+            {
+              "text": "نِش هالذبانة اللي عالخبز"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينِشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نِشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

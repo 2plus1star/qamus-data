@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-shl-4",
+  "rasm": "سهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهْلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "easy",
+            "deu": "leicht; einfach",
+            "spa": "fácil"
+          }
+        }
+      ],
+      "ipa": "sahl",
+      "root": "س ه ل"
+    },
+    {
+      "form": "سَهَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to have the runs; to have diarrhoea",
+            "deu": "Durchfall haben; bekommen",
+            "spa": "tener diarrea"
+          }
+        }
+      ],
+      "ipa": "sahhal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَهِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.sahel_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

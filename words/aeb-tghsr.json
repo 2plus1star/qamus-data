@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tghsr",
+  "rasm": "تغصر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَغْصَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get anxious; to get stuck",
+            "deu": "sich ängstigen; eingeklemmt werden",
+            "fra": "s’angoisser; se coincer"
+          }
+        }
+      ],
+      "ipa": "taɣsˤarˤ",
+      "root": "غ س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَغْصَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَّغْصَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taghsar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

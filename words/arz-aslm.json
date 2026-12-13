@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-aslm",
+  "rasm": "اسلم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَسْلَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to surrender; to resign o.s."
+          }
+        },
+        {
+          "def": {
+            "eng": "to become a Muslim; to convert to Islam",
+            "deu": "Muslim werden; zum Islam übertreten"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ مِنْ مَشَهِيرْ الصَّحَبِيَاتْ وِئَسْلَمِءَ فِمَكَّة.",
+              "tr": {
+                "eng": "She was one of the famous female companions of the Prophet, and she converted to Islam in Mecca."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaslam",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "س ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَسْلَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْلِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaslam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

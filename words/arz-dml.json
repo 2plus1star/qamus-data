@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-dml",
+  "rasm": "دمل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to develop pimples"
+          }
+        }
+      ],
+      "ipa": "dammil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَمِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دِمِّلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cysts; pimples; pustules"
+          }
+        }
+      ],
+      "ipa": "dimmil",
+      "pos_note": {
+        "eng": "collective noun"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dammil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

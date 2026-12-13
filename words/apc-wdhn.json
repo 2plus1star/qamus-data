@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wdhn",
+  "rasm": "وذن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَذَّن",
+      "pos": "verb",
+      "root": "ء ذ ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "call for Adhan (prayer calling)",
+            "arb": "يؤذِّن"
+          },
+          "examples": [
+            {
+              "text": "وَذَّن الفجر ولا لسة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَذَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَذِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَذِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وذن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

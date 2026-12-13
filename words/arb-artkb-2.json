@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-artkb-2",
+  "rasm": "ارتكب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَكَبَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to commit; to do (sth. bad)",
+            "deu": "begehen; (etw. Schlechtes) tun"
+          }
+        }
+      ],
+      "ipa": "ʔirtakaba",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَكَبَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْتَكِبُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.irtakaba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

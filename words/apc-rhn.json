@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-rhn",
+  "rasm": "رهن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَهِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ه ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "mortgage",
+            "arb": "رَهْن"
+          },
+          "examples": [
+            {
+              "text": "وينتا بنفك رَهِن الدار عنك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَهَن",
+      "pos": "verb",
+      "root": "ر ه ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "mortgage",
+            "arb": "يَرْهِن"
+          },
+          "examples": [
+            {
+              "text": "أوعك تِرْهِن دارك ولا والله بتفتح عحالك باب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَهَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْهِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْهِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رهن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

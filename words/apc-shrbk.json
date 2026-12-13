@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-shrbk",
+  "rasm": "شربك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرْبَك",
+      "pos": "verb",
+      "root": "ش ر ب ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "tangle; make things more complicated",
+            "arb": "يُشَبِّك؛ يُعَقِّد الأمور"
+          },
+          "examples": [
+            {
+              "text": "تشَربِكِش الأمور صدقني مش مستاهلة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "made things more complicated",
+            "arb": "عَقَّد الامور"
+          },
+          "examples": [
+            {
+              "text": "مين شَربَك الخيزط هيك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرْبَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَرْبِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَرْبِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شربك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

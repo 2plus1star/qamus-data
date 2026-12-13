@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "apc-ghym",
+  "rasm": "غيم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَيَّم",
+      "pos": "verb",
+      "root": "غ ي م",
+      "senses": [
+        {
+          "def": {
+            "eng": "become cloudy",
+            "arb": "يُصْبِح ملبَّد بالغيوم"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَيَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَيِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَيِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غيم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

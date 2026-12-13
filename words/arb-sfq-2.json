@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-sfq-2",
+  "rasm": "صفق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفَّقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to clap one’s hands (for sb); to applaud (to sb)",
+            "deu": "klatschen; applaudieren (für j-n)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to flap",
+            "deu": "flattern (mit)"
+          }
+        }
+      ],
+      "ipa": "sˤaffaqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَفَّقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصَفِّقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saffaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

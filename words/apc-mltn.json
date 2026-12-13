@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-mltn",
+  "rasm": "ملتن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلْتَن",
+      "pos": "verb",
+      "root": "ل ت ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "scrape the wall before painting"
+          },
+          "examples": [
+            {
+              "text": "بدي أجيب الطرِّيش يمَلْتِن الحيط قبل الطراشة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلْتَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَلْتِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَلْتِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملتن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

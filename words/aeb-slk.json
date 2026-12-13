@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "aeb-slk",
+  "rasm": "سلك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلِّكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring sth. in order; to get along",
+            "deu": "etw. richten; sich durchschlagen",
+            "fra": "mettre en ordre; se débrouiller"
+          }
+        }
+      ],
+      "ipa": "sallik",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ل ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلِّكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَلِّكْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْلُكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be rescued from a difficult situation",
+            "deu": "aus einer üblen Lage befreit werden",
+            "fra": "être tiré d'une situation difficile"
+          }
+        }
+      ],
+      "ipa": "sluk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ل ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْلُكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْلُكْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِلْكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "(Fleisch-; Gewebe-)Faser; Draht"
+          }
+        }
+      ],
+      "ipa": "silk",
+      "root": "س ل ك",
+      "noun": {
+        "plural": "سْلُوكْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 68 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 55, p. 68, p. 152, p. 505, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sallik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

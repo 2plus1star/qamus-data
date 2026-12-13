@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tlqt",
+  "rasm": "طلقت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِلْقَت",
+      "pos": "verb",
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "have labour pains (women only)",
+            "arb": "تعانِي من تقلصت الولادة"
+          },
+          "note": {
+            "eng": "women only"
+          },
+          "examples": [
+            {
+              "text": "هياتها عمالها بتِطْلَق بالمستشفى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِلْقَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "تِطْلَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْلَقِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طلقت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-qyh",
+  "rasm": "قيح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيِّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become purulent",
+            "deu": "eitrig werden",
+            "fra": "devenir purulent"
+          }
+        }
+      ],
+      "ipa": "qajjiħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ي ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيِّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَيِّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِيحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pus",
+            "deu": "Eiter",
+            "fra": "pus"
+          }
+        }
+      ],
+      "ipa": "qiːħ",
+      "root": "ق ي ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qayyih_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

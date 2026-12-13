@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "apc-hd",
+  "rasm": "حد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "limit; border",
+            "arb": "حَدّ"
+          },
+          "examples": [
+            {
+              "text": "سافر عالسعودية وصل الحُدُود وبعديها رجعوه عشان اسم العيلة"
+            },
+            {
+              "text": "أحنا مافي حْدُود بيننا. المفروض مايكون فيه حدود."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حُدُود، حْدُود"
+      }
+    },
+    {
+      "form": "حَدّ",
+      "pos": "verb",
+      "root": "ح د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "sharpen; limit; mourn sb's death",
+            "arb": "يزيد حِدَّة؛ يُحَدِّد"
+          },
+          "examples": [
+            {
+              "text": "حِد السكينة منيح لآجي أبطك فيها هههه"
+            },
+            {
+              "text": "كل محاولاتهم ليحِدُّوا هالظاهرة كانت عالفاضي"
+            },
+            {
+              "text": "احنا شو دخلنا لنحِدّ على موت ملكهم مش فاهمة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

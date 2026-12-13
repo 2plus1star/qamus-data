@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-nfkh",
+  "rasm": "نفخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to blow; to blow up; to inflate",
+            "deu": "aufblasen; blasen"
+          },
+          "examples": [
+            {
+              "text": "أُنْفُخْ الشَّنْبَرْ! آهْ، اِتْنَفَخْ خَلَاصْ.",
+              "tr": {
+                "eng": "Blow up the tire! - Yes, it has been blown up already."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nafax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ف خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْفُخْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَنْفُوخْ",
+          "اسم الفاعل": "نَافِخْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nafax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

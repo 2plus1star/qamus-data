@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ntwsh",
+  "rasm": "نتوش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتْوَش",
+      "pos": "verb",
+      "root": "ن ت ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "take a very small piece of food",
+            "arb": "يأخذ قطعة صغيرة من الطعام"
+          },
+          "examples": [
+            {
+              "text": "بحب أضل أنَتْوِش عبين مايجي الغداء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتْوَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَتْوِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَتْوِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نتوش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

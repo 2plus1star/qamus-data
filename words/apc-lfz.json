@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-lfz",
+  "rasm": "لفظ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَفِظ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ف ظ",
+      "senses": [
+        {
+          "def": {
+            "eng": "utterance; expression",
+            "arb": "لَفْظ؛ تعبير"
+          },
+          "examples": [
+            {
+              "text": "ألْفاظك معفنة زي وجهك عشان هيك لازم تغيرها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَلْفَاظ"
+      }
+    },
+    {
+      "form": "لَفَظ",
+      "pos": "verb",
+      "root": "ل ف ظ",
+      "senses": [
+        {
+          "def": {
+            "eng": "utter",
+            "arb": "يَلْفُظ"
+          },
+          "examples": [
+            {
+              "text": "بيعرفش يِلْفُظ اسم سته صح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَفَظ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْفُظ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْفُظ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لفظ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

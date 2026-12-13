@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-slk",
+  "rasm": "سلك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِلِك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "wire",
+            "arb": "سِلْك"
+          },
+          "examples": [
+            {
+              "text": "دير بالك الأسْلاك خبيها عن الصغار"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَسْلَاك"
+      }
+    },
+    {
+      "form": "سَلَك",
+      "pos": "verb",
+      "root": "س ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "proceed; go smoothly; flow"
+          },
+          "examples": [
+            {
+              "text": "بالأول تغلبت بالدراسة بعدين الحمدلله سَلَكِت معهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْلُك، يُسْلُك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْلُك، اُسْلُك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَلَّك",
+      "pos": "verb",
+      "root": "س ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "clean the clogged sewer line pipe"
+          },
+          "examples": [
+            {
+              "text": "تعال سَلِّكلي المجاري بلا ماتفيض بكرة بالمطر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

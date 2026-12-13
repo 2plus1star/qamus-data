@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "aeb-leb",
+  "rasm": "لعب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لْعَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to play",
+            "deu": "spielen (auch ein Instrument)",
+            "fra": "jouer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to deceive sb.; to play games with sb.; to minimize sth.",
+            "deu": "j-n zum Besten halten; sein Spiel mit j-m treiben; etw. herunterspielen",
+            "fra": "se jouer de qn.; minimiser qc."
+          }
+        }
+      ],
+      "ipa": "lʕab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْعَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلْعَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لِعْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "playing; game; joke",
+            "deu": "Spielen; Spiel; Spaß",
+            "fra": "jeu; plaisanterie; rigolade"
+          }
+        }
+      ],
+      "ipa": "liʕb",
+      "root": "ل ع ب",
+      "noun": {
+        "plural": "لْعَابْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lcab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

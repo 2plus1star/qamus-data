@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-str-2",
+  "rasm": "سطر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَطِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "line; row",
+            "arb": "سَطْر"
+          },
+          "examples": [
+            {
+              "text": "اكتُب عسَطِر وفشِّق سَطِر وهيك."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سْطُور"
+      }
+    },
+    {
+      "form": "سَطَّر",
+      "pos": "verb",
+      "root": "س ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "draw lines for writing",
+            "arb": "يرسم سطر للكتابة عليه"
+          },
+          "examples": [
+            {
+              "text": "سَطِِّر أول خمس صفحات من دفترك عشان حروف الألف والباء والتاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَطَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَطِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَطِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سطر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

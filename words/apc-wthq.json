@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-wthq",
+  "rasm": "وثق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَثَّق",
+      "pos": "verb",
+      "root": "و ث ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "document"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَثَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَثِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَثِّق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِثِق",
+      "pos": "verb",
+      "root": "و ث ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "trust",
+            "arb": "يَثِق"
+          },
+          "examples": [
+            {
+              "text": "بوثقش بولا واحد من تاعين الوكالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِثِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوثَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوثَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وثق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

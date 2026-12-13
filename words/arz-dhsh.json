@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-dhsh",
+  "rasm": "دهش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَهَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to astonish"
+          },
+          "examples": [
+            {
+              "text": "أَكْتَرْ حَاجَة بِتِدْهِشْنِي اِنّ الحِكَايَة دِي مَعْرُوفَة مِنْ حَوَالِي عَشْرِينْ سَنَة.",
+              "tr": {
+                "eng": "What astonished me most is that this matter has been known for about twenty years."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dahaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَهَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْهِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dahash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

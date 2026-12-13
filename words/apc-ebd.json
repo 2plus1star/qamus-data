@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-ebd",
+  "rasm": "عبد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَبِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "slave",
+            "arb": "عَبِد"
+          },
+          "examples": [
+            {
+              "text": "كلنا عبيد لله"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عَبِيد"
+      }
+    },
+    {
+      "form": "عَبَد",
+      "pos": "verb",
+      "root": "ع ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "worship",
+            "arb": "يَعْبُد"
+          },
+          "examples": [
+            {
+              "text": "أكيد بعْبُد ربنا ولا مين بعْبُد لعاد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَبَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْبُد، يُعْبُد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْبُد، اُعْبُد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَبَّد",
+      "pos": "verb",
+      "root": "ع ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "pave; make sb workishp (causative)",
+            "arb": "يُعَبِّد"
+          },
+          "examples": [
+            {
+              "text": "وينتا ناويين يعبدوا هالشارع الله يهدهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَبَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَبِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَبِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عبد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

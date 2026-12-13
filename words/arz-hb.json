@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-hb",
+  "rasm": "هب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jump up"
+          },
+          "examples": [
+            {
+              "text": "الرَّاجِلْ هَبّ مِالكُرْسِي.",
+              "tr": {
+                "eng": "The man jumped up from the chair."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to start"
+          },
+          "examples": [
+            {
+              "text": "هَبِّءَ النَّارْ فَجْأَة.",
+              "tr": {
+                "eng": "Suddenly, the fire started."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "habb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.habb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

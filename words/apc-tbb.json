@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tbb",
+  "rasm": "طبب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبَّب",
+      "pos": "verb",
+      "root": "ط ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "treat sb; take sb to the doctor"
+          },
+          "examples": [
+            {
+              "text": "أنو بقى يقوم ويطَبِّب فيها غيري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَبِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَبِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طبب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

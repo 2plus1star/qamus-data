@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "aeb-tzrb",
+  "rasm": "تظرب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْظْرَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be beaten; to be hit",
+            "deu": "geschlagen werden",
+            "fra": "être frappé"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be shot; to get shot",
+            "deu": "angeschossen werden; erschossen werden",
+            "fra": "être touché (par balle); être tué (par balle)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fall in love with",
+            "deu": "sich verlieben in",
+            "fra": "tomber amoureux de"
+          }
+        }
+      ],
+      "ipa": "tðˤrˤab",
+      "root": "ض ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْظْرَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْظْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 64, p. 365 (mistakenly tᵊḏ̣ḏ̣ṛab) (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tedhrab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "slug": "apc-nsb",
+  "rasm": "نصب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَصِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceiving some one; putting up sth; pitching sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَصَّب",
+      "pos": "verb",
+      "root": "ن ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "appoint",
+            "arb": "يُعَيِّن"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَصِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَصِّب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَصَب",
+      "pos": "verb",
+      "root": "ن ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceive someone; put up sth; pitch sth",
+            "arb": "يخدع؛ يَنصُب شيء ما"
+          },
+          "examples": [
+            {
+              "text": "ما شاء الله محمد نصب العريشة لحاله محداش ساعده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْصُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْصُب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نصب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

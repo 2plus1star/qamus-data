@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-ajra-2",
+  "rasm": "اجرة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أُجْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "wage(s); pay",
+            "deu": "Lohn; Bezahlung; Miete; Entgelt"
+          }
+        },
+        {
+          "def": {
+            "eng": "rent",
+            "deu": "Miete"
+          },
+          "examples": [
+            {
+              "text": "حَيِدْفَعْ الأُجْرَة لَمَّة يِئْبَضْ.",
+              "tr": {
+                "eng": "He will pay the rent when he is paid."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "fare",
+            "deu": "Fahrpreis"
+          }
+        }
+      ],
+      "ipa": "ʔugrˤa",
+      "root": "ء ج ر",
+      "noun": {
+        "plural": "أُجُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qugra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

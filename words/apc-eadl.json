@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-eadl",
+  "rasm": "عادل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَادِل",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "fair; just",
+            "arb": "عادِل"
+          },
+          "examples": [
+            {
+              "text": "ربنا سبحانه وتعالى عادِل مستحيل يظلمك أو بقهرك. هو بس ببتليك ليشوف صبرك وتأكد رح يعوضك بالأحسن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَادَل",
+      "pos": "verb",
+      "root": "ع د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be equivalent; make sth equivalent; neutralize; counterbalance"
+          },
+          "examples": [
+            {
+              "text": "بس ترجع من السفر عخير وسلامة بتروح عرام الله وبتعادِل شهادتك بوزارة التعليم العالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَادَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَادِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَادِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عادل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-blk",
+  "rasm": "بلك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْلُكّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "block",
+            "arb": "حَظر"
+          },
+          "note": {
+            "eng": "English loanword"
+          },
+          "examples": [
+            {
+              "text": "والله غير أعملك بلوك عكل مكان ماشي أنا بفرجيش"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَلَّك",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "block",
+            "arb": "يَحْظُر"
+          },
+          "note": {
+            "eng": "English loanword"
+          },
+          "examples": [
+            {
+              "text": "إِذا بتظلها تبعثلك رسائل مزعجة زي هيك بَلِّكها وريح راسك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَلِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلِّك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَلَّك",
+      "pos": "verb",
+      "root": "ب ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "block"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

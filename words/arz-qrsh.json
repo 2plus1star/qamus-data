@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arz-qrsh",
+  "rasm": "قرش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِرْشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "piastre",
+            "deu": "Piaster"
+          },
+          "examples": [
+            {
+              "text": "مِشْ هَدْفَعْ إِرْشْ سَاغْ!",
+              "tr": {
+                "eng": "I will not pay a piastre!",
+                "deu": "Ich werde keinen Pfennig zahlen!"
+              }
+            },
+            {
+              "text": "كُنْتْ فَكِرْهَة حَاجَة جَمِيلَة، بَسّ طِلْعِءَ حَاجَة مَتِسْتَهِلْشْ الإِرْشْ.",
+              "tr": {
+                "eng": "I remembered it as something beautiful, but it turned out to be something not worth a penny."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔirʃ",
+      "root": "ق ر ش",
+      "noun": {
+        "plural": "قُرُوشْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qirsh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qrmd",
+  "rasm": "قرمد",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قرمد",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معنى كلمة التقرميد هو الجنون و الهوس و كلمة قرمد بفتح القاف و الميم وسكون الراء و الدال هي فعل امر بمعنى جنن او هوس أي الامر بالتجنين او التهويس و أصل الكلمة هو كلمة القرمود أو القرمد أو القرميد وهو الآجر المستعمل في البناء وأصبح من معانيها في الدارجة الجنون و الهوس و أصلها أن أحد البنائين كان يبني بالقرميد فنفلتت واحدة من يده فصقطت على أحد المارة في رأسه فأصابه الجنون فلذالك قيل (فلان تقرمد قرمداته القرمودة اللي طاحت عليه)"
+          },
+          "examples": [
+            {
+              "text": "باللهجة الجزائرية تقول : راه مقرمد - قرمدوني هاد الناس - بالاك يقرمدوك - حرز روحك من التقرميد"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قرمد",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-akhdh",
+  "rasm": "آخذ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "آخِذْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to blame (for)",
+            "deu": "tadeln; beschuldigen; jem. etw. übelnehmen"
+          },
+          "examples": [
+            {
+              "text": "لَى مُؤَخْزَة!",
+              "tr": {
+                "eng": "Forgive me!; No offence meant!",
+                "deu": "Tut mir leid!; Entschuldigung"
+              }
+            },
+            {
+              "text": "مَتْآخِزْنِيشْ!",
+              "tr": {
+                "eng": "Sorry! / No offense meant!",
+                "deu": "Verzeihung! / Tut mir leid!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "aːxiz",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ء خ ذ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "آخِذْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِآَخِذْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaaxiz_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

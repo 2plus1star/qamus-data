@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-sakn",
+  "rasm": "ساكن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاكِنْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "living (in a place)",
+            "deu": "wohnend; lebend (an einem Ort)",
+            "fra": "habitant (dans un endroit)"
+          }
+        }
+      ],
+      "ipa": "saːkin",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "س ك ن",
+      "noun": {
+        "plural": "سَاكْنِينْ"
+      }
+    },
+    {
+      "form": "سَاكِنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "inhabitant",
+            "deu": "Bewohner",
+            "fra": "habitant"
+          }
+        }
+      ],
+      "ipa": "saːkin",
+      "root": "س ك ن",
+      "noun": {
+        "plural": "سُكَّانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saakin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

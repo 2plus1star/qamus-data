@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-am",
+  "rasm": "ام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أُمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mother",
+            "deu": "Mutter"
+          },
+          "examples": [
+            {
+              "text": "أُمُّو شَنْكِلِءَ الشِّبَّاكْ.",
+              "tr": {
+                "eng": "His mother hooked the window open.",
+                "deu": "Seine Mutter hakte das Fenster ein."
+              }
+            },
+            {
+              "text": "مَحَدّشْ بِيِنْزِلْ مِنْ بَطْنْ أُمُّو مِتْعَلِّمْ.",
+              "tr": {
+                "eng": "Nobody is born a genius.",
+                "deu": "Keiner wird als Genie geboren."
+              }
+            },
+            {
+              "text": "مَصْرْ أُمّ الدِّنْيَة.",
+              "tr": {
+                "eng": "Egypt is the mother of the world.",
+                "deu": "Ägypten ist die Mutter der Welt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔumm",
+      "root": "ء م م",
+      "noun": {
+        "plural": "اُمَّهَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.umm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-badl-2",
+  "rasm": "بادل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَادَلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exchange (so with st)",
+            "deu": "tauschen etw. mit j-m"
+          }
+        }
+      ],
+      "ipa": "baːdala",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ب د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَادَلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبَادِلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.baadala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

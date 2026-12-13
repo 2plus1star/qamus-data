@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "slug": "aeb-qdr",
+  "rasm": "قدر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to respect",
+            "deu": "achten; respektieren",
+            "fra": "estimer; respecter"
+          }
+        }
+      ],
+      "ipa": "qaddarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَدَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَدْرْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "around (with measurements)",
+            "deu": "an; gegen; um die... (bei Maßangaben)",
+            "fra": "vers (avec des dimensions)"
+          }
+        }
+      ],
+      "ipa": "qadrˤ",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق د ر"
+    },
+    {
+      "form": "قَدْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "quantity; value",
+            "deu": "Maß; Menge; Wert",
+            "fra": "quantité; valeur"
+          }
+        }
+      ],
+      "ipa": "qadrˤ",
+      "root": "ق د ر"
+    },
+    {
+      "form": "قْدَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "honor; esteem; consideration; respect",
+            "deu": "Ehre; Wertschätzung; Rücksicht(nahme); Aufmerksamkeit; Achtung",
+            "fra": "honneur; estime; considération; égard; respect"
+          }
+        }
+      ],
+      "ipa": "qdarˤ",
+      "root": "ق د ر"
+    },
+    {
+      "form": "قْدَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be able; to be capable",
+            "deu": "können; vermögen; fähig/imstande sein",
+            "fra": "pouvoir; être capable"
+          }
+        }
+      ],
+      "ipa": "qdarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْدَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْدِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 662 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaddar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-edhb",
+  "rasm": "عذب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَذِب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ذ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "sweet; pleasant",
+            "arb": "عَذْب"
+          },
+          "examples": [
+            {
+              "text": "صوت الشيخ هذا عَذِب ما شاء الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَذَّب",
+      "pos": "verb",
+      "root": "ع ذ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "torture; punish; make sb suffer",
+            "arb": "يُعَذِّب"
+          },
+          "examples": [
+            {
+              "text": "مرت أبوها اللي مابتخاف الله عَذَّبتها عذاب مسكينة. كانت تحرقها بالمي المغلية وتغِّلها كل شغل الدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَذَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَذِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَذِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عذب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-rkd-2",
+  "rasm": "ركض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكِض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ك ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "running"
+          },
+          "examples": [
+            {
+              "text": "ماتعبتش من الرَّكِض؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَكَّض",
+      "pos": "verb",
+      "root": "ر ك ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "take care of sb and provide him with the stuff he needs"
+          },
+          "examples": [
+            {
+              "text": "أنو بده يرَكِّض وراه غيري؟ ما حدا مستعد يرَكِّض وراه ولا بشلن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "رَكِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "يْرَكِّض"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَكَض",
+      "pos": "verb",
+      "root": "ر ك ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "run; rush to do sth; hasten to do sth",
+            "arb": "يَركُض؛ يَعْجَل لعمل شيء"
+          },
+          "examples": [
+            {
+              "text": "مْحَلْفِش عشان كنت أركض"
+            },
+            {
+              "text": "اِرْكُض جيب مي لعمَّك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكُض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْكُض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ركض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

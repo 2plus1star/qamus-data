@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-klb",
+  "rasm": "كلب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dog",
+            "deu": "Hund"
+          },
+          "examples": [
+            {
+              "text": "أَتَلُو الكَلْبْ اِلِّي عَضّ البِنْتْ.",
+              "tr": {
+                "eng": "They killed the dog who had bitten the girl."
+              }
+            },
+            {
+              "text": "اِوْعُوكُو الكَلْبْ!",
+              "tr": {
+                "eng": "Beware of the dog!"
+              }
+            },
+            {
+              "text": "الكَلْبْ بْتَاعُو كَانْ بِيْهَوْهَوْ أَبْلْ الحَدْسَة.",
+              "tr": {
+                "eng": "His dog was barking before the accident."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kalb",
+      "root": "ك ل ب",
+      "noun": {
+        "plural": "كِلَابْ"
+      }
+    },
+    {
+      "form": "كَلِبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "rabies"
+          }
+        }
+      ],
+      "ipa": "kalib"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kalb_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

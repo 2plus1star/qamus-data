@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-sf",
+  "rasm": "صف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "row; rank; (waiting) line; queue",
+            "deu": "Reihe; (Warte-)Schlange",
+            "fra": "file; rang; rangée; queue"
+          }
+        }
+      ],
+      "ipa": "sˤaff",
+      "root": "ص ف ف",
+      "noun": {
+        "plural": "صْفُوفْ"
+      }
+    },
+    {
+      "form": "صَفّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to skip",
+            "deu": "überspringen",
+            "fra": "sauter"
+          }
+        }
+      ],
+      "ipa": "sˤaff",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَفّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصُفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-khtar",
+  "rasm": "خطار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْطَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to choose",
+            "deu": "wählen; auswählen; aussuchen",
+            "fra": "choisir"
+          }
+        }
+      ],
+      "ipa": "xtˤaːrˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "خ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْطَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْطَارْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْطَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bet",
+            "deu": "Wette",
+            "fra": "pari"
+          }
+        }
+      ],
+      "ipa": "xtˤaːrˤ",
+      "root": "خ ط ر",
+      "noun": {
+        "plural": "خْطَارَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 105, p. 367, p. 394 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xtaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

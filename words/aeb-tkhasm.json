@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-tkhasm",
+  "rasm": "تخاصم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْخَاصِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "miteinander verstritten sein; prozessieren"
+          }
+        }
+      ],
+      "ipa": "txaːsˤim",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "خ ص م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْخَاصِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْخَاصِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 384 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.txaasim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thlf",
+  "rasm": "تحلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَلَّف",
+      "pos": "verb",
+      "root": "ح ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "threaten to hurt sb as a retaliation",
+            "arb": "يُهَدِّد بإِيذاء شخص كانتقام"
+          },
+          "examples": [
+            {
+              "text": "تخيل انه تْحَلَّفلي اذا باجي جنب ابنه غير يكسر الكرسي عراسي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَلَّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

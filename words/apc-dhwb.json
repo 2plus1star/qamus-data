@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dhwb",
+  "rasm": "ذوب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَوَّب",
+      "pos": "verb",
+      "root": "ذ و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "melt (causative); make sb feel shy",
+            "arb": "يُذَوِّب؛ يُخَجِّل"
+          },
+          "examples": [
+            {
+              "text": "لازم يذوب نص مكعبات الثلج عشان بقدر يعبي جديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَوَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَوِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَوِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذوب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

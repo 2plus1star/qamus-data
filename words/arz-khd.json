@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "slug": "arz-khd",
+  "rasm": "خد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take; to get; to obtain",
+            "deu": "nehmen; bekommen"
+          },
+          "examples": [
+            {
+              "text": "خَدْتْ إَيهْ؟ مَخَدْتْشْ وَلَة حَاجَة.",
+              "tr": {
+                "eng": "What did you take? – Nothing."
+              }
+            },
+            {
+              "text": "خَدِءَ سَنْدْوِتْشْ فِالمَحَطَّة.",
+              "tr": {
+                "eng": "She had a sanwich at the station."
+              }
+            },
+            {
+              "text": "العَسْكَرْ الرُّمَانْ مَبَؤُوشْ يَخْدُو أُجُورْ نَقْدِيَّة لَاكِنْ أُجُورْ عِنِيَّة عَلَة شَكْلْ أَمْحْ وِزَيتْ وِنِبِيتْ وِمَلْحْ.",
+              "tr": {
+                "eng": "The Roman soldiers did no longer get cash wages, but were paid in-kind in form of wheat, oil, sorghum and salt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to take"
+          },
+          "examples": [
+            {
+              "text": "التَّسْلِيحْ حَيَاخُدْ أَدّ إَيهْ؟",
+              "tr": {
+                "eng": "How long will the repair take?"
+              }
+            },
+            {
+              "text": "خَدْتْ سَنَتَينْ عَشَانْ أَتْعَلِّمْ اللُغَة دِي.",
+              "tr": {
+                "eng": "I needed two years to learn this language."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to contract"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة وَاخِدْ بَرْدْ شْوَيَّة.",
+              "tr": {
+                "eng": "He has caught a slight cold.",
+                "deu": "Er hat sich leicht verkühlt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to take; to need"
+          },
+          "examples": [
+            {
+              "text": "العَمَلِيَّة دِي بْتَاخُدْ سَعَاتْ تَوِيلَة.",
+              "tr": {
+                "eng": "This action takes hours."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be familiar (with); to be close (to); to be accustomed (to)"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة وَخْدِينْ عَلَة كِدَة!",
+              "tr": {
+                "eng": "They are accustomed to this."
+              }
+            },
+            {
+              "text": "اِنْتِي وَخْدَة عَلَيهَة وِهِيَّة بِتْنَفِّزْلِكْ كُلّ طَلَبَاتِكْ.",
+              "tr": {
+                "eng": "You're close to her and she fulfills all your requests."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاخُدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاخِدْ"
+        }
+      }
+    },
+    {
+      "form": "خَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cheek",
+            "deu": "Wange"
+          }
+        }
+      ],
+      "ipa": "xadd",
+      "root": "خ د د",
+      "noun": {
+        "plural": "خُدُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

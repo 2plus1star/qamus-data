@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-jdwl",
+  "rasm": "جدول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدْوَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "list; table; index; chart"
+          },
+          "examples": [
+            {
+              "text": "لَوْ اِنْتَة بِتْدَوَّرْ عَلَة اِجَابِءَ سُؤَالْ مُعَيَّنْ مُمْكِنْ تْرَاجِعْ الجَدْوَلْ اِلِّي تَحْتْ.",
+              "tr": {
+                "eng": "If you were looking for the answer to a particular question, you can consult the table below."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gadwal",
+      "root": "ج د و ل",
+      "noun": {
+        "plural": "جَدَاوِلْ"
+      }
+    },
+    {
+      "form": "جَدْوِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to schedule; to arrange; to fix"
+          }
+        }
+      ],
+      "ipa": "gadwil",
+      "root": "ج د و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدْوِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَدْوِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gadwal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "arz-tlf",
+  "rasm": "تلف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَلَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to damage; to lose; to spoil"
+          }
+        }
+      ],
+      "ipa": "talaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَلَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلِفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَتْلُوفْ",
+          "اسم الفاعل": "تَالِفْ"
+        }
+      }
+    },
+    {
+      "form": "تِلِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get damaged; to be lost; to get spoiled"
+          },
+          "examples": [
+            {
+              "text": "تِلِفْ شَاحِنْ الهَاتِفْ بِتَاعِي.",
+              "tr": {
+                "eng": "The charger of my phone got damaged."
+              }
+            },
+            {
+              "text": "السَّلَفْ تَلَفْ وِالرَّدّ خُصَارَة.",
+              "tr": {
+                "eng": "Borrowing is a loss and paying back is a loss."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tilif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِلِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "تَالِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.talaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

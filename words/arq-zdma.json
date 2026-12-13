@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zdma",
+  "rasm": "زضمة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زضمة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو الاحتلال الاكتروني من طرف السرباسيين وفشلقة النخوشة والجواصيص"
+          },
+          "examples": [
+            {
+              "text": "زضمة بب على هذا النخش"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زضمة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

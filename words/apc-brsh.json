@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-brsh",
+  "rasm": "برش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "sth that is peeled off"
+          },
+          "examples": [
+            {
+              "text": "حطي عليها بَرْش البرتقال عشان تغير طعمة البيض اللي فيها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بُرْش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "the mattress in the prison cell",
+            "arb": "فراش السجين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَرَش",
+      "pos": "verb",
+      "root": "ب ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "scold sb; tell sb off; peel sth off",
+            "arb": "يوبِّخ؛ يبشُر"
+          },
+          "examples": [
+            {
+              "text": "ابرُشي شوية ليمون على الكيكة بتعطي طعمة زاكية"
+            },
+            {
+              "text": "أبوي امبارح بَرَشْنِي لأني رجعت متأخر عالدار حلف يمين غير يذبحنب من القتل إِذا بعيدها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُبْرُش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:برش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-myl",
+  "rasm": "ميل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "tendency",
+            "arb": "مَيْل"
+          },
+          "examples": [
+            {
+              "text": "عندي مِيل وحب للمواد العلمية أكثر من الأدبية"
+            },
+            {
+              "text": "ابنك عنده ميول اجرامية من هلا"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مُيُول"
+      }
+    },
+    {
+      "form": "مَيَّل",
+      "pos": "verb",
+      "root": "م ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stop by; pay a visit"
+          },
+          "examples": [
+            {
+              "text": "ميِّل علينا اليوم وجيب معك فاتن"
+            },
+            {
+              "text": "مشواري كان عالسهل بس مَيَّلت عليهم شوي عشان أتناول المصاري بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يميِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ميِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ميل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

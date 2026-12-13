@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-fje",
+  "rasm": "فجع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فْجَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scare; to frighten; to surprise",
+            "deu": "einen Schrecken einjagen; erschrecken; überraschen",
+            "fra": "effrayer; surprendre"
+          }
+        }
+      ],
+      "ipa": "fʒaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ج ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْجَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْجَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fzhac_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

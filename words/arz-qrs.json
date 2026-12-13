@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-qrs",
+  "rasm": "قرص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sting; to bite (of a snake; an insect)",
+            "deu": "stechen; beißen (Schlange; Insekt)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pinch; to tweak",
+            "deu": "zwicken"
+          }
+        }
+      ],
+      "ipa": "ʔarˤasˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرُصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sting; to bite"
+          }
+        }
+      ],
+      "ipa": "ʔarˤasˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرُصْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْرُوصْ",
+          "اسم الفاعل": "قارِصْ"
+        }
+      }
+    },
+    {
+      "form": "قُرْصْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "disc"
+          },
+          "examples": [
+            {
+              "text": "الأَلْبُمْ هُوَّة مَجْمُوعَة مِنْ التَّسْجِلَاتْ الصُّتِيَّة الصَّادِرَة عَلَة وَسَائِطْ زَيّ الأُرْصْ المَضْغُوطْ أَوْ الاِسْطِوَانَة أَوْ الشِّرِيطْ الصَّوتِي.",
+              "tr": {
+                "eng": "An album is a collection of audio recordings released on media such as a CD, record or audio tape."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "pill; tablet"
+          }
+        }
+      ],
+      "ipa": "ʔursˤ",
+      "noun": {
+        "plural": "اَقْرَاصْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaras_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

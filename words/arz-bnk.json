@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "slug": "arz-bnk",
+  "rasm": "بنك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَنْكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bank",
+            "deu": "Bank; Geldinstitut"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَلَفْ أَلْفْ جْنَيهْ مِنْ البَنْكْ.",
+              "tr": {
+                "eng": "He borrowed a thousand pounds from the bank."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bank",
+      "root": "ب ن ك",
+      "noun": {
+        "plural": "بُنُوكْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bank_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

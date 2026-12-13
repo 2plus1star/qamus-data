@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ashtrk",
+  "rasm": "اشترك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِشْتَرَك",
+      "pos": "verb",
+      "root": "ش ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "subscribe; participate; get involved",
+            "arb": "يَشْتِرِك"
+          },
+          "examples": [
+            {
+              "text": "خلي أحوك يِشْتِرِك بالانترنت بكرة"
+            },
+            {
+              "text": "اِشْتَرَكِت معهم بالعزومة وتندمت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِشْتَرَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْتِرِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْتِرِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اشترك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

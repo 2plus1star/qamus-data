@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-rmdn",
+  "rasm": "رمضن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمْضَن",
+      "pos": "verb",
+      "root": "ر م ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "spend the month of Ramadan somewhere"
+          },
+          "examples": [
+            {
+              "text": "تعال رَمْضِن عنا هالسنة والله بتتونَّس كثير مع هالصغار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمْضَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَمْضِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَمْضِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمضن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

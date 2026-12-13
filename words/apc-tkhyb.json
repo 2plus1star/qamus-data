@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "apc-tkhyb",
+  "rasm": "تخيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْخَيَّب",
+      "pos": "verb",
+      "root": "خ ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost!"
+          },
+          "examples": [
+            {
+              "text": "اتخَيَّب ولا! يقطعك من بين الزلام!"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يَذْهَب"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْخَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْخَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْخَيَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تخيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

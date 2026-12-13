@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mrgaz",
+  "rasm": "مرڨاز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مرڨاز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أكلة جزائرية أمازيغية عبارة عن نقانق متبلة صغيرة الحجم .\nالكلمة أمازيغية : إِمْرْڨَازْ ؛ مكونة من جزئين : إِمْ (تحريف ل إِنْمْ و هو القضيب) + أَرْڨَازْ (رجل) لتشابة شكل النقانق مع العضو الذكري.\nدخلت الأكلة الى المطبخ الفرنسي و المصطلح الى اللغة الفرنسية (merguez) عبر الجالية الجزائرية الكبيرة المقيمة هناك ."
+          },
+          "examples": [
+            {
+              "text": "- أعطيني كيلو مَرْڨَازْ.\nأي أعطيني 1 كيلوغرام من النقانق أو السجق.\n- يما شواتلنا المَرْڨَازْ فالعشا.\nأي أمي شَوَت لنا النقانق في العشاء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مرڨاز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

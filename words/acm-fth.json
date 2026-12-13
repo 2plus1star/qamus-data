@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "acm-fth",
+  "rasm": "فتح",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِتَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open",
+            "deu": "öffnen; aufmachen",
+            "spa": "abrir"
+          }
+        }
+      ],
+      "ipa": "fitaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ت ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِتَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَتَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be opened",
+            "deu": "eröffnet werden"
+          }
+        }
+      ],
+      "ipa": "fattaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ت ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.fitah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

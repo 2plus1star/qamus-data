@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-akl-2",
+  "rasm": "أكل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَكَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to eat",
+            "deu": "essen",
+            "spa": "comer"
+          }
+        }
+      ],
+      "ipa": "ʔakal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَكَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاكُلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَكْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "food; eating",
+            "deu": "Essen",
+            "spa": "comida"
+          }
+        }
+      ],
+      "ipa": "ʔakl",
+      "root": "ء ك ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.akal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

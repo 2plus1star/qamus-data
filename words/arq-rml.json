@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-rml",
+  "rasm": "رمل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رمل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "رمّل (فعل) براء مرققة بمعنى رجم. وهو استعمال آلة قاذفة للحجارة كالمقلاع تسمى الرمّال أو الرمّالة هي قاذفة تعتمد عادة على حبل أو حاوية تلف وتدار في الجو ثم تلقى في اللحظة المناسبة."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:رمل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

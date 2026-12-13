@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-baz",
+  "rasm": "باظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "Eier legen"
+          }
+        }
+      ],
+      "ipa": "baːðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ي ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبِيظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 359 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baadh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

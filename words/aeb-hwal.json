@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-hwal",
+  "rasm": "حوال",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوَّالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "yarnwinder",
+            "deu": "Garnwinder; Garnspulenaufwickler",
+            "fra": "bobineur de fils"
+          }
+        }
+      ],
+      "ipa": "ħawwaːl",
+      "root": "ح و ل",
+      "noun": {
+        "plural": "حَوَّالَة"
+      }
+    },
+    {
+      "form": "حْوَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "schielend werden"
+          }
+        }
+      ],
+      "ipa": "ħwaːl",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ح و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْوَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْوَالْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 536 (mistakenly hawwāl), p. 539 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hawwaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

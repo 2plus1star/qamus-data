@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zar",
+  "rasm": "زار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَار",
+      "pos": "verb",
+      "root": "ز و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "visit",
+            "arb": "يَزُور"
+          },
+          "examples": [
+            {
+              "text": "تعال زُورنا بالسَّهل بناخدك عالدِّيشِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزُور",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زُور"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

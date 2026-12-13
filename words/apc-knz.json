@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-knz",
+  "rasm": "كنز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَنْز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ن ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "treasure",
+            "arb": "كَنْز"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "كُنُوز"
+      }
+    },
+    {
+      "form": "كَنَّز",
+      "pos": "verb",
+      "root": "ك ن ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "amass wealth (a lot of money); gain a lot of weight"
+          },
+          "examples": [
+            {
+              "text": "ضلك كَنِّز هالمصاري لنشوف اذا رح تاخذهم معك عالقبر ولا لا"
+            },
+            {
+              "text": "كَنَّزت كثير عالحمل والخلفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَنَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَنِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَنِّز"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَنَز",
+      "pos": "verb",
+      "root": "ك ن ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "limp",
+            "arb": "يَعْرُج"
+          },
+          "examples": [
+            {
+              "text": "فقيرة بقت تِكْنُز مش عارفة تعلِّق عاجريها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَنَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكْنُز، يِكْنُز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُكْنُز، اِكْنُز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كنز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jhd",
+  "rasm": "جحد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَحَد",
+      "pos": "verb",
+      "root": "ج ح د",
+      "senses": [
+        {
+          "def": {
+            "eng": "deny; be ingrate to sb",
+            "arb": "يُنْكِر؛ يُنْكِر فضْل"
+          },
+          "examples": [
+            {
+              "text": "بصيرش الواحد يِجْحَد النعمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَحَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْحَد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْحَد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جحد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

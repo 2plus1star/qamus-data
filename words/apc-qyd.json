@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-qyd",
+  "rasm": "قيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "restriction",
+            "arb": "قَيْد"
+          },
+          "examples": [
+            {
+              "text": "المجتمع أحياناً بيفرض قيود عالزواج بس مش ضروري نلتزم فيها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "قْيُود"
+      }
+    },
+    {
+      "form": "قَيَّد",
+      "pos": "verb",
+      "root": "ق ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "bind; tie up; constrain; restrict; write sth down; document sth; register sth"
+          },
+          "examples": [
+            {
+              "text": "الجيزة بِتقَيِّد الواحد وبتخليهوش يعرف يروح ويجي أحياناً"
+            },
+            {
+              "text": "قَيِّد عالدفتر عندك وان شاء الله بسدِّلك اياهم بس أقبض أول قبضَة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَيِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَيِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

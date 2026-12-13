@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bghryr",
+  "rasm": "بغرير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بغرير",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أكلة مغربية تصنع من الدقيق والماء والخميرةـ ثم تطهى ويضاف إليها من الفوق العسل أو الزبدة أو زيت الزيتون"
+          },
+          "examples": [
+            {
+              "text": "- دارتلنا الشيبانية بَغْرِيرْ بنين.\nأي حضرت لنا الوالدة بَغْرِيرْ لذيذ.\n- شربت آتاي مع بَغْرِيرْ حاميين.\nأي شربت كوب شاي مع بَغْرِيرْ ساخنين."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بغرير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

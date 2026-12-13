@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-atakhr",
+  "rasm": "اتأخر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْأَخَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be late",
+            "deu": "sich verspäten"
+          },
+          "examples": [
+            {
+              "text": "السِّتّ دَيْمَنْ تِتْأَخَّرْ شْوَيَّة نَهَارْ مَى عَنْدَهَة شُغْلْ فِالمَكْتَبْ.",
+              "tr": {
+                "eng": "ṃadam is always a bit late on the days she has work in the offiʕe."
+              }
+            },
+            {
+              "text": "الطَّيَّارَة وِصْلِءَ مِتْأَخَّرَة شْوَيَّة.",
+              "tr": {
+                "eng": "The aeroplane arrived a bit late.",
+                "deu": "Das Flugzeug kam ein bisschen verspätet an."
+              }
+            },
+            {
+              "text": "أَنَى مُتَأَسِّفْ جِدَّنْ عَشَانْ اِتْأَخَّرْتْ.",
+              "tr": {
+                "eng": "I am very sorry that I am late."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʔaxxarˤ",
+      "root": "ء خ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْأَخَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَخَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itqaxxar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

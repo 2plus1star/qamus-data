@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dada",
+  "rasm": "دادا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دادا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دَادَّا (أو إختصارا : الدَّا) = الجد , أبو الأم أو الأب . من اللغة التركية : dede\nتستعمل أيضا كلقب تقديري للأشخاص المسنين و الشخصيات الثورية الجزائرية ."
+          },
+          "examples": [
+            {
+              "text": "وَاشْ رَاهْ دَادَّاكْ ؟ = كيف حال جدّك ؟\nالدَّا الحُوسِينْ = حسين آيت أحمد (سياسي راحل و مناضل ثوري جزائري)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دادا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

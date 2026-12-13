@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-wjh",
+  "rasm": "وجه",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِجِه",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ج ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "face; aspect",
+            "arb": "وَجْه؛ ناحِيَة"
+          },
+          "examples": [
+            {
+              "text": "سبحان الله ما أجمها وِجِهه"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "وْجُوه، وُجُوه"
+      }
+    },
+    {
+      "form": "وَجَّه",
+      "pos": "verb",
+      "root": "و ج ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "direct; guide",
+            "arb": "يُوَجِّه"
+          },
+          "examples": [
+            {
+              "text": "يا أخي بس أغلط وَجِّهني مثل كأني بنتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَجِّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَجِّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وجه",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

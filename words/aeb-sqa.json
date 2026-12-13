@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-sqa",
+  "rasm": "سقا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْقَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to water; to irrigate; to douse",
+            "deu": "tränken; begießen",
+            "fra": "abreuver; arroser; inonder"
+          }
+        },
+        {
+          "def": {
+            "eng": "to give to drink",
+            "deu": "zu trinken geben",
+            "fra": "donner à boire"
+          }
+        }
+      ],
+      "ipa": "sqaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْقَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْقِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 51, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sqaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

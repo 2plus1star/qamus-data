@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-dwbl",
+  "rasm": "دوبل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُوبِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to overtake (a car)",
+            "deu": "(ein Auto) überholen",
+            "fra": "dépasser; doubler (une voiture)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to repeat a class/a school year",
+            "deu": "eine Klasse wiederholen; sitzen bleiben",
+            "fra": "redoubler une classe"
+          }
+        }
+      ],
+      "ipa": "duːbil",
+      "root": "د ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دُوبِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدُوبِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 382 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.duubil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

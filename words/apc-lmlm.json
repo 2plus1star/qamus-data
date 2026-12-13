@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-lmlm",
+  "rasm": "لملم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمْلَم",
+      "pos": "verb",
+      "root": "ل م ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "collect; pick",
+            "arb": "اجتمع؛ التقط"
+          },
+          "examples": [
+            {
+              "text": "لَمْلَم قصاقيص العنب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمْلَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَمْلِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَمْلِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لملم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

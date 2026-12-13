@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "arz-sah-2",
+  "rasm": "ساح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tour; to travel; to roam",
+            "deu": "schmelzen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to melt; to become liquid"
+          }
+        },
+        {
+          "def": {
+            "eng": "to flow; to run"
+          }
+        }
+      ],
+      "ipa": "saːħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ي ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسِيحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tour; to travel"
+          }
+        }
+      ],
+      "ipa": "saːħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسُوحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "سَايِحْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saah_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

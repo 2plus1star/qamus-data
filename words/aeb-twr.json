@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-twr",
+  "rasm": "طور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to develop sth.",
+            "deu": "etw. entwickeln",
+            "fra": "developer qc."
+          }
+        }
+      ],
+      "ipa": "tˤawwir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَوِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَّوِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to develop",
+            "deu": "sich entwickeln",
+            "fra": "se developper"
+          }
+        }
+      ],
+      "ipa": "tˤtˤawwir",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ط و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَّوِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَّوِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tawwir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

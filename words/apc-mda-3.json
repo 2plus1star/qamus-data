@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-mda-3",
+  "rasm": "مضى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَضَى",
+      "pos": "verb",
+      "root": "م ض ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pass; elapse (time); sign"
+          },
+          "examples": [
+            {
+              "text": "خلي أبوك يِمْضِي هون"
+            },
+            {
+              "text": "مَضَى وقت طويل من آخر مرة شفنا بعض فيها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَضَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْضِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْضِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَضَّى",
+      "pos": "verb",
+      "root": "م ض ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "sharpen tools",
+            "arb": "يزيد حدة الأدوات الحادة"
+          },
+          "examples": [
+            {
+              "text": "هيك إِمِّي بتمَضِّي السكينة بالمسن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَضَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَضِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَضِّيي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مضى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

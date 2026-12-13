@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-rke",
+  "rasm": "ركع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْكَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kneel; to genuflect",
+            "deu": "sich hinknien; niederknien; eine Kniebeuge machen",
+            "fra": "s'agenouiller; faire une génuflexion"
+          }
+        }
+      ],
+      "ipa": "rˤkaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْكَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْكَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rkac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

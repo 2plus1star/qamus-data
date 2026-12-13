@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghalt",
+  "rasm": "غالط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَالِطْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "wrong",
+            "deu": "falsch",
+            "fra": "faux"
+          }
+        }
+      ],
+      "ipa": "ɣaːlitˤ",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "غ ل ط",
+      "noun": {
+        "plural": "غَالْطِينْ"
+      }
+    },
+    {
+      "form": "غَالِطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fool; to deceive; to mislead",
+            "deu": "täuschen; zum Narren halten; irreführen",
+            "fra": "tromper; tricher; induire en erreur"
+          }
+        }
+      ],
+      "ipa": "ɣaːlitˤ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "غ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَالِطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَالِطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghaalit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-thss",
+  "rasm": "تحسس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَسَّس",
+      "pos": "verb",
+      "root": "ح س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be allergic to; be sensitive to sth; touch sth cautiously because of darkness or inability to see things",
+            "arb": "يَتَحسَّس"
+          },
+          "examples": [
+            {
+              "text": "همي بتحسسوا من موضوع الخلفة"
+            },
+            {
+              "text": "حاولت أتحسس أشياء الغرفة بالعتمة بس دقمت بالخزانة عشاني مش شايفة"
+            },
+            {
+              "text": "تْحَسَّس جلدي من الكريم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَسَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَسَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تْحَسَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحسس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

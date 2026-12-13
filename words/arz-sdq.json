@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "arz-sdq",
+  "rasm": "سدق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَدَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tell the truth"
+          }
+        }
+      ],
+      "ipa": "sadaʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَدَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْدَقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "سَادِقْ"
+        }
+      }
+    },
+    {
+      "form": "سَدَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to believe"
+          },
+          "examples": [
+            {
+              "text": "أَعْلَنُو اِنُّهُمْ مِشْ مِصَدَّئِينْ الكَلَامْ دَى.",
+              "tr": {
+                "eng": "They announced that they did not believe this."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saddaʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَدَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَدَّقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِسَدَّقْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sadaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

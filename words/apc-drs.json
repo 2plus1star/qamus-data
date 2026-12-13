@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "slug": "apc-drs",
+  "rasm": "درس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lesson",
+            "arb": "دَرْس"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَرْس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lesson",
+            "arb": "دَرْس"
+          },
+          "examples": [
+            {
+              "text": "حفظت دْروسك منيح؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دْرُوس"
+      }
+    },
+    {
+      "form": "دَرَس",
+      "pos": "verb",
+      "root": "د ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "study; grind sth up",
+            "arb": "يَدْرُس؛ يطحن"
+          },
+          "examples": [
+            {
+              "text": "اِدْرُس منيح للامتحان"
+            },
+            {
+              "text": "قسم من القمح دَرَسْناه والقسم الثاني خزناه بقناني زي ماهو بحبه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْرُس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْرُس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَرَّس",
+      "pos": "verb",
+      "root": "د ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "teach",
+            "arb": "يُدَرِّس"
+          },
+          "examples": [
+            {
+              "text": "أبوي بقى يدَرِّس بمدرسة الفاضلية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَرِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَرِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:درس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-lash",
+  "rasm": "لاش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاش",
+      "pos": "verb",
+      "root": "ل و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "go back and forth; loaf around; sting"
+          },
+          "examples": [
+            {
+              "text": "ضله يلوش طول القعدة وما هدا أبداً"
+            },
+            {
+              "text": "الحزين لاشته حية وهو مهود عالسهل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلُوش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لُوش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-dlh",
+  "rasm": "دلح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "spilling sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَلَح",
+      "pos": "verb",
+      "root": "د ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "spill",
+            "arb": "يَسْكِب"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي دَلَح مي عالدَّرج؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْلَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دلح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

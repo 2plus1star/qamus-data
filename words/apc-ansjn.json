@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ansjn",
+  "rasm": "انسجن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْسَجَن",
+      "pos": "verb",
+      "root": "س ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be imprisoned",
+            "arb": "يُسْجَن"
+          },
+          "examples": [
+            {
+              "text": "أخوها الكبير انْسَجَن بتهمة التزوير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْسَجَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسِجِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسِجِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انسجن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

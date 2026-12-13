@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-zhd",
+  "rasm": "زهد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زُهُد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "asceticism",
+            "arb": "زُهُد"
+          },
+          "examples": [
+            {
+              "text": "تعلمت من جوزي الزُّهُد بأمور الدنيا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَهَد",
+      "pos": "verb",
+      "root": "ز ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "be ascetic; live on a very meagre existence"
+          },
+          "examples": [
+            {
+              "text": "مع الوقت الواحد بيضير يِزْهَد بأمور زي هيك وبصير يعتبرها فشخرة مالهاش داعي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَهَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْهَد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْهَد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زهد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

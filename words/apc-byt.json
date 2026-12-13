@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "slug": "apc-byt",
+  "rasm": "بيت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِيت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "house",
+            "arb": "مَنْزِل"
+          },
+          "note": {
+            "eng": "Source: رماضين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَيت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "house",
+            "arb": "مَنْزِل"
+          },
+          "examples": [
+            {
+              "text": "إِذا ماكان العريس مِقْرِش وعنده بِيت أهلي بعطوهوش"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "verse",
+            "arb": "بَيْت شِعِر"
+          },
+          "examples": [
+            {
+              "text": "كل ماحدا عمل عمل شي غلط بيحكيلك بِيت شعر من قصيدة قاريها بهالزمنات"
+            },
+            {
+              "text": "حفظت الأبيات وجاي أسمعها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بْيُوت، أَبْيَات"
+      }
+    },
+    {
+      "form": "بَيَّت",
+      "pos": "verb",
+      "root": "ب ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb sleep (causative)",
+            "arb": "يُنيِّم شخص"
+          },
+          "examples": [
+            {
+              "text": "بدنا نبيِّتهم عنا أخرى أسبوع عشان المحسوم لسة موجود"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَيِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَيِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بيت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

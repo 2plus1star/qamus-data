@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-dght",
+  "rasm": "ضغط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَغِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض غ ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "pressure; the state of being very busy and having several tasks to finish"
+          },
+          "examples": [
+            {
+              "text": "مش طبيعي قديش فيه ضَغِط علي هالفترة اصبروا علي شهر عبين ما أخلص اللي بايدي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ضَغَط",
+      "pos": "verb",
+      "root": "ض غ ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "press; compress; cause high blood pressure; burden sb with many tasks"
+          },
+          "examples": [
+            {
+              "text": "بدي أكون بَضْغَط عليك بدي أخليك براحتك"
+            },
+            {
+              "text": "هالولاد شياطين حسبي الله فيهم ضَغَطوني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَغَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْغَط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِضْغَط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضغط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

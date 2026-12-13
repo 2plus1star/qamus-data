@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mstf",
+  "rasm": "مستف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مستف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني : مُرتب, مُنظّم, مُنسّق, مصفوف بعناية.\nأصلها من اللغة التركية : istif بمعنى تنسيق."
+          },
+          "examples": [
+            {
+              "text": "كُلْشِي مْسَتَّفْ فِي بْلَاصْتُو = كل شيء منظم في مكانه.\nفْنَاجَلْ مْسَتْفِينْ فَالسْنِيوَة = فناجين مصفوفة في الصينية."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مستف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

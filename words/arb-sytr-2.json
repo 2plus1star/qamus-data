@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arb-sytr-2",
+  "rasm": "سيطر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَيْطَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to control (s-b/s-t); to rule (over s-t/s-b)",
+            "deu": "beherrschen (etw./j-n); herrschen (über etw./j-n)"
+          }
+        }
+      ],
+      "ipa": "sajtˤara",
+      "root": "س ي ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَيْطَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَيْطِرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saytara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

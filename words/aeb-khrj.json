@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "aeb-khrj",
+  "rasm": "خرج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرِّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get out; to put out; to place outside; to send out; to issue; to bring out; to take out; to throw out; to turn out (e.g. of a house)",
+            "deu": "hinausschaffen; hinausbringen; aussenden; erlassen; herausholen; herausbringen; hinauswerfen; hinaustreiben (z.B. aus einem Haus)",
+            "fra": "faire sortir; mettre dehors/à l'extérieur; faire quitter; sortir qc."
+          }
+        }
+      ],
+      "ipa": "xarriʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ر ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرِّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَرِّجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْرَجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go out",
+            "deu": "hinausgehen; ausgehen",
+            "fra": "sortir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to leave sth.",
+            "deu": "etw. verlassen",
+            "fra": "partir de qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to abandon sth.",
+            "deu": "sich abwenden von",
+            "fra": "se détourner de qc."
+          }
+        }
+      ],
+      "ipa": "xrˤaʒ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ر ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْرَجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْرُجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 340 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xarrizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-bdl",
+  "rasm": "بدل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَدَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "instead of; in lieu of; substitution"
+          },
+          "examples": [
+            {
+              "text": "شو رأيك توخذ وحدة بَدَل وحدة؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَدَّل",
+      "pos": "verb",
+      "root": "ب د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "change; exhange; change clothes",
+            "arb": "يُغَيِّر؛ يُبَدِّل؛ يُبَدِّل ثياب"
+          },
+          "examples": [
+            {
+              "text": "عادي عنده يبَدِّل ام ولاده بوحدة من الشارع"
+            },
+            {
+              "text": "استنى علي أبدِّل وألحقك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَدَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَدِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَدِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بدل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

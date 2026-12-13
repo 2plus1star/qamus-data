@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-tealj",
+  "rasm": "تعالج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَالِجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to seek medical treatment",
+            "deu": "sich in ärztliche Behandlung begeben",
+            "fra": "recevoir un traitement médical"
+          }
+        }
+      ],
+      "ipa": "tʕaːliʒ",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ع ل ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَالِجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَالِجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tcaalizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

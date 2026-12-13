@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "apc-mrsy",
+  "rasm": "مرسي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مرسي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "thanks (French origin)"
+          },
+          "note": {
+            "eng": "Very common, French influence"
+          },
+          "synonyms": [
+            {
+              "form": "شكرا"
+            },
+            {
+              "form": "يسلمو"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "شكرا"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "مشكور"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "شكرا"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:مرسي",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

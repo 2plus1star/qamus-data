@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arz-shra",
+  "rasm": "صحرة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَحْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "desert",
+            "deu": "Wüste"
+          },
+          "examples": [
+            {
+              "text": "مَكُنْتْشْ فِالصَّحْرَة.",
+              "tr": {
+                "eng": "I was not in the desert.",
+                "deu": "Ich war nicht in der Wüste."
+              }
+            },
+            {
+              "text": "الأَسَارْ ظَهَرِءَ فِوُسْطْ الصَّحْرَة.",
+              "tr": {
+                "eng": "The ruins were revealed in the middle of the desert."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaħra",
+      "root": "ص ح ر",
+      "noun": {
+        "plural": "صَحَارَى"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sahra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "acm-tle",
+  "rasm": "طلع",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِلَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ascend; to go up",
+            "deu": "hinaufsteigen; hinaufgehen; aufsteigen",
+            "spa": "salir; subir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become apparent; to appear",
+            "deu": "sich herausstellen"
+          }
+        }
+      ],
+      "ipa": "tˤilaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِلَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْلَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.tilac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

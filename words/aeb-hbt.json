@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "aeb-hbt",
+  "rasm": "هبط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring down; to make descend",
+            "deu": "hinabbringen; herunterbringen; hinabsteigen machen",
+            "fra": "apporter en bas; descendre; faire descendre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to lower",
+            "deu": "senken",
+            "fra": "baisser"
+          }
+        },
+        {
+          "def": {
+            "eng": "to publish",
+            "deu": "veröffentlichen",
+            "fra": "publier"
+          }
+        }
+      ],
+      "ipa": "habbatˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه ب ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَبَّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هْبَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get off; to get out; to descend; to go/come/get down",
+            "deu": "aussteigen; hinabsteigen; absteigen; herunterkommen",
+            "fra": "descendre"
+          }
+        }
+      ],
+      "ipa": "hbatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ب ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْبَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهْبَطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.habbat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

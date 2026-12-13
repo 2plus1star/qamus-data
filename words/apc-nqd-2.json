@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-nqd-2",
+  "rasm": "نقض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقْض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ق ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "breaking (a promise); reneging on"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَقَض",
+      "pos": "verb",
+      "root": "ن ق ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "break (a promise); renege on"
+          },
+          "examples": [
+            {
+              "text": "اللي بيُنْقُضوا العهود همي اليهود وأنا من أول قلبي حاسسني إِنَّك يهودي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْقُض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْقُض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نقض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

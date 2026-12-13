@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-hwa-2",
+  "rasm": "هوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هوَى",
+      "pos": "verb",
+      "root": "ه و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; beat",
+            "arb": "يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "اِهْوِيه بالشاحوط بلكي بتأدب قليل هالأدب"
+            },
+            {
+              "text": "هوى عليها بالنبوت وزرَّقلها جسمها تزريق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هوَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْوِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْوِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَوَّى",
+      "pos": "verb",
+      "root": "ه و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ventilate",
+            "arb": "يفسح مجال لدخول الهواء"
+          },
+          "examples": [
+            {
+              "text": "هَوَّى الدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهوِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هوِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هوى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

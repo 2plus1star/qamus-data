@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hta",
+  "rasm": "حطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حطة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني :\n1- هيئة ، مظهر .\n2- أنيق ، بالفرنسية : à la mode ومنه الفعل يْحَطْطْ = يرتدي أفخم الثياب .\n3- حطّة = رائع ، ممتاز (مرادف = حَالَا)"
+          },
+          "examples": [
+            {
+              "text": "1- الكُورْ تَاعُو خْشِينْ عَنْدُو حَطَّة تَاعْ بُوشِي = جسمه ضخم لديه هيئة جزّار (قصّاب).\n2- لْيُومْ رَاكْ حَطَّة خُو = اليوم انت أنيق جدا في لباسك صديقي .\n3- جْوّْزْنَا فَاكُونْصْ حَطَّة = قضينا عطلة رائعة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

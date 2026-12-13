@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-rd",
+  "rasm": "رد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدّ",
+      "pos": "verb",
+      "root": "ر د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "answer; follow sb's advice; close sth partially; hook up; make up (when two people broke up)"
+          },
+          "examples": [
+            {
+              "text": "أحمد بيردَّش علي بس أنصحه عشان الدخان"
+            },
+            {
+              "text": "رُد الباب بلاش ما يدخل الهسهس هلا"
+            },
+            {
+              "text": "مصطفى ردني غيابي بعد ما طلقني طلقة وحدة بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُدّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "answer; reply"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

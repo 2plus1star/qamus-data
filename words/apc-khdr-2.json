@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-khdr-2",
+  "rasm": "خضر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْضَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become green",
+            "deu": "grün werden",
+            "spa": "ponerse verde"
+          }
+        }
+      ],
+      "ipa": "xdˤarr",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "خ ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْضَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْضَرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.xdarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

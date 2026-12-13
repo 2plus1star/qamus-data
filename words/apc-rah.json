@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-rah",
+  "rasm": "راح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاح",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "future particle"
+      },
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "will",
+            "arb": "سوف"
+          },
+          "examples": [
+            {
+              "text": "راح أحكي مع مدير المخيَّم بخصوص الوفد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَاح",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "pseudo-verb"
+      },
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "nearly; it was about to",
+            "arb": "كاد"
+          },
+          "examples": [
+            {
+              "text": "بعطه بالسكينة وبزز مصارينه راح ما يموت الزلمة بين ايديه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَاح",
+      "pos": "verb",
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يذهب"
+          },
+          "examples": [
+            {
+              "text": "هسَّع بروحله استنى علي شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُوح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُوح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:راح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "slug": "aeb-eml",
+  "rasm": "عمل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rely on; to count on; to count upon; to depend on; to lean on sb. for help",
+            "deu": "sich verlassen auf; zählen auf; sich stützen auf; abhängig sein von; sich auf j-s Hilfe verlassen",
+            "fra": "compter sur; s'appuyer sur"
+          }
+        }
+      ],
+      "ipa": "ʕammil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَمِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عْمَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to do; to make; to cause; to generate",
+            "deu": "tun; machen; verursachen",
+            "fra": "faire; causer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pretend to do sth.; to pretend to be sb./sth.",
+            "deu": "vorgeben; etw. zu tun; vorgeben j-m/etw. zu sein",
+            "fra": "prétendre à faire qc.; prétendre à être qn./qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to treat sb. badly",
+            "deu": "j-n schlecht behandeln",
+            "fra": "traiter qn. mal"
+          }
+        }
+      ],
+      "ipa": "ʕmal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْمَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْمِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rely on; to depend on; to count on",
+            "deu": "sich verlassen auf; abhängen von; zählen auf",
+            "fra": "compter sur; dépendre de"
+          }
+        }
+      ],
+      "ipa": "ʕammil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَمِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 334 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cammil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

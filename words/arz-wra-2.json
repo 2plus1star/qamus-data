@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-wra-2",
+  "rasm": "ورى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَرَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show",
+            "deu": "zeigen"
+          },
+          "examples": [
+            {
+              "text": "بِتْوَرِّينِي خَتِمْهَة الجِدِيدْ.",
+              "tr": {
+                "eng": "She is showing me her new ring."
+              }
+            },
+            {
+              "text": "الأُسْتَازْ وَرَّة الطُّلَّابْ الصُّوَرْ اِلِّي خَدْهَة فِالرِّحْلَة.",
+              "tr": {
+                "eng": "The professor showed the students the pictures he took on the journey."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "warra",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَرَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَرِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.warra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-nql",
+  "rasm": "نقل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to move; to transfer"
+          },
+          "examples": [
+            {
+              "text": "بِتِحْمِي أَأْنِعِءَ الوَجْهْ مِنْ التَّعَرُّضْ لِمُسَبِّبَاتْ الأَمْرَاضْ المَنْؤُولَة بِالهَوَة.",
+              "tr": {
+                "eng": "Face masks protect against exposure to airborne pathogens."
+              }
+            },
+            {
+              "text": "اِزَّايْ نَأْلْ الصُّوَرْ مِنْ التِّلِفَونْ لِالكُمْبِيُوتَرْ؟",
+              "tr": {
+                "eng": "How are the pictures transported from the phone to the computer?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naʔal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْقِلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَنْقُولْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naqal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

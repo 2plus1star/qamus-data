@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-athna",
+  "rasm": "أثنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَثْنَى",
+      "pos": "verb",
+      "root": "ث ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise; compliment",
+            "arb": "يَمْدَح؛ يُطرِي على"
+          },
+          "examples": [
+            {
+              "text": "بيحكوا بالدعاء \"أنت كما أَثنَيت على نفسك\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَثْنَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِثْنِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِثْنِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أثنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

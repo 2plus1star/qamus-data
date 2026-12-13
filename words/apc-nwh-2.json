@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nwh-2",
+  "rasm": "نوه",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَّه",
+      "pos": "verb",
+      "root": "ن و ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "note sth"
+          },
+          "examples": [
+            {
+              "text": "حابب أنَوِّه عموضوع انه مش مهم كلكم تيجيكم نفس الأعراض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَوِّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَوِّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نوه",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

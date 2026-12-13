@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tklm",
+  "rasm": "تكلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْكَلَّم",
+      "pos": "verb",
+      "root": "ك ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "talk; speak",
+            "arb": "يَتَحدَّث"
+          },
+          "examples": [
+            {
+              "text": "كل واحد يِتْكَلَّم عن حاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْكَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْكَلَّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تكلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

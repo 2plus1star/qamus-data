@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rm",
+  "rasm": "رم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمّ",
+      "pos": "verb",
+      "root": "ر م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "eat food off the ground; eat many small snacks between the meals",
+            "arb": "ياكل من الأرض أو يرعى"
+          },
+          "examples": [
+            {
+              "text": "دشره لحاله بيرُم من الخبز المفتفت عالارض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

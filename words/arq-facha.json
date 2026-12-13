@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-facha",
+  "rasm": "فاچة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فاچة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فَاچَّة (فَاتْشَة) = الوجه . من اللغة الإيطالية : faccia\nمرادف : فِيقُورَة* ،كْمَّارَة ، وْجَهْ ، وْچَْ (وْتْشْ) ، خَلْقَة ...\n*ق=g"
+          },
+          "examples": [
+            {
+              "text": "بَايْنْ مْالفَاچَّة نْتَاعُو خْدَّاعْ = صفة الخداع بادية على وجهه ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فاچة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

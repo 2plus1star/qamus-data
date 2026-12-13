@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-bstr",
+  "rasm": "بستر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَسْتَر",
+      "pos": "verb",
+      "root": "ب س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "pasteurize; subject milk to a process of partial sterilization by heating it in order to improve its quality and make it safe for consumption."
+          },
+          "examples": [
+            {
+              "text": "المصانع بيبَسْتِروه وببكتوه أحسن وأضمن من اللي بينباع بالشوارع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَسْتَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَسْتِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَسْتِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بستر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

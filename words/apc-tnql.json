@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tnql",
+  "rasm": "تنقل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنَقُّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "moving from one place to another",
+            "arb": "تَنَقُّل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْنَقَّل",
+      "pos": "verb",
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "move from one place to another"
+          },
+          "examples": [
+            {
+              "text": "بحبش أضل أتْنَقَّل بين الوظايف والأماكن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَقَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَقَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَقَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنقل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-katb",
+  "rasm": "كاتب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَاتِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ك ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "writing"
+          },
+          "examples": [
+            {
+              "text": "بقيت بالزمانات كاتِب قصة قصيرة عدفتر مخبيه ورا الكعاكيش اللي بالغرفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَاتِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "writer",
+            "arb": "كاتِب"
+          },
+          "examples": [
+            {
+              "text": "د.إِبراهيم نصر الله كاتِب فلسطيني عظيم وملهم جداً"
+            },
+            {
+              "text": "اشتركة برابطة الكُتّاب الفلسطينيين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "كُتَّاب"
+      }
+    },
+    {
+      "form": "كَاتَب",
+      "pos": "verb",
+      "root": "ك ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "write to one another; carry on a correspondence"
+          },
+          "examples": [
+            {
+              "text": "لما كنت بدرس بلبنان بقيت أكاتِب دار نشر عشان تنشرلي كتابي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَاتَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَاتِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَاتِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كاتب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

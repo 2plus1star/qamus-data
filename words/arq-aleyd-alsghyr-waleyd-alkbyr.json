@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-aleyd-alsghyr-waleyd-alkbyr",
+  "rasm": "العيد الصغير والعيد الكبير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "العيد الصغير والعيد الكبير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "العيد الصغير هو عيد الفطر, والعيد الكبير هو عيد الأضحى."
+          },
+          "examples": [
+            {
+              "text": "واش غادي تدير العيد الصغير؟\nذبحنا كبش في العيد الكبير."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:العيد الصغير والعيد الكبير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

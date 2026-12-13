@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-qsd-2",
+  "rasm": "قصد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصَدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plan (sth); to intend",
+            "deu": "planen; vorhaben"
+          }
+        }
+      ],
+      "ipa": "qasˤada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ص د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْصِدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qasada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-rfd",
+  "rasm": "رفض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَفِض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ف ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "refusal; rejection",
+            "arb": "رَفْض"
+          },
+          "examples": [
+            {
+              "text": "قدمت عتصريح وإِجاني رَفِض بسبب أنه اخوي أسير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَفَض",
+      "pos": "verb",
+      "root": "ر ف ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "refuse; reject",
+            "arb": "يَرْفُض"
+          },
+          "examples": [
+            {
+              "text": "كان يجيها كثير عرسان بس ضلتها ترفُض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْفُض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْفُض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رفض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arb-zem-2",
+  "rasm": "زعم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَعَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to claim; to maintain",
+            "deu": "behaupten; vorgeben"
+          }
+        }
+      ],
+      "ipa": "zaʕama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ع م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَعَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَزْعَمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَعْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "allegation; claim"
+          }
+        }
+      ],
+      "ipa": "zaʕm",
+      "root": "ز ع م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.zacama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

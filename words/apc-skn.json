@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "slug": "apc-skn",
+  "rasm": "سكن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكَن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "ash",
+            "arb": "رماد مخلفّات الجفت"
+          },
+          "examples": [
+            {
+              "text": "بنحط السَّكَن جوا الطّابون"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "accommodation",
+            "arb": "سَكَن"
+          },
+          "examples": [
+            {
+              "text": "مارح يكون عندي سَكَن أول أسبوعين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَكَن",
+      "pos": "verb",
+      "root": "س ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "calm; calm down; live; be domiciled",
+            "arb": "يَهْدَأ؛ يَسْكُن"
+          },
+          "examples": [
+            {
+              "text": "اِسْكُن تلا مشاوي الدلعب كثير أقربلك هيك عشغلك"
+            },
+            {
+              "text": "لمّا سَكَن وجعي حسيت فيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْكُن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْكُن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَكَّن",
+      "pos": "verb",
+      "root": "س ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "calm sth; calm sth down (causative); allow sb to live somwehere; house sb",
+            "arb": "يُهَدِّئ؛ يُسَكِّن"
+          },
+          "examples": [
+            {
+              "text": "بدي دوا يسَكِِّن وجع الأسنان، أسناني بتضرب علي من الصبح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَكِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَكِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سكن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

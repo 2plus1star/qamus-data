@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "aeb-ela-3",
+  "rasm": "علا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْلَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "on; about; concerning",
+            "deu": "auf; über; gegen; wegen; betreffs",
+            "fra": "sur; à propos de; concernant"
+          }
+        }
+      ],
+      "ipa": "ʕlaː",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ع ل ي"
+    },
+    {
+      "form": "عْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "sich erheben über"
+          }
+        }
+      ],
+      "ipa": "ʕlaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْلَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 10, p. 626 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 362 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.claa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

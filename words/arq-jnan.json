@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jnan",
+  "rasm": "جنان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جنان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الـجّنانْ (جـمعها: الجنانات) = البستان.. وفي المعجم العربي: الـجنة = الحديقة ذات الشجر ج جِنان وجَـنّات."
+          },
+          "examples": [
+            {
+              "text": "جنان جدي مْعَمّر بالشْجُر تع التفاح = حقل جدي مليء بأشجار التفاح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جنان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

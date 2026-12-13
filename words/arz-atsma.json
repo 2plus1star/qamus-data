@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-atsma",
+  "rasm": "اتسمى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْسَمَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be called",
+            "deu": "genannt werden"
+          },
+          "examples": [
+            {
+              "text": "كُبْرِي أَصْرْ النِّيلْ اِتْسَمَّة بِالاِسْمْ دَى عَشَانْ كَانْ فِيهْ أَصْرْ كِبِيرْ عَلَة النِّيلْ.",
+              "tr": {
+                "eng": "Qasr El-Nil Bridge was named after a large palace overlooking the Nile."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itsamma",
+      "root": "س م ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْسَمَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَمَّى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْسَمَّى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsamma_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

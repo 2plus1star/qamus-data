@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ed",
+  "rasm": "عد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدّ",
+      "pos": "verb",
+      "root": "ع د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "count; consider; assume",
+            "arb": "يعُد"
+          },
+          "examples": [
+            {
+              "text": "عِد كم حبة فيه بالعلبة عشان أشوف بيكفي ولا أجيب أخرى معي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hsna-fy-sna",
+  "rasm": "حسنة في سنة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حسنة في سنة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : نادرا, بشكل إستثنائي.\nعبارة أخرى مرادفة : مَرَّة فَ الفَالْ."
+          },
+          "examples": [
+            {
+              "text": "مَلِّي تْغَرَّبْ وَلِّينَا نْشُوفُوهْ حَسْنَة فِي سْنَة = منذ أن هاجر أصبحنا لا نراه إلّا نادرا."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حسنة في سنة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

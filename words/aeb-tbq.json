@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "aeb-tbq",
+  "rasm": "طبق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to apply",
+            "deu": "anwenden; umsetzen",
+            "fra": "appliquer"
+          }
+        }
+      ],
+      "ipa": "tˤabbaq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ب ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَبَّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طْبَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tray",
+            "deu": "Tablett",
+            "fra": "plateau"
+          }
+        }
+      ],
+      "ipa": "tˤbaq",
+      "root": "ط ب ق",
+      "noun": {
+        "plural": "طْبَقَّاتْ"
+      }
+    },
+    {
+      "form": "طْبَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "(Tür) ins Schloss werfen; (Metallstück) glattschmieden"
+          }
+        }
+      ],
+      "ipa": "tˤbaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ب ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْبَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْبُقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 593 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 340 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tabbaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

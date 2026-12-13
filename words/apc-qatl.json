@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-qatl",
+  "rasm": "قاتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاتَل",
+      "pos": "verb",
+      "root": "ق ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "fight (with weapons)"
+          },
+          "examples": [
+            {
+              "text": "مش رايحة أقاتِلهم بالقناوي والقباقيب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاتَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَاتِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَاتِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

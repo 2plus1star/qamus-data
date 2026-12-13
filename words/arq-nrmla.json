@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-nrmla",
+  "rasm": "نرملة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نرملة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية يستعملها المثقفون على مواقع التواصل الإجتماعي لوصف ظاهرة التطبيع مع الأمر الغير عادي أو المستنكر .\nاول من إستعمل الكلمة هو السيّد نسيم براهيمي على صفحته في الفايسبوك و بعدها زحفت الكلمة الى قاموس الدارجة المهذّبة .\nنَرْمَلَة مشتقة من نُورْمَالْ أي عادي, و هي كلمة فرنسية normal تستعمل كثيرا في الدارجة الجزائرية لتتفيه الأشياء و تقبلها كأمر طبيعي ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نرملة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

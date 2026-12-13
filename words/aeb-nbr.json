@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-nbr",
+  "rasm": "نبر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to say bad things about sb./sth.; to gossip about sb./sth.; to criticize(sb./sth.)",
+            "deu": "schlecht reden über j-n/etw.; lästern über j-n/etw.; j-n/etw kritisieren",
+            "fra": "dire du mal de qn./qc.; dénigrer qn./qc.; critiquer qn./qc."
+          }
+        }
+      ],
+      "ipa": "nabbarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَبَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nabbar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

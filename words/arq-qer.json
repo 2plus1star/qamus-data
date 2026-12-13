@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qer",
+  "rasm": "قعر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قعر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قعر الشيئ اخره وتسخدم غالبا للإشارة إلى مؤخرة الانسان ."
+          },
+          "examples": [
+            {
+              "text": "هي فلانه قعرها كبيييير ه\nهي فلانه مكوتها كبيرره"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قعر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-wsha-2",
+  "rasm": "وشى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَشَى",
+      "pos": "verb",
+      "root": "و ش ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "snitch"
+          },
+          "examples": [
+            {
+              "text": "نصيحتي إِلك اوشِي فيهم كلهم واللي باعك بيعه!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَشَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوشِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوشِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وشى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

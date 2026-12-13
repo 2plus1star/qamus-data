@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arb-tqdm-2",
+  "rasm": "تقدم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَقَدَّمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go ahead; to move forward; to go forward",
+            "deu": "vorgehen; vorwärts gehen; nach vorne gehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to precede (s-o/s-t); to go before (s.o./s.th.)",
+            "deu": "vorangehen; vorgehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be older (than); to belong to an earlier time",
+            "deu": "älter sein (als); in eine frühere Zeit gehören"
+          }
+        },
+        {
+          "def": {
+            "eng": "to make progress; to advance",
+            "deu": "Fortschritte machen; vorankommen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to proceed (towards s-b/s-t); to come closer (to s-b/s-t); to move nearer (to s-b/s-t); to approach (s.o./s.th.)",
+            "deu": "vorankommen; näher kommen"
+          }
+        }
+      ],
+      "ipa": "taqaddama",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَقَدَّمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَقَدَّمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَقَدُّمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "advance; progression; progress"
+          }
+        },
+        {
+          "def": {
+            "eng": "precedence; priority"
+          }
+        }
+      ],
+      "ipa": "taqaddum",
+      "root": "ق د م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.taqaddama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

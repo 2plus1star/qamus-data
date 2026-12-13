@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "arz-ntq",
+  "rasm": "نطق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَطَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak; to utter; to pronounce"
+          },
+          "examples": [
+            {
+              "text": "اِتْصَدْمُو مَعَة بَعْضْ وِمَحَدّشْ فِيهُمْ نَطَأْ بِكِلْمَة تَانِي.",
+              "tr": {
+                "eng": "They clashed and none of them said anything anymore."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "natˤaʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ط ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَطَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْطَقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَنْطُوقْ",
+          "اسم الفاعل": "نَاطِقْ"
+        }
+      }
+    },
+    {
+      "form": "نُطْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pronunciation",
+            "deu": "Aussprache"
+          },
+          "examples": [
+            {
+              "text": "لَوْ سَمَحْتُو، كُنْتْ عَيْزَة أَعْرَفْ الحَجَاتْ دِي نُطْأَهَة زَّايْ. لَوْ حَدّ عَارِفْ يِكْتِبْلِي بِالتَّشْكِيلْ.",
+              "tr": {
+                "eng": "Please, I wanted to know how you pronounce these things. If somebody knows could he write it for me with vowel signs."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nutˤʔ",
+      "root": "ن ط ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nata_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

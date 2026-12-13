@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hjm-2",
+  "rasm": "هجم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَجَم",
+      "pos": "verb",
+      "root": "ه ج م",
+      "senses": [
+        {
+          "def": {
+            "eng": "attack sb (unexpectedly and/or quickly)"
+          },
+          "examples": [
+            {
+              "text": "هَجْمَت عليه نحرته بوس المسكين مش قادر يتنفس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَجَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهْجُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُهْجُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هجم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

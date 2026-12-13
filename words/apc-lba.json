@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-lba",
+  "rasm": "لبى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبَّى",
+      "pos": "verb",
+      "root": "ل ب ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "comply with sb's requests and do whatever he wants; say \"labbayk allahumma labbayk (I respond to Your call O Allah!)"
+          },
+          "examples": [
+            {
+              "text": "بديش مرة قارحة وعنيدة تضلها تجاقر وتعاند فيني. بدي مرة مطيعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَبِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَبِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لبى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-nqt",
+  "rasm": "نقط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَّط",
+      "pos": "verb",
+      "root": "ن ق ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "give money as a gift to the people who celebrate their wedding, graduation or giving birth to a baby, etc.",
+            "arb": "يعطي مال كهدية للمتزوجين أو الخريجين حديثا"
+          },
+          "examples": [
+            {
+              "text": "بقى بده يروح عالعرس وكان بده ينَقِّط بحدود ال 100 شيكل بس أنا ماخليته لا يروح ولا ينقِّط"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "dribble",
+            "arb": "يُسرِّب ماء"
+          },
+          "examples": [
+            {
+              "text": "المي كانت بتنقط من فوق روسنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَقِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَقِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نقط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

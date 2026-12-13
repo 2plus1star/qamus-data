@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-hwd",
+  "rasm": "حود",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn; to change direction",
+            "deu": "drehen; wenden"
+          }
+        }
+      ],
+      "ipa": "ħawad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْوِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَوِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn",
+            "deu": "sich drehen; sich wenden; abbiegen; einbiegen"
+          },
+          "examples": [
+            {
+              "text": "حَوِّدْ عَالشِّمَالْ!",
+              "tr": {
+                "eng": "Turn left!",
+                "deu": "Bieg nach links ab!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to drop in on"
+          }
+        }
+      ],
+      "ipa": "ħawwid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَوِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hawad_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "apc-esr",
+  "rasm": "عسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُسُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "difficulty",
+            "arb": "صُعُوبَة"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَسَّر",
+      "pos": "verb",
+      "root": "ع س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth difficult to achieve"
+          },
+          "examples": [
+            {
+              "text": "يارب سهِّل ولا تعَسِّر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَسَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَسِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَسِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِسِر",
+      "pos": "verb",
+      "root": "ع س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "become difficult to achieve"
+          },
+          "examples": [
+            {
+              "text": "لمّا تحِس الموضوع يِعْسَر هيك صير اقرأ آية الكرسي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِسِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْسَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْسَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

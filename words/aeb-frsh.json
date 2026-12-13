@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-frsh",
+  "rasm": "فرش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make the bed",
+            "deu": "das Bett machen",
+            "fra": "faire le lit"
+          }
+        }
+      ],
+      "ipa": "farˤrˤiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرِّشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرْشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bed",
+            "deu": "Bett",
+            "fra": "lit"
+          }
+        }
+      ],
+      "ipa": "farˤʃ",
+      "root": "ف ر ش",
+      "noun": {
+        "plural": "فْرُوشَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 53 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 306, p. 317, p. 463, p. 630 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farrish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

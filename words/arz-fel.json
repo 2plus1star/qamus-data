@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-fel",
+  "rasm": "فعل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَعَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to act; to do"
+          }
+        }
+      ],
+      "ipa": "faʕal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَعَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْعَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِعْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "verb",
+            "deu": "Verb"
+          },
+          "examples": [
+            {
+              "text": "اِنْفِي الأَفْعَالْ دِي!",
+              "tr": {
+                "eng": "Negate these verbs!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fiʕl",
+      "root": "ف ع ل",
+      "noun": {
+        "plural": "اَفْعَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.facal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

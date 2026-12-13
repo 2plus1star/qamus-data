@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-ryq",
+  "rasm": "ريق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِيق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "saliva",
+            "arb": "لُعاب"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَيَّق",
+      "pos": "verb",
+      "root": "ر ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "crave for",
+            "arb": "يَشْتَهِي"
+          },
+          "examples": [
+            {
+              "text": "رَيِّق على فاصوليا شو أعملك؟ أزرعلك شتلة براسي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَيَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَيِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَيِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ريق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

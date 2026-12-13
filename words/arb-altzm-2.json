@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-altzm-2",
+  "rasm": "التزم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَزَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stick (to sth); to stay (with sth); to observe (sth)",
+            "deu": "sich halten (an etw.); beachten (etw.)"
+          }
+        }
+      ],
+      "ipa": "ʔiltazama",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ل ز م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَزَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلْتَزِمُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.iltazama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

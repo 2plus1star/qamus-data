@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-wtr",
+  "rasm": "وتر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِتِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "Witr is an Islamic prayer (salat) that is performed at night after Isha (night-time prayer) or before fajr (dawn prayer)."
+          },
+          "examples": [
+            {
+              "text": "طلعنا بعد العشا عطول يادوبمي صليت العشا الفرض. مالحقتش أصلي الوِتِر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَتَـر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cord; sting",
+            "arb": "وَتَـر"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَوْتَار"
+      }
+    },
+    {
+      "form": "وَتَّر",
+      "pos": "verb",
+      "root": "و ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb worried; cause worry to sb; make sb nervous"
+          },
+          "examples": [
+            {
+              "text": "وَتَّرني وهو ضله رايح جاي بالممر. أعصابي مش مستحملة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَتَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَتِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَتِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وتر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

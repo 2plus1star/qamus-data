@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "slug": "apc-elm",
+  "rasm": "علم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِلِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "knowledge",
+            "arb": "عِلْم"
+          },
+          "examples": [
+            {
+              "text": "أستاذ نزار عنده عِلِم واسع اسم الله"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عُلُوم"
+      }
+    },
+    {
+      "form": "عَلَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "flag; leading-figure; notable",
+            "arb": "عَلَم"
+          },
+          "examples": [
+            {
+              "text": "ليش راسمين عالعَلَم نجمة؟"
+            },
+            {
+              "text": "هذول من أعْلام البلد لازم نحترمهم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْلَام"
+      }
+    },
+    {
+      "form": "عَلَّم",
+      "pos": "verb",
+      "root": "ع ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "teach",
+            "arb": "يُعَلِّم"
+          },
+          "examples": [
+            {
+              "text": "اجيبت أعلمها كيف تطبِّق المقلوبة"
+            },
+            {
+              "text": "عَلِّمني كيف أقُص حجر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَلِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:علم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-haz-3",
+  "rasm": "حاز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَازْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to block",
+            "deu": "blockieren",
+            "fra": "bloquer"
+          }
+        }
+      ],
+      "ipa": "ħaːz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَازْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحُوزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 22 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haaz_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

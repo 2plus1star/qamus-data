@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "apc-wed",
+  "rasm": "وعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَعِد",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "و ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "I promise!",
+            "arb": "أعِدُك!"
+          },
+          "examples": [
+            {
+              "text": "رح أتغير عشانك. وَعِد!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَعِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "promise",
+            "arb": "وَعْد"
+          },
+          "examples": [
+            {
+              "text": "لاتضلك تعطي وُعُود وأنت مش قدها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "وُعُود"
+      }
+    },
+    {
+      "form": "وَعَد",
+      "pos": "verb",
+      "root": "و ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "promise",
+            "arb": "يَعِد"
+          },
+          "examples": [
+            {
+              "text": "مية مرة وعدتني وأخلفت. بحبش الزلمة اللي بيضل يوعِد ويخلف"
+            },
+            {
+              "text": "اوعِدني ما تتخلى عني أبداً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَعَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوعِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوعِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

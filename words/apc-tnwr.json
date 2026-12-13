@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-tnwr",
+  "rasm": "تنور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنُّور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ت ن ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "Tandoor; Tannour",
+            "arb": "فرن التنُّور"
+          },
+          "examples": [
+            {
+              "text": "بتعرف ستك تخبزلنا خبز تَنُّور؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْنَوَّر",
+      "pos": "verb",
+      "root": "ن و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be enlightened"
+          },
+          "examples": [
+            {
+              "text": "حابب أتْنَوَّر أكثر نَوِّرني من فضلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَوَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

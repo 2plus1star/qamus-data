@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-mqt",
+  "rasm": "مقت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَقِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ق ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "distress; sadness",
+            "arb": "كدر؛ حزن"
+          },
+          "examples": [
+            {
+              "text": "شو هالعيشة اللي كلها مَقَِت بمَقَِت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَقَت",
+      "pos": "verb",
+      "root": "م ق ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "distress sb; sadden sb; bother sb",
+            "arb": "يحزن؛ يكدِّر شخص"
+          },
+          "examples": [
+            {
+              "text": "يا الله منه مَقَتْنِي وقهرني عقلبي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَقَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْقُت، يِمْقُت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْقُت، اِمْقُت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مقت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

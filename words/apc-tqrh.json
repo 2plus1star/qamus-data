@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-tqrh",
+  "rasm": "تقرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَقَرُّح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "ulceration; blister"
+          },
+          "examples": [
+            {
+              "text": "عندي شوية تْقَرُّحات رح تروح مع الوقت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْقَرَّح",
+      "pos": "verb",
+      "root": "ق ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "become sore; be ulcerous",
+            "arb": "يَتَقَرَّح"
+          },
+          "examples": [
+            {
+              "text": "تْقَرَّح الجرح والله لا يورجيك كيف صار لونه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَرَّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقرح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

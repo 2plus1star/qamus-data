@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hrg-aw-hrg",
+  "rasm": "حرڭ او حرگ",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حرڭ او حرگ",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "و تعني هاجر بطريقة غير شرعية .\nالحراڭا/الحرايݣية = المهاجرين غير الشرعيون"
+          },
+          "examples": [
+            {
+              "text": "واش ها تحرݣ\n=هل ستهاجر بطريقة غير شرعية."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حرڭ او حرگ",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

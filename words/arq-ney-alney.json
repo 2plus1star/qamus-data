@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ney-alney",
+  "rasm": "نعي النعي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نعي النعي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح يستعمل في ولاية تبسة وبالضبط في مقهى الفلوس كلقب لشمس الصيدلي"
+          },
+          "examples": [
+            {
+              "text": "لقد أتى النعي\nبمعنى لقد أتى شمس الصيدلي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نعي النعي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

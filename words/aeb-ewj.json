@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-ewj",
+  "rasm": "عوج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوِّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bend; to crook",
+            "deu": "biegen; krümmen",
+            "fra": "tordre; courber"
+          }
+        }
+      ],
+      "ipa": "ʕawwiʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع و ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوِّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَوِّجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُوجْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "gerkrümmt; gebückt; gebeugt"
+          }
+        }
+      ],
+      "ipa": "ʕuːʒ",
+      "root": "ع و ج"
+    },
+    {
+      "form": "عْوَجْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "twist; bend(ing); crookedness",
+            "deu": "Verdrehung; Biegung; Krümmung",
+            "fra": "torsion; courbure; sinuosité"
+          }
+        },
+        {
+          "def": {
+            "eng": "sloppiness",
+            "deu": "Schlamperei",
+            "fra": "négligence"
+          }
+        },
+        {
+          "def": {
+            "eng": "deception; crookedness; twistedness; immorality; deviation (from what is right); wrong",
+            "deu": "Falschheit; Verworfenheit; Amoralität; Abweichung (vom Rechten); Unrecht",
+            "fra": "fausseté; dépravation; immoralité; déviation (de ce qui est juste); tort"
+          }
+        }
+      ],
+      "ipa": "ʕwaʒ",
+      "root": "ع و ج"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 445, p. 505 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cawwizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

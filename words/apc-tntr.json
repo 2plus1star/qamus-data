@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tntr",
+  "rasm": "طنطر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَنْطَر",
+      "pos": "verb",
+      "root": "ط ن ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "heap; fill sth to the max",
+            "arb": "راكَم"
+          },
+          "note": {
+            "eng": "Source: رام الله > عين عريك"
+          },
+          "examples": [
+            {
+              "text": "طَنْطَر الحرامات فوق بعض بدون تسفيط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَنْطَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَنْطِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَنْطِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طنطر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

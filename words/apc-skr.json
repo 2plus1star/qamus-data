@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "slug": "apc-skr",
+  "rasm": "سكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُكُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "drinking alcohol",
+            "arb": "شُرُب خمر"
+          },
+          "examples": [
+            {
+              "text": "شفت الخلاعة والسُّكُر بعيني لمابقيت بالفندق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سُكَّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "sugar",
+            "arb": "سُكَّر"
+          },
+          "note": {
+            "eng": "mass noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سِكَّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "sugar",
+            "arb": "سُكَّر"
+          },
+          "note": {
+            "eng": "mass noun; Source: بدُّو (قرى القدس)"
+          },
+          "examples": [
+            {
+              "text": "حطلي ملعقتين سِكَّر عالشاي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سِكِر",
+      "pos": "verb",
+      "root": "س ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "get drunk",
+            "arb": "يشرب خمر"
+          },
+          "examples": [
+            {
+              "text": "ليش ناوي الأخ يِسْكَر؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِكِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْكَر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَكَّر",
+      "pos": "verb",
+      "root": "س ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "close; shut",
+            "arb": "يُغْلِق"
+          },
+          "examples": [
+            {
+              "text": "سكِّر الباب بالدِّرْباس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَكِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَكِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

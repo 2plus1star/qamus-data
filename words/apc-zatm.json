@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zatm",
+  "rasm": "زاطم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَاطَم",
+      "pos": "verb",
+      "root": "ز ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "act meanly towards sth/sb",
+            "arb": "يتعامل بلؤم تجاه شخص ما"
+          },
+          "examples": [
+            {
+              "text": "ماله بيزاطِم مْزاطَمِة؟ أنو اللي دعس عذنبه؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَاطَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَاطِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَاطِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زاطم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

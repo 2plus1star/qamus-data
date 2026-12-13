@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-dlsh",
+  "rasm": "دلش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plunge"
+          },
+          "examples": [
+            {
+              "text": "الجَدَعْ دَلَشْ فِي التِّرْعَة.",
+              "tr": {
+                "eng": "The young man plunged into the canal."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dalaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ل ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dalash_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-rja-2",
+  "rasm": "رجا",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَجَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wish; to hope (for)"
+          },
+          "examples": [
+            {
+              "text": "أَشْكُرْكُمْ مَرَّى تَنْيَة وِئَرْجُو لِيكُمْ كُلّ نَجَاحْ.",
+              "tr": {
+                "eng": "I thank you again and wish you all succeess."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to implore"
+          },
+          "examples": [
+            {
+              "text": "أَرْجُوكْ مَتْؤُلْشْ كِدَة!",
+              "tr": {
+                "eng": "I implore you, don't say this!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rˤaga",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَجَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْجُو"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.raga_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

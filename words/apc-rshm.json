@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-rshm",
+  "rasm": "رشم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَشِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "a lot of writing"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَشَم",
+      "pos": "verb",
+      "root": "ر ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "fill sth with writing",
+            "arb": "يملأ شيء بالكتابة"
+          },
+          "examples": [
+            {
+              "text": "الأستاذ بقى يدخل عالدرس ويُرْشُم اللوح كله ولا حدا فينا فاهم شي ولا عارف وين الله حاطه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَشَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْشُم، يُرْشُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْشُم، اُرْشُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رشم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

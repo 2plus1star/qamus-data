@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-adthd",
+  "rasm": "اضطهد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِضْطَهَد",
+      "pos": "verb",
+      "root": "ض ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppress",
+            "arb": "يَضْطَهِد"
+          },
+          "note": {
+            "eng": "devoicing"
+          },
+          "examples": [
+            {
+              "text": "اليهود من متى وهمي يِضْطَهِدونا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِضْطَهَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْطَهِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِضْطَهِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اضطهد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

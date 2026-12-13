@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-wzn",
+  "rasm": "وزن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَزْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "weight",
+            "deu": "Gewicht",
+            "fra": "poids; masse"
+          }
+        }
+      ],
+      "ipa": "wazn",
+      "root": "و ز ن"
+    },
+    {
+      "form": "وْزِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to weigh",
+            "deu": "(ab)wiegen (Gewicht); (ab)wägen",
+            "fra": "peser"
+          }
+        }
+      ],
+      "ipa": "wzin",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ز ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْزِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوزِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 355 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wazn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

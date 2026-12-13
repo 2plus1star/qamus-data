@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tshtsh",
+  "rasm": "تشتش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَشْتَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak with the «tš» of the people of Nabeul; to affricate t to tš",
+            "deu": "mit dem «tš» der Leute aus Nabeul sprechen; t zu tš affrizieren",
+            "fra": "parler avec le «tš» des Nabeuliens; affriquer le t en tš"
+          }
+        }
+      ],
+      "ipa": "taʃtaʃ",
+      "root": "ت ش ت ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَشْتَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْتَشْتَشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tashtaash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

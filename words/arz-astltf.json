@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-astltf",
+  "rasm": "استلطف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَلْطَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to consider agreeable; to consider nice",
+            "deu": "sympathisch finden"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَلْطَفْهَة لَمَّة شَفْهَة أَوِّلْ مَرَّى.",
+              "tr": {
+                "eng": "He found her nice when he saw her for the first time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaltˤaf",
+      "root": "ل ط ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَلْطَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَلْطَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istaltaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

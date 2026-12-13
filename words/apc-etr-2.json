@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-etr-2",
+  "rasm": "عطر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَطَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to perfume; to scent",
+            "deu": "parfümieren",
+            "spa": "perfumar"
+          }
+        }
+      ],
+      "ipa": "ʕatˤtˤar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَطَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَطِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِطْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "perfume; scent",
+            "deu": "Parfüm; Wohlgeruch",
+            "spa": "perfume; esencia"
+          }
+        }
+      ],
+      "ipa": "ʕətˤr",
+      "root": "ع ط ر",
+      "noun": {
+        "plural": "عْطُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.cattar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

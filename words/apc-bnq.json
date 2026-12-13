@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-bnq",
+  "rasm": "بنق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَنَّق",
+      "pos": "verb",
+      "root": "ب ن ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "loosen the garment by sewing extra fabric to its sides"
+          },
+          "examples": [
+            {
+              "text": "مين بقى يبَنِّقلك الثوب يما؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَنَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَنِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَنِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بنق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

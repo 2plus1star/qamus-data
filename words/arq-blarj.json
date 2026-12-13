@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-blarj",
+  "rasm": "بلارج",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلارج",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "طائر اللقلق . من اللغة اليونانية : πελαργό (پِيلَارْغُو)"
+          },
+          "examples": [
+            {
+              "text": "يَا بْلَّارَجْ يَا طْوِيلْ القَايْمَة = ياطائر اللقلق صاحب القوائم الطويلة [مدخل أغنية بْلَّارَجْ للفنانة فَضِيلَة الدْزِيرِيَّة (الجزائرية) , القصيدة من تأليف الشيخ بُوعْلَامْ بُوزُوزُو من مدينة بِجَايَة في الشرق الجزائري سنة 1920]"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلارج",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-ndf",
+  "rasm": "ندف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "snowflake"
+          },
+          "examples": [
+            {
+              "text": "نزل شوية نَدِف بس مش كثير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَدَّف",
+      "pos": "verb",
+      "root": "ن د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "rip the wool into bits",
+            "arb": "يفتت الصوف"
+          },
+          "examples": [
+            {
+              "text": "نَدِّف الصوف مليح أبو ابراهيم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَدِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَدِّف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَدَف",
+      "pos": "verb",
+      "root": "ن د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "snowflake",
+            "arb": "تثلج ثلج خفيف"
+          },
+          "note": {
+            "eng": "Source: رام الله"
+          },
+          "examples": [
+            {
+              "text": "الدنيا عم تِنْدِف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ندف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

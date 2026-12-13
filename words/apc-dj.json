@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-dj",
+  "rasm": "دج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِجّ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "د ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "inappropriate (talking); frank in an inconsiderate way towards people",
+            "arb": "غير محترم او لبق (تقال للكلام)؛ صريح بطريقة غير مكترثة لمشاعر الآخرين"
+          },
+          "examples": [
+            {
+              "text": "بحِسه دِج مش زي باقي إِخوانه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَجّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "frank; inconsiderate speech",
+            "arb": "كلام صريح وغير مبالي لمشاعر الآخرين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَجّ",
+      "pos": "verb",
+      "root": "د ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "speak frankly; speak rudely",
+            "arb": "يتحدث بصراحة تميل للوقاحة"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "بحبش الناس اللي بتدج الكلام دَج"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَجّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِجّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِجّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

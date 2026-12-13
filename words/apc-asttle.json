@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "apc-asttle",
+  "rasm": "استطلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَطْلَع",
+      "pos": "verb",
+      "root": "ط ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "look into sth; scrutinize; try to find how people think of sth"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَطْلَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَطْلِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَطْلِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استطلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

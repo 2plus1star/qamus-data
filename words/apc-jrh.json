@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "apc-jrh",
+  "rasm": "جرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُرُح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wound",
+            "arb": "جَرْح"
+          },
+          "examples": [
+            {
+              "text": "الجُرُح اللي عندي ترك ندبة"
+            },
+            {
+              "text": "شو بده ينسينا هالجْرُوح اللي تركوها فينا وقت النكبة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْرُوح"
+      }
+    },
+    {
+      "form": "جَرَح",
+      "pos": "verb",
+      "root": "ج ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wound; hurt",
+            "arb": "يَجْرَح (بالجلد)؛ يَجْرَح (مشاعر)"
+          },
+          "examples": [
+            {
+              "text": "هو بفتخر باحاله إِنه بيِجْرَح الناس الفقراء"
+            },
+            {
+              "text": "وقع عالشيك وانجرحت ايده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْرَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرَّح",
+      "pos": "verb",
+      "root": "ج ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make a lot of wounds; insult",
+            "arb": "يُحْدِث جروح كثيرة؛ يُهِين"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَرِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَرِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جرح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

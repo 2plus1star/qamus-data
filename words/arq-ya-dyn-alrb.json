@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ya-dyn-alrb",
+  "rasm": "يا دين الرب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يا دين الرب",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تستعمل للتعبير عن السخط و الغضب أو عن الدهشة و الإستغراب .\nصيغ أخرى : يَا دِينْ الاٍلَاهْ , يَا الرَّبْ , يَا الرَّبْ العَالِي , يَا دِينِي .."
+          },
+          "examples": [
+            {
+              "text": "وَاشْنُو هَاذَا التْمَسْخِيرْ يَا دِينْ الرَّبْ ؟ = ماهاذا الهراء بحق الجحيم ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يا دين الرب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

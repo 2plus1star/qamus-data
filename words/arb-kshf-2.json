@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-kshf-2",
+  "rasm": "كشف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَشَفَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to uncover (sth.); to discover (sth.)",
+            "deu": "aufdecken (etw.); entdecken (etw.)"
+          }
+        }
+      ],
+      "ipa": "kaʃafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ش ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَشَفَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَكْشِفُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.kashafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

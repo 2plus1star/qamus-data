@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-lms",
+  "rasm": "لمس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to touch",
+            "deu": "berühren"
+          },
+          "examples": [
+            {
+              "text": "نِظَامْ التَّشْغِيلْ دَى اِتْصَمِّمْ لِشَشَاتْ اللَمْسْ.",
+              "tr": {
+                "eng": "This operating system was designed for touch screens."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to sense; to feel; to perceive",
+            "deu": "fühlen; spüren"
+          }
+        }
+      ],
+      "ipa": "lamas",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل م س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْمِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lamas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

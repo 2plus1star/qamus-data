@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "slug": "arz-bed",
+  "rasm": "بعد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take away; to keep away (from)",
+            "deu": "wegnehmen; wegstellen (von)"
+          }
+        }
+      ],
+      "ipa": "baʕad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْعِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَعْدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "after",
+            "deu": "nach (temporal)"
+          },
+          "examples": [
+            {
+              "text": "وِصْلُو بَعْدْ شْوَيَّة.",
+              "tr": {
+                "eng": "They arrived soon.",
+                "deu": "Sie kamen bald an."
+              }
+            },
+            {
+              "text": "نِرُوحْ المَدْرَسَة بَعْدْ كِدَة.",
+              "tr": {
+                "eng": "After that we go to the school.",
+                "deu": "Danach gehen wir in die Schule."
+              }
+            },
+            {
+              "text": "حَيِوْصَلُو بُكْرَة وَلَّة بَعْدُو.",
+              "tr": {
+                "eng": "They will arrive tomorrow or the day after tomorrow.",
+                "deu": "Sie werden morgen oder übermorgen ankommen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baʕd",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ع د"
+    },
+    {
+      "form": "بِعِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stay away; to keep a distance (from)",
+            "deu": "Abstand halten (von)"
+          }
+        }
+      ],
+      "ipa": "biʕid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِعِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْعِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بُعْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "distance"
+          },
+          "examples": [
+            {
+              "text": "زُحَلْ هُوَّة سَادِسْ كَوْكَبْ فِالبُعْدْ عَنْ الشَّمْسْ.",
+              "tr": {
+                "eng": "Saturn is the sixth planet with respect to distance from the sun."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "interval"
+          }
+        },
+        {
+          "def": {
+            "eng": "dimension"
+          },
+          "examples": [
+            {
+              "text": "نَشَؤُو خَرِيطَة تَفْصِلِيَّة سُلَسِيِّءَ الأَبْعَادْ لِدَرْبْ اللَبَّانَة.",
+              "tr": {
+                "eng": "They created a three-dimenional map of the Milky Way."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "buʕd",
+      "noun": {
+        "plural": "اَبْعَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bacad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

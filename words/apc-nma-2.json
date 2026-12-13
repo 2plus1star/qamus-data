@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-nma-2",
+  "rasm": "نمى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَمَى",
+      "pos": "verb",
+      "root": "ن م و",
+      "senses": [
+        {
+          "def": {
+            "eng": "grow",
+            "arb": "يَنْمو"
+          },
+          "examples": [
+            {
+              "text": "بلش اقتصاد القرية يِنْمو وشوس عشوي رح يصير أكبر الحمدلله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَمَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْمو",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْمو"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَمَّى",
+      "pos": "verb",
+      "root": "ن م و",
+      "senses": [
+        {
+          "def": {
+            "eng": "grow (causative)"
+          },
+          "examples": [
+            {
+              "text": "النشاطات اللي زي هيك بتنَمِّس عند الطفل حس الإِبداع"
+            },
+            {
+              "text": "لما تشوفي بنتك عندها اهتمام بالتطريز نصيحة نَمِّي عندها هالموهبة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَمَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَمِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَمِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نمى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

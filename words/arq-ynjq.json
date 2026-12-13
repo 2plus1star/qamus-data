@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ynjq",
+  "rasm": "ينجق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ينجق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من اللغة التركية : Ancak و تعني : بالكاد .\nالكلمة مستعملة في لهجة الجزائر العاصمة .\nأنظر : أنجق"
+          },
+          "examples": [
+            {
+              "text": "يَنْجَقْ يْسْوَى أَلْفِينْ = بالكاد يساوي 20 دينارا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ينجق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "apc-ezm-2",
+  "rasm": "عظم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَظِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ظ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bones",
+            "arb": "عَظْم"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "البنت مناعتها ضعيفة وعَظِمها بينكسر بسهولة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَظَّم",
+      "pos": "verb",
+      "root": "ع ظ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "glorify",
+            "arb": "يُعَظِّم"
+          },
+          "examples": [
+            {
+              "text": "الواحد مالازم يعَظِّم غير ربنا بس عشان البشر فش منهم رجا"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "lose a lot of weight and become too skinny",
+            "arb": "يخسر وزن بشكل كبير"
+          },
+          "examples": [
+            {
+              "text": "عَظَّمت ووجها سفلق قد ماهي هلا ضعفانة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَظَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَظِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَظِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عظم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

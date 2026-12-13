@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-rsa",
+  "rasm": "رصى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَصَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cast anchor; to land; to dock",
+            "deu": "Anker werfen; Anker setzen; vor Anker gehen; anlegen; andocken",
+            "fra": "jeter l'ancre; accoster à quai"
+          }
+        },
+        {
+          "def": {
+            "eng": "to lead to; to result in",
+            "deu": "führen zu",
+            "fra": "mener à; entraîner"
+          }
+        }
+      ],
+      "ipa": "rˤasˤsˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ص ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَصَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَصِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rassa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

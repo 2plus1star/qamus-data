@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-hbl",
+  "rasm": "هبل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drive sb. mad/crazy",
+            "deu": "j-n verrückt machen; j-n in den Wahnsinn treiben",
+            "fra": "rendre fou qn."
+          }
+        }
+      ],
+      "ipa": "habbil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَبِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هْبِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become mad; to become crazy; to go insane",
+            "deu": "verrückt werden",
+            "fra": "devenir fou"
+          }
+        }
+      ],
+      "ipa": "hbil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْبِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْبِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.habbil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

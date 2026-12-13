@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zah",
+  "rasm": "زاح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَاح",
+      "pos": "verb",
+      "root": "ز ي ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "move",
+            "arb": "يُحَرِّك"
+          },
+          "examples": [
+            {
+              "text": "مين زاح الطاولة هاي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَاح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزِيح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زِيح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زاح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

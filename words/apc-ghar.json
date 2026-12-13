@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "slug": "apc-ghar",
+  "rasm": "غار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَار",
+      "pos": "verb",
+      "root": "غ و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "إِذهب من هنا"
+          },
+          "note": {
+            "eng": "Source: الضفة الغربية"
+          },
+          "examples": [
+            {
+              "text": "يا زلمة غور من وجهي بلاش اضربك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go away"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغُور",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غُور"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَار",
+      "pos": "verb",
+      "root": "غ ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be jealous of sb",
+            "arb": "يَغار (من شخص-على شخص)"
+          },
+          "examples": [
+            {
+              "text": "ياخي غار علي شوي حسسني اني أنثى"
+            },
+            {
+              "text": "بيغار من أخوه الصغير كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَار",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَار"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

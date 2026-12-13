@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-wqe",
+  "rasm": "وقع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَقَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sign"
+          }
+        }
+      ],
+      "ipa": "waʔʔaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَقَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَقَّعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِوَقَّعْ",
+          "اسم المفعول": "مِوَقَّعْ"
+        }
+      }
+    },
+    {
+      "form": "وِقِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fall; to drop",
+            "deu": "fallen"
+          },
+          "examples": [
+            {
+              "text": "الإِزَازَة وِئْعِءَ وِتْشَرَخِتْ.",
+              "tr": {
+                "eng": "The bottle dropped and cracked."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to happen; to occur",
+            "deu": "passieren; geschehen"
+          },
+          "examples": [
+            {
+              "text": "وِئِعْ المَأْدُورْ.",
+              "tr": {
+                "eng": "Fate took its course."
+              }
+            },
+            {
+              "text": "وِئِعْ بَينْ الطَّرَفَينْ إِتَالْ عَظِيمْ اِنْتَهَة بِنْتِصَارْ صَلَاحْ الدِّينْ.",
+              "tr": {
+                "eng": "A big battle took place between the two sides, which ended with the victory of Saladin."
+              }
+            },
+            {
+              "text": "حَزَّرْ الأَمِيرْ مِنْ مَهَالِكْ العَصَبِيَّة وِالقِبَلِيَّة وِالطَّائِفِيَّة وِوُؤُوعْ البِلَادْ فِالفَوْضَة.",
+              "tr": {
+                "eng": "The Emir warned of the dangers of fanaticism, tribalism, sectarianism and falling of the country into chaos."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wiʔiʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ق ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِقِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْقَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.waqqac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

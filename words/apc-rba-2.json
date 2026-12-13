@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rba-2",
+  "rasm": "ربى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَبَّى",
+      "pos": "verb",
+      "root": "ر ب ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "raise",
+            "arb": "يُربِّي"
+          },
+          "examples": [
+            {
+              "text": "أبوك ما رَبّاك منيح صار لازمك تِرْبايِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَبَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَبِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَبِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ربى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

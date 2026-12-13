@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-hss",
+  "rasm": "حسس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَّس",
+      "pos": "verb",
+      "root": "ح س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "touch; make sb feel",
+            "arb": "يَلمَس؛ يُشْعِر"
+          },
+          "examples": [
+            {
+              "text": "حَسِّس على راسه رح تلاقي فيه دعادير كثيرة"
+            },
+            {
+              "text": "ليش بِتحَسِّسني إِني أعطل وحدة مرت عليك بحياتك"
+            },
+            {
+              "text": "بس شفاه حسَّس عبطنها عرفت انها كانت حامل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَسِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَسِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حسس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

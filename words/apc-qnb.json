@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-qnb",
+  "rasm": "قنب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَنَّب",
+      "pos": "verb",
+      "root": "ق ن ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "prune; trim",
+            "arb": "يُفَلِّم"
+          },
+          "note": {
+            "eng": "Agriculture"
+          },
+          "examples": [
+            {
+              "text": "مارضيش يقَنِّبلي العنبة"
+            },
+            {
+              "text": "شو رأيك تقَنِّبليي الشجرة اليوم؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَنَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَنِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَنِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قنب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

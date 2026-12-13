@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-nwnw",
+  "rasm": "نونو",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوْنَوْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to meow; to caterwaul"
+          },
+          "examples": [
+            {
+              "text": "الأُطَّة بِتْنَوْنَوْ بِاللَيلْ.",
+              "tr": {
+                "eng": "The cat meows at night."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nawnaw",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن و ن و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوْنَوْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَوْنَوْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِنَوْنَوْ"
+        }
+      }
+    },
+    {
+      "form": "نُونُو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "baby"
+          }
+        }
+      ],
+      "ipa": "nuːnu",
+      "root": "ن و ن و"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nawnaw_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-hb-2",
+  "rasm": "هب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبّ",
+      "pos": "verb",
+      "root": "ه ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "blow; scold; start yeling at sb; flame",
+            "arb": "يَهِب؛ يوبِّخ؛ تشتعل"
+          },
+          "examples": [
+            {
+              "text": "واحنا بنتخرّف بدأت تهِب ريح قوية مابعرف اذا حسيت"
+            },
+            {
+              "text": "هِبِّي فيه بلكي بقعد وبنخرس"
+            },
+            {
+              "text": "هَبَّت النار دير بالك ماتحرقك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهِبّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

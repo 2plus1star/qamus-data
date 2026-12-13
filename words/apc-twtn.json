@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-twtn",
+  "rasm": "توطن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْوَطَّن",
+      "pos": "verb",
+      "root": "و ط ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be domiciled somewhere; settle in somewhere"
+          },
+          "examples": [
+            {
+              "text": "أنا سمعت انه كلهم تْوَطَّنوا وانعطوا جنسيات. غريب ليش مدشرينهم هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْوَطَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْوَطَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْوَطَّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:توطن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

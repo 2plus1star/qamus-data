@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "arb-elm-2",
+  "rasm": "علم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "knowing"
+          }
+        }
+      ],
+      "ipa": "ʕaliːm",
+      "root": "ع ل م",
+      "noun": {
+        "plural": "عُلَمَاءْ"
+      }
+    },
+    {
+      "form": "عَلِمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to know",
+            "deu": "wissen"
+          }
+        }
+      ],
+      "ipa": "ʕalima",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلِمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْلَمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَلَّمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to teach (sb. sth.)",
+            "deu": "lehren (j-n etw.); beibringen (j-m in etw.)"
+          }
+        }
+      ],
+      "ipa": "ʕallama",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَلِّمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِلْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "science",
+            "deu": "Wissenschaft"
+          }
+        }
+      ],
+      "ipa": "ʕilm",
+      "root": "ع ل م",
+      "noun": {
+        "plural": "عُلُومْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.caliim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

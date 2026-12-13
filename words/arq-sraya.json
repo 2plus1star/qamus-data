@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sraya",
+  "rasm": "سرايا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سرايا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قصور , قلاع . مفردها : سْرَايْ . من اللغة التركية : sarayı"
+          },
+          "examples": [
+            {
+              "text": "شْحَالْ مَنْ سُلْطَانْ كَانْ فِي دْنْيَا جْيُوشْ الأَمْرْ وْطِيعَاتْ\nكم من سلطان كان في حياته يتمتع بنفذ و يأمر و ينهى\nمَالْ وْ عَزْ قْصُورْ وْ سْرَايَا العَسَّة عْلِيهْ بَالأُلُوفَاتْ\nمال و عز و قصور و قلاع يحرسه الآلاف من الجنود\nغْفَلْ غَفْلَة تْقَلْبَتْ الحَيَّة فْلِيلْتُو مْالْقَى وِينْ يْبَاتْ\nفي لحظة إنقلبت أموره و صار لا يجد حتى أين يبيت .\n[مقطع من قصيدة ياحسراه عليك يا دنيا للفنان الجزائري الرّاحل كمال مسعودي]"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سرايا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

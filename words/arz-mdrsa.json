@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-mdrsa",
+  "rasm": "مدرسة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَدْرَسَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "school",
+            "deu": "Schule"
+          },
+          "examples": [
+            {
+              "text": "المُدَرِّسْ فِي المَدْرَسَة.",
+              "tr": {
+                "eng": "The teacher is in the school.",
+                "deu": "Der Lehrer ist in der Schule."
+              }
+            },
+            {
+              "text": "الكَتَتِيبْ هِيَّة مَدَارِسْ صُغَيَّرَة لِتَعْلِيمْ الأَطْفَالْ مَبَادِئْ الإِرَايَة وِالكِتَابَة وِالحِسَابْ وِالدِّينْ أَبْلْ مَا يِدْخُلُو المَدْرَسَة.",
+              "tr": {
+                "eng": "Qur'an schools are small schools that teach children the basics of reading, writing, arithmetic and religion before they enter school."
+              }
+            },
+            {
+              "text": "لَازِمْ تِهَبَّطْ السُّرْعَة أُدَّامْ المَدْرَسَة.",
+              "tr": {
+                "eng": "You have to reduce speed in front of the school."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "madrasa",
+      "root": "د ر س",
+      "noun": {
+        "plural": "مَدَارِسْ"
+      }
+    },
+    {
+      "form": "مُدَرِّسَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(woman) teacher",
+            "deu": "Lehrerin"
+          }
+        }
+      ],
+      "ipa": "mudarrisa",
+      "root": "د ر س",
+      "noun": {
+        "plural": "مُدَرِّسَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.madrasa_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

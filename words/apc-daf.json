@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "apc-daf",
+  "rasm": "ضاف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَاف",
+      "pos": "verb",
+      "root": "ض ي ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "add",
+            "arb": "يُضِيف"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَاف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضِيف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضِيف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضاف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

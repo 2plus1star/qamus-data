@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ana-qrsh",
+  "rasm": "انا قرش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "انا قرش",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "اي رجل القوي الذي لايخاف مثل كوكو لقرش"
+          },
+          "examples": [
+            {
+              "text": "انا انا لقرش انا دورتها لقرش"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:انا قرش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

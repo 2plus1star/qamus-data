@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "arz-wdh",
+  "rasm": "وضح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَضَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become clear; to become obvious",
+            "deu": "klar werden; sichtbar werden"
+          }
+        }
+      ],
+      "ipa": "wadˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ض ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَضَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْضَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَضَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show; to explain"
+          },
+          "examples": [
+            {
+              "text": "الحِكَايَة دِي بِتْوَضَّحْ اِزَّايْ النَّاسْ بَدَؤُو يِهْتَمُّو بِالتَّرِيخْ.",
+              "tr": {
+                "eng": "This story shows how the people started to get interested in history."
+              }
+            },
+            {
+              "text": "بِيِعْمِلْ المَرْكَزْ رُسُمَاتْ هَنْدَسِيَّة بِتْوَضَّحْ كُلّ التَّفَصِيلْ المِعْمَرِيَّة لِكُلّ الأَسَارْ.",
+              "tr": {
+                "eng": "The centre makes technical drawings showing all the architectural details of all monuments."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wadˤdˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَضَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَضَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wadah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

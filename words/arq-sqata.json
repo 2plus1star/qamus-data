@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sqata",
+  "rasm": "سقاطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سقاطة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني :\n1-النهم و الشره في الأكل.\n2-كثرة الإشتهاء خصوصا إشتهاء أشياء الأخرين.\nالفعل يَسْقُطْ بالجزائرية يعني يشتهي و يرغب بقوه, كأن نقول على سبيل المثل :\nيَسْقُطْ عْلَى المَاكْلَة = يشتهي الأكل أو أنه شهره الى الطعام.\nيَسْقُطْ عَالحَاجَة = يشتهي أي شيء يقع تحت عينيه.\nالصفة هي مَسْقَاطْ, مؤنثها مَسْقَاطَة و الجمع مَسْقَاطِينْ."
+          },
+          "examples": [
+            {
+              "text": "بَرْكَا مَالسّْقَاطَة, مَاشِي كُلْ حَاجَة تْشُوفْهَا تَتْشَهَاهَا = توقف عن الشراهة, ليس كل ما تراه تتعلق به."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سقاطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

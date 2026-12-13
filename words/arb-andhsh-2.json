@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-andhsh-2",
+  "rasm": "اندهش",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَهَشَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be astonished; to be surprised",
+            "deu": "sich wundern; erstaunt sein"
+          }
+        }
+      ],
+      "ipa": "ʔindahaʃa",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "د ه ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَهَشَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْدَهِشُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.indahasha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

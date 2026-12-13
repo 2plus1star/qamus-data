@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "apc-sar-3",
+  "rasm": "صار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become",
+            "deu": "werden",
+            "spa": "volverse; llegar a ser"
+          }
+        },
+        {
+          "def": {
+            "eng": "used to express \"for\" resp. \"since\"",
+            "deu": "wird verwendet um \"seit\" auszudrücken"
+          }
+        }
+      ],
+      "ipa": "sˤaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصِيرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000326",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

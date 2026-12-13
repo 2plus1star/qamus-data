@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-hdyth",
+  "rasm": "حديث",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدِيثْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "modern",
+            "deu": "modern"
+          },
+          "examples": [
+            {
+              "text": "دَا أَحْدَسْ مَبْنَة فِي البَلَدْ.",
+              "tr": {
+                "eng": "This is the most modern building in the town."
+              }
+            },
+            {
+              "text": "بِتِتْصِنِعْ عُصَة الهَوكِي الحَدِيسَة مِنْ مَدَّة مُرَكَّبَة مِنْ الخَشَبْ أَوْ الأَلْيَافْ الزُّجَجِيَّة أَوْ أَلْيَافْ الكَرْبَونْ.",
+              "tr": {
+                "eng": "Modern hockey sticks are made of a composite material of wood, fiberglass, or carbon fiber."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħadiːs",
+      "root": "ح د ث"
+    },
+    {
+      "form": "حَدِيثْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "conversation; talk",
+            "deu": "Gespräch; modern"
+          }
+        }
+      ],
+      "ipa": "ħadiːs",
+      "root": "ح د ث",
+      "noun": {
+        "plural": "اَحَدِيثْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hadiis_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

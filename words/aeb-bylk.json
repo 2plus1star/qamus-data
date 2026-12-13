@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "aeb-bylk",
+  "rasm": "بيلك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِيلِكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "schlechte; schlampige Arbeit leisten/liefern",
+            "fra": "mettre dans une mauvaise situation; se mettre dans de beaux draps"
+          }
+        }
+      ],
+      "ipa": "biːlik",
+      "root": "ب ل ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِيلِكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبِيلِكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 382 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.biilik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

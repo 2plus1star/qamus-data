@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-mars-2",
+  "rasm": "مارس",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَارَسَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exercise (sth); to practice (sth); to pursue (sth)",
+            "deu": "praktizieren (etw); ausüben (etw)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to carry out (sth); to execute (sth)",
+            "deu": "ausführen (etw.); durchführen (etw.)"
+          }
+        }
+      ],
+      "ipa": "maːrasa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "م ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَارَسَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمَارِسُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.maarasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

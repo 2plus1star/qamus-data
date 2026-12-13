@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "arz-nqd",
+  "rasm": "نقد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay in cash"
+          }
+        }
+      ],
+      "ipa": "naʔad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ق د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْقُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَقَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to criticise",
+            "deu": "kritisieren"
+          },
+          "examples": [
+            {
+              "text": "نِفْسِي أَشُوفْ عَلِي يُنْؤُدْ الأَهْلِي مَرَّى وَحْدَة بَسّ.",
+              "tr": {
+                "eng": "I would like to see Ali criticise il-Ahli just once."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naʔad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ق د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْقُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَقْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cash"
+          }
+        }
+      ],
+      "ipa": "naʔd"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.na_ad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-hmd-3",
+  "rasm": "همض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمِض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه م ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "digestion",
+            "arb": "هَضْم"
+          },
+          "note": {
+            "eng": "metathesis (هَضِم); Source: جنين > قرى"
+          }
+        }
+      ]
+    },
+    {
+      "form": "هَمَض",
+      "pos": "verb",
+      "root": "ه م ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "digest; accept; tolerate"
+          },
+          "note": {
+            "eng": "metathesis (يِهْضِم); Source: جنين > قرى"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمُض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْمُض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:همض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

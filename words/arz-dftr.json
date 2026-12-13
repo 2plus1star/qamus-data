@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "slug": "arz-dftr",
+  "rasm": "دفتر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفْتَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "notebook; register"
+          },
+          "examples": [
+            {
+              "text": "بِيْسَجِّلُو المَوَلِيدْ فِدَفْتَرْ الأُيُدَاتْ.",
+              "tr": {
+                "eng": "They record the births in the registry book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "daftarˤ",
+      "root": "د ف ت ر",
+      "noun": {
+        "plural": "دَفَاتِرْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daftar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

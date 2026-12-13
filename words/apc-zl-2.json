@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-zl-2",
+  "rasm": "ظل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظِلّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ظ ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "shadow"
+          },
+          "examples": [
+            {
+              "text": "ليش واقف تحت الشمس تعا وقف بالظِّل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ظَلّ",
+      "pos": "verb",
+      "root": "ظ ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "remain; lstay; ast; continue"
+          },
+          "examples": [
+            {
+              "text": "فش شي بيظَلّ عحاله يما"
+            },
+            {
+              "text": "تظلكاش توكل راسي!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يظَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ظَلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ظل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

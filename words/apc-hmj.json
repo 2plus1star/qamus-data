@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hmj",
+  "rasm": "همج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمَّج",
+      "pos": "verb",
+      "root": "ه م ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb barbaric and uncivilized"
+          },
+          "examples": [
+            {
+              "text": "هو شو اللي هَمَّجه هيك غير السكنة مع عمامه بالمخيم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَّج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَمِّج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَمِّج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:همج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

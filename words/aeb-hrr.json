@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrr",
+  "rasm": "حرر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to free",
+            "deu": "befreien",
+            "fra": "libérer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to compose; to write",
+            "deu": "verfassen",
+            "fra": "rédiger"
+          }
+        }
+      ],
+      "ipa": "ħarˤrˤir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَرِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.harrir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

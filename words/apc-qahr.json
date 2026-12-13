@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-qahr",
+  "rasm": "قاهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاهِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ق ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "overpowering; making sb very angry"
+          },
+          "examples": [
+            {
+              "text": "أنت قاهِرني عقلبي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَاهَر",
+      "pos": "verb",
+      "root": "ق ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "tease sb by showing him how successful his enemy is"
+          },
+          "examples": [
+            {
+              "text": "حاول يقاهِر فيني عشان جايب علامة أعلى بالرياضيات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاهَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَاهِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَاهِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاهر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

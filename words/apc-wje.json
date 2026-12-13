@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-wje",
+  "rasm": "وجع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَجَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ج ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "pain",
+            "arb": "ألم"
+          },
+          "examples": [
+            {
+              "text": "أوْجاع الولادة ولا اشي قدام اللحظة اللي بتحمل فيها الأم ابنها لما تولده"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْجَاع، مَوَاجِع"
+      }
+    },
+    {
+      "form": "وَجَّع",
+      "pos": "verb",
+      "root": "و ج ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurt sb",
+            "arb": "يؤلِم"
+          },
+          "examples": [
+            {
+              "text": "لازم تضرب الواحد وتوجعه عشان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَجِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَجِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وجع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

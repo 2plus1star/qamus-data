@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-enfs",
+  "rasm": "عنفص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَنْفَص",
+      "pos": "verb",
+      "root": "ع ن ف ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "revolt; express anger in uncontrolled actions; ignore",
+            "arb": "يتمرد؛ يتجاهل"
+          },
+          "note": {
+            "eng": "metathesis \"فنعص\"; Source: جنين"
+          },
+          "examples": [
+            {
+              "text": "ما عجبه الحكي وبلش يعنفص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَنْفَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَنْفِص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَنْفِص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عنفص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

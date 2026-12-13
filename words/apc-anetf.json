@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-anetf",
+  "rasm": "انعطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْعَطَف",
+      "pos": "verb",
+      "root": "ع ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "turn",
+            "arb": "يَنْعَطِف"
+          },
+          "examples": [
+            {
+              "text": "اِنْعِطِف شوي لليمين وبعديها امشي شوي وفوت عأول دخلة عايدك الشمال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْعَطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِطِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِطِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انعطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

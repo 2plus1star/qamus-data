@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-hfr",
+  "rasm": "حفر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَفَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dig",
+            "deu": "graben",
+            "fra": "creuser"
+          }
+        }
+      ],
+      "ipa": "ħaffarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ف ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَفَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَفَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْفَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dig (hole)",
+            "deu": "(Loch) graben",
+            "fra": "creuser (trou)"
+          }
+        }
+      ],
+      "ipa": "ħfarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ف ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْفَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْفَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haffar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

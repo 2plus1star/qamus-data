@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tmlse",
+  "rasm": "تملسع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَلْسَع",
+      "pos": "verb",
+      "root": "م ل س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "eat",
+            "arb": "يأكل"
+          },
+          "note": {
+            "eng": "Source: نابلس > قرى"
+          },
+          "examples": [
+            {
+              "text": "يالله اِتْمَلْسَع وخلصني بدنا نلحق ننزل عالسوق قبل الأذان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَلْسَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَلْسَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَلْسَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تملسع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

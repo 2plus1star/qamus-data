@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-sm",
+  "rasm": "سم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to poison"
+          }
+        }
+      ],
+      "ipa": "samm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسِمّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "poison"
+          },
+          "examples": [
+            {
+              "text": "طَبَّاخْ السِّمّ بِيْدُوؤُو.",
+              "tr": {
+                "eng": "Evil begets evil."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "simm",
+      "root": "س م م",
+      "noun": {
+        "plural": "سِمُومْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.samm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

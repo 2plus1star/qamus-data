@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-smbwsa",
+  "rasm": "سمبوسة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سمبوسة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السمبوسة هي وجبة خفيفة وتعتبر من النشويات، يكثر أعدادها في شهر رمضان، تتكون من شرائح السمبوسة والمكون الذي داخلها يكون جبناً أو دجاج أو لحم أو دجاج وجبن أو لحم وجبن، وجمع سمبوسة هو سمبوس."
+          },
+          "examples": [
+            {
+              "text": "الولد: يا يمه وش بقى من الفطور؟\nالأم: باقي شوية سمبوس.\nالولد: لبى.\nأحب تناول السمبوسة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سمبوسة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

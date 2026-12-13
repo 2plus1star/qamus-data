@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-rwsh",
+  "rasm": "روش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِوِش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "reckless; crazy",
+            "arb": "طائش؛ مجنون"
+          },
+          "examples": [
+            {
+              "text": "عاملي حالك فيها الولد الرِّوِش"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَوَش",
+      "pos": "verb",
+      "root": "ر و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "disturb; bother; distract",
+            "arb": "يُزْعِج"
+          },
+          "examples": [
+            {
+              "text": "أقسم بالله رَوَشني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْوِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْوِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

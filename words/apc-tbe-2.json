@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-tbe-2",
+  "rasm": "طبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "quality; trait"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَبَع",
+      "pos": "verb",
+      "root": "ط ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "print; leave a mark",
+            "arb": "يَطْبَع؛ يترك طُبْعَة"
+          },
+          "examples": [
+            {
+              "text": "اِطْبَعلي هالورقة الله يرضى عليك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْبَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَبَّع",
+      "pos": "verb",
+      "root": "ط ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "leave a mark; stain; normalize relations",
+            "arb": "يترك طُبْعَة"
+          },
+          "examples": [
+            {
+              "text": "تلبسيش خرقة بيضة رح تطَبِّع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَبِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَبِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

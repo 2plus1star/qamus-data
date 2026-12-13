@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-srb",
+  "rasm": "سرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَّب",
+      "pos": "verb",
+      "root": "س ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "leak",
+            "arb": "يُسَرِّب"
+          },
+          "examples": [
+            {
+              "text": "الحمّام صار يسَرِّب مي سكِّر المحابِس"
+            },
+            {
+              "text": "اللي سَرَّب هي معلومات بده يكون حدا مِنّا وفينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

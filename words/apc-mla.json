@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-mla",
+  "rasm": "ملا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَا",
+      "pos": "verb",
+      "root": "م ل ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "fill sth",
+            "arb": "يمْلأ"
+          },
+          "examples": [
+            {
+              "text": "خليته يِمْلِيها للأخير عشان تكبكب عمداً عالسجاد الجديد تبعهم"
+            },
+            {
+              "text": "اِمْلاه للأخير يمّا!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْلِي، يِمْلَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْلِي، اِمْلَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

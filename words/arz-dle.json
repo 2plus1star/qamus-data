@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-dle",
+  "rasm": "دلع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلَعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pampering; indulgence"
+          }
+        }
+      ],
+      "ipa": "dalaʕ",
+      "root": "د ل ع"
+    },
+    {
+      "form": "دَلَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pamper; to spoil"
+          },
+          "examples": [
+            {
+              "text": "السِّتّ اِكِّبِيرَة كَانِءَ دَيْمَنْ تِدَلَّعُو العِيَالْ.",
+              "tr": {
+                "eng": "Grandmother was always spoiling the children."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dallaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ل ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَلَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dalac_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

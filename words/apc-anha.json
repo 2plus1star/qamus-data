@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-anha",
+  "rasm": "أنهى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْهَى",
+      "pos": "verb",
+      "root": "ن ه ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "finish; end; terminate",
+            "arb": "يُنْهِي"
+          },
+          "examples": [
+            {
+              "text": "اِنْهِي اللي بإِيدك وبعديها الحقنا"
+            },
+            {
+              "text": "بتاريخ 1/1/2002 أنْهَت الوكالة عقدي والسبب هو ميولي الوطنية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْهَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْهِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْهِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنهى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

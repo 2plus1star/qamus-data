@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hdr-2",
+  "rasm": "هدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "waste",
+            "arb": "هَدْر"
+          },
+          "examples": [
+            {
+              "text": "راحت المصاري هَدِر الله لايسامحك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَدَّر",
+      "pos": "verb",
+      "root": "ه د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be flatulent",
+            "arb": "مصاب بالغازات"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "بعد ما أكلت مسحن حسيت أنه بطني بِهَدِّر مش طبيعي الوجع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَدِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَدَر",
+      "pos": "verb",
+      "root": "ه د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "waste; squander",
+            "arb": "يَهْدُر"
+          },
+          "examples": [
+            {
+              "text": "قديش هَدَرت وقت وجهد ومصاري وماكان يضبط بالآخر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهْدُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُهْدُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

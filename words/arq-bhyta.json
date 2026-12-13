@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bhyta",
+  "rasm": "بهيتة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بهيتة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "البهيتة هي حيوان غير مألوف في منطقة ما من غرب و وسط الجزائر .قد يكون مثلا الفقمة او اي حيوان اخر غير معروف .وتطلق على الشخص المغفل الذي يفتح فمه امام اي شئء جديد او عجيب"
+          },
+          "examples": [
+            {
+              "text": "- عبارة :يا خي بهيتة.تقال لشخص يقف واجما امام اي شيءاو ظاهرة.\n-في السيرك او معارض الحيوانات او في حديقة الحيوان قبل 1970: رواح نشوفو البهيتة تلعب في الماء. اي الفقمة و اشباهها"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بهيتة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

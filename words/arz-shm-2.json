@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-shm-2",
+  "rasm": "شم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to smell",
+            "deu": "riechen"
+          }
+        }
+      ],
+      "ipa": "ʃamm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشِمّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "شَامِمْ",
+          "اسم المفعول": "مَشْمُومْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shamm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

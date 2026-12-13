@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-nbr",
+  "rasm": "نبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "constant complaints; badgering; nagging",
+            "arb": "شكوى مُسْتَمِرَّة؛ تَذَمُّر"
+          },
+          "examples": [
+            {
+              "text": "من شان الله بكفي نَبِر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَبَر",
+      "pos": "verb",
+      "root": "ن ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep complaining; keep nagging; badgering",
+            "arb": "يشكي أو يتذمَّر بشكل مستمر"
+          },
+          "examples": [
+            {
+              "text": "جوزك بيحب يُنْبُر ما أنت عارفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْبُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْبُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

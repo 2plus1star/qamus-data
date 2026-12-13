@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-bqrn",
+  "rasm": "بقرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَقْرَن",
+      "pos": "verb",
+      "root": "ب ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "gain weight",
+            "arb": "يكتسب وزن"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "هو بس يدشره من فلاحة الأرض بييبَقْرِن من كثر ما بوكل كنافة وكلاج"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَقْرَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَقْرِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَقْرِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بقرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

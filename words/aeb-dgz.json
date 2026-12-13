@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-dgz",
+  "rasm": "دڨز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَڨِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to guess; to act randomly",
+            "deu": "raten; wahllos handeln",
+            "fra": "deviner; agir au hasard"
+          }
+        },
+        {
+          "def": {
+            "eng": "to tell fortunes; to prophesy",
+            "deu": "wahrsagen",
+            "fra": "prédire l'avenir"
+          }
+        }
+      ],
+      "ipa": "daggiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ق ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَڨِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَڨِّزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.daggiz_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

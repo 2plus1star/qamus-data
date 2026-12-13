@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zagh",
+  "rasm": "زاغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَاغ",
+      "pos": "verb",
+      "root": "ز و غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "slip away",
+            "arb": "يفلِت"
+          },
+          "examples": [
+            {
+              "text": "أحيانا الواحد بِـتزوغ منه هيك أشياء بس عادي مش مشكلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَاغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزُوغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زُوغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زاغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

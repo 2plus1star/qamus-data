@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mkth",
+  "rasm": "مكث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَكَث",
+      "pos": "verb",
+      "root": "م ك ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "stay; keep",
+            "arb": "يَمْكُث"
+          },
+          "examples": [
+            {
+              "text": "بس هو يحكيلك \"ويحك يا صاح! اُمْكُث هنا مع إِخوتك\"، أنت بتقوله \"ثكلتك أمك يا هذا!\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَكَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْكُث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْكُث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مكث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

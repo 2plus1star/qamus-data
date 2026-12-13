@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-thth",
+  "rasm": "تحتح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَحْتَح",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "move",
+            "arb": "يتَحرَّك"
+          },
+          "examples": [
+            {
+              "text": "تَحْتِح بسرعة ورانا شغل متلتل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَحْتَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَحْتِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَحْتِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحتح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

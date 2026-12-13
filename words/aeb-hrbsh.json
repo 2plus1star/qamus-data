@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrbsh",
+  "rasm": "حربش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرْبِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take pills; to do drugs",
+            "deu": "Tabletten nehmen; Drogen nehmen",
+            "fra": "prendre des comprimés; se droguer (avec des neuroleptiques)"
+          }
+        }
+      ],
+      "ipa": "ħarˤbiʃ",
+      "root": "ح ر ب ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرْبِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَرْبِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.harbish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

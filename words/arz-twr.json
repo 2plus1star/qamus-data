@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-twr",
+  "rasm": "طور",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to develop"
+          }
+        }
+      ],
+      "ipa": "tˤawwarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَوَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "stage; phase; degree"
+          }
+        }
+      ],
+      "ipa": "tˤoːr",
+      "noun": {
+        "plural": "اَطْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

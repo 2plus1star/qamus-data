@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "slug": "apc-qfl",
+  "rasm": "قفل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَفِل",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stubborn; headstrong",
+            "arb": "عنيد"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَفِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "lock",
+            "arb": "قِفْل"
+          },
+          "examples": [
+            {
+              "text": "كل القفولِة اللي عندي كبيرة. ماعنديش شي صغير عطلبك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَقْفَال، قْفُولِة"
+      }
+    },
+    {
+      "form": "قَفَّل",
+      "pos": "verb",
+      "root": "ق ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "lock",
+            "arb": "يُقْفِل"
+          },
+          "examples": [
+            {
+              "text": "كيف الواحد بده يقَفِّل باب السيارة إِذاََ؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَفَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَفِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَفِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَفَل",
+      "pos": "verb",
+      "root": "ق ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "lock; be no longer intersted in sth; lose passion"
+          },
+          "examples": [
+            {
+              "text": "أنا قَفَلِت من كل موضوع الجيزة خلاص تخطبوليش حدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَفَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْفِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْفِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قفل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

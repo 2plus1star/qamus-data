@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-etl",
+  "rasm": "عطل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَطَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop; to hinder; to delay",
+            "deu": "aufhalten"
+          },
+          "examples": [
+            {
+              "text": "اِزَى مَكَنْشْ عَنْدَكْ وَأْتْ، مَتْعَطَّلْشْ نَفْسَكْ!",
+              "tr": {
+                "eng": "If you don't have time, don't bother!"
+              }
+            },
+            {
+              "text": "الحَرَارَة الشِّدِيدَة عَطَّلِءَ كُلّ العَمَلِيَّاتْ.",
+              "tr": {
+                "eng": "The severe heat stopped all activities."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕatˤtˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ط ل"
+    },
+    {
+      "form": "عِطِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be idle; to stop working"
+          }
+        }
+      ],
+      "ipa": "ʕitˤil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِطِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْطَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cattal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

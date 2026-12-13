@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-jrb",
+  "rasm": "جرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "scab",
+            "arb": "جَرَب"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَرَّب",
+      "pos": "verb",
+      "root": "ج ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "try; experiment",
+            "arb": "يُجَرِّب"
+          },
+          "examples": [
+            {
+              "text": "جَرِّب وبعدها احكم أوعك تحكم عشي أنت ما جَرَّبْتُه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

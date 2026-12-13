@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-nthr",
+  "rasm": "نثر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَثِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "prose"
+          },
+          "examples": [
+            {
+              "text": "بحصة العربي، الأستاذ طلب منا نحفظ درس النَّثِر وحكى انه عليه 10 علامات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَثَر",
+      "pos": "verb",
+      "root": "ن ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "scatter; disperse",
+            "arb": "يَنْثُر"
+          },
+          "examples": [
+            {
+              "text": "اطلع عظهر الحيط واُنْثُر حبوب الذرة بلكي بتوكل منها العصافير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَثَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْثُر، يِنْثُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْثُر، اِنْثُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نثر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

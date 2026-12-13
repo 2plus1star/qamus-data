@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-bll",
+  "rasm": "بلل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wetness"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَلَّل",
+      "pos": "verb",
+      "root": "ب ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wet",
+            "arb": "يُبَلِّل"
+          },
+          "examples": [
+            {
+              "text": "وك يا هبلة خليه يبَلِّل الرز بالمي وبعدين يرميه للحمام عشان يقدروا يوكلوه"
+            },
+            {
+              "text": "نزل نَخّاخ بلَّل أواعينا شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَلِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

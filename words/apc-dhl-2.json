@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-dhl-2",
+  "rasm": "ذل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذُلّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ذ ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "humiliation"
+          },
+          "examples": [
+            {
+              "text": "ماشفتش ذُل اكثر من هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ذَلّ",
+      "pos": "verb",
+      "root": "ذ ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "humiliate",
+            "arb": "يَذِل؛ يُهِين"
+          },
+          "examples": [
+            {
+              "text": "كيف بِتْذِل بنت الناس اللي صبرت عليك كل هالوقت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذِلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

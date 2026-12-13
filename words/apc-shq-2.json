@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-shq-2",
+  "rasm": "شق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقّ",
+      "pos": "verb",
+      "root": "ش ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "split; crack; tear",
+            "arb": "يَشُق؛ يُمَزِّق"
+          },
+          "examples": [
+            {
+              "text": "قرت الرسالة بعدين شَقّتها وخطتها بالزبالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشُقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شُقّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "single item"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tskt",
+  "rasm": "تسكت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَكَّت",
+      "pos": "verb",
+      "root": "س ك ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "be silenced; shut sb up"
+          },
+          "examples": [
+            {
+              "text": "عفكرة لازم يِتْسَكَّت وينحطله حد. بيضبطش يضله يرمي كلامه السم زي هيك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَكَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَكَّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَكَّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسكت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

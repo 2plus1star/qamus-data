@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-esa-3",
+  "rasm": "عصى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَصى",
+      "pos": "verb",
+      "root": "ع ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "disobey; commit a sin",
+            "arb": "يَعْصِي"
+          },
+          "examples": [
+            {
+              "text": "الواحد بيخاف يموت وهو بيِعْصِي ربنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَصى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْصِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْصِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَصَّى",
+      "pos": "verb",
+      "root": "ع ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb disobey; incite sb"
+          },
+          "examples": [
+            {
+              "text": "الله لا يسامحه هو اللي لعب براس ابني وعَصّاه علي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَصَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَصِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَصِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عصى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-tfkr",
+  "rasm": "تفكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَفَكُّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "contemplation; reflection on sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْفَكَّر",
+      "pos": "verb",
+      "root": "ف ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "contemplate; reflect on sth"
+          },
+          "examples": [
+            {
+              "text": "كل فترة والثانية بصفن بحالي وبتْفَكَّر بالكون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْفَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْفَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْفَكَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

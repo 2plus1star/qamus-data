@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-lahth",
+  "rasm": "لاهث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاهِث",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ل ه ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "running after"
+          },
+          "examples": [
+            {
+              "text": "شو متوقع من حدا لاهِث ورا شهواته ونزواته ولا بيهتم بأهله ولا مرته ولا سخام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَاهَث",
+      "pos": "verb",
+      "root": "ل ه ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "pant; breathe quickly with short and noisy breaths",
+            "arb": "يَلْهَث"
+          },
+          "examples": [
+            {
+              "text": "مالك بِتلاهِث هيك؟ حدا كان لاحق وراك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاهَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَاهِث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَاهِث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاهث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

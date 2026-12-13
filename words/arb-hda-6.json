@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-hda-6",
+  "rasm": "هدا",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَّأَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to calm; to quiet; to soothe; to assuage",
+            "deu": "beruhigen; besänftigen; beschwichtigen; trösten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to slow down; to make go slowly",
+            "deu": "abbremsen; verlangsamen"
+          }
+        }
+      ],
+      "ipa": "haddaʔa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه د ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَّأَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهَدِّئُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hadda_a_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

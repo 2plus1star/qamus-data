@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-mkr",
+  "rasm": "مكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَكِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceit",
+            "arb": "مَكْر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَكَر",
+      "pos": "verb",
+      "root": "م ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceive; act in a deceitful way",
+            "arb": "يَخْدَع"
+          },
+          "examples": [
+            {
+              "text": "خفت يُمْكُر فينا زي دايماً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْكُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْكُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

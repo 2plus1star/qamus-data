@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-nshr",
+  "rasm": "نشر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَشَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spread",
+            "deu": "ausbreiten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to publish"
+          },
+          "examples": [
+            {
+              "text": "الشِّرْكَة دِي بِتُنْشُرْ خَمَسْ جَرَايِدْ فِالشَّهْرْ.",
+              "tr": {
+                "eng": "This company publishes five newspapers every month."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naʃarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ش ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَشَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْشُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nashar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

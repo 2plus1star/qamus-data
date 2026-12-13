@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tshd",
+  "rasm": "تشد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْشَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be caught; to be arrested (by the police)",
+            "deu": "gefangen werden; (von der Polizei) festgenommen werden",
+            "fra": "être rattrapé; être arrêté (par la police)"
+          }
+        }
+      ],
+      "ipa": "tʃadd",
+      "root": "ش د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْشَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tshadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

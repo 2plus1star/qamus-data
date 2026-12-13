@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zwt",
+  "rasm": "زوط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زوط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "زووط كلمة مشفرة تعني : زرقها، او زرّق اللي ما سمعته.\nلكنها اقوى من كلمة زرّقها\nزرّقها تستخدم عندما تسأل شخص ما عن شيء طويل مثلا :هل تعرف برج خليفة؟ اذا اجاب الآخر بنعم فيقال له : زرقه!!.\nبينما كلمة زوط تستخدم عندما يكون رد الشخص الآخر بـ: ايش ما سمعت؟ ، او وش تقول؟ فيقال له زوووط\nيعني زرّق اللي فات عليك سماعه"
+          },
+          "examples": [
+            {
+              "text": "-تعرف شباب القنبلة؟\n-شباب الإيش؟\n-زوووووط!!!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زوط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

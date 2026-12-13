@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-zrb-2",
+  "rasm": "زرب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَرْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurry; haste",
+            "deu": "Eile; Hast",
+            "fra": "précipitation; hâte"
+          }
+        }
+      ],
+      "ipa": "zarb",
+      "root": "ز ر ب"
+    },
+    {
+      "form": "زْرِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hurry up; to be in a hurry",
+            "deu": "sich beeilen; es eilig haben; pressiert sein",
+            "fra": "se dépêcher; être pressé"
+          }
+        }
+      ],
+      "ipa": "zrib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زْرِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْرِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 50, p. 499 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zarb_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

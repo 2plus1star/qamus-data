@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "aeb-zhk",
+  "rasm": "ظحك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَحَّكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sb. laugh",
+            "deu": "j-n zum Lachen bringen",
+            "fra": "faire rire qn."
+          }
+        }
+      ],
+      "ipa": "ðˤaħħak",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ح ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَحَّكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظَحَّكْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظْحَكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to laugh",
+            "deu": "lachen",
+            "fra": "rire"
+          }
+        },
+        {
+          "def": {
+            "eng": "to laugh at sb.; to make fun of sb.",
+            "deu": "j-n auslachen; sich lustig machen über j-n",
+            "fra": "se rire de qn.; se moquer de qn."
+          }
+        }
+      ],
+      "ipa": "ðˤħak",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ح ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْحَكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَظْحَكْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظُحْكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "laugh; laughter",
+            "deu": "Lachen; Gelächter",
+            "fra": "rire"
+          }
+        }
+      ],
+      "ipa": "ðˤuħk",
+      "root": "ض ح ك",
+      "noun": {
+        "plural": "ظَحْكَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 165, p. 336 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 155, p. 164sq., p. 419, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhahhak_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

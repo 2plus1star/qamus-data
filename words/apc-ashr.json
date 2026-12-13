@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-ashr",
+  "rasm": "أشر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَشَّر",
+      "pos": "verb",
+      "root": "ء ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "point at sth"
+          },
+          "examples": [
+            {
+              "text": "مريت جنبه وأ،ا بتهذرس بحالي تهضرس صار يؤشِّر علي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَشَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤشِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَشِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أشر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

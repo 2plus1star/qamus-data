@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "arb-dfe-2",
+  "rasm": "دفع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to push; to shove; to drive",
+            "deu": "stoßen; schieben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen"
+          }
+        }
+      ],
+      "ipa": "dafaʕa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَدْفَعُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَفْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pushing; shoving; driving"
+          }
+        },
+        {
+          "def": {
+            "eng": "staving off; repulse; rejection; rebuttal"
+          }
+        },
+        {
+          "def": {
+            "eng": "paying; payment; handing over"
+          }
+        }
+      ],
+      "ipa": "dafʕ",
+      "root": "د ف ع"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.dafaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

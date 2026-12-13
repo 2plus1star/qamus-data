@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "arz-shkl",
+  "rasm": "شكل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to form; to constitute"
+          },
+          "examples": [
+            {
+              "text": "الأَهْرَمَاتْ المَصْرِيَّة مِنْ أَكْبَرْ الأَبْنِيَّة الأَدِيمَة وِتْشَكِّلْ وَحْدَة مِنْ أَهَمّ رُمُوزْ الحَضَارَة المَصْرِيَّة الأَدِيمَة.",
+              "tr": {
+                "eng": "The Egyptian pyramids are among the largest ancient buildings and form one of the most important symbols of ancient Egyptian civilization."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to write with vowel signs"
+          },
+          "examples": [
+            {
+              "text": "لَوْ سَمَحْتُو، كُنْتْ عَيْزَة أَعْرَفْ الحَجَاتْ دِي نُطْأَهَة زَّايْ. لَوْ حَدّ عَارِفْ يِكْتِبْلِي بِالتَّشْكِيلْ.",
+              "tr": {
+                "eng": "Please, I wanted to know how you pronounce these things. If somebody knows could he write it for me with vowel signs."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃakkil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَكِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَكْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shape; form",
+            "deu": "Gestalt; Aussehen; Form"
+          },
+          "examples": [
+            {
+              "text": "شَكْلَهَة إَيهْ؟ شَكْلَهَة جَمِيلْ أَوِي.",
+              "tr": {
+                "eng": "What does she look like? - She looks very beautiful.",
+                "deu": "Wie sieht sie aus? - Sie sieht sehr schön aus."
+              }
+            },
+            {
+              "text": "العَسْكَرْ الرُّمَانْ مَبَؤُوشْ يَخْدُو أُجُورْ نَقْدِيَّة لَاكِنْ أُجُورْ عِنِيَّة عَلَة شَكْلْ أَمْحْ وِزَيتْ وِنِبِيتْ وِمَلْحْ.",
+              "tr": {
+                "eng": "The Roman soldiers did no longer get cash wages, but were paid in-kind in form of wheat, oil, sorghum and salt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃakl",
+      "root": "ش ك ل",
+      "noun": {
+        "plural": "اَشْكَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shakkil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

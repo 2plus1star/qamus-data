@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zahm",
+  "rasm": "زاحم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَاحَم",
+      "pos": "verb",
+      "root": "ز ح م",
+      "senses": [
+        {
+          "def": {
+            "eng": "elbow",
+            "arb": "يُزاحِم"
+          },
+          "examples": [
+            {
+              "text": "بدَّك اياني أزاحِم بهالزلام بالسوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَاحَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَاحِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَاحِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زاحم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-fjr",
+  "rasm": "فجر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَجْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dawn",
+            "deu": "Morgendämmerung",
+            "fra": "aube"
+          }
+        }
+      ],
+      "ipa": "faʒr",
+      "root": "ف ج ر"
+    },
+    {
+      "form": "فَجِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to explode; to cause to explode; to set off (a bomb/blast); to blast; to blow up; to detonate (bomb)",
+            "deu": "explodieren lassen; in die Luft gehen lassen; zur Explosion bringen (Bombe)",
+            "fra": "faire exploser; faire détonner (bombe)"
+          }
+        }
+      ],
+      "ipa": "faʒʒir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ج ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَجِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَجِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fazhr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-qlq-2",
+  "rasm": "قلق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلِقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be uneasy (about s-t); to be anxious (about s-t); to be agitated (about s-t); to be upset (about s-t)",
+            "deu": "sich Sorgen machen (um etw./j-n); unruhig sein (wegen etw.); besorgt sein (wegen etw.); sich aufregen (wegen etw.); bekümmert sein (wegen etw.); beunruhigt sein (wegen etw.)"
+          }
+        }
+      ],
+      "ipa": "qaliqa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلِقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْلَقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qaliqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

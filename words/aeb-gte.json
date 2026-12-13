@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-gte",
+  "rasm": "ڨطع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڨَطَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to flee; to escape; to run away",
+            "deu": "fliehen; flüchten; entkommen; wegrennen; davonlaufen",
+            "fra": "s’enfuir"
+          }
+        }
+      ],
+      "ipa": "gatˤtˤaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ڨَطَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْڨَطَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.gattac_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

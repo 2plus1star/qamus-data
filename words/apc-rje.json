@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-rje",
+  "rasm": "رجع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِجِع",
+      "pos": "verb",
+      "root": "ر ج ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "return; come back",
+            "arb": "يَرْجِع"
+          },
+          "examples": [
+            {
+              "text": "اِرْجَع بسرعة إِمي بتسأل عنك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِجِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْجَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْجَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَجَّع",
+      "pos": "verb",
+      "root": "ر ج ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "return",
+            "arb": "يُعِيد"
+          },
+          "examples": [
+            {
+              "text": "فش داعي أرجِّعله الهدايا كلهن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَجَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَجِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَجِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رجع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

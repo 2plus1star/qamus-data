@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-hya-5",
+  "rasm": "حيا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْيَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shame; modesty; shyness",
+            "deu": "Scham; Scheu; Schamhaftigkeit; Schüchternheit",
+            "fra": "honte; pudeur; timidité"
+          }
+        }
+      ],
+      "ipa": "ħjaː",
+      "root": "ح ي ي"
+    },
+    {
+      "form": "حْيَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to live; to be alive; to stay alive",
+            "deu": "leben; am Leben sein; am Leben bleiben",
+            "fra": "vivre; être en vie; rester en vie"
+          }
+        },
+        {
+          "def": {
+            "eng": "Long live...!",
+            "deu": "Lang lebe...!",
+            "fra": "longue vie à...!"
+          }
+        }
+      ],
+      "ipa": "ħjaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ي ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْيَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْيَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْيَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "life; existence",
+            "deu": "Leben; Existenz",
+            "fra": "vie; existence"
+          }
+        }
+      ],
+      "ipa": "ħjaː",
+      "root": "ح ي ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 223 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hyaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-rksh",
+  "rasm": "ركش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْكِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sit around; to laze around",
+            "deu": "(gemütlich/faul) herumsitzen; herumhocken; faulenzen",
+            "fra": "rester assis (sans rien faire); paresser"
+          }
+        }
+      ],
+      "ipa": "rkiʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْكِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rkish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

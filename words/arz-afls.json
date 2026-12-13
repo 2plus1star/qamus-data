@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-afls",
+  "rasm": "افلس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَفْلَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go bankrupt"
+          },
+          "examples": [
+            {
+              "text": "أَفْلَسِءَ شِرْكِءَ اِنْتَاجْ الصُّلْبْ اِلِّي كَانِءَ وَحْدَة مِنْ أَكْبَرْ الكَوَارِسْ الاِقْتِصَدِيَّة فِتَرِيخْ البَلَدْ الحَدِيسْ.",
+              "tr": {
+                "eng": "The steel production company went bankrupt which was one of the biggest economic disasters in the country's modern history."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "aflas",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَفْلَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْلِسْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مُفْلِسْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.aflis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

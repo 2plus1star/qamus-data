@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-hl",
+  "rasm": "حل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to undo; to untie",
+            "deu": "aufmachen; lösen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to solve a problem",
+            "deu": "lösen; auflösen"
+          },
+          "examples": [
+            {
+              "text": "حَوْلُو يْحِلُّو المُشْكِلَة دِي.",
+              "tr": {
+                "eng": "They tried to solve the problem."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to come (to); to descend (upon); to come to pass; to occur"
+          },
+          "examples": [
+            {
+              "text": "يِسُرّنِي إِنّ أَهَنِّيكُمْ بِحُلُولْ عِيدْ الأَدْحَة.",
+              "tr": {
+                "eng": "I am pleased to congratulate you on the occasion of Eid al-Adha,"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħall",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحِلّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "solution"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مِشْ أَلِيلْ الأَدَبْ، هُوَّة مِحْتَاجْ حَدّ يِفْهَمْ مُشْكِلْتُو وْيْسَعْدُو فِحَلَّهَة.",
+              "tr": {
+                "eng": "He is not rude, he just needs someone to understand his problem and help him solve it."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħall",
+      "noun": {
+        "plural": "حُلُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hall_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

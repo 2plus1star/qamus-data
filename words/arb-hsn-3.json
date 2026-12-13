@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arb-hsn-3",
+  "rasm": "حسن",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَنْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "beautiful",
+            "deu": "schön"
+          }
+        },
+        {
+          "def": {
+            "eng": "good",
+            "deu": "gut"
+          }
+        }
+      ],
+      "ipa": "ħasan",
+      "noun": {
+        "plural": "حِسَانْ"
+      }
+    },
+    {
+      "form": "حَسَّنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to improve (sth.)",
+            "deu": "verschönern (etw.); verbessern (etw.)"
+          }
+        }
+      ],
+      "ipa": "ħassana",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح س ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَّنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحَسِّنُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حُسْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "beauty; goodness; excellence; perfection"
+          }
+        }
+      ],
+      "ipa": "ħusn",
+      "root": "ح س ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hasan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

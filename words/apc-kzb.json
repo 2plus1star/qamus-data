@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-kzb",
+  "rasm": "كزب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَزَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lie",
+            "deu": "lügen",
+            "spa": "mentir"
+          }
+        }
+      ],
+      "ipa": "kazab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ذ ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَزَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْزِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.kazab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

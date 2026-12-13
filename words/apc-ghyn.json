@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ghyn",
+  "rasm": "غين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَيَّن",
+      "pos": "verb",
+      "root": "غ ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "become cloudy",
+            "arb": "يُصْبِح مُلبَّد بالغيوم"
+          },
+          "examples": [
+            {
+              "text": "كبف الدنيا غَيَّنَت بسرعة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

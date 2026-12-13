@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hsd",
+  "rasm": "حسد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "envy",
+            "arb": "حَسَد"
+          },
+          "examples": [
+            {
+              "text": "الحَسَد والحقد عموا عيونها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَسَد",
+      "pos": "verb",
+      "root": "ح س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "envy",
+            "arb": "يَحْسِد"
+          },
+          "examples": [
+            {
+              "text": "والله كنت بحسِدها عأبوها قد ماهو كان أب عظيم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْسِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْسِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حسد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

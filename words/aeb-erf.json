@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "slug": "aeb-erf",
+  "rasm": "عرف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "boss; master craftsman",
+            "deu": "Chef; Vorgesetzter; Handwerksmeister",
+            "fra": "patron; maître artisan"
+          }
+        }
+      ],
+      "ipa": "ʕarˤf",
+      "root": "ع ر ف",
+      "noun": {
+        "plural": "عْرَافْ"
+      }
+    },
+    {
+      "form": "عَرِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to introduce sb.",
+            "deu": "j-n vorstellen",
+            "fra": "présenter qn."
+          }
+        }
+      ],
+      "ipa": "ʕarˤrˤif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَرِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عْرَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to know",
+            "deu": "wissen; erfahren; kennen",
+            "fra": "savoir; connaître"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be aware of sth.; to acquire knowledge about sth.",
+            "deu": "sich etw. bewusst sein; Wissen über etw. erwerben",
+            "fra": "avoir conscience de qc.; acquérir des connaissances sur qc."
+          }
+        }
+      ],
+      "ipa": "ʕrˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْرَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْرِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عْرِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "bluten (Nase); Nasenbluten haben",
+            "fra": "saigner du nez"
+          }
+        }
+      ],
+      "ipa": "ʕrif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْرِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُرْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "branch; stem",
+            "deu": "Ast; Zweig; Stengel; Stiel",
+            "fra": "branche; tige"
+          }
+        },
+        {
+          "def": {
+            "deu": "Streichholz"
+          }
+        }
+      ],
+      "ipa": "ʕurˤf",
+      "root": "ع ر ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 149, p. 334 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.carf_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

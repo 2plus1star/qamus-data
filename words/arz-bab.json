@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-bab",
+  "rasm": "باب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "door; gate; gateway",
+            "deu": "Tür; Tor; Durchgang"
+          },
+          "examples": [
+            {
+              "text": "اِئْفِلْ البَابْ!",
+              "tr": {
+                "eng": "Close the door!",
+                "deu": "Mach die Türe zu!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːb",
+      "root": "ب و ب",
+      "noun": {
+        "plural": "اَبْوَابْ"
+      }
+    },
+    {
+      "form": "بَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "chapter",
+            "deu": "Kapitel"
+          },
+          "examples": [
+            {
+              "text": "الكِتَابْ دَا يِشْتِمِلْ عَلَة خَمَسْ تِبْوَابْ.",
+              "tr": {
+                "eng": "The book comprises five chapters.",
+                "deu": "Das Buch umfasst fünf Kapitel."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːb",
+      "root": "ب و ب",
+      "noun": {
+        "plural": "اَبْوَابْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

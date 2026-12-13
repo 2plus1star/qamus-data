@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-jde",
+  "rasm": "جدع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدَع",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "brave; strong"
+          },
+          "note": {
+            "eng": "borrowed from Egyptian Arabic"
+          },
+          "examples": [
+            {
+              "text": "إِم سليم جَدَعَة وقد حالها والله كل الناس بقت بتحلف بحياتها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جِدْعَان"
+      }
+    },
+    {
+      "form": "جَدَع",
+      "pos": "verb",
+      "root": "ج د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "throw sth with force",
+            "arb": "يرمي شيء بقوة"
+          },
+          "examples": [
+            {
+              "text": "أنت نقله كلمتين ثلاث. وإِذا كتبهن غلط اِجْدَعه بوجهه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْدَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْدَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جدع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

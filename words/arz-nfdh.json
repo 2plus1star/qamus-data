@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-nfdh",
+  "rasm": "نفذ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفِّذْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to execute; to carry out; to fulfill"
+          },
+          "examples": [
+            {
+              "text": "اِنْتِي وَخْدَة عَلَيهَة وِهِيَّة بِتْنَفِّزْلِكْ كُلّ طَلَبَاتِكْ.",
+              "tr": {
+                "eng": "You're close to her and she fulfills all your requests."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naffiz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفِّذْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَفِّذْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِنَفِّذْ",
+          "اسم الفاعل": "مِنَفِّذْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naffiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-eaqb",
+  "rasm": "عاقب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاقِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to punish",
+            "deu": "bestrafen",
+            "fra": "punir"
+          }
+        }
+      ],
+      "ipa": "ʕaːqib",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع ق ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاقِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَاقِبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَاقِبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heel",
+            "deu": "Ferse; Hacken; Absatz/Stöckel der Schuhe",
+            "fra": "talon"
+          }
+        }
+      ],
+      "ipa": "ʕaːqib",
+      "root": "ع ق ب",
+      "noun": {
+        "plural": "عَقْبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 518 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.caaqib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qrbe",
+  "rasm": "قربع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرْبَع",
+      "pos": "verb",
+      "root": "ق ر ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "gulp down; quaff",
+            "arb": "يشرب كميات كبيرة بسرعة"
+          },
+          "examples": [
+            {
+              "text": "مسك كاسة الشاي قرْبَعْها بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرْبِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرْبِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قربع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-jmyl",
+  "rasm": "جميل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَمِيلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "beatuiful",
+            "deu": "schön"
+          }
+        },
+        {
+          "def": {
+            "eng": "interesting",
+            "deu": "interessant"
+          },
+          "examples": [
+            {
+              "text": "سَلِّفِتْنِي كِتَابْ جَمِيلْ.",
+              "tr": {
+                "eng": "She lent me an interesting book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gamiːl",
+      "root": "ج م ل",
+      "noun": {
+        "plural": "جُمَالْ"
+      }
+    },
+    {
+      "form": "جِمِيلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "favour; good turn",
+            "deu": "gute Dienste; Gunst"
+          },
+          "examples": [
+            {
+              "text": "مِشْ عَارِفْ أَرُدّ جَمَيْلَكْ اِزَّايْ.",
+              "tr": {
+                "eng": "I don’t know how to return your favour."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gimiːl",
+      "root": "ج م ل",
+      "noun": {
+        "plural": "جَمَايِلْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gamil_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

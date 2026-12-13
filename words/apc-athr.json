@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-athr",
+  "rasm": "أثر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَثَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "trace; effect",
+            "arb": "أثَر"
+          },
+          "examples": [
+            {
+              "text": "الأَثَر اللي تركه أبوي الله يرحمه عمره مابنتسى"
+            },
+            {
+              "text": "بحاول أتعافَى من آثار الصدمة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "آثَار"
+      }
+    },
+    {
+      "form": "أَثَّر",
+      "pos": "verb",
+      "root": "ء ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "affect",
+            "arb": "يؤثِّر"
+          },
+          "examples": [
+            {
+              "text": "هو حدا كثير منيح. والله أَثَّر بحياتي كلها!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَثَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤثِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَثَِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أثر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

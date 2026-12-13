@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-brh",
+  "rasm": "برح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "öffentlich ausrufen"
+          }
+        }
+      ],
+      "ipa": "barraħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَرَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.barrah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

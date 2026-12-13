@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-blf",
+  "rasm": "بلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَف",
+      "pos": "verb",
+      "root": "ب ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "lure; confound",
+            "arb": "يستَدْرَج؛ يُربِك؛ يُحيِّر"
+          },
+          "examples": [
+            {
+              "text": "عفكرة هو من سنة وهو بيحاوِل يِبْلِفني بس أنا صاحيله"
+            },
+            {
+              "text": "بَلفني الحقير وسرق الذهبات"
+            },
+            {
+              "text": "الموضوع كله بَلَفني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْلِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْلِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

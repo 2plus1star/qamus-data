@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "arb-shl-5",
+  "rasm": "سهل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make smooth; to level",
+            "deu": "ebnen; glätten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to facilitate; to make easy for",
+            "deu": "erleichtern; einfacher machen; begünstigen"
+          }
+        }
+      ],
+      "ipa": "sahhala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَهِّلُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَهْلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "easy",
+            "deu": "leicht"
+          }
+        }
+      ],
+      "ipa": "sahl",
+      "root": "س ه ل"
+    },
+    {
+      "form": "سَهْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "level ground; plain",
+            "deu": "Ebene"
+          }
+        }
+      ],
+      "ipa": "sahl",
+      "root": "س ه ل",
+      "noun": {
+        "plural": "سُهُولْ"
+      }
+    },
+    {
+      "form": "سَهُلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be smooth; to be level; to be even",
+            "deu": "glatt sein; eben sein; flach sein"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be easy; to become easy",
+            "deu": "leicht sein; einfach sein; leicht werden"
+          }
+        }
+      ],
+      "ipa": "sahula",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهُلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسْهُلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sahhala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

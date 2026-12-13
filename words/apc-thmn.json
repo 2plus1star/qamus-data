@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-thmn",
+  "rasm": "ثمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثُمُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "quantifier"
+      },
+      "root": "ث م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "one eighth"
+          },
+          "examples": [
+            {
+              "text": "اتفقت معه إِنه أوخِذ ثُمُن الأرباح"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ثَمَن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ث م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "value; price",
+            "arb": "ثَمَن؛ سِعِر"
+          },
+          "examples": [
+            {
+              "text": "طبعا ثَمَنها مقدور عليه بيكون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ثَمَّن",
+      "pos": "verb",
+      "root": "ث م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "value",
+            "arb": "يُثَمِّن"
+          },
+          "examples": [
+            {
+              "text": "شو يعني الواحد ما بيثَمِّن جهود حدا غير بالمصاري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يثَمِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ثَمِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

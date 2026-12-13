@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-dae",
+  "rasm": "ضاع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَاعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get lost"
+          }
+        }
+      ],
+      "ipa": "dˤaːʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ي ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَاعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضِيعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "ضَايِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

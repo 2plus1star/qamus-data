@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-dlk",
+  "rasm": "دلك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلَكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rub"
+          },
+          "examples": [
+            {
+              "text": "دَلَكْ وِشُّو بَعْدْ مَى هِيَة ضَرَبِتُو ضَرْبَة جَمْدَة.",
+              "tr": {
+                "eng": "He rubbed his face after she had hit him hard."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dalak",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ل ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلِكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dalak_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

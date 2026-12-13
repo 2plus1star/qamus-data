@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mrdwf",
+  "rasm": "مردوف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مردوف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نوع من الفطائر مشهورة في منطقة توات جنوب الجزائر ،تصنع من طحين القمح الصلب الصحراوي ، مكون من طبقتين بينهما صلصة مكونة من البصل المهروس و اللحم المهروس مع الخميرة والثوم والتوابل."
+          },
+          "examples": [
+            {
+              "text": "طعم المردوف لذيذ جدا يا اخي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مردوف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

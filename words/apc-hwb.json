@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hwb",
+  "rasm": "هوب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَوَّب",
+      "pos": "verb",
+      "root": "ه و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "come closer to sth or sb"
+          },
+          "examples": [
+            {
+              "text": "إِذا بِتهَوِّب ناحيتها والله غير أفلق وجهك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَوِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَوِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هوب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

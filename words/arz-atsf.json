@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-atsf",
+  "rasm": "اتصف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتَّصَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be distinguished (by); to be characterized (by)",
+            "deu": "gekennzeichnet sein (durch); sich auszeichnen (durch)"
+          },
+          "examples": [
+            {
+              "text": "المُلُوكْ دَولْ كَانُو بِيِتَّصِفُو بِالعَبْقَرِيَّة فِالتَّنْظِيمْ وِالاِدَارَة.",
+              "tr": {
+                "eng": "These kings were characterized by ingenuity in organization and management."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ittasˤaf",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتَّصَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَّصِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ittasaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

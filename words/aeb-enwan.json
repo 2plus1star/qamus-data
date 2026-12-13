@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "slug": "aeb-enwan",
+  "rasm": "عنوان",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِنْوَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "title; heading; headline",
+            "deu": "Titel; Überschrift",
+            "fra": "titre"
+          }
+        },
+        {
+          "def": {
+            "eng": "address",
+            "deu": "Adresse",
+            "fra": "adresse"
+          }
+        }
+      ],
+      "ipa": "ʕinwaːn",
+      "root": "ع ن و ن",
+      "noun": {
+        "plural": "عَنَاوِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cinwaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

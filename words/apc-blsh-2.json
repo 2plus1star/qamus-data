@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-blsh-2",
+  "rasm": "بلش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to begin; to start",
+            "deu": "beginnen; anfangen",
+            "spa": "empezar"
+          }
+        }
+      ],
+      "ipa": "ballaʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ل ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَلِّشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000546",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

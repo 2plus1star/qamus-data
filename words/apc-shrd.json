@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-shrd",
+  "rasm": "شرد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَد",
+      "pos": "verb",
+      "root": "ش ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away; escape",
+            "arb": "يهرُب"
+          },
+          "examples": [
+            {
+              "text": "اُشْرُد بسرعة هسه بمسكك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْرُد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرَّد",
+      "pos": "verb",
+      "root": "ش ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "displace; make sb homeless",
+            "arb": "يُشَرِّد"
+          },
+          "examples": [
+            {
+              "text": "أنو بقى يشَرِّد الفلسطينيين مش همَّ؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَرِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَرِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شرد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

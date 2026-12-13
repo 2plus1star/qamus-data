@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-shyk",
+  "rasm": "شيك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِيكْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "elegant; smart; fashionable",
+            "deu": "elegant"
+          }
+        }
+      ],
+      "ipa": "ʃiːk",
+      "root": "ش ي ك"
+    },
+    {
+      "form": "شِيكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cheque"
+          },
+          "examples": [
+            {
+              "text": "صَرَفْ الشِّيكْ فِالمَصْرِفْ.",
+              "tr": {
+                "eng": "He cashed the check in the bank."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃiːk",
+      "noun": {
+        "plural": "شِيكَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shiik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-atlwth",
+  "rasm": "اتلوث",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْلَوِّثْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get poluted; to get contaminated"
+          },
+          "examples": [
+            {
+              "text": "تَلَوُّسْ الهَوَة بِيْعَجِّلْ شَيْخُخْتْ المُخّ.",
+              "tr": {
+                "eng": "Air pollution accelerates brain aging."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itlawwis",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْلَوِّثْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَوِّثْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِتْلَوِّسْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itlawwis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

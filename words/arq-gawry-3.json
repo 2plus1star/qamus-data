@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-gawry-3",
+  "rasm": "ڨاوري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڨاوري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الجمع : ڨْوَرْ ، المؤنث : ڨَاوْرِيَّة جمعها ڨَاوْرِيّاتْ . (ڨ=G)\nالكلمة تركية : gâvure بمعنى كافر (غير مسلم) .\nاستعملت منذ عهد الجزائر العثمانية لوصف النصارى بشكل عام ثم في مرحلة الاستعمار الفرنسي لوصف الفرنسيين ،و اليوم تستعمل كتسمية للأجانب الغربيين (الأوروبيين بشكل خاص) ."
+          },
+          "examples": [
+            {
+              "text": "تْزَوَّجْ بْڨَاوْرِيَّة : تزوج بأوروبية .\nجَابْ صَاحْبُو لْڨَاوْرِي لْلدْزَايْرْ : احضر صديقه الأوروبي الى الجزائر ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ڨاوري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

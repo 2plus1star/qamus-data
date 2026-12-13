@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "apc-alf",
+  "rasm": "ألف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَلِف",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ء ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "good",
+            "arb": "جيد"
+          },
+          "examples": [
+            {
+              "text": "أنت زلمة أَلِف"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَلِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ء ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "1000",
+            "arb": "أَُلْف"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أُلُوف"
+      }
+    },
+    {
+      "form": "أَلْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ء ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "1000",
+            "arb": "أَُلْف"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أُلُوفَات"
+      }
+    },
+    {
+      "form": "أَلَّف",
+      "pos": "verb",
+      "root": "ء ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "compose; author; make sth up; lie"
+          },
+          "examples": [
+            {
+              "text": "لما تنزنق بالامتحان ألِّف إِجابات وألِّف علم جديد"
+            },
+            {
+              "text": "ألَّف كتابه الأول وهو عنده 20 سنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ألف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

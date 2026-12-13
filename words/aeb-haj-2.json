@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-haj-2",
+  "rasm": "هاج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be agitated; to be upset",
+            "deu": "unruhig sein; beunruhigt sein",
+            "fra": "s’agiter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to offend sb. verbally",
+            "deu": "j-n verbal angreifen",
+            "fra": "agresser qn. verbalement"
+          }
+        }
+      ],
+      "ipa": "haːʒ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ي ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهِيجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haazh_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

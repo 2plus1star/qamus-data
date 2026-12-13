@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-wle",
+  "rasm": "ولع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَلَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "fondness",
+            "arb": "وَلَع"
+          },
+          "examples": [
+            {
+              "text": "لما يكون عندك وَلَع بالشي بتبدع فيه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَلَّع",
+      "pos": "verb",
+      "root": "و ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "kindle; light; set fire to"
+          },
+          "examples": [
+            {
+              "text": "مش عارفة أوَلِّع النار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَلَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَلِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَلِّع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِلِع",
+      "pos": "verb",
+      "root": "و ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "burn",
+            "arb": "يَحْتَرِق"
+          },
+          "examples": [
+            {
+              "text": "ان شاء الله يولَعوا كلهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِلِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُولَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُولَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ولع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-lhq",
+  "rasm": "لحق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِحِق",
+      "pos": "verb",
+      "root": "ل ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "follow; catch up with sb",
+            "arb": "يَلْحَق"
+          },
+          "examples": [
+            {
+              "text": "اِلْحَق خالتو بسرعة ناولها الكياس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لِحِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْحَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْحَق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَحَّق",
+      "pos": "verb",
+      "root": "ل ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep up with things; make sb have the same bad fate of a deceased person (e.g. to die)"
+          },
+          "examples": [
+            {
+              "text": "الله يلحقك بستك ياكرنيب"
+            },
+            {
+              "text": "ما قدرت ألَحِّق عليه أكل ما شاء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَحِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَحِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لحق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

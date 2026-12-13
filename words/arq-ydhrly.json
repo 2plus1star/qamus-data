@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ydhrly",
+  "rasm": "يضهرلي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يضهرلي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : يبدو لي, على ما أظن.\nمرادفات اخرى بالجزائرية :\n1- تْبَانْلِي من الفعل يْبَانْ أي يظهر او يبدو.\n2- عْلَى حْسَابْ الشُوفَة بمعنى حسبما يبدو او حسبما أرى."
+          },
+          "examples": [
+            {
+              "text": "رَاكْ مْحَطَطَ اليُومَا, يَضْهَرْلِي فِيهَا خَرْجَة = انت متأنّق اليوم, يبدو أنك تستعد للخروج في موعد ما."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يضهرلي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

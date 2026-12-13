@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nqz",
+  "rasm": "نقز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نقز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نَقّزْ = قَفَزَ.. وفي المعجم العربي: نَقَز = وثب صُعُداً وقد غلب على الطائر المعتاد الوثب كالغراب والعصفور"
+          },
+          "examples": [
+            {
+              "text": "نڨزت على الحيط = قفزت على الحائط.\nالصيد ينگز على الغزالة = الأسد يثب على الغزالة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نقز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-teawl",
+  "rasm": "تعاول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَاوَل",
+      "pos": "verb",
+      "root": "ع و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "act greedily",
+            "arb": "يتصرَّف بطمع"
+          },
+          "examples": [
+            {
+              "text": "ول عليه شو بيِتْعاوَل بس يجوا الناس بصير هجين وواقع بسلِّة تين الله وكيلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَاوَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعاول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

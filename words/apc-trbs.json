@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-trbs",
+  "rasm": "تربس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَرْبَس",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "prop",
+            "arb": "يَضَع ركيزة أو دَعْمِة حديدية"
+          },
+          "examples": [
+            {
+              "text": "تَرْبِس الباب منيح بدل ماهو كل شوي يفتخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَرْبَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَرْبِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَرْبِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تربس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

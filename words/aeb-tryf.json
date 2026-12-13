@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-tryf",
+  "rasm": "طريف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْرَيِّفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "small piece",
+            "deu": "Stückchen",
+            "fra": "petit morceau"
+          }
+        }
+      ],
+      "ipa": "tˤrˤajjif",
+      "root": "ط ر ف",
+      "noun": {
+        "plural": "طْرَيّفَاتْ"
+      }
+    },
+    {
+      "form": "طْرَيِّفْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "some; a bit",
+            "deu": "etwas; ein bisschen",
+            "fra": "un peu"
+          }
+        }
+      ],
+      "ipa": "tˤrˤajjif",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "ط ر ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 461, p. 484 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 661 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.trayyif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

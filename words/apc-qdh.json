@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-qdh",
+  "rasm": "قدح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق د ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "It is a vessel woven from wheat straw. Large in size. Usually used for putting vegetables and fruits/",
+            "arb": "وعاء منسوج من قش القمح. كبير الحجم و يستخدم عادة لوضع الخضار والفواكه"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "قْدَاح"
+      }
+    },
+    {
+      "form": "قَدَح",
+      "pos": "verb",
+      "root": "ق د ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; go away; stir-fry (garlic)"
+          },
+          "examples": [
+            {
+              "text": "الرجل مسك الولد وصار يقدح فيه وجهه"
+            },
+            {
+              "text": "خلص طيب إِقدح وما بدي أشوف وجهك مرة ثانية"
+            },
+            {
+              "text": "بعدني ما قدحت الثوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْدَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قدح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

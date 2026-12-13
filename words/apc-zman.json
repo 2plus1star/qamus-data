@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-zman",
+  "rasm": "زمان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَمَان",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ز م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "long time ago",
+            "arb": "منذ زمن بعيد"
+          },
+          "examples": [
+            {
+              "text": "زَمان ما إِجيتوا لعنا"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "around; approximately",
+            "arb": "حَوالِي؛ تقريباً"
+          },
+          "examples": [
+            {
+              "text": "أنا مسافر أسبوع زَمان وبعدها ان شاء الله برجع بشوف الصَّبِّة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَمَان",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "time",
+            "arb": "زَمَن"
+          },
+          "examples": [
+            {
+              "text": "في كل زَمان ومكان إلا ماتلاقي مثل هالزمكات"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَزْمِنِة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زمان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

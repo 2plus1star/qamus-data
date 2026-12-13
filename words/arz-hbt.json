@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "slug": "arz-hbt",
+  "rasm": "هبط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come down; to land"
+          },
+          "examples": [
+            {
+              "text": "دِي كَانِءَ آخِرْ طَيَّارَة هَبَطِءَ فِالمَطَارْ الصُّغَيَّرْ دَى.",
+              "tr": {
+                "eng": "This was the last plane that landed on this small airport."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "habatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهْبُطْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "هَابِطْ"
+        }
+      }
+    },
+    {
+      "form": "هَبَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lower; to reduce"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِهَبَّطْ السُّرْعَة أُدَّامْ المَدْرَسَة.",
+              "tr": {
+                "eng": "You have to reduce speed in front of the school."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "habbatˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهَبَّطْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِهَبَّطْ"
+        }
+      }
+    },
+    {
+      "form": "هِبِطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get tired; to get exhaustet."
+          },
+          "examples": [
+            {
+              "text": "الجِدّ بِيِهْبَطْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "Grandfather tires at once."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hibitˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هِبِطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْبَطْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "هَبْطَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.habat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

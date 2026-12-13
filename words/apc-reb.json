@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-reb",
+  "rasm": "رعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رُعُب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "horror; terror",
+            "arb": "رُعُب"
+          },
+          "examples": [
+            {
+              "text": "عملي رُعُب طول الطريق الله لا يوطرزله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَعَّب",
+      "pos": "verb",
+      "root": "ر ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "frighten; scare"
+          },
+          "examples": [
+            {
+              "text": "الحيوان رَعَّبني بس طفى الضواو وصار يوحوح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَعِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَعِّب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَعَب",
+      "pos": "verb",
+      "root": "ر ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "frighten; scare",
+            "arb": "أخاف؛ أرعَب"
+          },
+          "examples": [
+            {
+              "text": "اِرْعِبيهم بكبّاشك اللي زي كُبّاش العامورة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَعَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْعِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْعِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-ghda-2",
+  "rasm": "غدة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَدَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lunch",
+            "deu": "Mittagessen"
+          },
+          "examples": [
+            {
+              "text": "الغَدَة جَاهِزْ.",
+              "tr": {
+                "eng": "Lunch is ready.",
+                "deu": "Das Mittagessen ist fertig."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣada",
+      "root": "غ د و"
+    },
+    {
+      "form": "غُدَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "gland",
+            "deu": "Drüse"
+          },
+          "examples": [
+            {
+              "text": "كَانْ لَازِمْ يِسْتَأْصِلُو غُدَّة لِمْفَوِيَّة.",
+              "tr": {
+                "eng": "They had to remove a lymph node.",
+                "deu": "Man musste einen Lymphknoten entfernen."
+              }
+            },
+            {
+              "text": "الخَلَايَة السَّرَطَنِيَّة بِتُدْخُلْ عَلَة أَنْسِجِءَ السَّدْيْ وِبِتْشُؤّ طَرِئْهَة لِالغُدَدْ اللِمْفَوِيَّة.",
+              "tr": {
+                "eng": "The cancer cells enter breast tissue and make their way to the lymph nodes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣudda",
+      "root": "غ د د",
+      "noun": {
+        "plural": "غُدَدْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ghada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

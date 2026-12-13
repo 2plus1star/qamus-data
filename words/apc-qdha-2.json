@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-qdha-2",
+  "rasm": "قذى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَذَى",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ذ ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "eye boogers; rheum; the thin mucus naturally discharged from the eyes"
+          },
+          "examples": [
+            {
+              "text": "امسح القَذَى اللي على عيونك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَذَّى",
+      "pos": "verb",
+      "root": "ق ذ ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "have eye boogers"
+          },
+          "examples": [
+            {
+              "text": "عينه ضارت منفوخه وضلتها تقَذِّى أبصر ليش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَذَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَذِّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَذِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قذى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

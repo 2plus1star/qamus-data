@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-tfa",
+  "rasm": "طفا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْفَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to extinguish",
+            "deu": "auslöschen",
+            "fra": "éteindre"
+          }
+        }
+      ],
+      "ipa": "tˤfaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ف ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْفَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْفِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طْفَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go out",
+            "deu": "erlöschen; auslöschen",
+            "fra": "s'éteindre"
+          }
+        }
+      ],
+      "ipa": "tˤfaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ف ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْفَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْفَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 361 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 362 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tfaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

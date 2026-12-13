@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-sarq",
+  "rasm": "سارق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَارِقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thief",
+            "deu": "Dieb",
+            "fra": "voleur"
+          }
+        }
+      ],
+      "ipa": "saːriq",
+      "root": "س ر ق",
+      "noun": {
+        "plural": "سُرَّاقْ"
+      }
+    },
+    {
+      "form": "سَارِقْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "stealing",
+            "deu": "stehlend",
+            "fra": "volant (action de voler)"
+          }
+        }
+      ],
+      "ipa": "saːriq",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "س ر ق",
+      "noun": {
+        "plural": "سَارْقِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saariq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

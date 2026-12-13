@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ahtl",
+  "rasm": "احتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَلّ",
+      "pos": "verb",
+      "root": "ح ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "occupy; colonize",
+            "arb": "يَحْتَل"
+          },
+          "examples": [
+            {
+              "text": "خربة دعباس اللي هي هلا بناتانيا اِحْتَلوها اليهود سنة ال48 وهجّروا سكانها لبيت ليد والقرى المجاورة."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْتَلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:احتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

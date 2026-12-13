@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-aedm",
+  "rasm": "اعدم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَعْدَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to execute; to put to death",
+            "deu": "hinrichten"
+          },
+          "examples": [
+            {
+              "text": "اِتْحَكَمْ عَلَيهْ بِالاِعْدَامْ وِلَاكِنْ هُوَّة هَرْبَانْ.",
+              "tr": {
+                "eng": "To was sentenced to death, but escaped."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "aʕdam",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ع د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَعْدَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.acdam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

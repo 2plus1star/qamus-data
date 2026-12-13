@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zlabya",
+  "rasm": "زلابية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زلابية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نوع من الحلويات يصنع من العجين المقلي و المسقي بالعسل يستهلكه الجزائريون بكثرة في شهر رمضان .\nمن اللغة التركية : zülübiye\nزْلَابْجِي = صانع و بائع الزلابية ."
+          },
+          "examples": [
+            {
+              "text": "رَمْضَانْ بْلَا زْلَابِيَّة مَاشِي آفَارْ = تمضية شهر رمضان بدون زلابية ليس صفقة جيدة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زلابية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-skhf",
+  "rasm": "سخف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَخِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arouse pity; to be pitiful",
+            "deu": "leidtun; bemitleidenswert sein",
+            "fra": "faire pitié"
+          }
+        }
+      ],
+      "ipa": "saxxif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س خ ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَخِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَخِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْخِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pity sb.; to feel pity for sb.; to feel sorry for sb.",
+            "deu": "j-n bemitleiden; mit j-m Mitleid haben",
+            "fra": "avoir pitié de qn."
+          }
+        }
+      ],
+      "ipa": "sxif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س خ ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْخِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْخِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saxxif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

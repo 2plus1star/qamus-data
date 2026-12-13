@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-islam-bwth",
+  "rasm": "إسلام بوث",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "إسلام بوث",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "إسلام بوث هو عارض أزياء ومغني جزائري اشتهر عن طريق النمذجة"
+          },
+          "examples": [
+            {
+              "text": "من هو إسلام بوث؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:إسلام بوث",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-nshn",
+  "rasm": "نشن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَشِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to aim directly (at); to go directly (to)",
+            "deu": "zielen (auf); direkt zugehen (auf)"
+          },
+          "examples": [
+            {
+              "text": "نَشِّنِءَ عَلَة العَسْكَرِي لِّي كَانْ وَائِفْ هِنَاكْ.",
+              "tr": {
+                "eng": "She went directly up to the officer standing there."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naʃʃin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَشِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَشِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nashshin_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

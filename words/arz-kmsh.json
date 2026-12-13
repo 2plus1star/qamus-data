@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-kmsh",
+  "rasm": "كمش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَمَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grab; to hold"
+          }
+        }
+      ],
+      "ipa": "kamaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك م ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَمَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْمِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kamash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

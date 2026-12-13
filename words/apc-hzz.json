@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hzz",
+  "rasm": "حزز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَزِّز",
+      "pos": "verb",
+      "root": "ح ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "draw a line; demarcate",
+            "arb": "يرسم خط؛ يُعَلِّم"
+          },
+          "examples": [
+            {
+              "text": "حَزِِّز الأرض من هذيك الجهة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزِّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَزِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَزِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حزز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

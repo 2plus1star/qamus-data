@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qrtla",
+  "rasm": "قرطلة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قرطلة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "القرطلة هي التي يوضع بها الخبز ( سلة صغيرة تقدم على المائدة ) او الفاكهة\nو اصلها عربي حيث القرطلة هي كيس أو سلة على أحد جانبي الحمار ،\nيقولون : هذا العنقود يملأ القرطلة"
+          },
+          "examples": [
+            {
+              "text": "حطي القرطلة فوق المايدة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قرطلة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

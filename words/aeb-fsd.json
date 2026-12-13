@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-fsd",
+  "rasm": "فسد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to corrupt sb./sth.",
+            "deu": "(j-n/etwas) verderben (auch moralisch); schlecht werden machen/lassen",
+            "fra": "corrompre qn./qc.; rendre mauvais; gâter qn./qc.; abîmer qc."
+          }
+        }
+      ],
+      "ipa": "fassid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف س د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَسِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْسِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go bad; to rot; to spoil; to decay",
+            "deu": "verkommen; schlecht werden; verrotten; verderben",
+            "fra": "tourner mal; pourrir; se gâter"
+          }
+        }
+      ],
+      "ipa": "fsid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف س د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْسِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984,p. 120, p. 370 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fassid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

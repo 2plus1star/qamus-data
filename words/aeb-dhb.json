@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-dhb",
+  "rasm": "ذب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jump",
+            "deu": "hüpfen",
+            "fra": "sauter"
+          }
+        }
+      ],
+      "ipa": "ðabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ذ ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْذِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 43 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhabb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

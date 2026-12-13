@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sawm",
+  "rasm": "ساوم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاوَم",
+      "pos": "verb",
+      "root": "س و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bargain",
+            "arb": "يُساوِم"
+          },
+          "examples": [
+            {
+              "text": "في حدا عنده شرف بيساوِم على شرف أخته بمصاري وعطوات؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاوَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَاوِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَاوِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ساوم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

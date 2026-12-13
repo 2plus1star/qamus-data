@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-kshlf",
+  "rasm": "كشلف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَشْلِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "runzlig werden (Haut)"
+          }
+        }
+      ],
+      "ipa": "kaʃlif",
+      "root": "ك ش ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَشْلِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَشْلِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kashlif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

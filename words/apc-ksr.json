@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-ksr",
+  "rasm": "كسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "breaking; fracture",
+            "arb": "كَسْر"
+          },
+          "examples": [
+            {
+              "text": "الدكتور حكالي انه في عندي كَسِر برجلي وبدها عملية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَسَر",
+      "pos": "verb",
+      "root": "ك س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "break; pull over",
+            "arb": "يَكْسِر"
+          },
+          "examples": [
+            {
+              "text": "ضلك راجع بالسيارة لورا و اكْسِر شوي"
+            },
+            {
+              "text": "كَسَرلي المرقبة الله لا يوفقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْسِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَسَّر",
+      "pos": "verb",
+      "root": "ك س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "break sth repeatedly; sabotage",
+            "arb": "يَكْسِر بشكل متكرر؛ يُخَرِّب؛ يَدَمِّر"
+          },
+          "examples": [
+            {
+              "text": "حاول كَسِّر بالخبز عشان ننقعه بالمي"
+            },
+            {
+              "text": "إِجى عنترة وكَسَّر المحل فوق روسهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَسِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَسِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

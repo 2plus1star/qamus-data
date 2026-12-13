@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-flfl",
+  "rasm": "فلفل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِلْفِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ل ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pepper; Bell pepper"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "تكثريش فِلْفِل عشان بحبوش"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَلْفَل",
+      "pos": "verb",
+      "root": "ف ل ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "cook rice",
+            "arb": "يطهو الأرز"
+          },
+          "note": {
+            "eng": "reduplication"
+          },
+          "examples": [
+            {
+              "text": "بدي أَفَلْفِل كاستين رز مع شعيرية عشان الملوخية و كاسة رز أصفر بدون ولا شي عشان اللبن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَلْفَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَلْفِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَلْفِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فلفل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

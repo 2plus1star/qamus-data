@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-bqa",
+  "rasm": "بقا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْقَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stay; to remain",
+            "deu": "bleiben",
+            "fra": "rester; demeurer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to continue",
+            "deu": "fortsetzen",
+            "fra": "continuer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to (finally) find oneself",
+            "deu": "sich (schließlich) wiederfinden",
+            "fra": "se retrouver (finalement)"
+          }
+        }
+      ],
+      "ipa": "bqaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْقَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْقَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 55, p. 362 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bqaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

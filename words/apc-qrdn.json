@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-qrdn",
+  "rasm": "قردن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرْدَن",
+      "pos": "verb",
+      "root": "ق ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "bother sb; keep nagging/badgering"
+          },
+          "examples": [
+            {
+              "text": "ضلك قَرْدِن بأبوك خليه يزهق وياخذكم عنابلس معه بكرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرْدَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرْدِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرْدِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قردن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ywjd",
+  "rasm": "يوجد",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يوجد",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يحضّر,يعدّ, يهيّء, يجهّز.\nمرادف : يْسَجِّي.\nو أصله عربي فصيح من الفعل أوجد.\nوَاجَدْ = جاهز. و مرادفه : سَاجِي."
+          },
+          "examples": [
+            {
+              "text": "نْوَجَّدْ رُوحِي بَاشْ نُخْرَجْ نْحَوَّسْ = أُحضّر نفسي للخروج في نزهة.\nيْوَجَّدْ لَعْشَا = يُعِدُّ طعام العشاء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يوجد",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wjd",
+  "rasm": "وجد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَجَد",
+      "pos": "verb",
+      "root": "و ج د",
+      "senses": [
+        {
+          "def": {
+            "eng": "find; find out",
+            "arb": "يَجِد؛ يكتشف"
+          },
+          "examples": [
+            {
+              "text": "حجزت يوم الاثنين بس بعدين وَجَدت انه يوم الثلاثاء رح يكون أنسبلي من الاثنين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وجد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

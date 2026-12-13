@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "arz-mat",
+  "rasm": "مات",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَاتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to die",
+            "deu": "sterben"
+          },
+          "examples": [
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            },
+            {
+              "text": "خَلَاصْ، اِلِّي فَاتْ مَاتْ.",
+              "tr": {
+                "eng": "Ok, let bygones be bygones."
+              }
+            },
+            {
+              "text": "يِمُوتْ الزَّمَّارْ وِسْبَاعُو يِلْعَبْ.",
+              "tr": {
+                "eng": "Old habits die hard.; A leopard can't change its spots.; You can't teach an old dog new tricks."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to love a lot; to be crazy (about)",
+            "deu": "über alle Maßen mögen (etw.)"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ بِيْمُوتْ فِالمَسْرَحِيَّاتْ دِي.",
+              "tr": {
+                "eng": "Ahmad is crazy about these stage plays."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maːt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَاتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمُوتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "aeb-km",
+  "rasm": "كم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كُمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "your",
+            "deu": "euer; eure",
+            "fra": "votre; vos"
+          }
+        },
+        {
+          "def": {
+            "eng": "you",
+            "deu": "euch",
+            "fra": "vous"
+          }
+        }
+      ],
+      "ipa": "kum",
+      "pos_note": {
+        "eng": "pronominal suffix"
+      }
+    },
+    {
+      "form": "كُمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleeve",
+            "deu": "Ärmel",
+            "fra": "manche"
+          }
+        }
+      ],
+      "ipa": "kumm",
+      "root": "ك م م",
+      "noun": {
+        "plural": "كْمَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 251 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kum_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

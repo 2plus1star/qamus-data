@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-ysr",
+  "rasm": "يسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يُسُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ي س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "easiness; flexibility"
+          },
+          "examples": [
+            {
+              "text": "ديننا فيه يُسُر وعادي تمسح عالخفِّين بهالشتّا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "يَسَّر",
+      "pos": "verb",
+      "root": "ي س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "facIlitate; ease"
+          },
+          "examples": [
+            {
+              "text": "يارب يوفقك وييَسِّر كل أمورك يا خالد يا ابن بطني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يَسَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِيَسِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "يَسِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:يسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

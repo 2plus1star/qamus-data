@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "apc-amr-2",
+  "rasm": "أمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "subject; matter; issue",
+            "deu": "Angelegenheit; Sache",
+            "spa": "asunto; tema"
+          }
+        }
+      ],
+      "ipa": "ʔamr",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "أُمُورْ"
+      }
+    },
+    {
+      "form": "أَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "order",
+            "deu": "Befehl",
+            "spa": "orden"
+          }
+        }
+      ],
+      "ipa": "ʔamr",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "أَوَامِرْ"
+      }
+    },
+    {
+      "form": "أَمَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to command; to order",
+            "deu": "befehlen",
+            "spa": "ordenar; mandar"
+          }
+        }
+      ],
+      "ipa": "ʔamar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِئْمُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.am_er_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

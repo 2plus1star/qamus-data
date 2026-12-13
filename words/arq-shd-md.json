@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-shd-md",
+  "rasm": "شد مد",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شد مد",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني : التقابض أو التعامل يدًا بيد .\nشَّدْ مَدّْ = أَمسِكْ و قَدِّم ."
+          },
+          "examples": [
+            {
+              "text": "مَا نَخْدَمْشْ الكْرِيدِي, نَخْدَمْ شَدّْ مَدّْ = لا أتعامل بالدين, أتعامل يدًا بيد ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شد مد",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

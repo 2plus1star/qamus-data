@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "aeb-erq",
+  "rasm": "عرق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "vein; muscle; tendon",
+            "deu": "Ader; (zuweilen auch) Muskel; Sehne",
+            "fra": "veine; muscle; tendon"
+          }
+        },
+        {
+          "def": {
+            "eng": "root",
+            "deu": "Wurzel",
+            "fra": "racine"
+          }
+        }
+      ],
+      "ipa": "ʕirq",
+      "root": "ع ر ق",
+      "noun": {
+        "plural": "عْرُوقْ"
+      }
+    },
+    {
+      "form": "عْرَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sweat",
+            "deu": "Schweiß",
+            "fra": "sueur"
+          }
+        }
+      ],
+      "ipa": "ʕrˤaq",
+      "root": "ع ر ق"
+    },
+    {
+      "form": "عْرِقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sweat",
+            "deu": "schwitzen",
+            "fra": "transpirer"
+          }
+        }
+      ],
+      "ipa": "ʕriq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْرِقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرِقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 153, p. 161, p. 505, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cirq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

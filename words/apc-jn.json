@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-jn",
+  "rasm": "جن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "Jinn",
+            "arb": "جِنّ"
+          },
+          "note": {
+            "eng": "collective noun"
+          },
+          "examples": [
+            {
+              "text": "بموت رعبة من سيرة الجِنّ وما جِنّ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَنّ",
+      "pos": "verb",
+      "root": "ج ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "go crazy; lose temper; act or behave in a reckless and crazy way especially in love",
+            "arb": "يَجِن؛ يفقِد صوابَه؛ يتصرَّف بطريقة طائشة ومجنونة بالحب"
+          },
+          "examples": [
+            {
+              "text": "الناس بتكبر بتعقل. أنت بتكبر بتجِن"
+            },
+            {
+              "text": "يختي بس تتجوزي جِنّي وجنني جوزك بكل أفكارك الرومانسية أما وانتو خاطبين لا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

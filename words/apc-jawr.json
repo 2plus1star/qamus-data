@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jawr",
+  "rasm": "جاور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاوَر",
+      "pos": "verb",
+      "root": "ج و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be a neighbour to; live next to sb",
+            "arb": "يُجاوِر؛ يعيش بجوار"
+          },
+          "examples": [
+            {
+              "text": "جاوِر الهني بتهنى زيه وجاوِر المتعوس بتتعس زيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَاوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَاوِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جاور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

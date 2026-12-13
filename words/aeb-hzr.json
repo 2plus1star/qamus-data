@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-hzr",
+  "rasm": "حظر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَظَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lay (the table); to prepare",
+            "deu": "decken (Tisch); vorbereiten",
+            "fra": "mettre (la table); préparer"
+          }
+        }
+      ],
+      "ipa": "ħaðˤðˤarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَظَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَظَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْظَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be present; to attend; to be/get ready",
+            "deu": "anwesend sein; etw. beiwohnen; fertig sein/werden; bereit sein",
+            "fra": "être présent; assister à; être prêt"
+          }
+        }
+      ],
+      "ipa": "ħðˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْظَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْظَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hadhdhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

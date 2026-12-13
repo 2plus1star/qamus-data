@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-msk",
+  "rasm": "مسك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِسِكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grasp; to take; to hold",
+            "deu": "ergreifen; halten; packen; nehmen"
+          },
+          "examples": [
+            {
+              "text": "مِسِكْ نَفْسُو وِرَاحْ.",
+              "tr": {
+                "eng": "He pulled himself together and went.",
+                "deu": "Er riss sich zusammen und ging."
+              }
+            },
+            {
+              "text": "حَصَلْ قِتَالْ جَامِدْ فِالأَمَاكِنْ اِلِّي المُتَمَرِّدِينْ مَسْكِنْهَا.",
+              "tr": {
+                "eng": "Fierce fighting took place in the areas held by the rebels."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "misik",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م س ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِسِكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسِكْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مَاسِكْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.misik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

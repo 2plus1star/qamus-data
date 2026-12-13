@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "arz-sne",
+  "rasm": "صنع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَنَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to produce; to manufacture"
+          },
+          "examples": [
+            {
+              "text": "فِالعَادَة بِتْكُونْ مَصْنُوعَة مِنْ الأُمَاشْ مَعَة أُبَّة مِدَوَّرَة وِحَافَّة أُدَّمَنِيَّة مُمْتَدَّة لِحْمَيْتْ الوِشّ مِنْ الشَّمْسْ.",
+              "tr": {
+                "eng": "It is usually made of cloth with a rounded upper part and an extended front brim to protect the face from the sun."
+              }
+            },
+            {
+              "text": "الشِّرْكَة دِي بِتِصْنَعْ أَفْضَلْ مَطَبَّاتْ صِنَعِيَّة بِمَأَسَاتْ مُخْتَلْفَة وِئَسْعَارْ مُنَسْبَة.",
+              "tr": {
+                "eng": "ṭhis ʕompany produʕes the best speed bumps in different sizes at reasonable prices."
+              }
+            },
+            {
+              "text": "اِكْتَشَفُو أَدَاهْ حَجَرِيَّة مَصْنُوعَة مِنْ حَجَرْ اِسْصَوَّانْ.",
+              "tr": {
+                "eng": "They discovered a stone tool made of flint."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤanaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَنَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْنَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَانِعْ",
+          "اسم المفعول": "مَصْنُوعْ"
+        }
+      }
+    },
+    {
+      "form": "صَنَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to manufacture"
+          },
+          "examples": [
+            {
+              "text": "جَوْدِءَ التَّصْنِيعْ مُهِمّ أَوِي.",
+              "tr": {
+                "eng": "The quality of the production is very important."
+              }
+            },
+            {
+              "text": "صِيَغْتْ الدَّهَبْ هِيَّة فَنّ تَصْنِيعْ الحُلَة مِنْ الدَّهَبْ.",
+              "tr": {
+                "eng": "Goldsmithing is the art of manufacturing jewelry from gold."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤannaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَنَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَنَّعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِصَنَّعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sanac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

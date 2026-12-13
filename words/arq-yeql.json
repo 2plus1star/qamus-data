@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yeql",
+  "rasm": "يعقل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يعقل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى :\n1- يتعرف على شخص/شيء.\n2- يتذكر . مرادف : يْشْفَى"
+          },
+          "examples": [
+            {
+              "text": "1- عْقْلَاتُو (عْقْلَاتْهْ) مْالتّْصْوِيرَة : تعرفت عليه من خلال الصورة.\n2- شْكُونْ مَازَالْ يَعْقْلْ عْلَى زْمَانْ لْكَاسِيطَة وْ لْپُوسْطْ ؟ : من لازال يتذكر زمن المذياع و أشرطة الكاسيت ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يعقل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

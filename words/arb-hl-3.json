@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "arb-hl-3",
+  "rasm": "حل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "solution",
+            "deu": "Lösung"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "root": "ح ل ل",
+      "noun": {
+        "plural": "حُلُولْ"
+      }
+    },
+    {
+      "form": "حَلَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop; to stay",
+            "deu": "stehenbleiben; bleiben"
+          }
+        }
+      ],
+      "ipa": "ħalla",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحُلُّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَلَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to solve (st)",
+            "deu": "lösen (etw.); aufbinden (etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to take",
+            "deu": "einnehmen"
+          }
+        }
+      ],
+      "ipa": "ħalla",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحُلُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hall_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

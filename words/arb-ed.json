@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arb-ed",
+  "rasm": "عد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عد",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "return"
+          },
+          "note": {
+            "eng": "Formal return"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "رجع"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "ارجع"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "ارجع"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "arb:عد",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-brka",
+  "rasm": "بركة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَكَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "blessing; grace",
+            "deu": "Segen; Gnade"
+          },
+          "examples": [
+            {
+              "text": "الحَرَكَة بَرَكَة.",
+              "tr": {
+                "eng": "Hard work brings its own reward.",
+                "deu": "Sich regen bringt Segen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baraka",
+      "root": "ب ر ك",
+      "noun": {
+        "plural": "بَرَكَاتْ"
+      }
+    },
+    {
+      "form": "بِرْكَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lake; pond",
+            "deu": "See; Teich"
+          },
+          "examples": [
+            {
+              "text": "مَفْضِلْشْ مَيَّة فِي البِرْكَة.",
+              "tr": {
+                "eng": "There is no water left in the pond."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "birka",
+      "root": "ب ر ك",
+      "noun": {
+        "plural": "بِرَكْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baraka_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arb-atelm-allgha-alerbya",
+  "rasm": "أتعلم اللغة العربية",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أتعلم اللغة العربية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "I'm learning the Arabic language"
+          },
+          "note": {
+            "eng": "Formal learning"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "كنتعلم العربية"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "عم بتعلم عربي"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "أتعلم عربي"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "arb:أتعلم اللغة العربية",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

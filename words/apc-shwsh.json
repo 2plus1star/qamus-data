@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shwsh",
+  "rasm": "شوش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَوَّش",
+      "pos": "verb",
+      "root": "ش و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "confuse",
+            "arb": "يُلَخْبِط"
+          },
+          "examples": [
+            {
+              "text": "احكي لأخوك مايضلوش يشَوِّش علي بدي أعرف أشتغل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَوَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَوِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَوِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شوش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-end",
+  "rasm": "عند",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَنْدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "with; by; next to",
+            "deu": "bei; mit; haben"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ أَعْدَة عَنْدْ خَلْتِي.",
+              "tr": {
+                "eng": "She was sitting next to my aunt.",
+                "deu": "Sie ist neben meiner Tante gesessen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to have"
+          },
+          "examples": [
+            {
+              "text": "عَنْدُو فْلُوسْ زَيّ الرُّزّ.",
+              "tr": {
+                "eng": "He’s rolling in money.",
+                "deu": "Er hat Geld wie Heu."
+              }
+            },
+            {
+              "text": "عَنْدَهَة صُدَاعْ شِدِيدْ.",
+              "tr": {
+                "eng": "She has a bad headache.",
+                "deu": "Sie hat starkes Kopfweh."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕand",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ع ن د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cand_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

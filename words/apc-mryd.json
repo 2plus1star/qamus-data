@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "apc-mryd",
+  "rasm": "مريض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْرَيِّض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ر و ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "leaning",
+            "arb": "متَّكئ"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "شو يا حبيبي قاعد ومْرَيِّض ولا عدِّنُّه وراك شغل؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَرِيض",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "ill; sick; patient",
+            "arb": "مَريض"
+          },
+          "examples": [
+            {
+              "text": "ضلينا مْراض طول الاجازة يادوب يومين طبنا"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مْرَاض، مَرْضَى"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مريض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

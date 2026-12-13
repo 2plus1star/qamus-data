@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "acm-khls",
+  "rasm": "خلص",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to finish; to terminate; to conclude",
+            "deu": "beenden; zu Ende machen",
+            "spa": "terminar (algo)"
+          }
+        }
+      ],
+      "ipa": "xalˤlˤasˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَلِّصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِلَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to end; to cease; to finish sth.",
+            "deu": "zu Ende sein; enden (intr.); beenden (trans.)",
+            "spa": "terminar"
+          }
+        }
+      ],
+      "ipa": "xilasˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِلَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلْسْصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.xallas_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

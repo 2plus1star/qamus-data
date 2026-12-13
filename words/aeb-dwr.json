@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-dwr",
+  "rasm": "دور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَوِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn sth.",
+            "deu": "etw. umdrehen",
+            "fra": "tourner qc.; retourner qc."
+          }
+        }
+      ],
+      "ipa": "dawwirˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَوِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دُورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lap; round; turn",
+            "deu": "Runde"
+          }
+        }
+      ],
+      "ipa": "duːrˤ",
+      "root": "د و ر",
+      "noun": {
+        "plural": "دْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 69, p. 177, p. 450, p. 510 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

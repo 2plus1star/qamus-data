@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ystfq",
+  "rasm": "يصطفق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يصطفق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يَصْطْفَقْ أو يَسْتْفَقْ كلمة جزائرية تعني : يرتعش, يرتجف, يرتعد.\nملاحظة : القاف تنطق كالجيم المصرية أو الكاف الفارسية.\nأصلها من الفعل : اِصطَفَقَ و معناه لغة إضطرب و تحرّك."
+          },
+          "examples": [
+            {
+              "text": "رَانِي نَسْتْفَقْ مَالبَرْدْ = إنني أرتجف من البرد.\nيَصْطْفَقْ مَالخُوفْ =يرتعش من الخوف."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يصطفق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

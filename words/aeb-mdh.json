@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-mdh",
+  "rasm": "مدح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَدْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise; eulogy",
+            "deu": "Lob; Lobpreis; Lobrede",
+            "fra": "louange; panégyrique"
+          }
+        }
+      ],
+      "ipa": "madħ",
+      "root": "م د ح"
+    },
+    {
+      "form": "مْدَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to praise; to glorify",
+            "deu": "preisen; lobpreisen",
+            "fra": "louer; faire l’éloge; glorifier"
+          }
+        }
+      ],
+      "ipa": "mdaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م د ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مْدَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَمْدَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.madh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

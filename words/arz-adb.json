@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "arz-adb",
+  "rasm": "ادب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَدَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "literature; culture",
+            "deu": "Literatur"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مَشْغُوفْ بِالأَدَبْ العَرَبِي.",
+              "tr": {
+                "eng": "He is very passionate about Arabic literature."
+              }
+            },
+            {
+              "text": "تَخَصُّصُو فِالأَدَبْ العَرَبِي.",
+              "tr": {
+                "eng": "His specialisation is Arabic literature."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔadab",
+      "root": "ء د ب",
+      "noun": {
+        "plural": "أَدَابْ"
+      }
+    },
+    {
+      "form": "أَدَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "manners; politeness; good breeding",
+            "deu": "Höflichkeit; gute Erziehung"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مِشْ أَلِيلْ الأَدَبْ، هُوَّة مِحْتَاجْ حَدّ يِفْهَمْ مُشْكِلْتُو وْيْسَعْدُو فِحَلَّهَة.",
+              "tr": {
+                "eng": "He is not rude, he just needs someone to understand his problem and help him solve it."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔadab",
+      "root": "ء د ب"
+    },
+    {
+      "form": "أَدِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to discipline; to punish",
+            "deu": "bestrafen"
+          }
+        }
+      ],
+      "ipa": "ʔaddib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء د ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَدِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِاَدِّبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُؤَدَّبْ",
+          "اسم الفاعل": "مِؤَدِّبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.adab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

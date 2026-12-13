@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ghlth",
+  "rasm": "غلث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلَّث",
+      "pos": "verb",
+      "root": "غ ل ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "nauseate",
+            "arb": "يشعُر بالغثيان"
+          },
+          "examples": [
+            {
+              "text": "منظر الدود بالرز اشي بيغَلِّث المعدة اللي قرف اللي يقرفهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَلَّث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَلِّث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَلِّث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غلث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

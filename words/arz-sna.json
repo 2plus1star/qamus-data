@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-sna",
+  "rasm": "سنة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَنَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "year",
+            "deu": "Jahr"
+          },
+          "examples": [
+            {
+              "text": "بِيْؤُولْ جَايِبْ نَاسْ عَيْزِينْ يَخْدُو الشَّأَّة دِي عَأْدْ طَوِيلْ لِمُدِّءَ أَرْبَعْ أَوْ خَمَسْ سِنِينْ.",
+              "tr": {
+                "eng": "He says, he gets people tot ake the flat on a long-term contract, for four or five years."
+              }
+            },
+            {
+              "text": "حَنْسَافِرْ مَعَة شِرْكِءَ مَصْرْ لِالطَّيَرَانْ.",
+              "tr": {
+                "eng": "We will travel with Egypt Air.",
+                "deu": "Wir werden mit Egypt Air fliegen."
+              }
+            },
+            {
+              "text": "كُلّ سَنَة وِنْتَة طَيِّبْ وِعُؤْبَالْ مِيتْ سَنَة!",
+              "tr": {
+                "eng": "Congratulations and many happy returns!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sana",
+      "root": "س ن",
+      "noun": {
+        "plural": "سِنِينْ"
+      }
+    },
+    {
+      "form": "سِنَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tooth",
+            "deu": "Zahn; auch: ein klein wenig"
+          }
+        },
+        {
+          "def": {
+            "eng": "a little bit",
+            "deu": "ein bisschen"
+          }
+        }
+      ],
+      "ipa": "sinna",
+      "root": "س ن ن",
+      "noun": {
+        "plural": "سِنَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sana_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

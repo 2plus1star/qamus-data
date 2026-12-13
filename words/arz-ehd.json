@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-ehd",
+  "rasm": "عهد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَهْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "era; epoch; age",
+            "deu": "Zeitalter; Ära"
+          },
+          "examples": [
+            {
+              "text": "أَمَّة النُّوبَة فَهِيَّة كَانِءَ كُلَّهَة ضِمْنْ الحُدُودْ المَصْرِيَّة فِفَتْرَاتْ كِتِيرَة مِنْ العُهُودْ الفِرْعُنِيَّة.",
+              "tr": {
+                "eng": "As for Nubia, it was completely within the Egyptian borders during many periods of the Pharaonic times."
+              }
+            },
+            {
+              "text": "مَكَانِءَ الجَرْيَة كَانِءَ فِءَسْفَلْ السِّلِّمْ الاِجْتِمَاعِي فِالعَهْدْ العُسْمَانِي.",
+              "tr": {
+                "eng": "The status of the slave girl was at the bottom of the social ladder in the Ottoman era."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "pact; contract"
+          }
+        }
+      ],
+      "ipa": "ʕahd",
+      "root": "ع ه د",
+      "noun": {
+        "plural": "عُهُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cahd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

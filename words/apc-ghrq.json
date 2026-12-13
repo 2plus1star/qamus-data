@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "apc-ghrq",
+  "rasm": "غرق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of drowning",
+            "arb": "غَرَق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "غِرِق",
+      "pos": "verb",
+      "root": "غ ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "drown",
+            "arb": "يَغْرَق"
+          },
+          "examples": [
+            {
+              "text": "دير بالك وأنت تسبح تروحش للعميق بلاش ما تِغْرَق لا سمح الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِرِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْرَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْرَق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَرَّق",
+      "pos": "verb",
+      "root": "غ ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "drown sb (causative)",
+            "arb": "يُغْرِق"
+          },
+          "examples": [
+            {
+              "text": "حاول يغَرِّقني الحيوان واحنا بالبركة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَرِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَرِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غرق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

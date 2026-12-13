@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-eqwba",
+  "rasm": "عقوبة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عقوبة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "العْقُوبَة بالدارجة الجزائرية تعني : المستقبل. و أيضا : فترة الكبر أو الشيخوخة.\nعبارة : العْقُوبَة لِيكْ تعني العاقبة عندك, و تستعمل للمجاملة في حفلات الزفاف و الأفراح."
+          },
+          "examples": [
+            {
+              "text": "رَانِي نْخَمَمْ عْلَى عْقُوبْتِي = إنني أفكر في مستقبلي عندما أكبر."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عقوبة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

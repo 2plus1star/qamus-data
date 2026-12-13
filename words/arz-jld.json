@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-jld",
+  "rasm": "جلد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَلَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to whip; to flog",
+            "deu": "auspeitschen"
+          }
+        }
+      ],
+      "ipa": "galad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ل د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْلِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَلَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "endurance; stamina; patience"
+          }
+        }
+      ],
+      "ipa": "galad",
+      "root": "ج ل د"
+    },
+    {
+      "form": "جَلِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bind"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ يِجَلِّدْ الكِتَابْ الأَدِيمْ.",
+              "tr": {
+                "eng": "He has to bind the old book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gallid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَلِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جِلْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "skin; leather",
+            "deu": "Leder"
+          }
+        }
+      ],
+      "ipa": "gild",
+      "root": "ج ل د",
+      "noun": {
+        "plural": "جُلُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.galad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

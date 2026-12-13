@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-krym",
+  "rasm": "كريم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرِيمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "generous",
+            "deu": "freigebig; großzügig; edel"
+          }
+        }
+      ],
+      "ipa": "kariːm",
+      "root": "ك ر م",
+      "noun": {
+        "plural": "كِرَامْ"
+      }
+    },
+    {
+      "form": "كَرِيمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Karim",
+            "deu": "Karim"
+          }
+        }
+      ],
+      "ipa": "kariːm",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ك ر م"
+    },
+    {
+      "form": "كِرِيمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "creme"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرِءَ كِرِيمْ عَشَنْ البَشَرَة بْتَعِتْهَة اِحْمَرِّءَ خَالِصْ.",
+              "tr": {
+                "eng": "She bought a creme because her skin had become very red."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kiriːm",
+      "noun": {
+        "plural": "كِرِيمَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kariim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

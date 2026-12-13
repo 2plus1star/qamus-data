@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-fhm",
+  "rasm": "فهم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَهْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "understanding",
+            "deu": "Verstehen; Begreifen",
+            "fra": "compréhension"
+          }
+        }
+      ],
+      "ipa": "fahm",
+      "root": "ف ه م"
+    },
+    {
+      "form": "فْهِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to understand",
+            "deu": "verstehen; begreifen",
+            "fra": "comprendre"
+          }
+        }
+      ],
+      "ipa": "fhim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ه م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْهِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْهِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 418 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fahm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-adhn",
+  "rasm": "أذن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَذَّن",
+      "pos": "verb",
+      "root": "ء ذ ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "call for prayer; scream",
+            "arb": "يؤذِّن؛ يصْرُخ"
+          },
+          "examples": [
+            {
+              "text": "وك اخرس بتأذّن بذاني صرعتني من الصبح"
+            },
+            {
+              "text": "أَذَّن العصر حد علمك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَذَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤذِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَذِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أذن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

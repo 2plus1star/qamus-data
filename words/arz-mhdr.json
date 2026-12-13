@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "slug": "arz-mhdr",
+  "rasm": "محضر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَحْضَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "protocol; case; report",
+            "deu": "Protokoll; Protokoll (Polizei)"
+          },
+          "examples": [
+            {
+              "text": "عَمَلُولُو مَحْضَرْ وِرَاحْ عَالكَرَكَونْ.",
+              "tr": {
+                "eng": "They filed a report against him and he went to the police station."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maħdˤarˤ",
+      "root": "ح ض ر",
+      "noun": {
+        "plural": "مَحَاضِرْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mahdar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

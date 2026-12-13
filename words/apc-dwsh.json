@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-dwsh",
+  "rasm": "دوش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَوَّش",
+      "pos": "verb",
+      "root": "د ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "bathe sb; shower sb"
+          },
+          "examples": [
+            {
+              "text": "خليني أدوشه أنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَوِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَوِّش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَوَش",
+      "pos": "verb",
+      "root": "د و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "bother; irritate; trouble",
+            "arb": "يُزْعِج"
+          },
+          "examples": [
+            {
+              "text": "ولك دَوَشِت راسي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْوِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْوِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دوش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

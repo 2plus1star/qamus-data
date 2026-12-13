@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-kbt",
+  "rasm": "كبت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ب ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "sexual frustration"
+          },
+          "examples": [
+            {
+              "text": "وااااال كل هذا من الكَبِت وعمايله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَبَت",
+      "pos": "verb",
+      "root": "ك ب ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "suppress; repress; make sb have sexual frustration"
+          },
+          "examples": [
+            {
+              "text": "الأهل بيكونش قصدهم يكبِتونا قد ما بيكون قصدهم يوجهونا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْبِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْبِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كبت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

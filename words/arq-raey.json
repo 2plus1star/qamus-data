@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-raey",
+  "rasm": "راعي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راعي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : شخص صائع و ضائع, يعيش بدون هدف.\nالمؤنّث : رَاعِيَّة.\nالجمع : رْعَايَنْ و رْعْيَانْ.\nمرادفات :\nعْرْيَانْ (أي عار من الأخلاق) و جمعها عْرَايَا.\nكْلُوشَارْ من الفرنسية clochard.\nزُوفْرِي من الفرنسية ouvrier و تعني في الأصل حرفيّ و لكن تغير معناها في الدارجة الجزائرية الى دلالة سلبية.\nإنتبه :\nلا تخلط بين رَاعِي بالجزائرية و راعي بالعربية الفصحى (أي الذي يرعى الماشي) و نحن نسمّيه بالجزائرية : سْرَّاحْ."
+          },
+          "examples": [
+            {
+              "text": "وِينْ تْدُورْ يْقَابْلُوكْ الرّْعَايَنْ = أينما تولّي وجهك ترى الشباب الصائع الضائع.\nعْلَاشْ تْضَالْ هَايَمْ بَرّْا كِي الرَّاعِي ؟ = لماذا تهوم كل الوقت في الخارج كالصّائع ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راعي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

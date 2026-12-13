@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-hr-2",
+  "rasm": "هر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرّ",
+      "pos": "verb",
+      "root": "ه ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "dribble; leak; have diarrhoea; have hair loss"
+          },
+          "examples": [
+            {
+              "text": "الصلاجة قديمة الها 30 سنة بتهُر مي"
+            },
+            {
+              "text": "شعري هَرّ بطريقة مش طبيعية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهُرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

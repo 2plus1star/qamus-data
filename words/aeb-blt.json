@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-blt",
+  "rasm": "بلط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْلَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "etwas fallenlassen; j-n auf’s Kreuz legen"
+          }
+        }
+      ],
+      "ipa": "blatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْلَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبْلُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 340 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.blat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

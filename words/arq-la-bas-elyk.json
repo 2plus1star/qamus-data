@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-la-bas-elyk",
+  "rasm": "لا باس عليك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لا باس عليك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تقال للمريض كنوع من الدعاء بالشفاء أو التعوذ من المرض.\nايضا :\nشخص لاباس عليه = شخص بحالة جيدة و لا يشكو من أي خطب."
+          },
+          "examples": [
+            {
+              "text": "رَانِي عَيّاَنْ بْزَافْ وْ رَانِي حَاسْ بْلِّي قَلْبِي رَاهْ فَاشْلْ\nلَابَاسْ عْلِيكْ نْشَالله ، مِي رُوحْ شُوفْ كَارْدْيُو\nانا متعب جدا و احس بأن قلبي بدأ يضعف\nانت بخير بإذن الله ، لكن اذهب الى طبيب القلب"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لا باس عليك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mfqrs",
+  "rasm": "مفقرس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مفقرس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و تعني البخيل و لها عدة مرادفات مثل مشحاح او مزير"
+          },
+          "examples": [
+            {
+              "text": "مفقرس هاداك الراجب يكسب مال قارون و ما يعطيش قرش"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مفقرس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-esha-2",
+  "rasm": "عشى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَشَّى",
+      "pos": "verb",
+      "root": "ع ش ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "serve dinner to sb",
+            "arb": "يُقَدِّم طعام العَشاء لشخص"
+          },
+          "examples": [
+            {
+              "text": "بدي أعَشَّيهم قبل مايروحوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَشَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَشَّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَشَّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عشى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

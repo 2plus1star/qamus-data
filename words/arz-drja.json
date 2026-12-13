@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "arz-drja",
+  "rasm": "درجة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرَجَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "class; rank",
+            "deu": "Klasse"
+          }
+        },
+        {
+          "def": {
+            "eng": "level"
+          },
+          "examples": [
+            {
+              "text": "دَرَجِءَ الحَرَارَة رْتَفَعِءَ بَعْدْ الضُّهْرْ.",
+              "tr": {
+                "eng": "The temperature went up in the afternoon."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "darˤaga",
+      "root": "د ر ج",
+      "noun": {
+        "plural": "دَرَجَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daraga_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

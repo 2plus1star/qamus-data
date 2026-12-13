@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-eql",
+  "rasm": "عقل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْقَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to recognize; to identify",
+            "deu": "erkennen; wiedererkennen; identifizieren",
+            "fra": "reconnaître; identifier"
+          }
+        }
+      ],
+      "ipa": "ʕqal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ق ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْقَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْقَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عْقَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "brain; wisdom",
+            "deu": "Gehirn; Verstand; Weisheit",
+            "fra": "cerveau; sagesse"
+          }
+        }
+      ],
+      "ipa": "ʕqal",
+      "root": "ع ق ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cqal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

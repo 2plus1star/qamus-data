@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bkhs",
+  "rasm": "بخس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَخَّس",
+      "pos": "verb",
+      "root": "ب خ س",
+      "senses": [
+        {
+          "def": {
+            "eng": "undervalue; underprice",
+            "arb": "يَبْخَس"
+          },
+          "examples": [
+            {
+              "text": "لما تطلبوا مهر عالي أنتوا بتبَخْسُوا ببناتكم عفكرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَخَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَخِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَخِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بخس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

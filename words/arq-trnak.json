@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-trnak",
+  "rasm": "ترناك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ترناك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تفاهات مزعجة . من اللغة التركية : tırnak و تعني ظفر\nيْرَنَّكْ = يقوم بإزعاج الأخرين .\nرُوحْ تْرَنَّكْ = رُوحْ تْقَوَّدْ (get lost) .\nمْرَنَّكْ = سيء, بغيض , مزعج .\nرَنَّاكْ = شخص مزعج لحوح و بغيض. الجمع : رَنَّاكَة ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ترناك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

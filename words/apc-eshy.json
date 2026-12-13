@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-eshy",
+  "rasm": "عشي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِشِي",
+      "pos": "verb",
+      "root": "ع ش ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "become night-blind",
+            "arb": "يُصاب بالعمى في الليل"
+          },
+          "examples": [
+            {
+              "text": "جدي الله يرحمه عِشِي قبل ما يموت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِشِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْشَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْشَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عشي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

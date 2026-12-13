@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-jab",
+  "rasm": "جاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاب",
+      "pos": "verb",
+      "root": "ج ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "bring; score; pick sb up from a place",
+            "arb": "يُحْضِر؛ يحصل على علامة"
+          },
+          "examples": [
+            {
+              "text": "أشكرا بتجيب علامة عالية"
+            },
+            {
+              "text": "جيبي اللقن عشان نعجن"
+            },
+            {
+              "text": "حسام جابْني من المطار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

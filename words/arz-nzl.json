@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "slug": "arz-nzl",
+  "rasm": "نزل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَزِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take down; to lower"
+          }
+        },
+        {
+          "def": {
+            "eng": "to drop off; to let disembark",
+            "deu": "aussteigen lassen"
+          },
+          "examples": [
+            {
+              "text": "نَزِّلْنِي أُدَّامْ البَيتْ!",
+              "tr": {
+                "eng": "Drop me off in front of the house."
+              }
+            },
+            {
+              "text": "فِيهْ طَيَّارَة رْخِيصَة هَتْنَزِّلَكْ فِمَطَارْ بِعِيدْ وِهَتِدْفَعْ كِتِيرْ عَشَانْ تِوْصَلْ المَدِينَة.",
+              "tr": {
+                "eng": "There's a cheap plane that will drop you off at a distant airport and you'll pay a lot to get to the city."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to reduce",
+            "deu": "heruntergehen (mit dem Preis)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to download"
+          },
+          "examples": [
+            {
+              "text": "حَوِلْتْ أَنَزِّلْ نِظَامْ تَشْغِيلْ جِدِيدْ.",
+              "tr": {
+                "eng": "I tried to download a new operating system."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nazzil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَزِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَزِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نِزِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go down; to go below; to descend",
+            "deu": "hinuntergehen"
+          },
+          "examples": [
+            {
+              "text": "اِنْزِلْ تَحْتْ!",
+              "tr": {
+                "eng": "Go down!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to stay",
+            "deu": "wohnen; absteigen"
+          },
+          "examples": [
+            {
+              "text": "نِزْلُو فْلُكَنْضَة كْوَيِّسَة.",
+              "tr": {
+                "eng": "They stayed at a good hotel."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get off",
+            "deu": "aussteigen"
+          },
+          "examples": [
+            {
+              "text": "اِنْتَة نَازِلْ؟",
+              "tr": {
+                "eng": "Are you getting off?"
+              }
+            },
+            {
+              "text": "اِنْزِلْ فِي مِدَانْ التَّحْرِيرْ!",
+              "tr": {
+                "eng": "Get off at the Tahrir Square!",
+                "deu": "Steig am Tahrir-Platz aus!"
+              }
+            },
+            {
+              "text": "نِزِلْ مِنْ العَرَبِيَّة أُدَّامْ البَيتْ.",
+              "tr": {
+                "eng": "He got out of the car in front of the house."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nizil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِزِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْزِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nazzil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

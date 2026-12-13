@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-sjh",
+  "rasm": "سجح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَجَّح",
+      "pos": "verb",
+      "root": "س ج ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "lean on a pillow; walk quickly",
+            "arb": "يتكِّئ على وسادة؛ يمشي سريع"
+          },
+          "note": {
+            "eng": "Source: نابلس > قرى"
+          },
+          "examples": [
+            {
+              "text": "بقدرش زينا عادي لازم يسَجِّح الأخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَجَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَجِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَجِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سجح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

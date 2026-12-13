@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-dr",
+  "rasm": "ضر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to damage"
+          }
+        }
+      ],
+      "ipa": "dˤarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضُرّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَضْرُورْ",
+          "اسم الفاعل": "ضَارِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.darr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

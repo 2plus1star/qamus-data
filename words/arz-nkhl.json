@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-nkhl",
+  "rasm": "نخل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَخَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sieve; to sift",
+            "deu": "sieben"
+          }
+        }
+      ],
+      "ipa": "naxal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَخَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْخُلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَخْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "palm trees",
+            "deu": "Palmen; Dattelpalme"
+          }
+        }
+      ],
+      "ipa": "naxl",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ن خ ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naxal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

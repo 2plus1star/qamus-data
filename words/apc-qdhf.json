@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "apc-qdhf",
+  "rasm": "قذف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَذِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ذ ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "bombardment; libel; defamation; ejaculation"
+          },
+          "examples": [
+            {
+              "text": "رفعت سمية علي دعوى سب وقَذِف"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَذَف",
+      "pos": "verb",
+      "root": "ق ذ ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "bombard; libel; defame; ejaculate"
+          },
+          "examples": [
+            {
+              "text": "بحب أحكيلك معلومة انه بكل مرة أنت بتِقذف بشرفها لهالمسكينة بنوبك آثام بلاوي"
+            },
+            {
+              "text": "مابعرف كيف صار حمل مع انه ما قَذَف جواتي آخر كم مرة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "vomit",
+            "arb": "يتقيَّأ"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "رمح عالحمام يِقْذِف شكله بقى ماخذ برد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَذَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْذِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْذِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قذف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

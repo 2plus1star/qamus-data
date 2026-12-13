@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tmwn",
+  "rasm": "تمون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَوَّن",
+      "pos": "verb",
+      "root": "م و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be provisioned; be supplied with food, water and the necessary stuff"
+          },
+          "examples": [
+            {
+              "text": "اِتْمَوَّنوا منيح بيقولوا في منخفض جاي عالطريق والله العليم الناس رح تنصعر عالاسواق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَوَّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

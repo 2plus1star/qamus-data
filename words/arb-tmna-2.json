@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-tmna-2",
+  "rasm": "تمنى",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَمَنَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wish (sb. sth.)",
+            "deu": "wünschen (j-m etw.)"
+          }
+        }
+      ],
+      "ipa": "tamannaː",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "م ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَمَنَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَمَنَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tamannaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

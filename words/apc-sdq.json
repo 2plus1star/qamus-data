@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-sdq",
+  "rasm": "صدق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صِدِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "truthfulness; honesty",
+            "arb": "صِدْق"
+          },
+          "examples": [
+            {
+              "text": "بحكي مع وبفترض بحكيك الصِّدِق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَدَق",
+      "pos": "verb",
+      "root": "ص د ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "be honest; be truthful",
+            "arb": "يَصْدُق بالقول أو الفعل"
+          },
+          "examples": [
+            {
+              "text": "اُصْدُق معي عشان أكمِّل معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْدُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُصْدُق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَدَّق",
+      "pos": "verb",
+      "root": "ص د ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "believe; certify",
+            "arb": "يُصَدِّق"
+          },
+          "examples": [
+            {
+              "text": "مش قادرة أصدقك مش عارفة ليش"
+            },
+            {
+              "text": "بدي أصدِّق شهاداتي من وزارة التعليم العالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَدِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَدِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صدق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

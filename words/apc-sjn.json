@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-sjn",
+  "rasm": "سجن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِجِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "jail; prison",
+            "arb": "سِجْن"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "سْجُون"
+      }
+    },
+    {
+      "form": "سَجَن",
+      "pos": "verb",
+      "root": "س ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "imprison",
+            "arb": "يَسْجِن"
+          },
+          "examples": [
+            {
+              "text": "سَجَنولي ابني الكبير حسبنا الله ونعم الوكيل فيهم بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَجَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْجِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْجِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سجن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-asab",
+  "rasm": "أصاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَصَاب",
+      "pos": "verb",
+      "root": "ص و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; injure",
+            "arb": "يُصِيب"
+          },
+          "examples": [
+            {
+              "text": "يازلمة هياته الطير صِيبه مش عارف تصيبُه؟ ياقشيلها إِمك اللي بزرتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَصَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أصاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

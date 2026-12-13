@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-emr-2",
+  "rasm": "عمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to build",
+            "deu": "erbauen; bauen",
+            "spa": "construir"
+          }
+        }
+      ],
+      "ipa": "ʕammar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَمِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "age",
+            "deu": "Lebensalter; Alter",
+            "spa": "edad"
+          }
+        }
+      ],
+      "ipa": "ʕəmr",
+      "root": "ع م ر",
+      "noun": {
+        "plural": "أَعْمَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.cammar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

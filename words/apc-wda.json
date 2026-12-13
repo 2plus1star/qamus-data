@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wda",
+  "rasm": "ودى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَدَّى",
+      "pos": "verb",
+      "root": "و د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "send; drop sb off",
+            "arb": "يُرْسِل"
+          },
+          "examples": [
+            {
+              "text": "بدي واحد يودِِّييني ويجيبني بقدرش أروح لحالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَدَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَدِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَدِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ودى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

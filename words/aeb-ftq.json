@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-ftq",
+  "rasm": "فتق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتِّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to look good",
+            "deu": "gut aussehen",
+            "fra": "avoir un beau physique"
+          }
+        }
+      ],
+      "ipa": "fattiq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ت ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتِّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَتِّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fattiq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

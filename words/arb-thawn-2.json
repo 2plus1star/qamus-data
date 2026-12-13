@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-thawn-2",
+  "rasm": "تهاون",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَهَاوَنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to consider easy (sth.); to disdain (sth.); to despise (s.th.)",
+            "deu": "als leicht betrachten (etw.); verachten (etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be negligent (in sth.); to be careless (in sth.)",
+            "deu": "fahrlässig sein (bei etw.); nachlässig sein (bei etw.)"
+          }
+        }
+      ],
+      "ipa": "tahaːwana",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ه و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَهَاوَنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَهَاوَنُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tahaawana_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

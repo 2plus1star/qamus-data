@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "aeb-wta-2",
+  "rasm": "وطا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وْطَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "niedrig werden; sich senken"
+          }
+        }
+      ],
+      "ipa": "wtˤaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ط ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْطَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوطَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْطَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "baseness",
+            "deu": "Niederträchtigkeit; Gemeinheit",
+            "fra": "caractère de ce qui est bas; bassesse (morale)"
+          }
+        }
+      ],
+      "ipa": "wtˤaː",
+      "root": "و ط ء"
+    },
+    {
+      "form": "وْطَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ground",
+            "deu": "Boden",
+            "fra": "sol; terre"
+          }
+        }
+      ],
+      "ipa": "wtˤaː",
+      "root": "و ط ء",
+      "noun": {
+        "plural": "وْطَايَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 363 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wtaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

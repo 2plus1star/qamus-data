@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-msh",
+  "rasm": "مسح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wipe clean"
+          },
+          "examples": [
+            {
+              "text": "اِمْسَحْ الشُّبَّاكْ!",
+              "tr": {
+                "eng": "Wipe the window clean!"
+              }
+            },
+            {
+              "text": "اِنْتَة مِحْتَاجْ الصَّلَحِيَّاتْ اِلِّي تِسْمَحْلَكْ اِنَّكْ تِمْسَحْ المَلَفَّاتْ دِي.",
+              "tr": {
+                "eng": "You need the rights that allow you to delete these files."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to delete"
+          },
+          "examples": [
+            {
+              "text": "مَسَحِءَ كُلّ الفَيْلَاتْ مِنْ اِكُّمْبِيُوتَرْ.",
+              "tr": {
+                "eng": "She deleted all the files from the computer"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "masaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م س ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.masah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

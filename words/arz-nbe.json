@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-nbe",
+  "rasm": "نبع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spring; to originate"
+          },
+          "examples": [
+            {
+              "text": "النَّهْرْ دَى بْيُنْبُعْ مِنْ وُسْطْ اِفْرِقْيَة.",
+              "tr": {
+                "eng": "This river originates in Central Africa."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nabaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْبُعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "نَابِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nabac_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

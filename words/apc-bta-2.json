@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bta-2",
+  "rasm": "بطأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَطَّأ",
+      "pos": "verb",
+      "root": "ب ط ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "slow",
+            "arb": "يُبَطِّئ"
+          },
+          "examples": [
+            {
+              "text": "لما وصل بالسيارة عنا بطَّأ كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَطَّأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَطِّئ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَطِّئ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بطأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-alh",
+  "rasm": "ألح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَلَحّ",
+      "pos": "verb",
+      "root": "ل ح ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "urge",
+            "arb": "يُلِح"
+          },
+          "examples": [
+            {
+              "text": "مش قصدي ألِح عليك بس من شان الله حاول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلَحّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلِحّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لِحّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ألح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

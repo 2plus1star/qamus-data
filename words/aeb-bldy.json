@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "aeb-bldy",
+  "rasm": "بلدي",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلْدِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "urban",
+            "deu": "städtisch",
+            "fra": "urbain"
+          }
+        },
+        {
+          "def": {
+            "eng": "native",
+            "deu": "einheimisch(en Typs)",
+            "fra": "native"
+          }
+        }
+      ],
+      "ipa": "baldi",
+      "root": "ب ل د"
+    },
+    {
+      "form": "بَلْدِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "townsman; city dweller",
+            "deu": "Städter",
+            "fra": "citadin"
+          }
+        }
+      ],
+      "ipa": "baldi",
+      "root": "ب ل د",
+      "noun": {
+        "plural": "بَلْدِيَّة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 473, p. 552 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 473 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baldi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

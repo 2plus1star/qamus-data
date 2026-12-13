@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tghyb",
+  "rasm": "تغيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْغَيَّب",
+      "pos": "verb",
+      "root": "غ ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "absent oneself",
+            "arb": "يَتَغَيَّب"
+          },
+          "examples": [
+            {
+              "text": "إِذا ابنكم بيضل يِتْغَيَّب رح نضطر نعطيه إِنذار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْغَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْغَيَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تغيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

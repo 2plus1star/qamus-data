@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "apc-ghly",
+  "rasm": "غلي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلِي",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "boiling"
+          },
+          "examples": [
+            {
+              "text": "بعينك الله قومي اعملي لأخوك كاسة ميراميه. غَلِيها بيوخذش اشي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غِلِي",
+      "pos": "verb",
+      "root": "غ ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "boil (intransitive); be very angry",
+            "arb": "يَغْلِي؛ يغضب من جوّا"
+          },
+          "examples": [
+            {
+              "text": "كنت بغْلِي من جوا"
+            },
+            {
+              "text": "ناداني بس غِلْيَت المي"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go up in price",
+            "arb": "يزيد في السعر"
+          },
+          "examples": [
+            {
+              "text": "غليت أسعار الخضار والفواكه برمضان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلِي، يِغْلَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْلِي، اِغْلَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غلي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

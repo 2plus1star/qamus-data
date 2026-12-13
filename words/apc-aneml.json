@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-aneml",
+  "rasm": "انعمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْعَمَل",
+      "pos": "verb",
+      "root": "ع م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be made; be done"
+          },
+          "examples": [
+            {
+              "text": "هو الغسيل كاين سحري عشان يِنْعِمِل لحاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْعَمَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِمِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِمِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انعمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

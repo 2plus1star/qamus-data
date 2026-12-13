@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tbna",
+  "rasm": "تبنا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِبْنَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be built",
+            "deu": "gebaut werden",
+            "fra": "être bâti"
+          }
+        }
+      ],
+      "ipa": "tibnaː",
+      "root": "ب ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِبْنَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتِّبْنَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tebnaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

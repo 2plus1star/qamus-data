@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "aeb-kthr",
+  "rasm": "كثر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَثِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exaggerate; to abuse",
+            "deu": "übertreiben",
+            "fra": "exagérer; abuser"
+          }
+        }
+      ],
+      "ipa": "kaθθirˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ث ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَثِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَثِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كْثُرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become high; to become numerous; to multiply; to increase",
+            "deu": "hoch werden; zahlreich werden; mehr werden; sich vermehren; zunehmen; steigen",
+            "fra": "devenir élévé/nombreux; se multiplier; augmenter (en nombre)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to abound; to become abundant/plentiful; to become frequent",
+            "deu": "reichlich/im Überfluss vorhanden sein; reichlich werden; häufig werden",
+            "fra": "abonder; devenir abondant; devenir fréquent"
+          }
+        }
+      ],
+      "ipa": "kθurˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ث ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْثُرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكْثُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kattir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

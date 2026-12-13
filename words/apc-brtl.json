@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-brtl",
+  "rasm": "برطل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْطَل",
+      "pos": "verb",
+      "root": "ب ر ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "bribe",
+            "arb": "يَرْشِي"
+          },
+          "examples": [
+            {
+              "text": "بَرْطَلته 20 ليرة عشان يحط لسانه بحلقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرْطَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَرْطِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَرْطِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:برطل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

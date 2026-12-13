@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-byn",
+  "rasm": "بين",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show; to demonstrate; to prove; to indicate; to clarify",
+            "deu": "zeigen; darlegen; beweisen; erkennen lassen; verdeutlichen",
+            "fra": "montrer; démontrer; prouver; indiquer; clarifier"
+          }
+        }
+      ],
+      "ipa": "bajjin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَيِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بِينْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "between",
+            "deu": "zwischen",
+            "fra": "entre"
+          }
+        }
+      ],
+      "ipa": "biːn",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ي ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 49, p. 69, p. 627sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

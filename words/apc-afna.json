@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-afna",
+  "rasm": "أفنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَفْنَى",
+      "pos": "verb",
+      "root": "ف ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "come to nothing; perish"
+          },
+          "examples": [
+            {
+              "text": "أبوي أَفْنَى حياته بمدرسة الوكالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَفْنَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْنِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْنِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أفنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

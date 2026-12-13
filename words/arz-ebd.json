@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-ebd",
+  "rasm": "عبد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَبَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to worship",
+            "deu": "verehren"
+          }
+        }
+      ],
+      "ipa": "ʕabad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ب د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَبَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْبُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَبْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "slave",
+            "deu": "Sklave"
+          },
+          "examples": [
+            {
+              "text": "المِينَة دِي، تُجَرْتْ العَبِيدْ خَلَّاهَة مَأَرّ مُهِمّ لِالأَرَصْنَة لِّي تْلَمُّو فِيهَة.",
+              "tr": {
+                "eng": "The slave trade made this harbour an important centre of the pirates who came together there."
+              }
+            },
+            {
+              "text": "العَبْدْ فِالتَّفْكِيرْ، وِالرَّبّ فِالتَّدْبِيرْ.",
+              "tr": {
+                "eng": "The servant thinks, and the Lord directs.; Man proposes, God disposes.",
+                "deu": "Der Mensch denkt, Gott lenkt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕabd",
+      "root": "ع ب د",
+      "noun": {
+        "plural": "عَبِيدْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cabad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

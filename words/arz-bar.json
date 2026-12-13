@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-bar",
+  "rasm": "بار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bar"
+          }
+        }
+      ],
+      "ipa": "baːrˤ",
+      "noun": {
+        "plural": "بَارَاتْ"
+      }
+    },
+    {
+      "form": "بَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lie fallow"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be dead stock; to be unprofitable; to be unsellable"
+          }
+        }
+      ],
+      "ipa": "baːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبُورْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

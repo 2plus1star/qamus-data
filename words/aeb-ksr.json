@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-ksr",
+  "rasm": "كسر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break (into pieces); to shatter; to smash; to crack",
+            "deu": "zerbrechen; zerschlagen; zerschmettern; einschlagen; aufbrechen",
+            "fra": "casser; briser (en morceaux)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to destroy",
+            "deu": "zerstören",
+            "fra": "détruire"
+          }
+        },
+        {
+          "def": {
+            "eng": "to deflower",
+            "deu": "entjungfern",
+            "fra": "déflorer"
+          }
+        }
+      ],
+      "ipa": "kassarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَسَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kassar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

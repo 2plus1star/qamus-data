@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arb-hm-4",
+  "rasm": "هم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to concern (sb); to interest (sb)",
+            "deu": "interessieren (jn); angehen (jn); betreffen (jn)"
+          }
+        }
+      ],
+      "ipa": "hamma",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهُمُّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هُمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "they; them"
+          }
+        }
+      ],
+      "ipa": "hum",
+      "pos_note": {
+        "eng": "pronominal suffix"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hamma_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

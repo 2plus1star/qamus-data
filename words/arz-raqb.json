@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-raqb",
+  "rasm": "راقب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاقِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to control; to supervise",
+            "deu": "kontrollieren; überwachen"
+          },
+          "examples": [
+            {
+              "text": "السُّرْعَة مُرَاقَبَة بِالرَّدَارْ.",
+              "tr": {
+                "eng": "Speed is checked by radar.",
+                "deu": "Die Geschwindigkeit wird mit Radar überwacht."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "raːʔib",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ر ق ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاقِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَاقِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.raa_ib_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

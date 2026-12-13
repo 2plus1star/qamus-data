@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-swgr",
+  "rasm": "سوڨر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُوڨِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "sich absichern (durch Rücklagen o. ä.)"
+          }
+        }
+      ],
+      "ipa": "suːgir",
+      "root": "س ڨ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سُوڨِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسُوڨِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 382 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.suugir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

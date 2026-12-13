@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-qryf",
+  "rasm": "قريف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرِّيف",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "fastidious; fussy"
+          },
+          "examples": [
+            {
+              "text": "أنا بطبعي قَرِّيف ومابيعجبني أي ترتيب. لازم يكون عالمسطرة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَرْيَف",
+      "pos": "verb",
+      "root": "ق ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "disgust sb; make sb feel disgusted",
+            "arb": "يجعل شخص يشعُر بالاشمِئزاز"
+          },
+          "examples": [
+            {
+              "text": "يا باي! قَرْيَفني أقسم بالله! كيف بدي أوكل معهم هسعيات."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرْيَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَرْيِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرْيِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قريف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hrth",
+  "rasm": "حرث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرَث",
+      "pos": "verb",
+      "root": "ح ر ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "plow",
+            "arb": "يَحْرُث"
+          },
+          "examples": [
+            {
+              "text": "بدنا نيجي بكرة نُحرُث الأرض هاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْرُث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرُث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

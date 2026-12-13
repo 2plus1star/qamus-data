@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-khrf",
+  "rasm": "خرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرَّف",
+      "pos": "verb",
+      "root": "خ ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "talk; go senile",
+            "arb": "يَتَكَلّم؛ يُصاب بالخرَف"
+          },
+          "examples": [
+            {
+              "text": "هو أنت كل ماتشوف زلمة كبير بِتْخَرِّف معاه كأنك بتعرفه"
+            },
+            {
+              "text": "أبوها خَرَّف مسكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَرِّف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِرِف",
+      "pos": "verb",
+      "root": "خ ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "go senile",
+            "arb": "يُصاب بالخرَف"
+          },
+          "examples": [
+            {
+              "text": "الظاهِر إِنك خْرِفت وبلش مخك يشرِّت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِرِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْرَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْرَف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

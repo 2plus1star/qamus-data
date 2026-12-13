@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "slug": "apc-wse",
+  "rasm": "وسع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَسَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "space; room",
+            "arb": "مجال؛ مساحة"
+          },
+          "examples": [
+            {
+              "text": "وك فش وَسَع روح اركب معهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَسَّع",
+      "pos": "verb",
+      "root": "و س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "widen; broaden (causative); make room for sb",
+            "arb": "يُوَسٍّع؛ يُفْسِح المجال"
+          },
+          "examples": [
+            {
+              "text": "وسع شوي خليني أرتاح"
+            },
+            {
+              "text": "كان بده يقعد فوسعتله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَسِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَسِّع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِسِع",
+      "pos": "verb",
+      "root": "و س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "become wide; become"
+          },
+          "examples": [
+            {
+              "text": "مش رح يوسَع المكان كل هالمعازيم"
+            },
+            {
+              "text": "كل بناطيلي وِسْعوا بعد ما ضعفت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِسِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوسَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوسَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وسع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

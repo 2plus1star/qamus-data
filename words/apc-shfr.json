@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shfr",
+  "rasm": "شفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَفَّر",
+      "pos": "verb",
+      "root": "ش ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "use a vague language; encode",
+            "arb": "يُشَفِّر اللغة من خلال استخدام لغة غاكضة"
+          },
+          "examples": [
+            {
+              "text": "شَفِّر حكيك! معنا صغار وبدناش اياهم يجتلقوا عشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

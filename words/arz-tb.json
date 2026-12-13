@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-tb",
+  "rasm": "طب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "well (then)",
+            "deu": "gut"
+          },
+          "examples": [
+            {
+              "text": "طَيْبْ، يِبْأَة مِتْشَكِّرْ جِدَّنْ.",
+              "tr": {
+                "eng": "Well, I am very grateful then."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤab"
+    },
+    {
+      "form": "طِبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "medicine"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة عَيْزَة تْخُشّ كُلِّيِّءَ الأَدَابْ.",
+              "tr": {
+                "eng": "She wants to get into the faculty of arts."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤibb"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tab_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

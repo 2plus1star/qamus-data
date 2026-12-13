@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "apc-khtm",
+  "rasm": "ختم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَتِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "stamp",
+            "arb": "خَتْم"
+          },
+          "examples": [
+            {
+              "text": "يا الله المكتب ملان خْتومِة مش لاقية الخَتِم الأساسي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خْتُومِة"
+      }
+    },
+    {
+      "form": "خَتَم",
+      "pos": "verb",
+      "root": "خ ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "finish; stamp",
+            "arb": "ينتهي"
+          },
+          "examples": [
+            {
+              "text": "روح اِخْتِم هالورقة من عند المدير وبعدين تعال"
+            },
+            {
+              "text": "خَتَمت الكتاب كامل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَتَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْتِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْتِم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَتَّم",
+      "pos": "verb",
+      "root": "خ ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "stamp; finish",
+            "arb": "يضع خَتْم؛ يُنهِي"
+          },
+          "examples": [
+            {
+              "text": "خَتِّملي هاي الأوراق لو سمحت"
+            },
+            {
+              "text": "عماد خَتَّم كل الدوريات لكرة القدم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَتِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَتِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ختم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

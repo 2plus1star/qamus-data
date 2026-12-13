@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-sktr",
+  "rasm": "سكتر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكْتَر",
+      "pos": "verb",
+      "root": "س ك ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "انصرف"
+          },
+          "examples": [
+            {
+              "text": "سَكْتِر! بديش ولا أشوف وجه ولا أسمع صوتك أبداََ!"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يَذْهَب"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكْتَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَكْتِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَكْتِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سكتر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

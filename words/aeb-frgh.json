@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "aeb-frgh",
+  "rasm": "فرغ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَّغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to empty",
+            "deu": "leeren; leer machen",
+            "fra": "vider"
+          }
+        }
+      ],
+      "ipa": "farˤrˤaɣ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرَّغْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْرَغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "te be empty; to empty; to become empty; to run out (of goods)",
+            "deu": "leer sein; leer werden; sich leeren; ausgehen (Ware)",
+            "fra": "être vide; devenir vide; se vider; s’épuiser (marchandises)"
+          }
+        }
+      ],
+      "ipa": "fraɣ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْرَغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرَغْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 55 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farragh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

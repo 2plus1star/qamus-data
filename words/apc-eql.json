@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-eql",
+  "rasm": "عقل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَقِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "mind",
+            "arb": "عَقْل"
+          },
+          "examples": [
+            {
+              "text": "في فرق بس تناقش عقُول متحضرة وبس تناقش ناس هاملة زي هيك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عْقُول"
+      }
+    },
+    {
+      "form": "عِقِل",
+      "pos": "verb",
+      "root": "ع ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "become sensible or reasonable; become wise and calm"
+          },
+          "examples": [
+            {
+              "text": "جوزوه بلكي بيِعْقَل وبيركز"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِقِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْقَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْقَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَقَّل",
+      "pos": "verb",
+      "root": "ع ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb sensible or reasonabl; calm sb down and make him wiser"
+          },
+          "examples": [
+            {
+              "text": "عَقِّل أختك وخليها تنسى موضوع الطلاق والمحاكم مش ناقصنا وجع راس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَقَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَقِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَقِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عقل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-ahl",
+  "rasm": "اهل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَهْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "family; relatives",
+            "deu": "Familie; Verwandte; die Einwohner"
+          },
+          "examples": [
+            {
+              "text": "أَهْلَنْ( وَسَهْلَنْ) يَؤُسْتَازْ مَجْدِي! أَهْلَنْ بِيكْ!",
+              "tr": {
+                "eng": "Hallo Mr Magdi! - Hallo!",
+                "deu": "Hallo Herr Magdi! - Hallo!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "people; inhabitants",
+            "deu": "Leute"
+          },
+          "examples": [
+            {
+              "text": "أَهَالِي الحَيّ اِتَّصَلُو بِالشُّرْطَة.",
+              "tr": {
+                "eng": "People of the district called the police."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ahl",
+      "noun": {
+        "plural": "اَهَالِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qahl_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-ansjm-2",
+  "rasm": "انسجم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْسَجَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to flow; to stream; to be fluent",
+            "deu": "fließen; strömen; fließend sein"
+          }
+        },
+        {
+          "def": {
+            "eng": "to harmonise (with); to go well (with)",
+            "deu": "harmonieren (mit); sich gut kombinieren (mit)"
+          }
+        }
+      ],
+      "ipa": "ʔinsadʒama",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "س ج م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْسَجَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْسَجِمُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.insagama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

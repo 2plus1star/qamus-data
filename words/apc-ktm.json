@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-ktm",
+  "rasm": "كتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "silencing"
+          }
+        }
+      ]
+    },
+    {
+      "form": "كَتَم",
+      "pos": "verb",
+      "root": "ك ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "shut up!"
+          },
+          "examples": [
+            {
+              "text": "اِكْتِم بديش أسمع صوتك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "muffle; silence; mute"
+          }
+        },
+        {
+          "def": {
+            "eng": "silence; muffle"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي كَتَم التلفيزيون بدنا نمع شو بيحكوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْتِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْتِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

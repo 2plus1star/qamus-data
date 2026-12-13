@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-tyn",
+  "rasm": "تين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "figs",
+            "arb": "تِين"
+          },
+          "note": {
+            "eng": "collective noun"
+          },
+          "examples": [
+            {
+              "text": "مشتهية صحن تين عسيلي"
+            },
+            {
+              "text": "التين اقطع واطيه والزيتون اقطع عاليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تَيَّن",
+      "pos": "verb",
+      "root": "ت ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "gain weight; become overripe",
+            "arb": "يكتسب وزن؛ يصبح ناضجاً"
+          },
+          "examples": [
+            {
+              "text": "لقط الجرانق بلاش ما تتَيِّن"
+            },
+            {
+              "text": "بعد روحة مكة أخوي تَيَّن ما شاء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-ksl",
+  "rasm": "كسل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "laziness",
+            "arb": "كَسَل"
+          },
+          "examples": [
+            {
+              "text": "خلاص قوم بيكفي كَسَل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَسَّل",
+      "pos": "verb",
+      "root": "ك س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "behave lazily; act lazily"
+          },
+          "examples": [
+            {
+              "text": "أنا صاحية من ال6 بس كَسَّلِت أقوم من التخت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَسِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَسِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كسل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

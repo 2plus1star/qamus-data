@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-syt-2",
+  "rasm": "صيت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صِيت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "reputation",
+            "arb": "سُمْعَة"
+          },
+          "examples": [
+            {
+              "text": "هذول الجماعة عندهم صِيت منيح بين التجار"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَيَّت",
+      "pos": "verb",
+      "root": "ص ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise; complement",
+            "arb": "يَمْدَح"
+          },
+          "examples": [
+            {
+              "text": "خالتك بِتْصَيِّت بمعجَّنات الأميرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَيَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَيِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَيِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صيت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

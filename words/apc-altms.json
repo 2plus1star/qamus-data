@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-altms",
+  "rasm": "التمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَمَس",
+      "pos": "verb",
+      "root": "ل م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "request; be terrified",
+            "arb": "يَلْتَمِس؛ يَخاف"
+          },
+          "examples": [
+            {
+              "text": "إِلْتَمَسِت بس شفت المنظَر فكَّرت الإِيد حيِّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَمَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْتِمِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْتِمِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:التمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

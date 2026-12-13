@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-mslm",
+  "rasm": "مسلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِسْلِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "Muslim",
+            "deu": "muslimisch; Muslim"
+          }
+        }
+      ],
+      "ipa": "mislim",
+      "root": "س ل م",
+      "noun": {
+        "plural": "مِسْلْمِينْ"
+      }
+    },
+    {
+      "form": "مُسْلِمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Muslim",
+            "deu": "Muslim",
+            "fra": "musulman"
+          }
+        }
+      ],
+      "ipa": "muslim",
+      "root": "س ل م",
+      "noun": {
+        "plural": "مُسْلْمِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 567 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 399, p. 567 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.mislim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

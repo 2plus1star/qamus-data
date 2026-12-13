@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-hka-3",
+  "rasm": "حكى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَكَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak; to tell",
+            "deu": "sprechen; erzählen",
+            "spa": "hablar; contar"
+          }
+        }
+      ],
+      "ipa": "ħaka",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ك ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْكِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000157",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

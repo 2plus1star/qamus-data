@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-eya-2",
+  "rasm": "عيى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيَّى",
+      "pos": "verb",
+      "root": "ع ي ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "refuse",
+            "arb": "يَرْفُض"
+          },
+          "examples": [
+            {
+              "text": "عَيَّىت أشوفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَيِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَيِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عيى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

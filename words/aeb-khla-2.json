@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "aeb-khla-2",
+  "rasm": "خلا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be deserted; to become empty",
+            "deu": "veröden; leer werden",
+            "fra": "devenir désert; se vider"
+          }
+        }
+      ],
+      "ipa": "xlaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْلَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْلَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "isolation; solitude; uninhabited place",
+            "deu": "Abgeschiedenheit; Einöde; unbewohnter Ort",
+            "fra": "isolement; étendue déserte; lieu inhabité"
+          }
+        }
+      ],
+      "ipa": "xlaː",
+      "root": "خ ل و"
+    },
+    {
+      "form": "خْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "einen Platz/Raum von Menschen säubern; leeren; ausräumen (in Verwünschungen)"
+          }
+        }
+      ],
+      "ipa": "xlaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 362 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xlaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

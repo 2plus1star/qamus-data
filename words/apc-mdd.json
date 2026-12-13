@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-mdd",
+  "rasm": "مدد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَدَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "help; assistance; aid; relief",
+            "arb": "مَدَد"
+          },
+          "note": {
+            "eng": "religious"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَدَّد",
+      "pos": "verb",
+      "root": "م د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "extend",
+            "arb": "يُمَدِّد"
+          },
+          "examples": [
+            {
+              "text": "مارضيوا يمَدِّدولي العقد قال هيك بدها الوكالة"
+            },
+            {
+              "text": "مَدَّدولي الدفع الحمدلله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَدِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَدِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مدد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

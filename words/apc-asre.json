@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-asre",
+  "rasm": "أسرع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَسْرَع",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "comparative"
+      },
+      "root": "س ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "fastest; quickest"
+          },
+          "examples": [
+            {
+              "text": "حاول تيجي بأسْرَع وقت ممكن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَسْرَع",
+      "pos": "verb",
+      "root": "س ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurry up",
+            "arb": "يُسْرِع"
+          },
+          "examples": [
+            {
+              "text": "اِسْرِع يللا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَسْرَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْرِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْرِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أسرع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

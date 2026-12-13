@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-slh",
+  "rasm": "سلح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلَّح",
+      "pos": "verb",
+      "root": "س ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "arm; equip",
+            "arb": "يُسَلِّح"
+          },
+          "examples": [
+            {
+              "text": "هاشم صار بده يسَلِّح شباب المخيم كلهم"
+            },
+            {
+              "text": "العلم سَلَّحنا بالقوة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

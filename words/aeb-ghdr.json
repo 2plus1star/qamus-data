@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghdr",
+  "rasm": "غدر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غْدَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cheat; to deceive; to betray; to stab sb. in the back",
+            "deu": "täuschen; enttäuschen; betrügen; verraten; hinterrücks überrumpeln; sich (j-m gegenüber) heimtückisch verhalten; j-m plötzlich eins auswischen",
+            "fra": "tromper; trahir; prendre en traître"
+          }
+        },
+        {
+          "def": {
+            "eng": "to snap at sb. (dog)",
+            "deu": "plötzlich schnappen; unversehens beißen (Hund)",
+            "fra": "attaquer qn. par surprise (chien)"
+          }
+        }
+      ],
+      "ipa": "ɣdarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غْدَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَغْدِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghdar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

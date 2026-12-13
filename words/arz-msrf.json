@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "slug": "arz-msrf",
+  "rasm": "مصرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَصْرَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bank"
+          },
+          "examples": [
+            {
+              "text": "صَرَفْ الشِّيكْ فِالمَصْرِفْ.",
+              "tr": {
+                "eng": "He cashed the check in the bank."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "canal; ditch; drainage"
+          }
+        }
+      ],
+      "ipa": "masˤraf",
+      "noun": {
+        "plural": "مَصَارِفْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.masraf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

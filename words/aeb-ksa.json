@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-ksa",
+  "rasm": "كسا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْسَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "anziehen (Gewandung); bekleiden"
+          }
+        }
+      ],
+      "ipa": "ksaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك س و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْسَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كْسَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "clothing; garment",
+            "deu": "Bekleidung; Gewand",
+            "fra": "vêtements"
+          }
+        }
+      ],
+      "ipa": "ksaː",
+      "root": "ك س و"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 54, p. 361 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 513 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ksaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

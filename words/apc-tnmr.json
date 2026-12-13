@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tnmr",
+  "rasm": "تنمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنَمُّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "bullying",
+            "arb": "تَنَمُّر"
+          },
+          "examples": [
+            {
+              "text": "راحت شكت لصاحب المحل عن التنمر اللي بتواجهه كونها صلعا مسكينة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْنَمَّر",
+      "pos": "verb",
+      "root": "ن م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "bully",
+            "arb": "يَتَنَمَّر"
+          },
+          "examples": [
+            {
+              "text": "يا عميتضلكاش تِتْنَمَّر عالناس والله حرام الله لا يؤاخذنا فيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَمَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

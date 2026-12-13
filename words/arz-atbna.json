@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-atbna",
+  "rasm": "اتبنى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْبَنَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be built"
+          },
+          "examples": [
+            {
+              "text": "السَّدّ العَالِي اِتْبَنَة فِجَنُوبْ أَسْوَانْ بِمِسَعْدَة مِنْ الاِتِّحَادْ السُّفْيَيتِي.",
+              "tr": {
+                "eng": "The High Dam was built south of Aswan with the assistance of the Soviet Union."
+              }
+            },
+            {
+              "text": "الجَامِعْ اِتْبَنَة مِنْ خَمَسْ سَنَوَاتْ.",
+              "tr": {
+                "eng": "The mosque was built five years ago."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itbana",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْبَنَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبِنِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itbana_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

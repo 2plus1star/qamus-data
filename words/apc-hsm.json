@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-hsm",
+  "rasm": "حسم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "decisiveness"
+          }
+        }
+      ]
+    },
+    {
+      "form": "حَسَم",
+      "pos": "verb",
+      "root": "ح س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "settle sth decisively",
+            "arb": "يَحْسِم الشيء"
+          },
+          "examples": [
+            {
+              "text": "اِحْسِمها معهم الليلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْسِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْسِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حسم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

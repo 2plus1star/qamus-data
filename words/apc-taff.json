@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-taff",
+  "rasm": "تأفف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْأَفَّف",
+      "pos": "verb",
+      "root": "ء ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "get bored and say \"ugh\""
+          },
+          "examples": [
+            {
+              "text": "تتأفَّفِش ولا هاي إِمك اللي بتطلب منك، لو وحدة من هالهاملات اللي بيجوك عالمحل كان رمحت تجيبلها الاشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْأَفَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَفَّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْأَفَّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأفف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

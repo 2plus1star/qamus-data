@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-rkhs",
+  "rasm": "رخص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رُخُص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر خ ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of having no value"
+          },
+          "examples": [
+            {
+              "text": "شو الرُّخُص اللي أنت فيه لاحقة ورا زلمة متجوز وقاعدة بتتمايعيله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رِخِص",
+      "pos": "verb",
+      "root": "ر خ ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "become cheap",
+            "arb": "أصبح رَخِيص السِّعر"
+          },
+          "examples": [
+            {
+              "text": "بستناه بس يِرْخَص عشان أشتريه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِخِص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْخَص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْخَص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَخَّص",
+      "pos": "verb",
+      "root": "ر خ ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "lower the price; license",
+            "arb": "يُخَفِّض السِّعْر"
+          },
+          "examples": [
+            {
+              "text": "عصرته منيح توافق يرخِّصلنا السعر للنص"
+            },
+            {
+              "text": "رخِّص السيارة بالاول وبعديها تعال نتفاهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَخَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَخِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَخِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رخص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

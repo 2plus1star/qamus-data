@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-ktb",
+  "rasm": "كتب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to write",
+            "deu": "schreiben"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ كَتَبْ كِتَابْ مُهِمّ أَوِي.",
+              "tr": {
+                "eng": "Ahmed wrote a very important book",
+                "deu": "Ahmad hat ein sehr wichtiges Buch geschrieben."
+              }
+            },
+            {
+              "text": "الكِتَابْ دَى كَانْ مَكْتُوبْ بِالأَلْمَانِي الأَوِّلْ وِبَعْدَينْ اِتَّرْجِمْ لِالعَرَبِي.",
+              "tr": {
+                "eng": "This book was first written in German, and then translated into Arabic."
+              }
+            },
+            {
+              "text": "عَنْدُو كِتِيرْ مِنْ المُزَكَّرَاتْ المَكْتُوبَة.",
+              "tr": {
+                "eng": "He has many written notes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "katab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ت ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْتِبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَكْتُوبْ",
+          "اسم الفاعل": "كَاتِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.katab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

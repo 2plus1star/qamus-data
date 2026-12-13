@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-atdmn",
+  "rasm": "اتضمن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْضَمَّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to contain"
+          },
+          "examples": [
+            {
+              "text": "الجُمْبَازْ هِيَّة رِيَاضَة بِتِتْضَمِّنْ أَدَاءْ مَجْمُوعَة مِنْ الحَرَكَاتْ فِئَجْهِزَة مُخْتَلْفَة.",
+              "tr": {
+                "eng": "Gymnastics is a sport that involves performing a set of movements on different apparatus."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itdˤamman",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْضَمَّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْضَمَّنْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْضَمَّنْ",
+          "اسم الفاعل": "مِتْضَمَّنْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itdamman_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

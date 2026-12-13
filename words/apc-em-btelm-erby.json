@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "apc-em-btelm-erby",
+  "rasm": "عم بتعلم عربي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عم بتعلم عربي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "I'm learning Arabic"
+          },
+          "note": {
+            "eng": "Learning expression\nSame as Lebanese"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "كنتعلم العربية"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "أتعلم عربي"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "أتعلم اللغة العربية"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:عم بتعلم عربي",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

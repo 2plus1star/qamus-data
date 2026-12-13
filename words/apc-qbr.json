@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-qbr",
+  "rasm": "قبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَبِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "tomb",
+            "arb": "قَبْر"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "قْبُور"
+      }
+    },
+    {
+      "form": "قَبَر",
+      "pos": "verb",
+      "root": "ق ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "kill; witness the death of sb",
+            "arb": "قتل؛ حضر وفاة أحدهم"
+          },
+          "examples": [
+            {
+              "text": "هاالختيار قبر العيلة كلها وهو لساته عايش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْبُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْبُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَبَّر",
+      "pos": "verb",
+      "root": "ق ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "fight with sb fierecly and repeatedly"
+          },
+          "examples": [
+            {
+              "text": "شكلهم ولادك قَبَّروا بعض. الحقيهم!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَبِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَبِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

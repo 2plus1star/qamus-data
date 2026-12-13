@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-albwdra",
+  "rasm": "البودرة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "البودرة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "البودر هو المسحوق الأبيض الذي تستعمله الأمهات لتنظيف مؤخرة الرضع الصغر."
+          },
+          "examples": [
+            {
+              "text": "عند خرء الرضيع تقوم الأم الحنونة باستعمال البوظرة ، و ذلك بمسح سطح المؤخرة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:البودرة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

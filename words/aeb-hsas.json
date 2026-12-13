@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "aeb-hsas",
+  "rasm": "حساس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَّاسْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "sensitive",
+            "deu": "sensibel; empfindlich",
+            "fra": "sensible"
+          }
+        }
+      ],
+      "ipa": "ħassaːs",
+      "root": "ح س س",
+      "noun": {
+        "plural": "حَسَّاسِينْ"
+      }
+    },
+    {
+      "form": "حْسَاسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "feeling(s)",
+            "deu": "Gefühl(e); Empfindung(en)",
+            "fra": "sentiment(s)"
+          }
+        }
+      ],
+      "ipa": "ħsaːs",
+      "root": "ح س س",
+      "noun": {
+        "plural": "حْسَاسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hassaas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

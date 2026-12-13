@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-shka-aldyr",
+  "rasm": "شكا الدير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شكا الدير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة محرمة في المغرب لانك عند قولها ستهان:"
+          },
+          "examples": [
+            {
+              "text": "شكا الدير : كنحوي ختك\nChka dir : ka ne7wi khtek"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شكا الدير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

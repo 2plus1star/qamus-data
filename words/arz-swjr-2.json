@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-swjr-2",
+  "rasm": "سوجر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَوجَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to register",
+            "deu": "einschreiben"
+          },
+          "examples": [
+            {
+              "text": "إِبْعَتُولِي مِسَوجَرْ!",
+              "tr": {
+                "eng": "Send it by registered post!",
+                "deu": "Schickt es eingeschrieben."
+              }
+            },
+            {
+              "text": "بَعَتْلِي جَوَابْ مِسَوجَرْ.",
+              "tr": {
+                "eng": "He sent me a registered letter.",
+                "deu": "Er schickte mir einen eingeschriebenen Brief."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to secure; to lock up well"
+          },
+          "examples": [
+            {
+              "text": "سَوجَرْ البَابْ أَبْلْ مَى تِمْشِي.",
+              "tr": {
+                "eng": "Secure the door before you leave."
+              }
+            },
+            {
+              "text": "اِتْأَكِّدْ اِنّ الشِّبَّاكْ مِسَوجَرْ.",
+              "tr": {
+                "eng": "Make sure that the window is properly closed."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "soːgarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَوجَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَوجَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِسَوجَرْ",
+          "اسم الفاعل": "مِسَوجَرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.soogar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

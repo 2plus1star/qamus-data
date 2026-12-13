@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-shyl",
+  "rasm": "شيل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "carry",
+            "arb": "حَمْل"
+          },
+          "examples": [
+            {
+              "text": "رح يكون الشِّيل عليك صعب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَيَّل",
+      "pos": "verb",
+      "root": "ش ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb lift; make sb take the responsibility"
+          },
+          "examples": [
+            {
+              "text": "الله لا يسامحه شَيَّلني ذنب مش ذنبي شَيَّل ذنب خلفة البنات وهذا شي من ربنا مش بيدي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَيِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَيِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شيل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-taqlm",
+  "rasm": "تأقلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَأَقْلُم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ق ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "getting used to sth; acclimatizing oneself to sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْأَقْلَم",
+      "pos": "verb",
+      "root": "ء ق ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "get used; acclimatize",
+            "arb": "يَتَأقْلَم"
+          },
+          "examples": [
+            {
+              "text": "خلاص تْأَقْلَمت على الوصع من زمان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْأَقْلَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَقْلَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْأَقْلَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأقلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

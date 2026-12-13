@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrfa",
+  "rasm": "حرفة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِرْفَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "idea; trick",
+            "deu": "Idee; Einfall; Trick",
+            "fra": "idée"
+          }
+        }
+      ],
+      "ipa": "ħirfa",
+      "root": "ح ر ف"
+    },
+    {
+      "form": "حِرْفَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "profession; craft; métier",
+            "deu": "Beruf; Handwerk"
+          }
+        }
+      ],
+      "ipa": "ħirfa",
+      "root": "ح ر ف",
+      "noun": {
+        "plural": "حْرِفْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 69 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 153, p. 161, p. 577 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hirfa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

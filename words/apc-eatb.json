@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-eatb",
+  "rasm": "عاتب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاتِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ع ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "blaming"
+          },
+          "examples": [
+            {
+              "text": "هو عاتِب على أهله اللي طحوه من الدار وهو صغير لساته"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَاتَب",
+      "pos": "verb",
+      "root": "ع ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "censure; reprove"
+          },
+          "examples": [
+            {
+              "text": "أنا بعتبش عحدا فيكم والله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاتَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتَب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عاتب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

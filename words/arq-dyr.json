@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dyr",
+  "rasm": "دير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دير",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "المعنى الرئيسي إفعل\nو بمعان أخرى مثل إجعل\nويتصرف الفعل دوما بتخفيف الدال هكذا أنا درت أنت درت هو دار هم داروا"
+          },
+          "examples": [
+            {
+              "text": "دير سروالك بمعنى إلبس\nدير بالك على الشيء أي إجعل بالك عليه\nدير دوايرة أرسم دائرة\nدير الخير وانساه أي افعل الخير وانساه فإنه لا محالة يرجع لك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

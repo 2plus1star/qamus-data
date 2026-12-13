@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rajd",
+  "rasm": "راجد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاجَد",
+      "pos": "verb",
+      "root": "ر ج د",
+      "senses": [
+        {
+          "def": {
+            "eng": "stone sb",
+            "arb": "يرمي حجارة على شخص"
+          },
+          "examples": [
+            {
+              "text": "تخيَّل أنا أبو خليل المولصرجي أول ما شافني صار يراجِد علي حجارة كأنه شايف ابليس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاجَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَاجِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَاجِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:راجد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

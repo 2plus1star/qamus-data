@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-msha",
+  "rasm": "مشى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَشَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to move; to get going; to walk someone",
+            "deu": "in Bewegung setzen"
+          },
+          "examples": [
+            {
+              "text": "العِمَارَة دِي هِيَّة لِّي حَتْمَشِّلْنَة شُغْلِنَة كُلُّو.",
+              "tr": {
+                "eng": "It is this building that will have our business go ahead."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get moving; to get going",
+            "deu": "sich in Bewegung setzen"
+          }
+        }
+      ],
+      "ipa": "maʃʃa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ش ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَشَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَشِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mashsha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

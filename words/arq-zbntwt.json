@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zbntwt",
+  "rasm": "زبنطوط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زبنطوط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : أعزب , غير متزوج . من اللغة التركية : izbandut (قرصان , لص بحري) لأن القراصنة (جنود البحرية) في الجزائر العثمانية كانوا عادة غير متزوجين .\nالكلمة التركية izbandut مأخوذة من الإيطالية : sbandito"
+          },
+          "examples": [
+            {
+              "text": "خْلَاصَتْ عْلِيهْ زْبَنْطُوطْ لَا دَارْ لَا خَدْمَة = أنتهى به الحال أعزب بلا عائلة أو عمل ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زبنطوط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

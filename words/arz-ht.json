@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-ht",
+  "rasm": "حط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَطّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put; to place",
+            "deu": "setzen; legen; stellen"
+          },
+          "examples": [
+            {
+              "text": "حَطّ كُلّ الحَجَاتْ فْكِيسْ كِبِيرْ.",
+              "tr": {
+                "eng": "He put all the things in a big bag."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to alight"
+          },
+          "examples": [
+            {
+              "text": "البَعُوضَة حَطِّءَ عَالوَرْدَة.",
+              "tr": {
+                "eng": "The gnat alighted on the rose."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħatˤtˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ط ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَطّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحُطّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْطُوطْ",
+          "اسم الفاعل": "حَاطِطْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hatt_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

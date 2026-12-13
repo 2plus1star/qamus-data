@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "apc-ila",
+  "rasm": "إلا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "إِلَّا",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "yes",
+            "arb": "نعم"
+          },
+          "examples": [
+            {
+              "text": "إِلّا، إِجوا كلهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "إِلَّا",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "restrictive particle"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "except for; with the exception of",
+            "arb": "باستثناء"
+          },
+          "examples": [
+            {
+              "text": "كلكم معزومين إِلّا خاتمة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:إلا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

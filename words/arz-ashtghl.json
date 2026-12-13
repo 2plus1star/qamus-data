@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-ashtghl",
+  "rasm": "اشتغل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِشْتَغَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to work (as); to operate",
+            "deu": "arbeiten"
+          },
+          "examples": [
+            {
+              "text": "بِيِشْتَغَلْ إَيهْ؟ هُوَّة مُهَنْدِسْ.",
+              "tr": {
+                "eng": "What does he work? - He is an engineer.",
+                "deu": "Was arbeitet er? - Er ist ein Ingenieur."
+              }
+            },
+            {
+              "text": "مِشْ عَارِفْ أَشْتَغَلْ عَشَانْ الدَّوْشَة اِلِّي عَنْدَكْ.",
+              "tr": {
+                "eng": "I can't work because of your noise."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iʃtaɣal",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ش غ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِشْتَغَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْتَغَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ishtagal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

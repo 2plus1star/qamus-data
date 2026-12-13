@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arb-mlh-2",
+  "rasm": "ملح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَّحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to salt (sth.)",
+            "deu": "salzen (etw.)"
+          }
+        }
+      ],
+      "ipa": "mallaħa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَّحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمَلِّحُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِلْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "salt",
+            "deu": "Salz"
+          }
+        }
+      ],
+      "ipa": "milħ",
+      "root": "م ل ح",
+      "noun": {
+        "plural": "أَمْلَاحْ"
+      }
+    },
+    {
+      "form": "مُلِحّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "pressing; urgent",
+            "deu": "dringlich; drängend"
+          }
+        },
+        {
+          "def": {
+            "eng": "insistent; importunate",
+            "deu": "nachdrücklich; hartnäckig; aufdringlich"
+          }
+        }
+      ],
+      "ipa": "muliħħ",
+      "root": "ل ح ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.mallaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

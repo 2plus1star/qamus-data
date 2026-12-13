@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-wla-2",
+  "rasm": "ولى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَلَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become",
+            "deu": "in einen Zustand gelangen; werden",
+            "fra": "devenir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to begin to; to start to",
+            "deu": "beginnen zu; anfangen zu",
+            "fra": "commencer à"
+          }
+        },
+        {
+          "def": {
+            "eng": "to end up doing sth.",
+            "deu": "letztendlich etw. tun",
+            "fra": "finir par qc."
+          }
+        }
+      ],
+      "ipa": "walla",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَلَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَلِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 40, p. 48, p. 375 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.walla_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

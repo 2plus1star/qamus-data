@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dzyry",
+  "rasm": "دزيري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دزيري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الإسم مشتق من دْزَايَرْ (الجزائر باللهجة الجزائرية) و يستخدم إمّا للإشارة الى :\n1- الجزائري بشكل عام .\n2- شخص من الجزائر العاصمة .\nالمؤنث : دْزِيرِيَة . الجمع مذكر و مؤنث على حد السواء : دْزِيرِيَّا أو دْزِيرِيّينْ .\nالجمع المؤنث حصرا : دْزِيرِيَّاتْ و هو قليل الإستعمال لأن اللهجة الجزائرية تميل الى استخدام جمع موحد للجنسين . دزِيرِيَّاتْ أيضا هو إسم نوع من الحلويات التقليدية لمدينة الجزائر العاصمة ."
+          },
+          "examples": [
+            {
+              "text": "آنَا دْزِيرِي بْلَادِي هِيَّ الدْزَايَرْ = أنا جزائري بلدي هو الجزائر ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دزيري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-faz",
+  "rasm": "فاز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاز",
+      "pos": "verb",
+      "root": "ف و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "win",
+            "arb": "يَفُوز"
+          },
+          "examples": [
+            {
+              "text": "إِحنا اللي فُزْنا مش همي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفُوز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فُوز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فاز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

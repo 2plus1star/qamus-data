@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-erd",
+  "rasm": "عرد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَّد",
+      "pos": "verb",
+      "root": "ع ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "urinate"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي عَرَّد عالسجاد الله يهدهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَرِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَرِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عرد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

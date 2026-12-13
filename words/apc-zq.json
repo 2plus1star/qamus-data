@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-zq",
+  "rasm": "زق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِقّ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ز ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "naked",
+            "arb": "عاري"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "ماعندك مشكلة ولادك يطلعوا عالشارع زِق هيك ربي كما خلقتني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زُقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "goatskin water bag"
+          }
+        }
+      ]
+    },
+    {
+      "form": "زَقّ",
+      "pos": "verb",
+      "root": "ز ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "push",
+            "arb": "يَدْفَع"
+          },
+          "examples": [
+            {
+              "text": "عماد زَقْني ووقعت عظهري وقعة بنت حرام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزُقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زُقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

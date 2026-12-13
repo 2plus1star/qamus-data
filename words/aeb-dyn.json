@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-dyn",
+  "rasm": "دين",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِينْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "religion",
+            "deu": "Religion",
+            "fra": "religion"
+          }
+        }
+      ],
+      "ipa": "diːn",
+      "root": "د ي ن",
+      "noun": {
+        "plural": "دْيَانْ"
+      }
+    },
+    {
+      "form": "دَيْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "debt",
+            "deu": "(Geld-)Schuld; Schulden; Schuldigkeit; Verpflichtung",
+            "fra": "dette"
+          }
+        }
+      ],
+      "ipa": "dajn",
+      "root": "د ي ن",
+      "noun": {
+        "plural": "دْيُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 45, p. 70, p. 174, p. 180, p. 506, p. 582 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 180, p. 500, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.diin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

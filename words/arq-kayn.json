@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kayn",
+  "rasm": "كاين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كاين",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كاين بمعنى يوجد."
+          },
+          "examples": [
+            {
+              "text": "هو كاين واحد ازعر\nمش كاينه انسى\nمش كاين يهدا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كاين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

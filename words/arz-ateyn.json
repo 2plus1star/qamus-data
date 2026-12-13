@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-ateyn",
+  "rasm": "اتعين",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْعَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be stationed"
+          },
+          "examples": [
+            {
+              "text": "حَيِتْعَيِّنْ فِالجَنُوبْ بَعْدْ الدِّرَاسَة.",
+              "tr": {
+                "eng": "After studying, he will get stationed in the south."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be appointed"
+          },
+          "examples": [
+            {
+              "text": "بَهُورْ لَبِيبْ اِتْعَيِّنْ مُدِيرْ لِالمَتْحَفْ القِبْطِي.",
+              "tr": {
+                "eng": "Bahur Labib was appointed director of the Coptic Museum."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʕajjin",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْعَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَيِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itcayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

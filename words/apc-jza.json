@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jza",
+  "rasm": "جزأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَزَّأ",
+      "pos": "verb",
+      "root": "ج ز ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "divide into parts; separate",
+            "arb": "يُقَسِّم لأجزاء"
+          },
+          "examples": [
+            {
+              "text": "جَزِّئ القمحات وبعدين بنشوف قديش بدنا نجرش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَزَّأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَزِّئ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَزِّئ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جزأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

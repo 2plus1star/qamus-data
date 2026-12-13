@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-mbark",
+  "rasm": "مبارك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مُبَارَكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Mubarak",
+            "deu": "Mubarak"
+          }
+        }
+      ],
+      "ipa": "mubaːrˤak",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ب ر ك"
+    },
+    {
+      "form": "مُبَارَكْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "blessed"
+          },
+          "examples": [
+            {
+              "text": "نَهَارَكْ سَعِيدْ أَبْيَضْ. نَهَارَكْ سَعِيدْ مُبَارَكْ!",
+              "tr": {
+                "eng": "Good day! - To you too!",
+                "deu": "Guten Tag! - Dir auch!"
+              }
+            },
+            {
+              "text": "رَمَضَانْ مُبَارَكْ!",
+              "tr": {
+                "eng": "Happy Ramadaan!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "mubaːrˤak"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mubaarak_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

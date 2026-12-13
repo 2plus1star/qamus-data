@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thayb",
+  "rasm": "ثائب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَائَب",
+      "pos": "verb",
+      "root": "ث ء ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "councide with",
+            "arb": "يُصادِف"
+          },
+          "examples": [
+            {
+              "text": "ثائَبَت أنه يوم الإِثنين كنا طالعين على يَطّا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَائَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يثَائِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ثَائِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثائب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

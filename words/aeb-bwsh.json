@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-bwsh",
+  "rasm": "بوش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَوِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kiss; to French-kiss",
+            "deu": "küssen; knutschen",
+            "fra": "embrasser; rouler une pelle; rouler un patin"
+          }
+        }
+      ],
+      "ipa": "bawwiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب و ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَوِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَوِّشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بُوشْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "completely empty",
+            "deu": "völlig leer",
+            "fra": "complètement vide"
+          }
+        }
+      ],
+      "ipa": "buːʃ",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب و ش"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 13, p. 51, p. 96, p. 176 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bawwish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

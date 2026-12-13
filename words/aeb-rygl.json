@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "aeb-rygl",
+  "rasm": "ريڨل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِيڨِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arrange an affair",
+            "deu": "eine Angelegenheit regeln",
+            "fra": "régler une affaire"
+          }
+        },
+        {
+          "def": {
+            "eng": "to repair",
+            "deu": "reparieren",
+            "fra": "réparer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get ready",
+            "deu": "sich (her-)richten; fertig machen",
+            "fra": "se préparer"
+          }
+        }
+      ],
+      "ipa": "riːgil",
+      "root": "ر ڨ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِيڨِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرِيڨِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.riigil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

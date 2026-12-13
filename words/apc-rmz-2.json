@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-rmz-2",
+  "rasm": "رمز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to symbolise",
+            "deu": "symbolisieren",
+            "spa": "simbolizar"
+          }
+        }
+      ],
+      "ipa": "ramaz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر م ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْمُزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.ramaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

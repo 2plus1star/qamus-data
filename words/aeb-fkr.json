@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "aeb-fkr",
+  "rasm": "فكر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to think (about); to reflect (about); to think over",
+            "deu": "nachdenken; überdenken",
+            "fra": "réfléchir; reconsidérer"
+          }
+        }
+      ],
+      "ipa": "fakkirˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَكِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِكْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mind",
+            "deu": "Geist; Sinn",
+            "fra": "ésprit; pensée"
+          }
+        }
+      ],
+      "ipa": "fikr",
+      "root": "ف ك ر",
+      "noun": {
+        "plural": "فْكَارْ"
+      }
+    },
+    {
+      "form": "فِكْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "idea",
+            "deu": "Idee",
+            "fra": "idée"
+          }
+        }
+      ],
+      "ipa": "fikr",
+      "root": "ف ك ر",
+      "noun": {
+        "plural": "أَفْكَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fakkir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

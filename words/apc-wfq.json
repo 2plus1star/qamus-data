@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wfq",
+  "rasm": "وفق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَفَّق",
+      "pos": "verb",
+      "root": "و ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "grant success; reward sb with success",
+            "arb": "يُوَفِّق"
+          },
+          "examples": [
+            {
+              "text": "الله يوفقك ويسهل أمرك يارب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَفَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَفِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَفِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وفق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

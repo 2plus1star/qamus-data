@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-shqy",
+  "rasm": "شقي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقِي",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "naughty; mischievous",
+            "arb": "مُشاغِب"
+          },
+          "examples": [
+            {
+              "text": "ابنها كثير شَقِي ومغلِّبها."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شِقِي",
+      "pos": "verb",
+      "root": "ش ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "toil; work very hard in a way that makes sb fatigued"
+          },
+          "examples": [
+            {
+              "text": "شْقيت بحياتي كثير وأكلت زفت تقلت بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِقِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْقَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْقَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شقي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

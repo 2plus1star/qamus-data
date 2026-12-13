@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-mshy",
+  "rasm": "مشي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِشِي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go; to walk",
+            "deu": "gehen"
+          },
+          "examples": [
+            {
+              "text": "أْهِي مَشْيَة.",
+              "tr": {
+                "eng": "Not too bad.",
+                "deu": "Es geht so."
+              }
+            },
+            {
+              "text": "لَازِمْ نِطْلَعْ مَشْيْ عَلَشَانْ الأَصَنْصَيرْ عَطْلَانْ.",
+              "tr": {
+                "eng": "We have to go up on foot because the lift has broken down.",
+                "deu": "Wir müssen zu Fuß hinaufgehen; weil der Lift kaputt ist."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to leave"
+          },
+          "examples": [
+            {
+              "text": "لَوْ مِشِي الصُّبْحْ حَيِوْصَلْ مَصْرْ بِاللَيلْ.",
+              "tr": {
+                "eng": "If he left in the morning, he will arrive in Egypt in the night."
+              }
+            },
+            {
+              "text": "طَلَّعُوهْ مِنْ السِّجْنْ بِشَرْطْ اِنُّو يِمْشِي، مِشْ مِنْ بَرِيسْ بَسّ لَاكِنْ مِنْ فَرَنْسَة بِحَلْهَة.",
+              "tr": {
+                "eng": "They released hium from prison on the condition that he leaves, not just Paris but France as a whole."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "miʃi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ش ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِشِي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْشِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mishi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

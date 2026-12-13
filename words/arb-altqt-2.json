@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-altqt-2",
+  "rasm": "التقط",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَقَطَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take; to receive",
+            "deu": "aufnehmen"
+          }
+        }
+      ],
+      "ipa": "ʔiltaqatˤa",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ل ق ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَقَطَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلْتَقِطُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.iltaqata_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

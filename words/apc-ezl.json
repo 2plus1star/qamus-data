@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-ezl",
+  "rasm": "عزل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَزَل",
+      "pos": "verb",
+      "root": "ع ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "isolate; separate; insulate",
+            "arb": "يَعْزِل"
+          },
+          "examples": [
+            {
+              "text": "عنان حاول يِعْزِلها بزفتة بس ماضبط كماته بنقط مي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْزِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْزِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَزَّل",
+      "pos": "verb",
+      "root": "ع ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "tidy off a place entirely"
+          },
+          "examples": [
+            {
+              "text": "عدي يوم الاثنين حفلة تَعْزيل بدي أعَزِّل الدار كلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَزِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَزِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عزل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

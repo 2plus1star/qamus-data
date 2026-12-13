@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-sbh-2",
+  "rasm": "صبح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صُبِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "morning",
+            "arb": "صَباح"
+          },
+          "examples": [
+            {
+              "text": "تتملكعش للصبح وروح بدري"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَبَّح",
+      "pos": "verb",
+      "root": "ص ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "greet sb in the morning; wake up in the morning; do the firt thing when sb wakes up"
+          },
+          "examples": [
+            {
+              "text": "صَبِّح عإِمي بالأول وتعا بعدها"
+            },
+            {
+              "text": "صَبَّحِت تسب عالناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَبِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَبِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صبح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

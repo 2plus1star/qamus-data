@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ldn",
+  "rasm": "لدن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَدَّن",
+      "pos": "verb",
+      "root": "ل د ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "dry out sth by baking it twice"
+          },
+          "examples": [
+            {
+              "text": "تناول هالرغيفين لَدِّنلي غياهم لأبو علاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَدَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَدِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَدِّن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لِدَن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "gum",
+            "arb": "علكة"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لدن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

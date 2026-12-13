@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-aldmayr-fy-allhja-aljzayrya",
+  "rasm": "الضمائر في اللهجة الجزائرية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الضمائر في اللهجة الجزائرية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "المتكلم :\nأنا = آنَا أو آنَايَا .\nنحن = حْنَا أو حْنَايَا .\nالمخاطب:\nأنتَ = نْتَا أو نْتَايَا .\nأنتِ = نْتِي أو نْتِيَّا .\nأنتما/أنتم/أنتن = نْتُومَا .\nالغائب :\nهو = هُوَّ .\nهي = هِيَّ .\nهما/هم/هن = هُومَا ."
+          },
+          "examples": [
+            {
+              "text": "تصريف الفعل يَاكُلْ في الماضي :\nآنَا (آنَايَا) : كْلِيتْ\nحْنَا (حْنَايَا) : كْلِينَا\nنْتَا (نْتَايَا) : كْلِيتْ\nنْتِي (نْتِيَّا) : كْلِيتِي\nنْتُومَا : كْلِيتُو\nهُوَّ : كْلَا\nهِيَّ : كْلَاتْ\nهُومَا : كْلَاوْ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الضمائر في اللهجة الجزائرية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

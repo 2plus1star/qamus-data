@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-srf",
+  "rasm": "صرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "spending; Morphology; exchange rate",
+            "arb": "صَرْف النقود؛ علم الصَرْف؛ سعر الصَّرف"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صَرَف",
+      "pos": "verb",
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "spend; dismiss sb; sack sb",
+            "arb": "يَصْرِف (نقود أو شخص من عمله)"
+          },
+          "examples": [
+            {
+              "text": "أنو قالك تِصْرِفه من الشغل بدون ماتاخذ شوري؟ لايكون شايفني إِجر كرسي بالمحل؟"
+            },
+            {
+              "text": "صَرَف كل الراتب بأسبوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْرِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْرِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَرَّف",
+      "pos": "verb",
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "exchange (money); clean the clogged sewer line pipe"
+          },
+          "examples": [
+            {
+              "text": "بدي أصرِّف البلاليع عنكم مية نار؟"
+            },
+            {
+              "text": "صَرِّف مصاري أردني للجسر عشان تتغلبش وأنت بالأردن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَرِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

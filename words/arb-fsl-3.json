@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "slug": "arb-fsl-3",
+  "rasm": "فصل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَصَلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate (sb from); to sever; to cut",
+            "deu": "abtrennen (j-n von etw); abschneiden (j-n von etw); durchtrennen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to decide (in a matter)",
+            "deu": "entscheiden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to separate (two things/persons)",
+            "deu": "trennen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fire (sb from); to sack (sb from); to dismiss (sb from)",
+            "deu": "entlassen; feuern"
+          }
+        }
+      ],
+      "ipa": "fasˤala",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْصِلُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَصْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "season",
+            "deu": "Jahreszeit"
+          }
+        },
+        {
+          "def": {
+            "eng": "section; part",
+            "deu": "Abschnitt; Teil"
+          }
+        },
+        {
+          "def": {
+            "eng": "chapter; act",
+            "deu": "Kapitel; Akt"
+          }
+        },
+        {
+          "def": {
+            "eng": "movement",
+            "deu": "Satz"
+          }
+        },
+        {
+          "def": {
+            "eng": "class; grade",
+            "deu": "Klasse; Schulstufe"
+          }
+        }
+      ],
+      "ipa": "fasˤl",
+      "root": "ف ص ل",
+      "noun": {
+        "plural": "فُصُولْ"
+      }
+    },
+    {
+      "form": "فَصَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to present in detail; to set forth in detail"
+          }
+        },
+        {
+          "def": {
+            "eng": "to make to measure; to cut out exactly"
+          }
+        },
+        {
+          "def": {
+            "eng": "to divide; to group; to classify"
+          }
+        }
+      ],
+      "ipa": "fasˤsˤala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفَصِّلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.fasala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

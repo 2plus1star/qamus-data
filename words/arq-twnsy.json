@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-twnsy",
+  "rasm": "تونسي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تونسي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تستخدم هذه العبارة لوصف شخص ما بأنه ديوث"
+          },
+          "examples": [
+            {
+              "text": "ياتونسي ، يافرخ التونسي ، او يافرخ التونسية وهذا اقواهم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تونسي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

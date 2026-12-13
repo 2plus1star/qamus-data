@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-sde",
+  "rasm": "صدع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَدَّع",
+      "pos": "verb",
+      "root": "ص د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "have a headache; cause a headach to sb",
+            "arb": "يعاني من صُداع؛ يتسبب بصُداع لأحد"
+          },
+          "examples": [
+            {
+              "text": "صَدعُه وقززه عيشته بلكي بيحل عن راسك"
+            },
+            {
+              "text": "صَدَّعِت من صراخ الصغار ولعبهم الدفش أقسم بالله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَدِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَدِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صدع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

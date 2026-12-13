@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-hdth",
+  "rasm": "حدث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدَث",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح د ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "event; juvenile",
+            "arb": "حَدَثْ؛ قاصِر"
+          },
+          "examples": [
+            {
+              "text": "أنا وعيت عأحْداث حرب ال67 كنت وقتها بعدني صغير"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَحْدَاث"
+      }
+    },
+    {
+      "form": "حَدَّث",
+      "pos": "verb",
+      "root": "ح د ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "update",
+            "arb": "يُحَدِّث"
+          },
+          "examples": [
+            {
+              "text": "حَدَّثت الجوال عندي بتحب تشوف؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَّث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَدِّث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَدِّث"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَدَث",
+      "pos": "verb",
+      "root": "ح د ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "happen; occur",
+            "arb": "يَحْدُث"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْدُث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْدُث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حدث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

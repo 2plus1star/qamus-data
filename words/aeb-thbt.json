@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "aeb-thbt",
+  "rasm": "ثبت",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَبِّتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to (have/take a) look; to verify; to check; to confirm; to ensure; to make sure; to ascertain",
+            "deu": "nachsehen; überprüfen; sichergehen; sich vergewissern",
+            "fra": "vérifier; confirmer; s'assurer; établir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to observe",
+            "deu": "beobachten",
+            "fra": "observer"
+          }
+        }
+      ],
+      "ipa": "θabbit",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ث ب ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَبِّتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْثَبِّتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ثْبِتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remember",
+            "deu": "sich erinnern",
+            "fra": "se souvenir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to prove",
+            "deu": "beweisen; belegen",
+            "fra": "prouver"
+          }
+        }
+      ],
+      "ipa": "θbit",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ث ب ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثْبِتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِثْبِتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 44 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tabbit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sadf",
+  "rasm": "صادف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَادَف",
+      "pos": "verb",
+      "root": "ص د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "coincide",
+            "arb": "يصادِف"
+          },
+          "examples": [
+            {
+              "text": "اليوم بيصادِف عيد العمال بس سبحان الله احنا عمال ومش معطلين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَادَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَادِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَادِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صادف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

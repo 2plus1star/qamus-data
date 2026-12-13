@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-khab",
+  "rasm": "خاب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fail",
+            "deu": "fehlgehen; versagen",
+            "fra": "échouer"
+          }
+        }
+      ],
+      "ipa": "xaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخِيبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 55 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

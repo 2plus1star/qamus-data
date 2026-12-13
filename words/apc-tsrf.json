@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tsrf",
+  "rasm": "تصرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَصَرُّف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "behaviour",
+            "arb": "تَصَرُّف"
+          },
+          "examples": [
+            {
+              "text": "أنت أسأت التَصَرُّف ولازملك البهدلة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْصَرَّف",
+      "pos": "verb",
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "act; behave",
+            "arb": "يَتَصَرَّف"
+          },
+          "examples": [
+            {
+              "text": "أبوي بيعرفش يِتْصَرَّف بهيك مواقف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْصَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْصَرَّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تصرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

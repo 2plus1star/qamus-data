@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "apc-zhq-2",
+  "rasm": "زهق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَهَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "boredom",
+            "arb": "مَلل"
+          },
+          "examples": [
+            {
+              "text": "يا الله زَهَق! وينتا بدنا نروح عدار سيدي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَهَّق",
+      "pos": "verb",
+      "root": "ز ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb feel bored",
+            "arb": "يجعل شخص يشعر بالملل"
+          },
+          "examples": [
+            {
+              "text": "زْهِقت وأنا بستناك ليش طوَّلِت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَهَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَهِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَهِّق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زِهِق",
+      "pos": "verb",
+      "root": "ز ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "feel bored; get bored",
+            "arb": "يشعر بالملل"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زِهِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْهَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْهَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زهق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

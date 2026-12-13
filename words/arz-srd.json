@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-srd",
+  "rasm": "سرد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to narrate; to tell"
+          },
+          "examples": [
+            {
+              "text": "فِمُعْظَمْ فِدْيُهَاتِي بَحِبّ اِنّ السَّرْدْ يِكُونْ فِيهْ خَطّ دِرَامِي كَئِنِّنَة نِحْكِي إِصَّة.",
+              "tr": {
+                "eng": "In most of my videos, I like the narration to have a dramatic line as if we are telling a story."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sarad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْرُدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَسْرُودْ",
+          "اسم الفاعل": "سَارِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sarad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

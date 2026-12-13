@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dam",
+  "rasm": "دام",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَام",
+      "pos": "verb",
+      "root": "د و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "last",
+            "arb": "يَدُوم"
+          },
+          "examples": [
+            {
+              "text": "ربنا بعطينا النعمة يختبرنا فيها والنعم ما بتدُوم الا بالحمد والشكر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَام",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدُوم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دُوم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دام",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

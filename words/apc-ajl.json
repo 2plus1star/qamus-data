@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-ajl",
+  "rasm": "أجل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَجَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "period; term"
+          }
+        }
+      ]
+    },
+    {
+      "form": "أَجَّل",
+      "pos": "verb",
+      "root": "ء ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "postpone",
+            "arb": "يُؤجِّل"
+          },
+          "examples": [
+            {
+              "text": "حاول أجِّل معه بكرة وخلينا نكسبك عنا عغدوة بالبيارة"
+            },
+            {
+              "text": "شوفيها اذا أجَّلتوا العرس كمان شهرين؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَجَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤجِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَجِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَجَلّ",
+      "pos": "verb",
+      "root": "ج ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "respect",
+            "arb": "يَحْتَرِم"
+          },
+          "examples": [
+            {
+              "text": "همي كانوا كثير يحبوه ويجلُّوه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَجَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجِلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَجِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أجل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

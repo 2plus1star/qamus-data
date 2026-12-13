@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tharb",
+  "rasm": "تحارب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَارَب",
+      "pos": "verb",
+      "root": "ح ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be combatted; be fought against; be attacked"
+          },
+          "examples": [
+            {
+              "text": "يعني الواحد بيِتْحارَب برزقته ولقمته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَارَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَارَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَارَب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحارب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

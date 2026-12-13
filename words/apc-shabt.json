@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-shabt",
+  "rasm": "شابط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَابِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ش ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "climbing"
+          },
+          "examples": [
+            {
+              "text": "أول ماشفته شابِطبشجرة التين زي هيك قلت بيني وبين حالي \"الحمدلله انه مش مندل عتينتنا\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَابَط",
+      "pos": "verb",
+      "root": "ش ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be hyperactive; move around a lot"
+          },
+          "examples": [
+            {
+              "text": "لو شفت كيف البس بقى يشابِط. انخولت منه!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَابَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَابِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَابِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شابط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

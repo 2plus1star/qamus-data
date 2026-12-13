@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tyqr",
+  "rasm": "طيقر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِيقِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be sick and tired (of); to be infuriated",
+            "deu": "die Schnauze/Nase voll haben; entnervt sein",
+            "fra": "en avoir ras-le-bol; être excédé"
+          }
+        }
+      ],
+      "ipa": "tˤiːqirˤ",
+      "root": "ط ق ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِيقِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطِيقِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tiiqir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

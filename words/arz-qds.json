@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-qds",
+  "rasm": "قدس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sanctify; to venerate"
+          }
+        },
+        {
+          "def": {
+            "eng": "to attend (high) mass"
+          }
+        },
+        {
+          "def": {
+            "eng": "to make a pilgrimage to Jerusalem"
+          }
+        }
+      ],
+      "ipa": "ʔaddis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَدِّسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaddis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-atrbe",
+  "rasm": "أتربع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أتربع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عندنا في مدينة سطيف الجزائرية ..التربع نوع من أنواع الجلوس..وكيفيتها يضع الإنسان مقعدته على الأرض ويبرز صدره..ويكون الفخذ والساق زاوية قائمة الأيمن والأيسر معا بحيث يتداخلان .."
+          },
+          "examples": [
+            {
+              "text": "نقول في المثال..\nقعدت متربع.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:أتربع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

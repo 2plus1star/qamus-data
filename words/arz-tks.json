@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "arz-tks",
+  "rasm": "تكس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَكْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "taxi; cab",
+            "deu": "Taxi"
+          },
+          "examples": [
+            {
+              "text": "أَحْسَنْ حَاجَة تَاخُدْ تَاكْسْ.",
+              "tr": {
+                "eng": "You best take a taksi.",
+                "deu": "Am besten nimmst du ein Taxi."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taks",
+      "root": "ت ك س ي",
+      "noun": {
+        "plural": "تَكْسِيَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taks_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

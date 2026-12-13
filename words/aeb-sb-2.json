@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-sb-2",
+  "rasm": "سب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to insult; to offend",
+            "deu": "beleidigen; beschimpfen",
+            "fra": "insulter"
+          }
+        }
+      ],
+      "ipa": "sabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسِبّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "insult(s)",
+            "deu": "Beschimpfung(en); Beleidigung(en)",
+            "fra": "injure(s); insulte(s)"
+          }
+        }
+      ],
+      "ipa": "sabb",
+      "root": "س ب ب",
+      "noun": {
+        "plural": "سَبَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 10, p. 51, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sabb_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

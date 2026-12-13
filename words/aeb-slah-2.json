@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "aeb-slah-2",
+  "rasm": "سلاح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْلَاحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "weapon",
+            "deu": "Waffe",
+            "fra": "arme"
+          }
+        }
+      ],
+      "ipa": "slaːħ",
+      "root": "س ل ح",
+      "noun": {
+        "plural": "أَسْلْحَة"
+      }
+    },
+    {
+      "form": "سْلَاحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "weapons",
+            "deu": "Waffen",
+            "fra": "armes"
+          }
+        }
+      ],
+      "ipa": "slaːħ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س ل ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.slaah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "arz-khrm",
+  "rasm": "خرم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خُرْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hole; opening",
+            "deu": "Loch"
+          },
+          "examples": [
+            {
+              "text": "المِكَنِيكِي لَحَمْ الخُرُومْ.",
+              "tr": {
+                "eng": "The mechanic patched up the holes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xurm",
+      "root": "خ ر م",
+      "noun": {
+        "plural": "خُرُومْ"
+      }
+    },
+    {
+      "form": "خَرَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make a hole in; to drill through",
+            "deu": "durchbohren; durchlöchern"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي شَايِلْ أُفَّة مَخْرُومَة، تْخُرّ عَلَة دِمَاجُو.",
+              "tr": {
+                "eng": "Who carries an basket with a whole, gets water on their head."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xarˤam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ر م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْرُمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sid_1491",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

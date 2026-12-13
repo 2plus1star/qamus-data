@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-ft-2",
+  "rasm": "فت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut into pieces; to break into pieces",
+            "deu": "zerstückeln; in kleine Stücke teilen",
+            "spa": "hacer trozos o pedazos"
+          }
+        }
+      ],
+      "ipa": "fatt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ت ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفِتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.fatt_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

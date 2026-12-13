@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-eml",
+  "rasm": "عمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "black magic; sorcery; action",
+            "arb": "سِحْر"
+          },
+          "examples": [
+            {
+              "text": "وأنا بنظف لقيت العَمَل تحت الخزانة ومسكته بايدي. الله لا يوفقه اللي عمله ولا يوفق كل مين بده يضرنا."
+            },
+            {
+              "text": "كل واحد بيتحاسب على أعْماله مش أعْمال غيره"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْمَال"
+      }
+    },
+    {
+      "form": "عِمِل",
+      "pos": "verb",
+      "root": "ع م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make; do",
+            "arb": "يَفْعَل؛ يَعْمَل"
+          },
+          "examples": [
+            {
+              "text": "يما اِعْمَليلي خبزة مع زيت زيتون وملح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِمِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْمَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

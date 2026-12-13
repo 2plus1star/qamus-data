@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-ejb",
+  "rasm": "عجب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْجِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to like; to enjoy; lit. to please",
+            "deu": "gefallen",
+            "fra": "plaire"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be astonished",
+            "deu": "staunen",
+            "fra": "s'étonner"
+          }
+        }
+      ],
+      "ipa": "ʕʒib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ج ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْجِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْجِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.czhib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

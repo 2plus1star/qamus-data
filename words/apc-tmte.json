@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tmte",
+  "rasm": "تمتع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَتَّع",
+      "pos": "verb",
+      "root": "م ت ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "enjoy",
+            "arb": "يَتَمَتَّع"
+          },
+          "examples": [
+            {
+              "text": "قرية كُفُر سور بتِتْمَتَّع بجو مميز ومناظر مريحة للعين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَتَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَتَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَتَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمتع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

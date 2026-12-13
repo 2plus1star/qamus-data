@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tah",
+  "rasm": "طاح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَاح",
+      "pos": "verb",
+      "root": "ط ي ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "go; go down; descend",
+            "arb": "يذهب؛ ينزل"
+          },
+          "note": {
+            "eng": "Source: جنين"
+          },
+          "examples": [
+            {
+              "text": "والله ما أطيح دارهم لو شو ما صار!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَاح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطيح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طِيح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طاح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

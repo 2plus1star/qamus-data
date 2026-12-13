@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bksh",
+  "rasm": "بكش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَكَّش",
+      "pos": "verb",
+      "root": "ب ك ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "lie",
+            "arb": "يَكْذِب"
+          },
+          "examples": [
+            {
+              "text": "بَكَّش عليه تقال بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَكَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَكِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَكِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بكش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

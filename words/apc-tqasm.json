@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tqasm",
+  "rasm": "تقاسم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَاسَم",
+      "pos": "verb",
+      "root": "ق س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "share sth with sb"
+          },
+          "examples": [
+            {
+              "text": "شو رأيك نِتْقاسَم الهدية سوا بدال ما كل واحدة تجيب شي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَاسَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَاسَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَاسَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقاسم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

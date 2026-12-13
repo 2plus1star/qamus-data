@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "slug": "apc-teb",
+  "rasm": "تعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "tiredness",
+            "arb": "تَعَب"
+          },
+          "examples": [
+            {
+              "text": "مش قادر أحكي من التَعَب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تِعِب",
+      "pos": "verb",
+      "root": "ت ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be tired; get sick; work very hard",
+            "arb": "يَتعَبَ؛ يَمْرَضَ؛ يَعْمَل بجِد"
+          },
+          "examples": [
+            {
+              "text": "اتْعَبلك شوي هلا وارتاح بعدين"
+            },
+            {
+              "text": "أبوي تِعِب كثير بعد عملية القلب المفتوح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِعِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَعَّب",
+      "pos": "verb",
+      "root": "ت ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb tired; ask sb to do you a favour"
+          },
+          "examples": [
+            {
+              "text": "أكل المسخن والمفتول بتَعِّبني كثير"
+            },
+            {
+              "text": "تَعَّبتك معي أنا آسفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَعِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَعِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wrb",
+  "rasm": "ورب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَرَب",
+      "pos": "verb",
+      "root": "و ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut fabric (precisely)",
+            "arb": "يَقُص قُماش"
+          },
+          "examples": [
+            {
+              "text": "اورِبلي مترين من هالقماش لو سمحت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَرَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُورِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُورِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ورب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

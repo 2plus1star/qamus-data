@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-erby",
+  "rasm": "عربي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَبِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arabic; Arab",
+            "deu": "arabisch; Araber(in); Araber"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة كْوَيِّسَة فِالعَرَبِي.",
+              "tr": {
+                "eng": "She is good in Arabic.",
+                "deu": "Sie kann in Arabisch."
+              }
+            },
+            {
+              "text": "أَحْمَدْ بِيِدْرِسْ الأَدَبْ العَرَبِي.",
+              "tr": {
+                "eng": "Ahmad studies Arabic literature.",
+                "deu": "Sie studieren arabische Literatur"
+              }
+            },
+            {
+              "text": "فِيهْ طَلَبَة عَرَبْ كِتِيرْ.",
+              "tr": {
+                "eng": "There are many Arab students."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕarˤabi",
+      "root": "ع ر ب",
+      "noun": {
+        "plural": "عَرَبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.carabi_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

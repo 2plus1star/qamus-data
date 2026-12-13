@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-wfr",
+  "rasm": "وفر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَفَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to save; to provide"
+          },
+          "examples": [
+            {
+              "text": "المَرْصَدْ يِوَفَّرْ اِمْكَنِيِّءَ الوُصُولْ عَنْ بُعْدْ لِتِلِسْكَوبْ عَلِي الجُودَة.",
+              "tr": {
+                "eng": "The observatory provides remote access to a high-quality telescope for research."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waffarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَفَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَفَّرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِوَفَّرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.waffar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

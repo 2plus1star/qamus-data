@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-nafq",
+  "rasm": "نافق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَافِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ن ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "getting married"
+          },
+          "examples": [
+            {
+              "text": "هو يعني أنا نافْقة أو صحلي وقلت لا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَافَق",
+      "pos": "verb",
+      "root": "ن ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "act hypocritically towards sb"
+          },
+          "examples": [
+            {
+              "text": "مستحيل أنافِقله هالكلب والله على جثتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَافَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَافِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَافِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نافق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-abyd-3",
+  "rasm": "ابيض",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْيَضَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn white",
+            "deu": "weiß werden"
+          }
+        }
+      ],
+      "ipa": "ʔibjadˤdˤa",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "ب ي ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِبْيَضَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْيَضُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ibyadda_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

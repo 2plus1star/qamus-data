@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "acm-fad",
+  "rasm": "فاد",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be of use; be useful",
+            "deu": "nützen; Nutzen bringen; nützlich sein",
+            "spa": "ser útil; servir"
+          }
+        }
+      ],
+      "ipa": "faːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفِيدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.faad_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

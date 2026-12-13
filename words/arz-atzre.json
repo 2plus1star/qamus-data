@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-atzre",
+  "rasm": "اتزرع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْزَرَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be planted; to be grown; to be cultivated"
+          },
+          "examples": [
+            {
+              "text": "الأُرُنْفِلْ شَجَرَة سْتِوَئِيَّة دَيْمِءَ الخُضْرَة بِتِتْزِرِعْ بَرْضُو فِتَنْزَنْيَة وِبْرَازِلْ.",
+              "tr": {
+                "eng": "Clove is a tropical evergreen tree which is also grown in Tanzania and Brazil."
+              }
+            },
+            {
+              "text": "العُصْفُرْ هُوَّة نَبَاتْ بِيِشْبَهْ الشَّوكْ وِبِيِتْزِرِعْ لِالزِّيُوتْ النَّبَتِيَّة.",
+              "tr": {
+                "eng": "Safflower is a thorn-like plant that is cultivated for vegetable oils."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itzaraʕ",
+      "root": "ز ر ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْزَرَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْزِرِعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itzarac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-nsr-2",
+  "rasm": "نصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَصِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "truimph; victory",
+            "arb": "نَصْر؛ اِنْتِصار"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَصَر",
+      "pos": "verb",
+      "root": "ن ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb successful; make sb win over sb; side with sb"
+          },
+          "examples": [
+            {
+              "text": "الله يِنْصُرك على أعدائك"
+            },
+            {
+              "text": "الرسول صلى الله عليه وسلم حكى \"اُنْصُر أخاك ظالما أو مظلوماََ\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْصُر، يِنْصُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْصُر، اِنْصُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَصَّر",
+      "pos": "verb",
+      "root": "ن ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb convert into Christianity"
+          },
+          "examples": [
+            {
+              "text": "هياتني طول عمري ساكن ببيت جالا وكل جاراتي مسيحيات ولا مرة حسيت انهم بيحاولوا ينصروا فينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَصِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَصِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نصر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

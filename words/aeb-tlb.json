@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "aeb-tlb",
+  "rasm": "طلب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to require; to demand; to call for; to ask for",
+            "deu": "verlangen; fordern; erbitten",
+            "fra": "demander; exiger"
+          }
+        },
+        {
+          "def": {
+            "eng": "to beg",
+            "deu": "betteln",
+            "fra": "mendier"
+          }
+        },
+        {
+          "def": {
+            "eng": "to call",
+            "deu": "anrufen",
+            "fra": "appeler"
+          }
+        }
+      ],
+      "ipa": "tˤlab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْلُبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طْلَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Fordern; Art und Weise; etwas zu fordern/zu verlangen"
+          }
+        }
+      ],
+      "ipa": "tˤlˤab",
+      "root": "ط ل ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 420 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tlab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

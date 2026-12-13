@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mzrbe",
+  "rasm": "مزربع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مزربع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالجزائرية تعني : مبعثر , متناثر ."
+          },
+          "examples": [
+            {
+              "text": "الدُوزَانْ مْزَرْبْعِينْ فِي لَرضْ = الأدوات متناثرة على الأرضية ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مزربع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-rdh",
+  "rasm": "ردح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر د ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "death wail",
+            "arb": "بكاء وندب وصراخ في الجنازات"
+          },
+          "examples": [
+            {
+              "text": "لشو هو الرَّدِح بالعزيات؟ الواحد يحمد الله ويشكره هاد نصيب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَدَح",
+      "pos": "verb",
+      "root": "ر د ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "rebuke; scold; tell sb off",
+            "arb": "ينهال على شخص بالصراخ والشتائم"
+          },
+          "examples": [
+            {
+              "text": "لا تخاف منه إِردحله قد ما بدك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَدَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرَدَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ردح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

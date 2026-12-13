@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "arz-me-an",
+  "rasm": "مع ان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعَ اِنّ",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "although",
+            "deu": "obwohl"
+          },
+          "examples": [
+            {
+              "text": "مَعَة إِنُّو اِتْوَلَدْ فِمَصْرْ مَبْيِعْرَفْشْ اللَهْجَة المَصْرِي.",
+              "tr": {
+                "eng": "Although he was born in Egypt, he does not know the Egyptian dialect."
+              }
+            },
+            {
+              "text": "مَعَة إِنّ كَانْ عَنْدُو صُدَعْ اِشْتَغَلْ طُولْ النَّهَارْ.",
+              "tr": {
+                "eng": "although he had a headache he worked all day."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maʕa ʔinn",
+      "pos_note": {
+        "eng": "conjunction"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maca_qinn_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-hka",
+  "rasm": "حكى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَكَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to relate; to tell"
+          },
+          "examples": [
+            {
+              "text": "حَكَة حِكَايَة طْوِيلَة.",
+              "tr": {
+                "eng": "He told a long story."
+              }
+            },
+            {
+              "text": "فِمُعْظَمْ فِدْيُهَاتِي بَحِبّ اِنّ السَّرْدْ يِكُونْ فِيهْ خَطّ دِرَامِي كَئِنِّنَة نِحْكِي إِصَّة.",
+              "tr": {
+                "eng": "In most of my videos, I like the narration to have a dramatic line as if we are telling a story."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħaka",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْكِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "حَاكِى",
+          "اسم المفعول": "مَحْكِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haka_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

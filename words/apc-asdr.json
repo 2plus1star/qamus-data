@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-asdr",
+  "rasm": "أصدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَصْدَر",
+      "pos": "verb",
+      "root": "ص د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "issue",
+            "arb": "يُصْدِر"
+          },
+          "examples": [
+            {
+              "text": "أصْدَرت المحمة الحكم اليوم بخصوص أرض الراس والحكم هو انه الشارع ينفتح نص من عنا ونص من عندهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَصْدَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْدِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْدِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أصدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

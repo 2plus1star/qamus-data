@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bkhta",
+  "rasm": "بختة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بختة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "إسم جزائري للإناث يعني : المحظوظة . من اللغة التركية : baht (بخت = الحظ)"
+          },
+          "examples": [
+            {
+              "text": "بَخْتَة نُورْ ثْمَادِي ¨ مَالْكَتْنِي كِي الجَنِّيَة (بختة نور عيني تتملكني كالجنية)\nيْرْغَبْهَا مُرَادِي ¨ مْنِينْ تْلْغَالِي يَا خُويَا (أرغبها بكل جوارحي عندما تناديني)\nدَبْلَة قَلْبِي وَحْدِي ¨ وْ كِيّْتِي مَنْ بَخْتَة كِيَّة (محنة قلبي فريدة من نوعها و ألمي من حب بختة لا يُتصوّر)\nمقطع من \"قصيدة بختة\" للشاعر الجزائري عبد القادر الخالدي (من مدينة معسكر) و التي قام بغنائها الفنان الجزائري القدير أحمد وهبي و أعادها الشاب خالد و هي ليست أغنية رَايْ إنمّا ستيل الوَهْرَانِي (ستيل غنائي خاص بمدينة وهران في الغرب الجزائري) ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بختة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

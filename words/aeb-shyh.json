@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-shyh",
+  "rasm": "شيح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let dry; to dry",
+            "deu": "trocken werden lassen; trocknen",
+            "fra": "laisser sécher; sécher"
+          }
+        }
+      ],
+      "ipa": "ʃajjaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ي ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَيَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِيحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "weißer Beifuß (Artemis herba alba)"
+          }
+        }
+      ],
+      "ipa": "ʃiːħ",
+      "root": "ش ي ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 374 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 57, p. 174, p. 506 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shayyah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

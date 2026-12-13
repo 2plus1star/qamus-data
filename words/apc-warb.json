@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-warb",
+  "rasm": "وارب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَارَب",
+      "pos": "verb",
+      "root": "و ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "open sth; keep sth ajar",
+            "arb": "يفتح شيء؛ يبقي شيء مفتوح"
+          },
+          "examples": [
+            {
+              "text": "وارِب الباب خلي تفوتلنا نسمة هوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَارَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَارِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَارِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وارب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-qld",
+  "rasm": "قلد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to imitate"
+          }
+        }
+      ],
+      "ipa": "ʔallid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ل د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَلِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qallid_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

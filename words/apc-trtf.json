@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-trtf",
+  "rasm": "طرطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرْطَف",
+      "pos": "verb",
+      "root": "ط ر ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut the blossom ends of the maize stalks"
+          },
+          "examples": [
+            {
+              "text": "ضلينا يوم كامل نطَرْطِف الذرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرْطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَرْطِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَرْطِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طرطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arb-hkm-2",
+  "rasm": "حكم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَكَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "arbitrator; arbiter",
+            "deu": "Vermittler; Schiedsrichter"
+          }
+        },
+        {
+          "def": {
+            "eng": "umpire; referee",
+            "deu": "Schiedsrichter; Schlichter"
+          }
+        }
+      ],
+      "ipa": "ħakam",
+      "root": "ح ك م",
+      "noun": {
+        "plural": "حُكَّامْ"
+      }
+    },
+    {
+      "form": "حَكَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to govern; to rule",
+            "deu": "regieren; beherrschen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to sentence (s-b, to); to rule",
+            "deu": "verurteilen (j-n, zu)"
+          }
+        }
+      ],
+      "ipa": "ħakama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ك م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْكُمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حُكْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "authority; government; reign; rule",
+            "deu": "Befehlsgewalt; Leitung; Herrschaft"
+          }
+        },
+        {
+          "def": {
+            "eng": "judgment; decision; verdict; sentence; conviction",
+            "deu": "Urteil; Entscheidung; Erkenntnis; Verurteilung"
+          }
+        }
+      ],
+      "ipa": "ħukm",
+      "root": "ح ك م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hakam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

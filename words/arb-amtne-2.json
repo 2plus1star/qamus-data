@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-amtne-2",
+  "rasm": "امتنع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِمْتَنَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to refrain (from sth); to abstain (from sth)",
+            "deu": "sich zurückhalten (von); verzichten (auf)"
+          }
+        }
+      ],
+      "ipa": "ʔimtanaʕa",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "م ن ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِمْتَنَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَمْتَنِعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.imtanaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

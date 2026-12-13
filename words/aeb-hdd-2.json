@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-hdd-2",
+  "rasm": "هدد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to threaten",
+            "deu": "bedrohen",
+            "fra": "menacer"
+          }
+        }
+      ],
+      "ipa": "haddid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَدِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haddid_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

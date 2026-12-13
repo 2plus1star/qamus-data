@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ekry",
+  "rasm": "عكري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عكري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني :\n1- اللون الأحمر، قرمزي.\n2- فلفل أحمر، بابريكا.\nو العْكَرْ هو الصباغ الأحمر."
+          },
+          "examples": [
+            {
+              "text": "مثال 1 :\nشْحَالْ شَابَّة، العَيْنْ خَضْرَا وْ الخْدُودْ عَكْرِيَة = ما أجملها، عيونها خضراء و خدودها قرمزية.\nمثال 2 :\nزِيدْ العَكْرِي للشُرْبَة = أضف البابريكا للحساء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عكري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

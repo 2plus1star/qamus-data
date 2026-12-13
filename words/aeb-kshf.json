@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-kshf",
+  "rasm": "كشف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْشِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reveal; to disclose",
+            "deu": "enthüllen; aufdecken",
+            "fra": "révéler; découvrir"
+          }
+        }
+      ],
+      "ipa": "kʃif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ش ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْشِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْشِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kshif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

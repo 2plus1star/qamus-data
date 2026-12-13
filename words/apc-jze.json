@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-jze",
+  "rasm": "جزع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَزَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being discontent and dissatisfied with Allah's fate",
+            "arb": "جَزَع"
+          },
+          "examples": [
+            {
+              "text": "شوف الجَزَع والولولة مش ملاح. احمد الله واشكره إِنها إِجت عهيك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جِزِع",
+      "pos": "verb",
+      "root": "ج ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "be discontent and dissatisfied with Allah's fate",
+            "arb": "يَسْخَط على أقدار الله"
+          },
+          "examples": [
+            {
+              "text": "بس سمع عن خسارته صار يِجْزَع وحالته حالِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِزِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْزَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْزَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جزع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

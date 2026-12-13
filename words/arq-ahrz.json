@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ahrz",
+  "rasm": "احرز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "احرز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nإحذر، حذار، تيَّقظ، تنبَّه.\nأصلها:\nفصيح: من حرُزَ يَحرُز حَرازةً وحَرَزًا. • يقال: حرَزَ المالَ أي صانه، حفظه، حرَز الجنديُّ سلاحَه؛ حرُز الرَّجلُ أي امتنع وتحصَّن، كان في مكان حصين، حرُز الجنودُ في مواقعهم؛ حرُز المكانُ أي كان حصينًا منيعًا (معجم اللغة العربية المعاصر). الحِرْزُ: ما حِيزَ من موضع أَو غيره أَو لُجِئَ إِليه؛ احْتَرَزَ منه وتَحَرَّزَ: جعل نفسه في حِرْزٍ منه؛ وأَحْرَزَت المرأَةُ فرجها: أَحْصَنَتْه (لسان العرب)."
+          },
+          "examples": [
+            {
+              "text": "اِحْرَزْ مَنْ الطّْرِيقْ.\nحاذر من الطريق.\nاِحْرَزْ تْطِيحْ.\nإحذر من السقوط.\nفْلان غَدَّارْ؛ اِحْرَزْ مَنَّهْ.\nفلان مخادع؛ احذر منه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:احرز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

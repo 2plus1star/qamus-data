@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-zlm",
+  "rasm": "ظلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْلَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to treat sb. unjustly; to wrong sb.",
+            "deu": "ungerecht behandeln; tyrannisieren",
+            "fra": "maltraiter"
+          }
+        }
+      ],
+      "ipa": "ðˤlam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ظ ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْلَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُظْلُمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظُلْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "injustice; wrong",
+            "deu": "Unrecht; Unrechtantuung",
+            "fra": "injustice"
+          }
+        }
+      ],
+      "ipa": "ðˤulm",
+      "root": "ظ ل م",
+      "noun": {
+        "plural": "ظْلُومْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 340 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhlam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

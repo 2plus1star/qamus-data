@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-majn",
+  "rasm": "ماجن",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ماجن",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : صهريج الماء.\nأصلها من اللغة العربية \"ماجل\" و هو في المعجم كل ماء في أصل جبل أو واد.\nقلّ إستعمال هته الكلمة في الدارجة الجزائرية المعاصرة و بقيت على ألسنة كبار السن فقط بعدما حلّت محلها كلمة سِيتِيرْنَة من اللغة الفرنسية citerne."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ماجن",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

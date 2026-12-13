@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-sfkh",
+  "rasm": "سفخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفِخ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ف خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "slapping sb"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سَفَخ",
+      "pos": "verb",
+      "root": "س ف خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap",
+            "arb": "يَصْفَع"
+          },
+          "examples": [
+            {
+              "text": "كل العيلة كانت مجتمعة قام أبوها سَفَخها هذاك الكف مثل فراق الوالدين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفَخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْفَخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْفَخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سفخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-albban",
+  "rasm": "الببان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الببان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "البَبَّان ، ببان ، يُبَبِّب ، تبِّيب\nببان هو اسم للقالب الأساسي أو الصيغة التأسيسية لأي شيء.\nهي تمثل الشكل الثابت الذي يُبنى عليه المظهر أو القاعدة المُحكمة التي يُبنى عليها النظام والقانون.\nمن الكلمات النادرة في اللغة العربية التي لها جذر مماثل الحرف (ب،ب،ب)"
+          },
+          "examples": [
+            {
+              "text": "ومن امثلتها\nالببان = الدالة في الرياضيات\nالببان = التركيبة والصيغة التي تشكّل الشكل بطريقة معينة\nالببان = النسق الموحد لأي نمط (خصوصاً في المنطق)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الببان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

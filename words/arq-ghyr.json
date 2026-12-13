@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghyr",
+  "rasm": "غير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غير",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"غِيرْ\" و تنطق ايضا \"غِي\" أو \"غا\" أو \"هِير\" أو \"هِي\" أو \"عير\" أو \"عِي\" أو \"عَا\" ، و كلها بنفس المعاني، و تعني في اللهجات المغربية :\n\"غير/ مختلف\" كما في الفصحى بالإضافة إلى هذه المعاني الإضافية التالية: \"مجرد\" أو \"فقط\" أو \"سوى\" أو \"بإستثناء\" أو \"مباشرة\" ."
+          },
+          "examples": [
+            {
+              "text": "-راهوم فالمداق نفس بعضوم ، غير فالريحة لي غير .-\n=انهم في المذاق نفس الشيئ، فقط في المذاق مختلفون.\nهي كنضحك معاك.-\n=فقط أمزح معك .\n-غير هانجي هانشوف آش غسلتي-\n=مباشرة عندما سآتي سأرى مذا غسلت.\n-زدقت عا يما للي ماتقلبتشي عليا -.\n= تبين انه سوى أمي التي لم تنقلب علي ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

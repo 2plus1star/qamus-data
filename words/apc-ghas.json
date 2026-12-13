@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ghas",
+  "rasm": "غاص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَاص",
+      "pos": "verb",
+      "root": "غ و ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "dive; delp deep",
+            "arb": "يَغُوص"
+          },
+          "examples": [
+            {
+              "text": "بيحب يغُوص بالمواضيع ويحكي عن شغلات كثير حساسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَاص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغُوص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غُوص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غاص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-khbz",
+  "rasm": "خبز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bake (bread)",
+            "deu": "(Brot) backen"
+          }
+        }
+      ],
+      "ipa": "xabaz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ب ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْبِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xabaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

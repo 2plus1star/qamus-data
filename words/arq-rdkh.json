@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-rdkh",
+  "rasm": "ردخ",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ردخ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nضرب، خبط رأسه، أسقط بعنف على الأرض، خبط رأسه على شيء.\nأصلها:\nفصيحة: من ردَخَ يَرْدخُ رَدْخًا. يقال: رَدَخَ رَأسه ردحاً أي شَدَخَهُ (المعجم الوسيط). المَرْدَخُ: الشَّدْخ (لسان العرب)."
+          },
+          "examples": [
+            {
+              "text": "رُوحْ بَعَّدْنِي خِيرْ مَا نرْدْحخَكْ.\nأغرب عني وإلا ضربتك.\nإللِي مَا عَجْبَهْ شِي الحَالْ، يَرْدَخْ رَاسَهْ مْعَ حَيطْ.\nمن لم يعجبه الأمر فليضرب رأسه بجدار.\nرَدخَهْ مْعَ لَرْضْ.\nأسقطه أرضاً."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ردخ",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

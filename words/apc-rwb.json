@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-rwb",
+  "rasm": "روب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "gown; robe; bathrobe",
+            "arb": "رُوب"
+          },
+          "examples": [
+            {
+              "text": "اليوم نازلين عالسوق نجيب أَرْواب العرسان والبرنس"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَرْوَاب، رْوَاب"
+      }
+    },
+    {
+      "form": "رَوَّب",
+      "pos": "verb",
+      "root": "ر و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make yoghurt; curdle milk; grout tile",
+            "arb": "يصنع لبن رائب؛ يحشو الجِص"
+          },
+          "examples": [
+            {
+              "text": "ستي الله يرحمها علمتني أرَوِّب اللبن"
+            },
+            {
+              "text": "لازم أرَوِّب اللبن عشان ما يعفِّن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

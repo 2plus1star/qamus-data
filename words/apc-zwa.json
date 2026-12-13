@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zwa",
+  "rasm": "زوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَوَى",
+      "pos": "verb",
+      "root": "ز و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "be isolated; closet oneself away",
+            "arb": "يَنعَزِل"
+          },
+          "examples": [
+            {
+              "text": "هو كل ما صارتله مشكلة بده يصير يِزْوِي حاله بمكان وماحدا يقدر يوصله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَوَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْوِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زوى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

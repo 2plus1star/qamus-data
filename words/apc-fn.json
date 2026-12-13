@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-fn",
+  "rasm": "فن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "art",
+            "arb": "فَن"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَنّ",
+      "pos": "verb",
+      "root": "ف ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "urinate; pee",
+            "arb": "يَتَبوَّل"
+          },
+          "examples": [
+            {
+              "text": "خليه يفِنّ قبل ما ينام بلاش ما يغرِّق الدنيا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-nqe",
+  "rasm": "نقع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "soaking"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَقَع",
+      "pos": "verb",
+      "root": "ن ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "soak; force sb to wait in a place",
+            "arb": "يَنْقَع"
+          },
+          "examples": [
+            {
+              "text": "اِنْقَعي العدس ياهبلة ماهو بصيرش تديريه هيك"
+            },
+            {
+              "text": "رنيت عليه مية مرة. نَقَعني بالمطر 3 ساعات تحضرته شرَّف."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْقَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْقَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نقع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

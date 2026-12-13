@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-lse",
+  "rasm": "لسع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لْسَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "stechen (Insekt); beißen (Schlange)"
+          }
+        }
+      ],
+      "ipa": "lsaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل س ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْسَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْسَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 337 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lsac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

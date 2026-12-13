@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "arz-rd",
+  "rasm": "رد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "reply"
+          }
+        }
+      ],
+      "ipa": "rˤadd",
+      "noun": {
+        "plural": "رُدُودْ"
+      }
+    },
+    {
+      "form": "رَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give back; to return",
+            "deu": "zurückgeben"
+          },
+          "examples": [
+            {
+              "text": "مِشْ عَارِفْ أَرُدّ جَمَيْلَكْ اِزَّايْ.",
+              "tr": {
+                "eng": "I don’t know how to return your favour."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to put back; to put in place",
+            "deu": "zurück legen"
+          },
+          "examples": [
+            {
+              "text": "رُدّ البَابْ!",
+              "tr": {
+                "eng": "Close the door!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to answer",
+            "deu": "antworten (auf)"
+          },
+          "examples": [
+            {
+              "text": "هَرُدّ عَلَة شْوَيِّءَ أَسْئِلَة دَى عَلَة طُولْ.",
+              "tr": {
+                "eng": "I will answer some questions immediately."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rˤadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرُدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.radd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-shr-6",
+  "rasm": "سهر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleeplessness; staying awake; insomnia",
+            "deu": "Schlaflosigkeit; Wachbleiben; Schlafstörung"
+          }
+        },
+        {
+          "def": {
+            "eng": "watchfulness; vigilance",
+            "deu": "Wachsamkeit; Umsicht"
+          }
+        }
+      ],
+      "ipa": "sahar",
+      "root": "س ه ر"
+    },
+    {
+      "form": "سَهِرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stay awake; to stay up at night",
+            "deu": "wach bleiben; in der Nach aufbleiben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be sleepless",
+            "deu": "schlaflos sein"
+          }
+        }
+      ],
+      "ipa": "sahira",
+      "root": "س ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهِرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسْهَرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sahar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

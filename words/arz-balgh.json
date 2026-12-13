@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-balgh",
+  "rasm": "بالغ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَالِغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exaggerate"
+          },
+          "examples": [
+            {
+              "text": "الرَّاجِلْ دَى يِبَالِغْ فِي كُلّ حَاجَة.",
+              "tr": {
+                "eng": "This guy exaggerates everything."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːliɣ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ل غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَالِغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَالِغْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baalig_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

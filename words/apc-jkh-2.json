@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-jkh-2",
+  "rasm": "جخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَخّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "bombastic; ostentatious",
+            "deu": "pompös; bombastisch; luxuriös",
+            "spa": "pomposo; ostentoso"
+          }
+        }
+      ],
+      "ipa": "ʒaxx",
+      "root": "ج خ خ"
+    },
+    {
+      "form": "جَخّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to live in clover",
+            "deu": "in Saus und Braus leben"
+          }
+        }
+      ],
+      "ipa": "ʒaxx",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج خ خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَخّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجَخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.zhaxx_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

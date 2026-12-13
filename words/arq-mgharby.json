@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mgharby",
+  "rasm": "مغاربي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مغاربي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مأخوذة من كلمة \"مغربي\"، تقال بهاته الصيغة للابن الاخير او الاصغر في العائلة.\nتستعمل كإشارة للمغرب نظرا لكونها احدث دولة والاصغر سنا في شمال افريقيا، حيث اسسها الماريشال هوبير ليوطي عام 1912 وظلت تحت حكم فرنسا حتى عام 1956 الذي استقلت فيه دولة المغرب المستحدثة استقلال جزئي من صانعتها فرنسا."
+          },
+          "examples": [
+            {
+              "text": "'لالا انا مانيش المغاربي انا الوسطاني'\n'واش المغاربي تاعنا'\n'هذا المغاربي تاعك ؟'"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مغاربي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

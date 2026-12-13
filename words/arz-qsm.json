@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "slug": "arz-qsm",
+  "rasm": "قسم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَسَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to divide"
+          }
+        }
+      ],
+      "ipa": "ʔasam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَسَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْسِمْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْسُومْ",
+          "اسم الفاعل": "قاسِمْ"
+        }
+      }
+    },
+    {
+      "form": "قَسِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to divide; to split up"
+          }
+        }
+      ],
+      "ipa": "ʔassim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَسِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَسِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِسِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be decreed; to be destined"
+          }
+        }
+      ],
+      "ipa": "ʔisim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِسِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْسَمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِسْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "section; department",
+            "deu": "Abteilung"
+          }
+        },
+        {
+          "def": {
+            "eng": "police station; Polizeirevier",
+            "deu": "Polizeistation"
+          }
+        }
+      ],
+      "ipa": "ʔism",
+      "root": "ق س م",
+      "noun": {
+        "plural": "اَقْسَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qasam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

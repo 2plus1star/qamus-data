@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "slug": "arz-fsl",
+  "rasm": "فصل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَصَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate",
+            "deu": "trennen; teilen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to expel; to throw out",
+            "deu": "entlassen; hinauswerfen"
+          },
+          "examples": [
+            {
+              "text": "فَصَلُوهْ مِنْ المَدْرَسَة.",
+              "tr": {
+                "eng": "They expelled him from the school.",
+                "deu": "Sie warfen ihn aus der Schule."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fasˤal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْصِلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَفْصُولْ"
+        }
+      }
+    },
+    {
+      "form": "فَصْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "class",
+            "deu": "Klasse"
+          },
+          "examples": [
+            {
+              "text": "فِفَصْلِنَة فِيهْ تَمَنْطَاشَرْ طَالِبْ جِدِيدْ.",
+              "tr": {
+                "eng": "There are 18 new students in our class."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "chapter; act",
+            "deu": "Kapitel"
+          },
+          "examples": [
+            {
+              "text": "أَرَينَة الفَصْلْ الأَوِّلْ مِنْ المَسْرَحِيَّة بْتَاعِءَ الكَاتِبْ المَعْرُوفْ.",
+              "tr": {
+                "eng": "We read the first act of the play of the famous writer."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "season",
+            "deu": "Jahreszeit"
+          }
+        }
+      ],
+      "ipa": "fasˤl",
+      "root": "ف ص ل",
+      "noun": {
+        "plural": "فُصُولْ"
+      }
+    },
+    {
+      "form": "فَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to customise (for); to tailor exactly (for)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to present in detail; to set forth in detail"
+          }
+        }
+      ],
+      "ipa": "fasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَصَّلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِفَصَّلْ",
+          "اسم الفاعل": "مِفَصَّلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fasal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

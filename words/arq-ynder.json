@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ynder",
+  "rasm": "ينضعر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ينضعر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الجزائرية بمعنى : يتعظ , يتعلّم الدرس ."
+          },
+          "examples": [
+            {
+              "text": "مَا يَنْضْعَرْشْ . خْسَرْ قَعْ دْرَاهْمُو وْ مَازَالُو يْقَمَّرْ = انه لا يتعظ , لقد خسر كل امواله في القمار لكنه لا يتوقف ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ينضعر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

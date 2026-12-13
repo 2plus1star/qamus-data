@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-dlf",
+  "rasm": "دلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "dribbling down; trickling down"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَلَف",
+      "pos": "verb",
+      "root": "د ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "dribble down; trickle down",
+            "arb": "يَسِيل"
+          },
+          "examples": [
+            {
+              "text": "واحنا قاعدين بالصّالون صارت المي تِدلِف علينا من فوق والله العليم من حمّام الجيران"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْلِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَلَّف",
+      "pos": "verb",
+      "root": "د ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "crave sth",
+            "arb": "يشتهِي"
+          },
+          "examples": [
+            {
+              "text": "دَلَّفِت نفسي عمنسف على لحمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-ktb",
+  "rasm": "كتب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتَب",
+      "pos": "verb",
+      "root": "ك ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "write; destine; get married (legally on a paper that is signed by a proper officiant)"
+          },
+          "examples": [
+            {
+              "text": "كل شي ربنا بيُكْتُبه النا بيكون خير أكيد"
+            },
+            {
+              "text": "اُكْتُب عليها يوم الخميس واشتروا الذهب والفستان السبت عملوا الحفلة الأحد"
+            },
+            {
+              "text": "كَتَبت اسم أبوي ورقمه عالكرتونة عشان نعلِّمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكْتُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُكْتُب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَتَّب",
+      "pos": "verb",
+      "root": "ك ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb write (causative)"
+          },
+          "examples": [
+            {
+              "text": "كَتَّبتنا المعلمة الدرسين الجداد عقاب عشان شاغبنا بالصف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَتِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَتِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كتب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

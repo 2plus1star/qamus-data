@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-watr",
+  "rasm": "واتر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "واتر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عندما تجد شخصا فارغ شغل و يقوم بعمل لاحاجةله أو عندما تكره شخصا وتريد إمضاء كل وقتك بتفكير به او الانتقام منه"
+          },
+          "examples": [
+            {
+              "text": "صديقي : حاب نطفي ضوء\nأنا : وهلاه خليه شاعل\nصديقي : \"يطفي ضوء\"\nأنا : والله غير نتا واتر\nأو\nصديقي : فاتح أو يديرلك ف تمنيك\nأنا : أو عمبالي نكمل لخدمة و نوترلو"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:واتر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

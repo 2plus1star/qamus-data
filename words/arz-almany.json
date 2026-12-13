@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "arz-almany",
+  "rasm": "الماني",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَلْمَانِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "German",
+            "deu": "deutsch; Deutsche(r); Deutsche"
+          },
+          "examples": [
+            {
+              "text": "دِي عَرَبِيَّة أَلْمَانِي.",
+              "tr": {
+                "eng": "That is a German car.",
+                "deu": "Das ist ein deutsches Auto."
+              }
+            },
+            {
+              "text": "الكِتَابْ دَا كَانْ مَكْتُوبْ بِالأَلْمَانِي الأَوِّلْ وِبَعْدَينْ اِتَّرْجِمْ لِالعَرَبِي.",
+              "tr": {
+                "eng": "This book was first written in German, and then translated into Arabic."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "almaːni",
+      "noun": {
+        "plural": "اَلْمَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.almaani_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "aeb-qlb",
+  "rasm": "قلب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heart",
+            "deu": "Herz",
+            "fra": "cœur"
+          }
+        },
+        {
+          "def": {
+            "eng": "pip; seed",
+            "deu": "Kern",
+            "fra": "pépin"
+          }
+        }
+      ],
+      "ipa": "qalb",
+      "root": "ق ل ب",
+      "noun": {
+        "plural": "قْلُوبْ"
+      }
+    },
+    {
+      "form": "قْلِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn over; to reverse; to twist; to upset; to upend; to turn inside out; to turn upside down",
+            "deu": "umdrehen; drehen; verdrehen; umwerfen; umkippen; umstülpen; umkrempeln; auf den Kopf stellen; durcheinander bringen",
+            "fra": "inverser; tourner; retourner; renverser; mettre sens dessus dessous; mettre en désordre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to betray",
+            "deu": "betrügen",
+            "fra": "tromper; frauder"
+          }
+        },
+        {
+          "def": {
+            "eng": "to steal",
+            "deu": "stehlen",
+            "fra": "voler"
+          }
+        }
+      ],
+      "ipa": "qlib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْلِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 55, p. 129, p. 227, p. 251, p. 499, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qalb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-rze",
+  "rasm": "رظع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَظَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to breast-feed; to suckle",
+            "deu": "stillen",
+            "fra": "allaiter"
+          }
+        }
+      ],
+      "ipa": "rˤaðˤðˤaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ض ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَظَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَظَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رْظَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suck (at one's mother's breast; at the baby bottle)",
+            "deu": "nuckeln; saugen (an der Brust; am Fläschchen)",
+            "fra": "téter (le sein; le biberon)"
+          }
+        }
+      ],
+      "ipa": "rˤðˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ض ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْظَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْظَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.radhdhac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-dldl",
+  "rasm": "دلدل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلْدِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hang down"
+          },
+          "examples": [
+            {
+              "text": "دَلْدِلْ حَبْلْ طَوِيلْ مِنْ الحَيطَة.",
+              "tr": {
+                "eng": "He dangled a long rope from the wall."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "daldil",
+      "root": "د ل د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلْدِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَلْدِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daldil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

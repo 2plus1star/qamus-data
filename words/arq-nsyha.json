@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nsyha",
+  "rasm": "نصيحة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نصيحة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نصيحة: لو معندكش حاجه تكتبها متدخلش الموقع، وكفايه كلام سيء وقليل الأدب"
+          },
+          "examples": [
+            {
+              "text": "تخيل أنك مت الآن بعد كتابتك لعبارات سيئة في موقع كهذا أو غيره، هل ستكون سعيدًا؟\nتذكر أن هناك حساب بعد الموت، وأنك تأخذ سيئات كل من قرأ كلمات وقام بتقليده وكتابة المزيد، كما أن هناك الكثير من الأطفال والمراهقين الآن على الشاشات وربما أحدهم في هذا الموقع الذي كان من المفترض أن يكون معجم للهجات وليس لقذارة، فماذا ستقول لربك وبأي حق ستقف أمامه؟\nاتقِ الله وتذكر العقاب واخشاه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نصيحة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

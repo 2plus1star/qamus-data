@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-mswr",
+  "rasm": "مصور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْصَوَّرْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "imaged; pictured; drawn; photographed",
+            "deu": "abgebildet; sich abzeichnend (Konturen); gezeichnet; fotografiert",
+            "fra": "reproduit; illustré; dessiné; photographié"
+          }
+        }
+      ],
+      "ipa": "msˤawwarˤ",
+      "pos_note": {
+        "eng": "participle"
+      },
+      "root": "ص و ر",
+      "noun": {
+        "plural": "مْصَوّرِينْ"
+      }
+    },
+    {
+      "form": "مُصَوِّرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "photographer; draughtsman; painter",
+            "deu": "Fotograf; Zeichner; Maler",
+            "fra": "photographe; dessinateur; peintre"
+          }
+        }
+      ],
+      "ipa": "musˤawwir",
+      "root": "ص و ر",
+      "noun": {
+        "plural": "مُصَوّرِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 411 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.msawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-asr",
+  "rasm": "أسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَسِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "imprisonment",
+            "arb": "أَسِر"
+          },
+          "examples": [
+            {
+              "text": "هياتهم بيحكوا عن بدوي الله يفك أسره يارب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَسَر",
+      "pos": "verb",
+      "root": "ء س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "imprison; captivate; impress",
+            "arb": "يَأسِر؛ يُبْهِر"
+          },
+          "examples": [
+            {
+              "text": "ليش ليِئْسِرُوه ماهو ماعملش اشي"
+            },
+            {
+              "text": "منظر الأم وابنها أَسَر قلبي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَسَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِئْسِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "إِئْسِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَسَرّ",
+      "pos": "verb",
+      "root": "س ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep sth as a secret; conceal",
+            "arb": "يَحْتَفِظ بسِر"
+          },
+          "examples": [
+            {
+              "text": "أَسَرْها بنفسه ومابيَّن لحدا أنه مهموم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَسَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسِرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-nahd-2",
+  "rasm": "ناهض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاهَض",
+      "pos": "verb",
+      "root": "ن ه ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "resist; stand up to",
+            "arb": "يُناهِض"
+          },
+          "examples": [
+            {
+              "text": "حبسوه اليهود قال شو؟ كتاباته بتناهِض السلام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاهَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَاهِض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاهِض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناهض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

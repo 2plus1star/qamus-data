@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-zb-aldnya",
+  "rasm": "زب الدنيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زب الدنيا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "يقصد بها مكان بعيد جدا"
+          },
+          "examples": [
+            {
+              "text": "نبيل يسكن في زب دنيا\nمن زب الدنيا و نا نمشي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زب الدنيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

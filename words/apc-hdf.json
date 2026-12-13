@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hdf",
+  "rasm": "حدف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدَف",
+      "pos": "verb",
+      "root": "ح د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "throw; thrust",
+            "arb": "يرمي؛ يقذِف"
+          },
+          "examples": [
+            {
+              "text": "مش عارفة من وين هالبلاوي عم تتحدَّف علينا يا الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْدِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْدِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حدف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

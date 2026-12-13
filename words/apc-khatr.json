@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-khatr",
+  "rasm": "خاطر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاطِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "inner self"
+          },
+          "examples": [
+            {
+              "text": "ماعنده أي اعتبار لخَواطِر الناس"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خَوَاطِر"
+      }
+    },
+    {
+      "form": "خَاطَر",
+      "pos": "verb",
+      "root": "خ ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "take the risk",
+            "arb": "يُخاطِر؛ يُغامِر"
+          },
+          "examples": [
+            {
+              "text": "مش مستعد أخاطِر باسمي وشغلي عشانِك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَاطَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَاطِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَاطِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خاطر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

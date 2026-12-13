@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-jmr",
+  "rasm": "جمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَمِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "burning coal",
+            "arb": "جَمِر"
+          },
+          "note": {
+            "eng": "collective noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَمَّر",
+      "pos": "verb",
+      "root": "ج م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "burn",
+            "arb": "يَحْتَرِق"
+          },
+          "examples": [
+            {
+              "text": "جَمِِّرلي هالفحمة الله يرضى عليه بدي أعمل أحلى نفس أرجيلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَمِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَمِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

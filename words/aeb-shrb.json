@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "aeb-shrb",
+  "rasm": "شرب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give to drink",
+            "deu": "zu trinken geben",
+            "fra": "donner à boire"
+          }
+        }
+      ],
+      "ipa": "ʃarˤrˤab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَرَّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْرَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drink",
+            "deu": "trinken",
+            "fra": "trinken"
+          }
+        },
+        {
+          "def": {
+            "eng": "to drink alcohol; to quaff",
+            "deu": "Alkohol trinken",
+            "fra": "boire de l'alcool"
+          }
+        }
+      ],
+      "ipa": "ʃrˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْرَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 148, p. 374 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 338 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sharrab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

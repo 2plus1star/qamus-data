@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-hq-2",
+  "rasm": "حق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "truth",
+            "deu": "Wahrheit"
+          }
+        },
+        {
+          "def": {
+            "eng": "right",
+            "deu": "Recht"
+          }
+        }
+      ],
+      "ipa": "ħaqq",
+      "root": "ح ق ق",
+      "noun": {
+        "plural": "حُقُوقْ"
+      }
+    },
+    {
+      "form": "حَقَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be permissible (for sb that)",
+            "deu": "zustehen (jdm dass)"
+          }
+        }
+      ],
+      "ipa": "ħaqqa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَقَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحُقُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.haqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-dem",
+  "rasm": "دعم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَعِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "support; endorsement"
+          },
+          "examples": [
+            {
+              "text": "شكرا الك عدَعمك وجهدك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَعَم",
+      "pos": "verb",
+      "root": "د ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "support; endorse"
+          },
+          "examples": [
+            {
+              "text": "بدي أفتح مشروع بقالة وبدي اياك تِدْعَمني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَعَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْعَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْعَم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَعَّم",
+      "pos": "verb",
+      "root": "د ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "consolidate; support"
+          },
+          "examples": [
+            {
+              "text": "دَعِّم كلامك بمقالات وأبحاث عشان الناس تصدقك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَعَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَعِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَعِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دعم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

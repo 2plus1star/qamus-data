@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-dwn",
+  "rasm": "دون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُون",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "less than"
+          },
+          "note": {
+            "eng": "PART_RESTRICT but acts as NOUN (elided bi_prep)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَوَّن",
+      "pos": "verb",
+      "root": "د و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "write down",
+            "arb": "يَكْتُب"
+          },
+          "examples": [
+            {
+              "text": "دَوِّن وراه الملاحظات المهمة بلكي بتفيدنا بس نفتح مشروعنا الخاص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَوِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَوِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

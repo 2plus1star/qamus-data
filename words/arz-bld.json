@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-bld",
+  "rasm": "بلد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "country; land",
+            "deu": "Land"
+          },
+          "examples": [
+            {
+              "text": "أَهَمّ حَاجَة تَطَوُّرْ البَلَدْ.",
+              "tr": {
+                "eng": "The most important thing is the development of the country."
+              }
+            },
+            {
+              "text": "بَيتْ الطَّلَبَة فِي وُصْطْ البَلَدْ.",
+              "tr": {
+                "eng": "The students’ hostel is in the city centre.",
+                "deu": "Das Studentenheim ist im Stadtzentrum."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "city; town; village",
+            "deu": "Stadt; Dorf; Siedlung"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة مِشْ عَيْزَة تِرُوحْ البَلَدْ.",
+              "tr": {
+                "eng": "She does not want to go to town."
+              }
+            },
+            {
+              "text": "دَا أَحْدَسْ مَبْنَة فِي البَلَدْ.",
+              "tr": {
+                "eng": "This is the most modern building in the town."
+              }
+            },
+            {
+              "text": "مَرْيَمْ بِتْفَضَّلْ اِسْكِنْدِرِيَّة عَلَة البِلَادْ التَّنْيَة.",
+              "tr": {
+                "eng": "Miryam prefers Alexandria to the other cities."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "balad",
+      "root": "ب ل د",
+      "noun": {
+        "plural": "بِلَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.balad_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

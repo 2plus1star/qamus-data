@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-hdd",
+  "rasm": "حدد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to determine; to decide"
+          },
+          "examples": [
+            {
+              "text": "حَدِّدْ لِنَفْسُو مِالأَوِّلْ يِبْأَة صُحُفِي وَلَة أَدِيبْ.",
+              "tr": {
+                "eng": "He decided to become a journalist from the very beginning, and not a writer."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to limit"
+          }
+        }
+      ],
+      "ipa": "ħaddid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَدِدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِحَدِّدْ",
+          "اسم الفاعل": "مِحَدِّدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haddid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

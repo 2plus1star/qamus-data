@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-thlth",
+  "rasm": "ثلث",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَلِّثْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sth. three times",
+            "deu": "etw. dreimal machen",
+            "fra": "faire qc. trois fois"
+          }
+        }
+      ],
+      "ipa": "θalliθ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ث ل ث",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَلِّثْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْثَلِّثْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ثْلُثْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "one third",
+            "deu": "ein Drittel",
+            "fra": "un tiers"
+          }
+        }
+      ],
+      "ipa": "θluθ",
+      "root": "ث ل ث",
+      "noun": {
+        "plural": "ثْلَاثْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 75, p. 162, p. 451, p. 618 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tallit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

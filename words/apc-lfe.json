@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-lfe",
+  "rasm": "لفع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَفَع",
+      "pos": "verb",
+      "root": "ل ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "beat; hit",
+            "arb": "يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "اِلْفَعه بالصينية عوجهه بلكي بيستحي شوي عدمه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَفَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْفَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْفَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَفَّع",
+      "pos": "verb",
+      "root": "ل ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "beat; hit (repeatedly)",
+            "arb": "يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "ولك لفعه مية كف وعلمه إنه الله حق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَفَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَفِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَفِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لفع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

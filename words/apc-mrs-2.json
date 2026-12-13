@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-mrs-2",
+  "rasm": "مرص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرِص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "mashing; squash",
+            "arb": "هَرْس"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَرَص",
+      "pos": "verb",
+      "root": "م ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "mash; squash",
+            "arb": "يَهْرُس"
+          },
+          "examples": [
+            {
+              "text": "إِمسك الثومة وأمرصها وضيفها عالطبخة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْرُص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْرُص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَرَّص",
+      "pos": "verb",
+      "root": "م ر ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "mash sth repeatedly; squash sth repeatedly"
+          },
+          "examples": [
+            {
+              "text": "مسكت البطاطيات اللي سلقتهن بمس وملح وضلتها تمَرِّص فيهم لحديت ما صارن زي العجينة الطرية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

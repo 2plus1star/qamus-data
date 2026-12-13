@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-leshyaleshwa",
+  "rasm": "لعشيةلعشوا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لعشيةلعشوا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني المساء باللغة العربية و يختلف نطقها على حسب المنطقة."
+          },
+          "examples": [
+            {
+              "text": "- أوراح عندي لَعْشِيَّة أي تعال عندي هذا المساء.\n- هذا الحانوت يفتح لْعَشْوَا أي هذا المتجر يفتح المساء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لعشيةلعشوا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-eayn",
+  "rasm": "عاين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَايَن",
+      "pos": "verb",
+      "root": "ع ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "scrutinize",
+            "arb": "يَتَفَحَّص"
+          },
+          "examples": [
+            {
+              "text": "من حقي أعايِن البضاعة قبل ما أشتريها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَايَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَايِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَايِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عاين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

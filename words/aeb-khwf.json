@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-khwf",
+  "rasm": "خوف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَوِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to frighten; to scare",
+            "deu": "erschrecken; ängstigen; j-m Angst einjagen",
+            "fra": "effrayer; faire peur à qn."
+          }
+        }
+      ],
+      "ipa": "xawwif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ و ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَوِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَوِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خُوفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fear",
+            "deu": "Angst; Fürchten",
+            "fra": "peur"
+          }
+        }
+      ],
+      "ipa": "xuːf",
+      "root": "خ و ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xawwif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

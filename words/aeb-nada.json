@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-nada",
+  "rasm": "نادى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَادَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to call (out)",
+            "deu": "rufen",
+            "fra": "appeler"
+          }
+        },
+        {
+          "def": {
+            "eng": "to wave; to sign",
+            "deu": "winken; Zeichen geben",
+            "fra": "faire signe"
+          }
+        }
+      ],
+      "ipa": "naːda",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ن د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَادَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَادِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 30, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

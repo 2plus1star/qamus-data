@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mqlwy",
+  "rasm": "مقلوي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مقلوي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يعني كسول ومتخاذل\nاي يشبه في كسله ارتخاء الخصية"
+          },
+          "examples": [
+            {
+              "text": "محمد بشيري مقلوي و داير كي زبي\nأي محمد بشيري مرتخي و كسول و نته ثقيل و يشبه قضيبي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مقلوي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ghrsh",
+  "rasm": "غرش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "turning a blind eye to sth#overlooking sth#pretending that sth is not happening"
+          }
+        }
+      ]
+    },
+    {
+      "form": "غَرَش",
+      "pos": "verb",
+      "root": "غ ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "turn a blind eye to sth#overlook sth#pretend that sth is not happening"
+          },
+          "examples": [
+            {
+              "text": "خلاص اُغْرُش وتورجيهوش إنك عارف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُغْرُش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غرش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

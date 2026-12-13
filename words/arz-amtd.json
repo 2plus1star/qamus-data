@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-amtd",
+  "rasm": "امتد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِمْتَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to extend"
+          },
+          "examples": [
+            {
+              "text": "الاِمْبَرَطُرِيَّة العُسْمَنِيَّة فِعِزَّهَة كَانِءَ بِتِمْتَدّ عَلَة تَلَءَ قَرَّاتْ: أَسْيَة وِؤُرُبَّة وِئِفْرِقْيَة.",
+              "tr": {
+                "eng": "At its peak, the Ottoman Empire, extended across three continents: Asia, Europe and Africa."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "imtadd",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِمْتَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْتَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.imtadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

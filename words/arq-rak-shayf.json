@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rak-shayf",
+  "rasm": "راك شايف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راك شايف",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية واسعة الإستعمال في الحديث اليومي , خصوصا في الجزائر العاصمة و ضواحيها . تضاف في اخر الكلام كنوع من اساليب لفت الإنتباه الى ما يحاول المتكلم قوله بكلامه .\nترجمة حرفية : هل ترى ؟ , المعنى : هل ترى الى اين اريد الوصول بكلامي هاذا ؟\nمرادف أكثر شيوعا : رَاكْ فَاهَمْ؟ (هل فهمت الى اين اريد الوصول بكلامي هاذا ؟)"
+          },
+          "examples": [
+            {
+              "text": "قَالَكْ فُوطُو عْلِيَّا نخَرَجْكُمْ مَالمِيزِيرِيَّة , فُوطِينَا عْلِيهْ السيَّدْ مَازَادْشْ بَانْ رَاكْ شَايَفْ ؟\nقال صوتوا لي سأخرجكم من المعاناة فصوتنا له و منذ ذلك الحين لم نره , هل ترى ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راك شايف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-kdb",
+  "rasm": "كدب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَدِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to accuse of lying",
+            "deu": "Lügen strafen"
+          },
+          "examples": [
+            {
+              "text": "المَيَّة تْكَدِّبْ الغَطَّاسْ.",
+              "tr": {
+                "eng": "The proof of the pudding is in the eating.",
+                "deu": "Probieren geht über Studieren."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kaddib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَدِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكَدِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كِدِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lie (to)"
+          },
+          "examples": [
+            {
+              "text": "تَمَلِّي بِيِكْدِبْ عَلَينَة.",
+              "tr": {
+                "eng": "He is lying to us all the time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kidib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِدِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْدِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kaddib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

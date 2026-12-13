@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-nem",
+  "rasm": "نعم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَعَم",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ن ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "yes!",
+            "arb": "نَعَم!"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَعَّم",
+      "pos": "verb",
+      "root": "ن ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth smooth; make sth level and even; shave sb's beard partially; act in a very spoiled and feminine way"
+          },
+          "examples": [
+            {
+              "text": "خلي الحلاق ينَعِّملي اللحية من هون"
+            },
+            {
+              "text": "نَعمي حالك قدام الزلام ولي"
+            },
+            {
+              "text": "كيف نَعَّمت شعرك أنت؟ طول عمره كان مثل المكنسة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَعَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَعِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَعِّم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نِعِم",
+      "pos": "verb",
+      "root": "ن ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "become smooth; become level and even"
+          },
+          "examples": [
+            {
+              "text": "شعري نِعِم بعد ماصرت أحط عليه زيت زيتون مع بيض وثوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِعِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نعم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

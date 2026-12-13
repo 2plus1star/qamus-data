@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-fts",
+  "rasm": "فطس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَطَّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to flatten; to crush",
+            "deu": "platt drücken; zerdrücken",
+            "fra": "aplatir; écraser"
+          }
+        }
+      ],
+      "ipa": "fatˤtˤas",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ط س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَطَّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَطَّسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fattas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

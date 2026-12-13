@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-nfq",
+  "rasm": "نفق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْفَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "(Geld) ausgeben; mit Geld umgehen oder wirtschaften (heute weitgehend ersetzt durch ṣṛaf-yuṣṛuf); sich aufspielen als einer; der über Geld in rauhen Mengen verfügt"
+          }
+        }
+      ],
+      "ipa": "nfaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْفَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 337 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nfaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

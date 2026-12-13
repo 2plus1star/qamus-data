@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-jrh",
+  "rasm": "جرح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جْرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hurt",
+            "deu": "verletzen",
+            "fra": "blesser"
+          }
+        }
+      ],
+      "ipa": "ʒrˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجْرَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جُرْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "injury; wound",
+            "deu": "Verletzung; Wunde; Verwundung",
+            "fra": "blessure"
+          }
+        }
+      ],
+      "ipa": "ʒurˤħ",
+      "root": "ج ر ح",
+      "noun": {
+        "plural": "جْرُوحْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 154, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhrah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

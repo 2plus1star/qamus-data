@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hwma",
+  "rasm": "حومة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حومة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحي السكني ، الحارة .\nمن اللغة الفارسية : حومة بمعنى : ضاحية ."
+          },
+          "examples": [
+            {
+              "text": "نْسْكُنْ فْالحُومَة الفْلَانِيَة = أسكن في الحي الفلاني.\nوْلَادْ الحُومَة = شباب الحي."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حومة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

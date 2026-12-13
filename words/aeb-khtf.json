@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-khtf",
+  "rasm": "خطف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْطَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grab and to wrest; to grasp; to snatch; to seize; to kidnap",
+            "deu": "packen und gewaltsam entreißen; schnappen; kidnappen",
+            "fra": "saisir et arracher; attraper; enlever une personne; kidnapper"
+          }
+        },
+        {
+          "def": {
+            "eng": "to start (e.g. engine)",
+            "deu": "starten; anspringen (z.B. Motor)",
+            "fra": "démarrer (p. ex. moteur)"
+          }
+        }
+      ],
+      "ipa": "xtˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ط ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْطَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْطَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xtaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

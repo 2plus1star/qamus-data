@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-baratw",
+  "rasm": "باراطو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باراطو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة إسبانية barato تعني زهيد / ثمنه رخيس مستعملة خصوصا في الغرب الجزائري"
+          },
+          "examples": [
+            {
+              "text": "سلعة باراطو = سلعة غير مكلفة (ثمنها زهيد)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باراطو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

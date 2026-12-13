@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-atshaym",
+  "rasm": "اتشائم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْشَائِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be pessimistic (about)"
+          },
+          "examples": [
+            {
+              "text": "اِتْشَائِمْ مِنْ العَمَلِيَّة دِي.",
+              "tr": {
+                "eng": "He was pessimistic about the opperation."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʃaːʔim",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْشَائِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَائِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itshaaqim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

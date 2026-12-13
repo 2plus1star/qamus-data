@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-ab",
+  "rasm": "اب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "father",
+            "deu": "Vater"
+          },
+          "examples": [
+            {
+              "text": "اِزَّيّ أَبُوكْ؟ أَحْسَنْ بِكْتِيرْ، الحَمْدُو لِلَّاهْ.",
+              "tr": {
+                "eng": "How is your father? - Much better; thank God.",
+                "deu": "Wie geht es Ihrem Vater? - Gott sei dank; viel besser."
+              }
+            },
+            {
+              "text": "أَبُوهْ وَرِّسُو البَيتْ.",
+              "tr": {
+                "eng": "His father left him the house."
+              }
+            },
+            {
+              "text": "جَلْهَة وَلَدْ هَيِوْرِسْ سَرْوِءَ أَبُوهْ.",
+              "tr": {
+                "eng": "She got a boy who will inherit the riches of his father."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "having"
+          },
+          "examples": [
+            {
+              "text": "كَانْ أَبُو عَينْ وَحْدَة.",
+              "tr": {
+                "eng": "He had one eye."
+              }
+            },
+            {
+              "text": "الجْنَيْنِي كَانْ أَبُو دَأْنْ.",
+              "tr": {
+                "eng": "The gardener had a beard."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "abb",
+      "root": "ء ب و",
+      "noun": {
+        "plural": "اَبَّهَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.abb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

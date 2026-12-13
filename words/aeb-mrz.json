@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "aeb-mrz",
+  "rasm": "مرظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sickness; illness; disease",
+            "deu": "Krankheit",
+            "fra": "maladie"
+          }
+        }
+      ],
+      "ipa": "marˤðˤ",
+      "root": "م ر ض",
+      "noun": {
+        "plural": "مْرَاظْ"
+      }
+    },
+    {
+      "form": "مَرِّظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sick; to make ill",
+            "deu": "krank machen",
+            "fra": "rendre malade"
+          }
+        }
+      ],
+      "ipa": "marˤrˤiðˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرِّظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَرِّظْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مْرُظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be sick; to become sick",
+            "deu": "krank sein; krank werden; erkranken",
+            "fra": "être malade; tomber malade"
+          }
+        }
+      ],
+      "ipa": "mrˤuðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مْرُظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْرُظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 637 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 164, p. 345sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.mardh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

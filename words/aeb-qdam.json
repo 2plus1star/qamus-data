@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "aeb-qdam",
+  "rasm": "قدام",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْدَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become old; to become used",
+            "deu": "alt werden; verbraucht werden; abgenützt werden",
+            "fra": "devenir vieux; devenir usé"
+          }
+        }
+      ],
+      "ipa": "qdaːm",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْدَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدَامْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قُدَّامْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "in front of",
+            "deu": "vor (lokal)",
+            "fra": "devant"
+          }
+        },
+        {
+          "def": {
+            "deu": "in Gegenwart von; angesichts"
+          }
+        }
+      ],
+      "ipa": "quddaːm",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ق د م"
+    },
+    {
+      "form": "قُدَّامْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "ahead; in the front",
+            "deu": "vorne",
+            "fra": "devant; à l'avant"
+          }
+        }
+      ],
+      "ipa": "quddaːm",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق د م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 396 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 630 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 657 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qdaam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

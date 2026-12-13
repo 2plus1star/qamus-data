@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bzaf",
+  "rasm": "بزأف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بزأف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بْزّأفْ كلمة جزائرية تعني كثيرًا ، أصلها من كلمة جزاف في العربية الفصحى وأبدلت الجيم ياءً لتسهيل النطق."
+          },
+          "examples": [
+            {
+              "text": "- نبغيك بْزّأفْ.\nأي أحبّك كثيرًا.\n- عندي بْزّأفْ دراهم.\nأي عندي الكثير من المال"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بزأف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

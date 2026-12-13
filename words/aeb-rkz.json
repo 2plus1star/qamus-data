@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-rkz",
+  "rasm": "ركز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to concentrate",
+            "deu": "sich konzentrieren",
+            "fra": "se concentrer"
+          }
+        }
+      ],
+      "ipa": "rakkiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ك ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَكِّزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rakkiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

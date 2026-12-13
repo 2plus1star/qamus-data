@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-ghm",
+  "rasm": "غم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَمّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "depression",
+            "arb": "اكْتِئاب"
+          }
+        }
+      ]
+    },
+    {
+      "form": "غَمّ",
+      "pos": "verb",
+      "root": "غ م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "depress",
+            "arb": "يسبب اكْتِئاب"
+          },
+          "examples": [
+            {
+              "text": "غَمّ قلبي الله يغِم قلبه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

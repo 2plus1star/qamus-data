@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-hy",
+  "rasm": "حي",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَيّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "alive; living",
+            "deu": "lebendig; lebend",
+            "fra": "vivant"
+          }
+        }
+      ],
+      "ipa": "ħajj",
+      "root": "ح ي ي",
+      "noun": {
+        "plural": "حَيِّينْ"
+      }
+    },
+    {
+      "form": "حَيّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "neighbourhood; district",
+            "deu": "Stadtteil; Bezirk",
+            "fra": "quartier"
+          }
+        }
+      ],
+      "ipa": "ħajj",
+      "root": "ح ي ي",
+      "noun": {
+        "plural": "أَحْيَا"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 458, p. 468, p. 498, p. 500, p. 504 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hayy_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "slug": "apc-fk",
+  "rasm": "فك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "jaw",
+            "arb": "فَك"
+          },
+          "examples": [
+            {
+              "text": "وقعت عفَكِّي بيوجعني"
+            },
+            {
+              "text": "فكوكنا التوحت واحنا بنلوك بهالعلكة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "فْكُوك"
+      }
+    },
+    {
+      "form": "فَكّ",
+      "pos": "verb",
+      "root": "ف ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "undo; dismantle; change (money)"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي بده يفِكّ جرة الغاز ويركِّب الجديدة"
+            },
+            {
+              "text": "فِكّلي هال50 دينار الله يرضى عليك لعشرات"
+            },
+            {
+              "text": "مين فَكّلك الأزرار؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِكّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

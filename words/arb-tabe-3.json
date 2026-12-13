@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "arb-tabe-3",
+  "rasm": "تابع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَابَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to follow; to pursue; to chase",
+            "deu": "folgen; verfolgen; jagen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to agree (with s.o. on s.th.)",
+            "deu": "übereinstimmen (mit j-m über etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to continue",
+            "deu": "fortsetzen"
+          }
+        }
+      ],
+      "ipa": "taːbaʕa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ت ب ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَابَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُتَابِعُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَابِعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "follower; supporter",
+            "deu": "Anhänger; Fan"
+          }
+        },
+        {
+          "def": {
+            "eng": "citizen; subject",
+            "deu": "Untertan; Staatsbürger"
+          }
+        }
+      ],
+      "ipa": "taːbiʕ",
+      "root": "ت ب ع",
+      "noun": {
+        "plural": "أَتْبَاعْ"
+      }
+    },
+    {
+      "form": "تَابِعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "appositive"
+          }
+        }
+      ],
+      "ipa": "taːbiʕ",
+      "root": "ت ب ع",
+      "noun": {
+        "plural": "تَوَابِعْ"
+      }
+    },
+    {
+      "form": "تَابِعْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "following (so/st); succeeding (so/st); adherent (to)",
+            "deu": "zugehörig (zu); folgend; nachfolgend"
+          }
+        },
+        {
+          "def": {
+            "eng": "subordinate (to s.o.); belonging (to sb/st); to subsidiary (to); dependent (on)",
+            "deu": "nachgeordnet; zugehörig (zu); nachrangig; abhängig (von)"
+          }
+        }
+      ],
+      "ipa": "taːbiʕ",
+      "root": "ت ب ع",
+      "noun": {
+        "plural": "تَبَعَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.taabaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

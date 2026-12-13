@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-mt",
+  "rasm": "مت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَتّ",
+      "pos": "verb",
+      "root": "م ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "relate; be relevant"
+          },
+          "examples": [
+            {
+              "text": "الموضوع اللي جاييك فيه ولا يمُتِّلها بصلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمُتّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مُتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

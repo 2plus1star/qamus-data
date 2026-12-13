@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-byd-2",
+  "rasm": "بيض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَيضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "eggs",
+            "deu": "Eier",
+            "spa": "huevos"
+          }
+        }
+      ],
+      "ipa": "beːdˤ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ب ي ض"
+    },
+    {
+      "form": "بْيَضّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become white",
+            "deu": "weiß werden",
+            "spa": "volverse blanco"
+          }
+        }
+      ],
+      "ipa": "bjadˤdˤ",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "ب ي ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْيَضّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْيَضّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.beed_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

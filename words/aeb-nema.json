@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-nema",
+  "rasm": "نعمة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِعْمَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "benevolence; grace; charity",
+            "deu": "Güte; Gnade; Wohltätigkeit",
+            "fra": "bienfaisance"
+          }
+        }
+      ],
+      "ipa": "niʕma",
+      "root": "ن ع م"
+    },
+    {
+      "form": "نِعْمَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "benefaction",
+            "deu": "Wohltat",
+            "fra": "bienfait"
+          }
+        }
+      ],
+      "ipa": "niʕma",
+      "root": "ن ع م",
+      "noun": {
+        "plural": "نِعْمَاتْ"
+      }
+    },
+    {
+      "form": "نِعْمَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cereals; bread; food",
+            "deu": "Getreide; Brot; Speise; Nahrung (aus Getreide [Weizen; Gerste; Mais]; Kuskus; Saubohnen",
+            "fra": "céréals; pain; nourriture; aliment"
+          }
+        }
+      ],
+      "ipa": "niʕma",
+      "root": "ن ع م",
+      "noun": {
+        "plural": "نْعَامِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 98, p. 507 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nicma_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "aeb-sher",
+  "rasm": "شعر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شْعَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hair",
+            "deu": "Haar; Haare",
+            "fra": "cheveu; cheveux; poils"
+          }
+        }
+      ],
+      "ipa": "ʃʕarˤ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ش ع ر",
+      "noun": {
+        "plural": "شْعُورْ"
+      }
+    },
+    {
+      "form": "شْعُرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become aware of; to realize; to have the feeling (that)",
+            "deu": "merken; das Gefühl haben (; dass)",
+            "fra": "s'apercevoir de; se rendre compte de; avoir le sentiment (que)"
+          }
+        }
+      ],
+      "ipa": "ʃʕurˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ع ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْعُرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْعُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 463, p. 502sq. (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 346 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shcar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

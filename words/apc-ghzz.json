@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ghzz",
+  "rasm": "غزز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَزَّز",
+      "pos": "verb",
+      "root": "غ ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "sting; prickle (repeatedly and continuously)",
+            "arb": "يَنْخَز بشكل متكرر ومستمر"
+          },
+          "examples": [
+            {
+              "text": "في شي بيغَزِّز من الصبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَزَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَزِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَزِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غزز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

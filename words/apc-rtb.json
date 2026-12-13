@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-rtb",
+  "rasm": "رتب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَتَّب",
+      "pos": "verb",
+      "root": "ر ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "tidy up; arrange",
+            "arb": "يُرَتِّب"
+          },
+          "examples": [
+            {
+              "text": "رتِّب أمورك وبعديها بنتفاهم ان شاء الله"
+            },
+            {
+              "text": "بديش أرَتَّب الدار لحالي والله بيجيني دسك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَتَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَتِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَتِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رتب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

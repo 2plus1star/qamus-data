@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-msr",
+  "rasm": "مصر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَصْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Egypt",
+            "deu": "Ägypten"
+          },
+          "examples": [
+            {
+              "text": "حَنْسَافِرْ مَعَة شِرْكِءَ مَصْرْ لِالطَّيَرَانْ.",
+              "tr": {
+                "eng": "We will travel with Egypt Air.",
+                "deu": "Wir werden mit Egypt Air fliegen."
+              }
+            },
+            {
+              "text": "الوِلَادَة كَانِءَ خَطِيرَة عَلَة الأُمّ وِالطِّفْلْ فْمَصْرْ الأَدِيمَة.",
+              "tr": {
+                "eng": "Childbirth was dangerous for both mother and child in ancient Egypt."
+              }
+            },
+            {
+              "text": "مَصْرْ أُمّ الدِّنْيَة.",
+              "tr": {
+                "eng": "Egypt is the mother of the world.",
+                "deu": "Ägypten ist die Mutter der Welt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "Cairo",
+            "deu": "Kairo"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة الاِتْنَينْ مِنْ مَصْرْ.",
+              "tr": {
+                "eng": "They are both from Cairo.",
+                "deu": "Sie sind beide aus Kairo."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "masˤr",
+      "root": "م ص ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.masr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-dyf-2",
+  "rasm": "ضيف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَيَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to invite; to entertain so. (to a meal)",
+            "deu": "bewirten; umsonst anbieten",
+            "spa": "invitar; agasajar"
+          }
+        }
+      ],
+      "ipa": "dˤajjaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ي ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَيَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْضَيِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضَيفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "guest",
+            "deu": "Gast",
+            "spa": "huésped; invitado"
+          }
+        }
+      ],
+      "ipa": "dˤeːf",
+      "root": "ض ي ف",
+      "noun": {
+        "plural": "ضْيُوفْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.dayyaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

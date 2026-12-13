@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-ashr",
+  "rasm": "أشر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَشَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sign; to point"
+          },
+          "examples": [
+            {
+              "text": "المَوْسْ هِيَّة جِهَازْ الاِدْخَالْ فِالكُمْبِيُوتَرْ بِتُسْتَعْمَلْ بِاليَدّ عَشَانْ تِئَشَّرْ بِيهَة فِالوَجْهَة الرُّسُمِيَّة.",
+              "tr": {
+                "eng": "The mouse is an input device on a computer that is used by hand to point with it in the graphical interface."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaʃʃarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَشَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِئَشَّرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِئَشَّرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.0ashshar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

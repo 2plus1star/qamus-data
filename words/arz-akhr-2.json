@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "arz-akhr-2",
+  "rasm": "اخر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَخَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to delay",
+            "deu": "aufschieben; verschieben"
+          },
+          "examples": [
+            {
+              "text": "أَخَّرِءَ الرِّحْلَة.",
+              "tr": {
+                "eng": "She postponed the journey.",
+                "deu": "Sie schob die Reise auf."
+              }
+            },
+            {
+              "text": "مَشَكِلْهَة فِالحُصُولْ عَلَة تَأْشِرْتْ الدُّخُولْ أَخَّرِءَ المَشْرُوعْ الجِدِيدْ.",
+              "tr": {
+                "eng": "Her problems getting an entry visa delayed the new project."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to (cause to) move back",
+            "deu": "zurückfahren (lassen)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to move back",
+            "deu": "zurückgehen; zurückfahren"
+          }
+        }
+      ],
+      "ipa": "axxarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء خ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَخَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِاَخَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaxxar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

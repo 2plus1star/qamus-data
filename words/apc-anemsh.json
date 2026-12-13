@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-anemsh",
+  "rasm": "انعمش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْعَمَش",
+      "pos": "verb",
+      "root": "ع م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "become bleary; become bleary-eyed",
+            "arb": "يَضْعَف بصره"
+          },
+          "examples": [
+            {
+              "text": "من وين اِنْعَمَش الحزين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْعَمَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِمِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِمِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انعمش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

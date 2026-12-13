@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-ahrm",
+  "rasm": "أحرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحْرَم",
+      "pos": "verb",
+      "root": "ح ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "put on the pilgrim's clothes when going to Mecca"
+          },
+          "examples": [
+            {
+              "text": "إِحنا أحرمنا من ميقات السيل الكبير زي أهل السعودية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحْرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

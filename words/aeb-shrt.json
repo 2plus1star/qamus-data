@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-shrt",
+  "rasm": "شرط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرْطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "condition",
+            "deu": "Bedingung",
+            "fra": "condition"
+          }
+        }
+      ],
+      "ipa": "ʃarˤtˤ",
+      "root": "ش ر ط",
+      "noun": {
+        "plural": "شُرُوطْ"
+      }
+    },
+    {
+      "form": "شْرَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "Bedingung(en) stellen"
+          }
+        }
+      ],
+      "ipa": "ʃrˤatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْرَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 499 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shart_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

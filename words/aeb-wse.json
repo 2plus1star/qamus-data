@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-wse",
+  "rasm": "وسع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَسَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to widen",
+            "deu": "weit machen; erweitern",
+            "fra": "élargir"
+          }
+        }
+      ],
+      "ipa": "wassaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و س ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَسَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْسَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be wide; to be ample",
+            "deu": "weit sein; geräumig sein",
+            "fra": "être large; être ample"
+          }
+        }
+      ],
+      "ipa": "wsaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و س ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْسَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوسَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 374 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 354sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wassac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

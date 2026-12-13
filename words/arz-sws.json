@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "arz-sws",
+  "rasm": "سوس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَوِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to decay",
+            "deu": "verfaulen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cause to decay",
+            "deu": "verfaulen lassen"
+          },
+          "examples": [
+            {
+              "text": "الشِّكُلَاتَة بِتْسَوِّسْ السِّنَانْ.",
+              "tr": {
+                "eng": "Chocolate rots the teeth.",
+                "deu": "Schokolade lässt die Zähne verfaulen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sawwis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س و س",
+      "verb": {
+        "participles": {
+          "اسم الفاعل": "مِسَوِّسْ"
+        }
+      }
+    },
+    {
+      "form": "سُوسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "weevils; borers",
+            "deu": "Rüsselkäfer"
+          },
+          "examples": [
+            {
+              "text": "مَجْدِي دَا رَاجِلْ سُوسَة صَحِيحْ.",
+              "tr": {
+                "eng": "Magdi is really a creep.",
+                "deu": "Magdi ist wirklich ein Widerling."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "disgusting person; creep",
+            "deu": "Widerling"
+          },
+          "examples": [
+            {
+              "text": "مَجْدِي دَا رَاجِلْ سُوسَة صَحِيحْ.",
+              "tr": {
+                "eng": "Magdi is really a creep.",
+                "deu": "Magdi ist wirklich ein Widerling."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "suːs",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س و س"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sawwis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-teba",
+  "rasm": "تعبى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَبَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fill up; to be filled",
+            "deu": "sich füllen; gefüllt werden",
+            "fra": "se remplir; être rempli"
+          }
+        }
+      ],
+      "ipa": "tʕabba",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ع ب ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَبَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَبَّى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْعَبَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be filled with",
+            "deu": "angefüllt werden mit",
+            "fra": "être rempli de"
+          }
+        }
+      ],
+      "ipa": "tʕabba",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ع ب ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَبَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَبَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tcabba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

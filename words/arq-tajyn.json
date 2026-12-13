@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tajyn",
+  "rasm": "طاجين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طاجين",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو وعاء (بغطاء) مصنوع من الفخار و مقاوم للحرارة ليطهى فيه الطعام، و يكون عادة مزين بأشكال و رموز أمازيغية ، و في الوقت نفسه هو اسم طبق أمازيغي متنوع (طاجين الزيتون /طاجين اللحم / طاجين لحلو / طاجين لجاج ..) مشهور في كامل دول المغرب الكبير (الجزائر ، المغرب ، تونس و ليبيا).\nكلمة طاجين إغريقية الأصل دخلت الى الدارجة عبر الأمازيغية .\nكلمة طاجن موجودة في لسان العرب ككلمة دخيلة معربة لأن الطاء و الجيم لا يجتمعان في اللغة العربية ."
+          },
+          "examples": [
+            {
+              "text": "سخن الطاجين مليح و ادهنها بالزبدة باش ما يلصقوش الغرايف=سخن الطاجين جيدا و إدهنها بالزبدة حتى لا تتلصق الغرائف\nمرّق بالماء السخون باش ما تطّرطقش الطاجين=مرّق بالماء الساخن حتى لا تنكسر الطاجين"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طاجين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-anead",
+  "rasm": "انعاد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْعَادَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be taken back",
+            "deu": "zurückgebracht werden"
+          }
+        }
+      ],
+      "ipa": "ʔinʕaːda",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "ع و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْعَادَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْعَادُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.incaada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

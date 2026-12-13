@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-rtab",
+  "rasm": "رطاب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْطَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to soften",
+            "deu": "weich werden",
+            "fra": "ramollir"
+          }
+        }
+      ],
+      "ipa": "rˤtˤaːb",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ر ط ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْطَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْطَابْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rtaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

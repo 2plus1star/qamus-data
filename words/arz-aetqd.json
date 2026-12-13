@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-aetqd",
+  "rasm": "اعتقد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَقَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to believe"
+          },
+          "examples": [
+            {
+              "text": "كَلْيُبَتْرَة كَانِءَ مَشْهُورَة بِالزَّكَاءْ وِالحِكْمَة وِالجَمَالْ وِعْتَقَدُو المَصْرْيِّينْ اِنَّهَة تَجْسِيدْ لِالاِلَاهَة إِيزِسْ.",
+              "tr": {
+                "eng": "Cleopatra was famous for her intelligence, wisdom and beauty and the Egyptians believed that she was the embodiment of the goddess Isis."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iʕtaʔad",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَقَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِقِدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِعْتِقِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ictaqad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

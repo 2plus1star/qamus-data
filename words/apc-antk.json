@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "apc-antk",
+  "rasm": "أنتك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْتَك",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "put things in an elegant order; tidy things off in an elegant way"
+          },
+          "examples": [
+            {
+              "text": "خليه يأَنْتِكها براحته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْتَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يأَنْتِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَنْتِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنتك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

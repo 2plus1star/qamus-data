@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-slama-rask",
+  "rasm": "سلامة راسك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سلامة راسك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : الحمد لله على سلامتك.\nتستعمل للإطمئنان على شخص تعرض لحادث أو مرض ما أو موقف سيء و نجى منه.\nو نقول بالجزائرية : يْحَمَّدْلَكْ عْلَى سْلَامْتَكْ بمعنى : يقول لك الحمد لله على سلامتك."
+          },
+          "examples": [
+            {
+              "text": "A : عْلَابَالَكْ, دَرْتْ أَكْسِيدُون البَارَحْ وْ سْلَكْتْ بْشَعْرَة, بَصَّحْ رَاحَتْ اللُّوطُو.\nB : يَا خُويَا سْلاَمَة رَاسَكْ, هَاكْذَا وَ لَا كْثَرْ.\n-----------------------------------\nA : هل تدري, لقد تعرضت لحادث مرور البارحة و نجوت بأعجوبة, لكن السيارة تضررت بشكل كبير.\nB : يا أخي الحمد لله على سلامتك, كان من الممكن أن يكون قدرك أسوء."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سلامة راسك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-amr",
+  "rasm": "أمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "command",
+            "arb": "أَمْر"
+          },
+          "examples": [
+            {
+              "text": "من كثرة الأوامِر الزلمة رح يطفش بالأخير"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوَامِر"
+      }
+    },
+    {
+      "form": "أَمَر",
+      "pos": "verb",
+      "root": "ء م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "give a command",
+            "arb": "يأمُر"
+          },
+          "examples": [
+            {
+              "text": "أنت بتُؤمُرني أمِر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُؤْمُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُؤْمُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

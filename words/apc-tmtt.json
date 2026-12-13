@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tmtt",
+  "rasm": "تمطط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَطَّط",
+      "pos": "verb",
+      "root": "م ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be stretched repeatedly; be procrastinated"
+          },
+          "examples": [
+            {
+              "text": "بلاش يِتْمَطَّط بالموضوع. الجماعة صارلهم شهر بيستنوا منكم خبر."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَطَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَطَّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَطَّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمطط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

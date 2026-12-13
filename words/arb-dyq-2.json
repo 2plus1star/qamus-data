@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arb-dyq-2",
+  "rasm": "ضيق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَيَّقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make narrow; to tighten",
+            "deu": "verengen"
+          }
+        }
+      ],
+      "ipa": "dˤajjaqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ي ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَيَّقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُضَيِّقُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضَيِّقْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "narrow; tight",
+            "deu": "eng"
+          }
+        },
+        {
+          "def": {
+            "eng": "limited; restricted"
+          }
+        }
+      ],
+      "ipa": "dˤajjiq",
+      "root": "ض ي ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.dayyaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

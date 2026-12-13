@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-qyqs",
+  "rasm": "قيقس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيقَس",
+      "pos": "verb",
+      "root": "ق ي ق س",
+      "senses": [
+        {
+          "def": {
+            "eng": "crow",
+            "arb": "يَصيح"
+          },
+          "note": {
+            "eng": "with roosters only"
+          },
+          "examples": [
+            {
+              "text": "يا الله من هالديك! ضله يقِيقِس طول الليل!"
+            },
+            {
+              "text": "ديككم كماته بيقِيقِس طول اليوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيقَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَيقِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَيقِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قيقس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

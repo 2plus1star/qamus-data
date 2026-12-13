@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-nashd",
+  "rasm": "ناشد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاشَد",
+      "pos": "verb",
+      "root": "ن ش د",
+      "senses": [
+        {
+          "def": {
+            "eng": "make a plea",
+            "arb": "يُناشِد"
+          },
+          "examples": [
+            {
+              "text": "احنا بنّاشِد رئيس الوزراء الشتية انه يساعدنا بمشكلة التوطين لانه لهلا احنا معناش اثباتات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاشَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَاشِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاشِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناشد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

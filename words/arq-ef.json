@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ef",
+  "rasm": "عف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nكُفّ عن، ابتعد عن، امتنع عن، اترك، تجنب.\nأصلها:\nفصيحة: من عَفَّ عن يَعِفّ اعْفِفْ. يقال: عَفَّ الرجُلُ عن أي كَفَّ عَمَّا لا يَحِلُّ ولا يَجْمُلُ (المعجم الوسيط). عفّ الشَّخصُ عن كذا أي تجنَّب سيِّئَ القولِ والعملِ، وكفَّ عمَّا لا يحلُّ ولا يجمُل؛ عففتُ عن غيبة النَّاس؛ عفَّ عن المحرَّمات (معجم اللغة العربية المعاصر)."
+          },
+          "examples": [
+            {
+              "text": "عَفّْنِي، الله يَرْحَمْ وَالْدِيكْ!\nكُفَّ عَنِّي، رَحِمَك الله!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

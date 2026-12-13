@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arb-mwlf-2",
+  "rasm": "مؤلف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مُؤَلَّفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "book; publication",
+            "deu": "Schrift; literarisches Werk"
+          }
+        }
+      ],
+      "ipa": "muʔallaf",
+      "root": "ء ل ف",
+      "noun": {
+        "plural": "مُؤَلَّفَاتْ"
+      }
+    },
+    {
+      "form": "مُؤَلِّفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "writer; author",
+            "deu": "Schreiber; Schriftsteller"
+          }
+        }
+      ],
+      "ipa": "muʔallif",
+      "root": "ء ل ف",
+      "noun": {
+        "plural": "مُؤَلِّفُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.muqallaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

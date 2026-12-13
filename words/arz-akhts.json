@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-akhts",
+  "rasm": "اختص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِخْتَصّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be responsible (for)"
+          }
+        }
+      ],
+      "ipa": "ixtasˤsˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِخْتَصّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْتَصّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مُخْتَصّ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ixtass_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

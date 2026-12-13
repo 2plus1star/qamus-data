@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-tal-3",
+  "rasm": "طال",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be long (time); to drag on",
+            "deu": "lang sein (Zeit); sich in die Länge ziehen",
+            "spa": "hacerse largo; extenderse"
+          }
+        }
+      ],
+      "ipa": "tˤaːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000675",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

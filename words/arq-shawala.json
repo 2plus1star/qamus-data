@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shawala",
+  "rasm": "شاوالا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شاوالا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني ماذا ؟ أو ما ؟ أو ماذا هناك ؟ أو ماذا تريد ؟ باللغة العربية و شنو أو شو بلهجتك ، لكن في الدارجة الجزائرية لكل منطقة نطق خاص لهذه الكلمة في الشمال و الجنوب و الشرق و الغرب.\n- مستغانم غرب الجزائر : شَاوَالاَ\n- عنابة شرق الجزائر : وَشْ\n- العاصمة في الوسط : وَشْنُو\n- الجلفة في الوسط : وَشَنْهِي\n- الشلف في الغرب : شْتَاهُو\n- سطيف في الشرق : وَاشِي\n- الطارف أقصى الشرق: وَشْيَا\n- القبائل (الأمازيغية) : اَشُو\n- تلمسان أقصى الغرب : آسَمْ\n- المدية الوسط : شَنْهِي\n- الصحراء : شَنِي"
+          },
+          "examples": [
+            {
+              "text": "- البارح شاقريتو ( ماذا درستم يوم أمس )\n= درنا فرض نتاع فيزيك و ماط ( لقد فعلنا فرض فيزياء و رياضيات )\n- شاوالا؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شاوالا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

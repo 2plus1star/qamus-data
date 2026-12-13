@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-erf",
+  "rasm": "عرف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عرف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تأتي بمعنى :\n1- تقليد أو شيء متعارف عليه. (لا جمع له).\n2- غصن الشجرة. الجمع : عْرَافْ."
+          },
+          "examples": [
+            {
+              "text": "مثال 1 :\nالعْرِيسْ يْعَشِّي المْعَارِيضْ, هَاكْذَا يْقُولْ العُرْفْ = العريس يتكفل بعشاء المعازيم, هكذا تقول التقاليد.\nفِي عُرْفْنَا نْدِيرُو السّْبُوعْ للذْرَارِي كِي يْزِيدُو = في تقاليدنا نحتفل بالأسبوع الأول للمولود.\nمثال 2 :\nالرّيحْ ضْرَبْ قَاوِي كَسَّرْ لَعْرَافْ أُكُّلْ = هبت الريح قوية فكسرت كل الأغصان.\nالزَّاوَشْ دَارْ العُشْ فُوقْ العُرْفْ تَاعْ الكَرْمَة = الطّائر بنى عشه فوق غصن شجرة التين."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عرف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

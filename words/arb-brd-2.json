@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arb-brd-2",
+  "rasm": "برد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be cold; to cool off",
+            "deu": "abkühlen; kalt werden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to feel cold",
+            "deu": "sich kalt fühlen"
+          }
+        }
+      ],
+      "ipa": "barada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْرُدُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَرْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "coldness",
+            "deu": "Kälte"
+          }
+        }
+      ],
+      "ipa": "bard",
+      "root": "ب ر د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.barada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

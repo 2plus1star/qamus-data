@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-khtar",
+  "rasm": "خطار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come to mind"
+          },
+          "examples": [
+            {
+              "text": "دِي أَفْكَارْ مَتَخْطُرْشْ عَلَة بَالْ حَدّ أَبَدَنْ.",
+              "tr": {
+                "eng": "These are ideas that no one would ever think of."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xatˤaːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْطُرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "خَاطِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xataar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

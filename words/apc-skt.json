@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-skt",
+  "rasm": "سكت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكَت",
+      "pos": "verb",
+      "root": "س ك ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep silent",
+            "arb": "يَسْكُت"
+          },
+          "examples": [
+            {
+              "text": "هاتلك! فتح وولا رضي يُسْكُت أبداً"
+            },
+            {
+              "text": "اُسْكُت! بديش أسمع صوتك!"
+            },
+            {
+              "text": "حكالي جواب بسم البدن فسَكَتِت عشان هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكُت، يُسْكُت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْكُت، اُسْكُت"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَكَّت",
+      "pos": "verb",
+      "root": "س ك ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "silence; shut sb up",
+            "arb": "يُسْكِت"
+          },
+          "examples": [
+            {
+              "text": "بس إِجيت أردحله أبوي الله يسامحُه سَكَّتني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَكِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَكِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سكت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

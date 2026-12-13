@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-eqr",
+  "rasm": "عقر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُقُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "root"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَقَر",
+      "pos": "verb",
+      "root": "ع ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "disappoint",
+            "arb": "يُخَيِّب ظن"
+          },
+          "examples": [
+            {
+              "text": "أحمد عَقَر صاحبه بعد كل هذا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَقَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْقُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُعْقُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عقر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

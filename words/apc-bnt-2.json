@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-bnt-2",
+  "rasm": "بنط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُنْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ن ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "point (in card game)",
+            "arb": "نُقْطَة (لعبة الورَق)"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "بْنُوط"
+      }
+    },
+    {
+      "form": "بَنَّط",
+      "pos": "verb",
+      "root": "ب ن ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "sort the deck of cards",
+            "arb": "يَفْرِز الورق"
+          },
+          "examples": [
+            {
+              "text": "أنا اللي بدي أبنِّط هالمرَّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَنَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَنِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَنِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بنط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

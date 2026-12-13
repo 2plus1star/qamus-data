@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ras-alhanwt",
+  "rasm": "راس الحانوت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راس الحانوت",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "راس الحانوت كلمة مغاربية وهي تعني حرفيا رأس المحل ولكنها دائما ما تعني مزيج التوابل.\nيختلف هذا المزيج في مكوناته حسب كل منطقة ويستعمل غالبا في السمك او الحريرة او الطاجين،\nمن المكونات المشتركة لهذه التتبيلة:\nالبابريكا - الكركم - مسحوق الزنجبيل - مسحوق الجوز - الكمون - الفلفل الحار - بعض الأعشاب الخ.."
+          },
+          "examples": [
+            {
+              "text": "عطيني شي كيلو ديال راس الحانوت"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راس الحانوت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

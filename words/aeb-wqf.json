@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "aeb-wqf",
+  "rasm": "وقف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَقَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop (sb./sth.)",
+            "deu": "(j-n/etw.) anhalten; (j-n/etw.) stoppen",
+            "fra": "arrêter (qn./qc.); stopper (qn./qc.)"
+          }
+        }
+      ],
+      "ipa": "waqqaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ق ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَقَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَقَّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْقِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stand",
+            "deu": "stehen",
+            "fra": "être debout"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stand up",
+            "deu": "aufstehen",
+            "fra": "se lever"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stop; to stand still; to come to a standstill; to stall",
+            "deu": "stehenbleiben; stillstehen (Getriebe); zum Stillstand kommen",
+            "fra": "s’arrêter"
+          }
+        }
+      ],
+      "ipa": "wqif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ق ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْقِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاقِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 61, p. 74, p. 354sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.waqqaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

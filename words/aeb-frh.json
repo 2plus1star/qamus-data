@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "aeb-frh",
+  "rasm": "فرح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "joy; pleasure; family celebration",
+            "deu": "Freude; Sich-Freuen; Familienfeier",
+            "fra": "joie; plaisir; fête de famille"
+          }
+        }
+      ],
+      "ipa": "farˤħ",
+      "root": "ف ر ح",
+      "noun": {
+        "plural": "فْرَاحْ"
+      }
+    },
+    {
+      "form": "فَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make happy; to render joyous",
+            "deu": "glücklich machen; fröhlich stimmen",
+            "fra": "rendre joyeux/heureux"
+          }
+        }
+      ],
+      "ipa": "farˤrˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rejoice; to be pleased",
+            "deu": "sich freuen",
+            "fra": "devenir joyeux; se réjouir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to give sb. a warm welcome",
+            "deu": "j-m einen freundlichen Empfang bereiten",
+            "fra": "faire bon accueil à qn."
+          }
+        }
+      ],
+      "ipa": "fraħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 418, p. 582 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

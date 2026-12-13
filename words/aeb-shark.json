@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-shark",
+  "rasm": "شارك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَارِكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to participate in sth.; to take part in sth.",
+            "deu": "bei etw. mitmachen; an etw. teilnehmen; sich (mit j-m) an etwas beteiligen",
+            "fra": "participer à qc.; se joindre à qc."
+          }
+        }
+      ],
+      "ipa": "ʃaːrik",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ش ر ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَارِكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَارِكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 379 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaarik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

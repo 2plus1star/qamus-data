@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-hl",
+  "rasm": "حل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open",
+            "deu": "öffnen; aufmachen",
+            "fra": "ouvrir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to bake (cake)",
+            "deu": "(Kuchen) backen",
+            "fra": "faire (gâteau)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to solve (problem)",
+            "deu": "auflösen (Problem)",
+            "fra": "résoudre (problème)"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحِلّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "solution",
+            "deu": "Lösung",
+            "fra": "solution"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "root": "ح ل ل",
+      "noun": {
+        "plural": "حُلُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 5, p. 56sq., p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hall_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

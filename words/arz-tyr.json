@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-tyr",
+  "rasm": "طير",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَيَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let fly"
+          }
+        }
+      ],
+      "ipa": "tˤajjarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَيَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَيرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bird"
+          },
+          "examples": [
+            {
+              "text": "السِّرّ فِي حَاجَة زَيّ كِدَة هِيَّة الأَلْجُرِزْمْ اِلِّي بِيِشْتَغَلْ بِيهْ البَحْسْ.",
+              "tr": {
+                "eng": "The secret in this is the algorithm with which the search works."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤeːr",
+      "noun": {
+        "plural": "طِيُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tayyar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

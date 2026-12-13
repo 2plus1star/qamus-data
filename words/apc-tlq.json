@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-tlq",
+  "rasm": "طلق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلِق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "fluent"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَلْق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "labor pain"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طُلُق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "stalk; (olive) stalk"
+          },
+          "note": {
+            "eng": "plants"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "طْلُوقَة"
+      }
+    },
+    {
+      "form": "طَلَّق",
+      "pos": "verb",
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "divorce sb",
+            "arb": "يُطَلِّق"
+          },
+          "examples": [
+            {
+              "text": "طَلِّقني يا أحمد! بديش أعيش معك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَلِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَلِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طلق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

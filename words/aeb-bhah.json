@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-bhah",
+  "rasm": "بحاح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْحَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hoarsen",
+            "deu": "heiser werden",
+            "fra": "s'enrouer"
+          }
+        }
+      ],
+      "ipa": "bħaːħ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ب ح ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْحَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْحَاحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bhaah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

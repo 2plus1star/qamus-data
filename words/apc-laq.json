@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "apc-laq",
+  "rasm": "لاق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاق",
+      "pos": "verb",
+      "root": "ل و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "visit so many people and go to several places on the same day"
+          },
+          "examples": [
+            {
+              "text": "يا الله هالبديعة بتضلها تلُوق من دار لدار لسوق لعرس ول عليها شو بتفرفر بهالبلد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلُوق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لُوق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَاق",
+      "pos": "verb",
+      "root": "ل ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "be suitable; be fitting"
+          },
+          "examples": [
+            {
+              "text": "أنت بنت ناس ما بيليق فيك شغل البهادل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاق"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلِيق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

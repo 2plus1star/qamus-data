@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-mn",
+  "rasm": "من",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِنْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "from",
+            "deu": "von; aus"
+          },
+          "examples": [
+            {
+              "text": "مَسَحِءَ كُلّ الفَيْلَاتْ مِنْ اِكُّمْبِيُوتَرْ.",
+              "tr": {
+                "eng": "She deleted all the files from the computer"
+              }
+            },
+            {
+              "text": "مُعْظَمْ الأَجَانِبْ اِلِّي بْيِيجُو مَصْرْ مِنْ بِلَادْ بَرَّا مَبْيِعْرَفُشْ عَرَبِي.",
+              "tr": {
+                "eng": "Most of the foreigners that come to Egypt from abroad don't know Arabic."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "for"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مُقِيمْ فِمَصْرْ مِنْ سَنَة.",
+              "tr": {
+                "eng": "He has been living in Egypt for a year."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "min",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "م ن"
+    },
+    {
+      "form": "مِنْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "who"
+          },
+          "examples": [
+            {
+              "text": "وِحْنَة مِنْ حَبِّنَة صَارْ مِنَّة.",
+              "tr": {
+                "eng": "And who loves us, belongs to us."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "min",
+      "pos_note": {
+        "eng": "relative pronoun"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.min_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

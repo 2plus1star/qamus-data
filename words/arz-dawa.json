@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-dawa",
+  "rasm": "داوى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَاوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to treat; to cure; to heal",
+            "deu": "behandeln"
+          }
+        }
+      ],
+      "ipa": "daːwa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "د و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَاوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَاوِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sid_0262",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

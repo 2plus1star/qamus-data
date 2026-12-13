@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-hqq",
+  "rasm": "حقق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَقِّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to realise; to achieve",
+            "deu": "realisieren; verwirklichen; erreichen",
+            "fra": "réaliser"
+          }
+        }
+      ],
+      "ipa": "ħaqqiq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَقِّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَقِّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haqqiq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fad",
+  "rasm": "فاد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاد",
+      "pos": "verb",
+      "root": "ف ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb benefit from sth"
+          },
+          "examples": [
+            {
+              "text": "أنا حابب أفِيدك عمي وأشغِّل ولادك كلهم معي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِيد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِيد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فاد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

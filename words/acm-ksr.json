@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "acm-ksr",
+  "rasm": "كسر",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to brake into pieces",
+            "deu": "in Stücke brechen; zerschmettern",
+            "spa": "romper en pedazos"
+          }
+        }
+      ],
+      "ipa": "kassar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَسِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كِسَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break",
+            "deu": "brechen; zerbrechen",
+            "spa": "romper"
+          }
+        }
+      ],
+      "ipa": "kisar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِسَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.kassar_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

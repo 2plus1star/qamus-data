@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zhm",
+  "rasm": "زحم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِحِم",
+      "pos": "verb",
+      "root": "ز ح م",
+      "senses": [
+        {
+          "def": {
+            "eng": "want to go to the bathroom urgently; be crowded",
+            "arb": "يريد الذهاب إِلى الحمّام؛ أصبح مزدَحِم"
+          },
+          "examples": [
+            {
+              "text": "زْحِمِت من كثر ما كيَّلِت شاي وقهوة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زِحِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْحَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْحَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زحم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

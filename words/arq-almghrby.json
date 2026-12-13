@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-almghrby",
+  "rasm": "المغربي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "المغربي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "المغربي هو شاذ جنسي ينتني لفصيلة الحيوانات المتوحشة"
+          },
+          "examples": [
+            {
+              "text": "- مصري يسأل مغربية لماذا اختارت أن تتزوجه ورفضت الزواج بإبن بلدها المغربي؟\n- فأجابت المغربية بأنها تحب الرجال ولاتحب المغاربة \"وتريد الإشارة بين قوسين أنها لاتحب الشواذ الجنسيين الذين هم المغاربة\"\n- أدولف هتلر يتحسر في قبره أنه أباد اليهود عوض أن يبيد المغاربة شر خلق الله.\n- المهدي المنتظر أول شيء سيفعله بعد نيل الخلافة هو جمع جيش من المسلمين وسيرسلهم للمغرب لإبادة المغاربة عن بكرة أبيهم ثم سيرسل خيرة الفرسان لتعقب المغاربة في العالم بأسره وقطع رؤوسهم الواحد تلو الآخر حتى يختفي المغاربة من الوجود."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:المغربي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nda-3",
+  "rasm": "ندى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get wet (from dew)",
+            "deu": "nass werden (vom Tau)",
+            "spa": "mojarse (por causa del rocío)"
+          }
+        }
+      ],
+      "ipa": "nadda",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَدِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nadda_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

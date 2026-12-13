@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tfh",
+  "rasm": "تفح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَفَّح",
+      "pos": "verb",
+      "root": "ت ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "turn reddish and healthy",
+            "arb": "يصبح مُحمَر وصحِّي"
+          },
+          "examples": [
+            {
+              "text": "تَفَّح وجهها بعد الجيزة. لاحظتوا؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَفَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَفِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَفِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

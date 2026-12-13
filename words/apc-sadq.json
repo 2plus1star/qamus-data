@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-sadq",
+  "rasm": "صادق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَادَق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "honest; truthful",
+            "arb": "صادَق"
+          },
+          "examples": [
+            {
+              "text": "خليك صادَق معي قديش ضايل معك مصاري"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَادَق",
+      "pos": "verb",
+      "root": "ص د ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "befriend; ratify",
+            "arb": "يُصادِق (شخص)؛ يُصادِق (على قرار)"
+          },
+          "examples": [
+            {
+              "text": "صادِق اللي شبهك بالأطباع والأخلاق"
+            },
+            {
+              "text": "صادَقوا على القرار اليوم ورح يكون ساري بالأيام الجاية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَادَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَادِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَادِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صادق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

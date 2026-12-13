@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-krm",
+  "rasm": "كرم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْرَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fig trees",
+            "deu": "Feigenbäume",
+            "fra": "figuiers"
+          }
+        }
+      ],
+      "ipa": "krˤam",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ك ر م",
+      "noun": {
+        "plural": "كَرْمَاتْ"
+      }
+    },
+    {
+      "form": "كْرِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be generous towards sb.",
+            "deu": "j-m gegenüber großzügig sein",
+            "fra": "traiter qn. d'une façon généreuse"
+          }
+        }
+      ],
+      "ipa": "krim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ر م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْرِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 92, p. 447, p. 502sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.krama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

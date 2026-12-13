@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tsheb",
+  "rasm": "تشعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْشَعَّب",
+      "pos": "verb",
+      "root": "ش ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "ramify; diverge",
+            "arb": "يَتَشَعَّب"
+          },
+          "examples": [
+            {
+              "text": "خفت إِنه القصة تِتْشَعَّب أكثر من هيك ومانعود نقدر نحلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْشَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْشَعَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تشعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

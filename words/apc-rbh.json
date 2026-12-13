@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-rbh",
+  "rasm": "ربح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِبِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "profit",
+            "arb": "رِبْح"
+          },
+          "examples": [
+            {
+              "text": "الأَرْباح هاي السنة مش زي كل سنة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَرْبَاح"
+      }
+    },
+    {
+      "form": "رِبِح",
+      "pos": "verb",
+      "root": "ر ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "win; gain profits",
+            "arb": "يَرْبَح"
+          },
+          "examples": [
+            {
+              "text": "كان في سَحِب وربِحِت معهم دفتر أبو 200 ورقة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِبِح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْبَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْبَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَبَّح",
+      "pos": "verb",
+      "root": "ر ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb win; make sb gain profits (causative)",
+            "arb": "يُرْبَح"
+          },
+          "examples": [
+            {
+              "text": "رَبِّح هالمرة الله يخليك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَبَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَبِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَبِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ربح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

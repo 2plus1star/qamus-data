@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-bye",
+  "rasm": "بيع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَيع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ي ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "selling",
+            "arb": "بَيْع"
+          },
+          "examples": [
+            {
+              "text": "البِيع مش جايب همه هالأيام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَيَّع",
+      "pos": "verb",
+      "root": "ب ي ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb sell (causative",
+            "arb": "يجعل شخص يبيع شيء"
+          },
+          "examples": [
+            {
+              "text": "ماتخليهوش يبَيِّعك دنمين الأرض اللي ورثتهم من إِمك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَيِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَيِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بيع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

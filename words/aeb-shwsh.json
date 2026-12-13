@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-shwsh",
+  "rasm": "شوش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَوِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make noise; to whisper",
+            "deu": "Umtrieb; Lärm machen; tuscheln",
+            "fra": "faire du bruit; chuchoter"
+          }
+        }
+      ],
+      "ipa": "ʃawwiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش و ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَوِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَوِّشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shawwish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

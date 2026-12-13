@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arz-srea",
+  "rasm": "سرعة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُرْعَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "speed",
+            "deu": "Geschwindigkeit"
+          },
+          "examples": [
+            {
+              "text": "تَعَالَة بْسُرْعَة!",
+              "tr": {
+                "eng": "Come quickly!",
+                "deu": "Komm schnell!"
+              }
+            },
+            {
+              "text": "دَا رَسْمْ بَيَانِي لِالسُّرْعَاتْ المَدَرِيَّة لِالنُّجُومْ المَرْئِيَّة.",
+              "tr": {
+                "eng": "This is a graph of the orbital velocities of the visible stars."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "surʕa",
+      "root": "س ر ع",
+      "noun": {
+        "plural": "سُرْعَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.surca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

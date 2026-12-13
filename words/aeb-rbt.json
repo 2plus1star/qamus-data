@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-rbt",
+  "rasm": "ربط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْبَطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Vorstadt"
+          }
+        },
+        {
+          "def": {
+            "deu": "eine der beiden alten Vorstädte von Tunis"
+          }
+        }
+      ],
+      "ipa": "rˤbatˤ",
+      "root": "ر ب ض"
+    },
+    {
+      "form": "رْبَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tie; to connect; to link",
+            "deu": "binden; anbinden; verbinden",
+            "fra": "attacher; lier; relier"
+          }
+        }
+      ],
+      "ipa": "rˤbatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ب ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْبَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُرْبُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 502 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rbat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arz-ahtaj",
+  "rasm": "احتاج",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَاجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to need (s.th.)",
+            "deu": "brauchen (etw.); benötigen (etw.)"
+          },
+          "examples": [
+            {
+              "text": "اِنْتَة مِحْتَاجْ الصَّلَحِيَّاتْ اِلِّي تِسْمَحْلَكْ اِنَّكْ تِمْسَحْ المَلَفَّاتْ دِي.",
+              "tr": {
+                "eng": "You need the rights that allow you to delete these files."
+              }
+            },
+            {
+              "text": "أَحْمَدْ مِحْتَاجْ لِحِسَابْ جَارِي.",
+              "tr": {
+                "eng": "Ahmad needs a current account.",
+                "deu": "Ahmad braucht ein Girokonto."
+              }
+            },
+            {
+              "text": "هُوَّة مِشْ أَلِيلْ الأَدَبْ، هُوَّة مِحْتَاجْ حَدّ يِفْهَمْ مُشْكِلْتُو وْيْسَعْدُو فِحَلَّهَة.",
+              "tr": {
+                "eng": "He is not rude, he just needs someone to understand his problem and help him solve it."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iħtaːg",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ح و ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَاجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتَاجْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحْتَاجْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ihtaag_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

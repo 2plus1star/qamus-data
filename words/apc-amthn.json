@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "apc-amthn",
+  "rasm": "امتحن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِمْتَحَن",
+      "pos": "verb",
+      "root": "م ح ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "take the test; test sb"
+          },
+          "examples": [
+            {
+              "text": "كنت بدي أمْتِحنْك بس نجحت بالاِمْتِحان"
+            },
+            {
+              "text": "اِمْتِحِن أمانته وصدقه قبل ما تأمنه عمالك"
+            },
+            {
+              "text": "اِمْتَحَنت اليوم رياضيات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِمْتَحَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْتَحِن، يِمْتِحِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْتَحِن، اِمْتِحِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:امتحن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

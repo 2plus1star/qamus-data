@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arb-wthq-2",
+  "rasm": "وثق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَثَّقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make firm; to consolidate; to strengthen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to document"
+          }
+        },
+        {
+          "def": {
+            "eng": "to attest; to notarise"
+          }
+        }
+      ],
+      "ipa": "waθθaqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ث ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَثَّقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوَثِّقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.waththaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

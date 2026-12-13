@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-wlj",
+  "rasm": "ولج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَلَّج",
+      "pos": "verb",
+      "root": "و ل ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "give; grant; bestow",
+            "arb": "يُعْطِي؛ يَهِب"
+          },
+          "note": {
+            "eng": "الخليل"
+          },
+          "examples": [
+            {
+              "text": "الله وَلَّجني القدرة على قراءة الأفكار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَلَّج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَلِّج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَلِّج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ولج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

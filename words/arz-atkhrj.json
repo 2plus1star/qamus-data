@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-atkhrj",
+  "rasm": "اتخرج",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْخَرَّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to graduate"
+          },
+          "examples": [
+            {
+              "text": "اِتْخَرَّجْ مِنْ كُلِّيِءَ السَّلُوسْ.",
+              "tr": {
+                "eng": "He graduated from Trinity College."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itxarˤrˤag",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْخَرَّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْخَرَّجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itxarrag_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

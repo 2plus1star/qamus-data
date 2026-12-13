@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "acm-shbe",
+  "rasm": "شبع",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِبَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be/become sated; to sate; to have enough (of)",
+            "deu": "satt sein/werden; satt machen; genug haben (von)"
+          }
+        }
+      ],
+      "ipa": "ʃibaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ب ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِبَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْبَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.shibac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "apc-qsf",
+  "rasm": "قصف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "shell",
+            "arb": "قَصْف"
+          },
+          "examples": [
+            {
+              "text": "الحمدلله اليوم وقفوا قَصِف عغزة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَصَف",
+      "pos": "verb",
+      "root": "ق ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "shell; bomb",
+            "arb": "يَقْصُف"
+          },
+          "examples": [
+            {
+              "text": "عالفجر عاودوا اليهود يُقْصُفوا علينا"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "scrape sth off (especially the olive oil); remove the outer layer that contains unwanted material"
+          },
+          "note": {
+            "eng": "Olive oil"
+          },
+          "examples": [
+            {
+              "text": "بتعرف كيف تُقْصُف الزيت ولا بدك حدا يُقْصُفلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْصُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْصُف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

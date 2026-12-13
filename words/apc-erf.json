@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-erf",
+  "rasm": "عرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُرْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "customary",
+            "arb": "متعارف عليه"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عِرِف",
+      "pos": "verb",
+      "root": "ع ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "know",
+            "arb": "يَعْلَم"
+          },
+          "examples": [
+            {
+              "text": "ما بعرف ليش عصَّب علي."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِرِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْرِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَرَّف",
+      "pos": "verb",
+      "root": "ع ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "define; express; recommend; introduce",
+            "arb": "يُعَرِّف؛ يُعبِّر؛ يوصي ب؛ يُقدِّم شخص"
+          },
+          "examples": [
+            {
+              "text": "طلب منا الأستاذ بالامتحان إِنه نعَرِِّف الخلية"
+            },
+            {
+              "text": "عَرَّف عن حاله أوَّل القعدة انه دكتور عصام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَرِِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

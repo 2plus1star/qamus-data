@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tmsa-2",
+  "rasm": "تمسى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَسَّى",
+      "pos": "verb",
+      "root": "م س ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "spend the evening"
+          },
+          "examples": [
+            {
+              "text": "بدي أتْمَسَّى بقتلة شو دخَّلك أنت؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَسَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَسَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَسَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمسى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

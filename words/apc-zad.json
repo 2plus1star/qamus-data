@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-zad",
+  "rasm": "زاد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَاد",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ز و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "also",
+            "arb": "أيضاً"
+          },
+          "examples": [
+            {
+              "text": "بدَّك شي زادْ؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَاد",
+      "pos": "verb",
+      "root": "ز و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "increase",
+            "arb": "يَزيد"
+          },
+          "examples": [
+            {
+              "text": "زِيدي رز عشان اخوتي أكِّيلين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزِيد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زِيد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زاد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

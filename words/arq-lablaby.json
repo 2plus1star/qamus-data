@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-lablaby",
+  "rasm": "لابلابي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لابلابي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو عبارة عن حمص مطبوخ بالبخار و متبّل بالكمون و الملح.\nيتناوله الجزائريون في المولد النبوي الشريف (عادات مناطق الوسط) و يباع في سائر الأيام في مخروطات ورقية مثل الفول السوداني.\nأظن أن إسمه في دول المشرق هو بَلِيلَة.\nأصل الكلمة تركي : leblebi (الرسم العثماني : لبلبي)."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لابلابي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

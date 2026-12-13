@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-qrf",
+  "rasm": "قرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to disgust; to repel",
+            "deu": "anekeln; anwidern"
+          }
+        }
+      ],
+      "ipa": "ʔarˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "something disgusting",
+            "deu": "etwas Widerliches; Abstoßendes"
+          }
+        }
+      ],
+      "ipa": "ʔarˤaf",
+      "root": "ق ر ف"
+    },
+    {
+      "form": "قِرِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be disgusted; to be repelled",
+            "deu": "angewidert sein; angeekelt sein"
+          }
+        }
+      ],
+      "ipa": "ʔirif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِرِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.araf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

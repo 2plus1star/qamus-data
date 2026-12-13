@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-abtda",
+  "rasm": "ابتدى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْتَدَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to start; to begin",
+            "deu": "anfangen; beginnen"
+          },
+          "examples": [
+            {
+              "text": "اِبْتَدُو يِدْحَكْ لَمَّة سِمْعُو النُّكْتَة السَّخِيفَة دِي.",
+              "tr": {
+                "eng": "They started to laugh when they heard this stupid joke."
+              }
+            },
+            {
+              "text": "العَيِّلْ اِبْتَدَة يِعَيَّطْ لَمَّة مَلَآشْ أُمُّو.",
+              "tr": {
+                "eng": "The child began to cry when he didn’t find his mother.",
+                "deu": "Das Kind begann zu weinen, als es seine Mutter nicht fand."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ibtada",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ب د ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِبْتَدَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْتِدِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ibtada_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

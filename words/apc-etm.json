@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-etm",
+  "rasm": "عتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَتَّم",
+      "pos": "verb",
+      "root": "ع ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "night falls; hide sth (news) and not share it with anyone"
+          },
+          "examples": [
+            {
+              "text": "عَتِّم عالقصة عشان ماحدا فينا ناقصه هم وغم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَتِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَتِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

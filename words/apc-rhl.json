@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-rhl",
+  "rasm": "رحل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَحَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "It is what is placed on the back of the walking animal for the purpose of riding on it. It is somewhat similar to a horse's saddle.",
+            "arb": "هي ما يوضع على ظهر الدابة بغرض الركوب على ظهرها. وهي تشبه إِلى حد ما سرج الحصان."
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَحَل",
+      "pos": "verb",
+      "root": "ر ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "leave; move to another place",
+            "arb": "يُغادِر؛ ينتقل لمكان آخر"
+          },
+          "examples": [
+            {
+              "text": "إِذا ضلتها تقلِّل من احترامك اِرحَل!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَحَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْحَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْحَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَحَّل",
+      "pos": "verb",
+      "root": "ر ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "move to live in another place; displace",
+            "arb": "ينتقل للسكن لمكان آخر؛ يُهَجَّر"
+          },
+          "examples": [
+            {
+              "text": "بجنا نرَحِّل لبيت أوسع عشان ولادنا كبروا"
+            },
+            {
+              "text": "رَحَّلوا أربع عيَل من بيوتهم وهدوهم عشان بدهم يعملوا مستوطنات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَحَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَحِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَحِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رحل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

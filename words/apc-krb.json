@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "apc-krb",
+  "rasm": "كرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "affliction; tribulation"
+          },
+          "examples": [
+            {
+              "text": "أنا بكَرِب مابعلم فييه غير ربنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَرَب",
+      "pos": "verb",
+      "root": "ك ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "fasten; plough the land for the first time",
+            "arb": "يربِط؛ يحرث الأرض للمرة الثانية"
+          },
+          "note": {
+            "eng": "Agriculture"
+          },
+          "examples": [
+            {
+              "text": "وينتا رح يكربوا الأرض"
+            },
+            {
+              "text": "امسك الحمارة واكربها بالحبل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْرِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَرَّب",
+      "pos": "verb",
+      "root": "ك ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "plough the land",
+            "arb": "يَحْرُث الأرض"
+          },
+          "note": {
+            "eng": "Agriculture"
+          },
+          "examples": [
+            {
+              "text": "بقى بده يكَرِّبها كلها لحاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

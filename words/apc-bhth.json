@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-bhth",
+  "rasm": "بحث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحِث",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ح ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "research",
+            "arb": "بَحْث"
+          },
+          "examples": [
+            {
+              "text": "فش كثير أبْحاث انتشرت عموضوع اللقاح فبدنا نرب والله يستر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَبْحَاث، بُحُوث"
+      }
+    },
+    {
+      "form": "بَحَث",
+      "pos": "verb",
+      "root": "ب ح ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "search for; do research"
+          },
+          "examples": [
+            {
+              "text": "أنت جرب اِبْحَث عنها عالنت وخبرني شو بصير معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْحَث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْحَث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بحث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

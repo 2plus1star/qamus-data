@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-balgh",
+  "rasm": "بالغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَالِغ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ل غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "adult",
+            "arb": "بالِغ"
+          },
+          "examples": [
+            {
+              "text": "لازم يكون بالِغ وعاقل عشان يردُّوا عليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَالَغ",
+      "pos": "verb",
+      "root": "ب ل غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "exaggerate"
+          },
+          "examples": [
+            {
+              "text": "أوعك تبالِغ بمحبة ناس مش شايلتك من أرضك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَالَغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَالِغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَالِغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بالغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "apc-hrhr-2",
+  "rasm": "هرهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرْهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fall (off)",
+            "deu": "herabfallen",
+            "spa": "caerse de"
+          }
+        }
+      ],
+      "ipa": "harhar",
+      "root": "ه ر ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرْهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَرْهِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.harhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

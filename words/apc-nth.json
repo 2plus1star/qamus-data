@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-nth",
+  "rasm": "نتح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتَح",
+      "pos": "verb",
+      "root": "ن ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "transpire",
+            "arb": "يَنْتَح"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَتِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "transpiration",
+            "arb": "نَتْح"
+          },
+          "examples": [
+            {
+              "text": "اليوم أخذنا بالعلوم درس النَّتِح بالنباتات"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نتح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-aleyada",
+  "rasm": "العيادة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "العيادة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الـعَـيَّـادَة هـي أضحية الـعـيد ، الكـلمة مشتقة مـن ( العيد ) ، أي مناسَبة عيد الأضحى المبارك . .\nولا أدري ، هل هذه الكلمة يتداولها إخواننا في تونس والمغرب ، أم أنها منعدمة من قاموسهم العاميّ ؟؟\nوفي الجزائر ، ربما مازح أحدهم بعض الأقارب أو الأصدقاء بقوله : « اللي يْكَـثَّر م الـعَـيَّـادة يرفدوه للـعِـيَـادَة » !\nأي ( الذي يُكثر من لحم أضحية العيد ، قد يُحمَل إلى المستشفى ) ! . . وربما حتى في منتصف الليل !"
+          },
+          "examples": [
+            {
+              "text": "ـــ العام هذا بزاف م الناس ما شراتش عَـيَّـادات !\nما قدروش يا صاحبي . . الغلاء حرق الجيوب !\n---------------------\n( ــ هذا العام كثير من الناس لم تشتر أضاح !\nــ لم يستطيعوا يا صديقي . . الغلاء أحرق الجيوب ! )"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:العيادة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

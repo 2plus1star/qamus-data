@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-sre",
+  "rasm": "صرع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to frighten; to startle"
+          }
+        }
+      ],
+      "ipa": "sˤarˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْرَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَصْرُوعْ",
+          "اسم الفاعل": "صَارِعْ"
+        }
+      }
+    },
+    {
+      "form": "صَرَعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "epilepsy"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ وَحْدَة مِنْهُمْ بِتِتْصَابْ بِالصَّرَعْ.",
+              "tr": {
+                "eng": "One of them suffered from epilepsy."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤarˤaʕ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sarac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

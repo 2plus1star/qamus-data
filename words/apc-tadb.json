@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tadb",
+  "rasm": "تأدب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْأَدَّب",
+      "pos": "verb",
+      "root": "ء د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be disciplined",
+            "arb": "يَتَأدَّب"
+          },
+          "examples": [
+            {
+              "text": "اتْأَدَّب مع عمَّك ياولد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْأَدَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَدَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْأَدَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأدب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

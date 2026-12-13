@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "aeb-thl",
+  "rasm": "تحل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open (up)",
+            "deu": "sich öffnen",
+            "fra": "s’ouvrir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be solved (difficulty; problem)",
+            "deu": "beseitigt werden (Schwierigkeit); gelöst werden (Problem)",
+            "fra": "être dénué (difficultée); être résolu (problème)"
+          }
+        }
+      ],
+      "ipa": "tħall",
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.thall_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

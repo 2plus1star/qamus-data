@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-eshq",
+  "rasm": "عشق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِشِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ش ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "deep love",
+            "arb": "عِشْق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عِشِق",
+      "pos": "verb",
+      "root": "ع ش ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "love sb with deep passion; love sth very much",
+            "arb": "يَعْشَق؛ يحب شيء كثيراً"
+          },
+          "examples": [
+            {
+              "text": "أنا بعْشَق شي اسمه سبانخ وبموت فيها عنجد"
+            },
+            {
+              "text": "جوزها عِشِقها بجنون ومن كثر حبه لالها مارضيش يتجوز وحدة بعدها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِشِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْشَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْشَق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَشَّق",
+      "pos": "verb",
+      "root": "ع ش ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "disengage or engage a clutch"
+          },
+          "note": {
+            "eng": "technical"
+          },
+          "examples": [
+            {
+              "text": "عَشَّقت السيارة بس مارضيت تمشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَشَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَشِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَشِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عشق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

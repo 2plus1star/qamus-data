@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-btr",
+  "rasm": "بتر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَتَر",
+      "pos": "verb",
+      "root": "ب ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "amputate",
+            "arb": "يَبْتُر"
+          },
+          "examples": [
+            {
+              "text": "من كثر ما نزف بعد الحرب اضطروا يُبْتُروله رجله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَتَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبْتُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْتُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَتِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "amputation",
+            "arb": "بَتْر"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بتر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

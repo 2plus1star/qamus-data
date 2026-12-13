@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-khld",
+  "rasm": "خلد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to immortalise"
+          },
+          "examples": [
+            {
+              "text": "مَنْ أَدِيمْ الأَزَلْ وِالمَصْرِيِّينْ بِيْحِبُّو يِخَلِّدُو الجَمَالْ.",
+              "tr": {
+                "eng": "Since ancient times, Egyptians have loved to immortalize beauty."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xallid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخَلِّدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُخَلَّدْ",
+          "اسم الفاعل": "مِخَلِّدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xallid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

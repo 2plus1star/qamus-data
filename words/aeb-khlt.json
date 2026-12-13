@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "aeb-khlt",
+  "rasm": "خلط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to mix",
+            "deu": "vermischen",
+            "fra": "mélanger"
+          }
+        },
+        {
+          "def": {
+            "deu": "beilegen; mitschicken (Papiere)"
+          }
+        }
+      ],
+      "ipa": "xalˤlˤatˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَلَّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْلَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reach (a place); to arrive at a place",
+            "deu": "(eine Stelle) erreichen; an einen Ort kommen",
+            "fra": "atteindre (un endroit); arriver à un endroit"
+          }
+        },
+        {
+          "def": {
+            "eng": "to overtake sb.; to catch up with sb.",
+            "deu": "j-n einholen",
+            "fra": "rattraper qn."
+          }
+        },
+        {
+          "def": {
+            "deu": "für sich gewinnen"
+          }
+        }
+      ],
+      "ipa": "xlˤatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْلِطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 55, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xallat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

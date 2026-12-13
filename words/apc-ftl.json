@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ftl",
+  "rasm": "فتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتَل",
+      "pos": "verb",
+      "root": "ف ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "twist; rotate; prepare Maftul out of groats",
+            "arb": "يَلوِي؛ يدوِّر؛ يَصْنَع مفتول"
+          },
+          "examples": [
+            {
+              "text": "ستي فَتَلَت مفتول للحارة كلها"
+            },
+            {
+              "text": "افتل الراس تبعها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْتِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

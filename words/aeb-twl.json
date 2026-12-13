@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "slug": "aeb-twl",
+  "rasm": "طول",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lengthen; to prolong; to extend; to grow",
+            "deu": "verlängern; wachsen lassen; in die Länge ziehen",
+            "fra": "prolonger; allonger; laisser pousser; s’éterniser"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stay",
+            "deu": "bleiben",
+            "fra": "rester"
+          }
+        }
+      ],
+      "ipa": "tˤawwil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَوِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طُولْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "straight on; straight ahead",
+            "deu": "geradeaus",
+            "fra": "tout droit"
+          }
+        }
+      ],
+      "ipa": "tˤuːl",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ط و ل"
+    },
+    {
+      "form": "طُولْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "length; height",
+            "deu": "Länge; Größe",
+            "fra": "longueur; hauteur; taille"
+          }
+        }
+      ],
+      "ipa": "tˤuːl",
+      "root": "ط و ل"
+    },
+    {
+      "form": "طْوُلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "lang werden; lang dauern"
+          }
+        }
+      ],
+      "ipa": "tˤwul",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْوُلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْوُلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 510 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 346 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tawwil_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

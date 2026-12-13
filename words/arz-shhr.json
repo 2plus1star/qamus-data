@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "arz-shhr",
+  "rasm": "شهر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make well-known; to make famous"
+          }
+        }
+      ],
+      "ipa": "ʃahar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْهِرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَهْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "month",
+            "deu": "Monat"
+          },
+          "examples": [
+            {
+              "text": "الاِجْتِمَاعْ اِتْعَمَلْ الشَّهْرْ اِلِّي فَاتْ.",
+              "tr": {
+                "eng": "The meeting was held last month."
+              }
+            },
+            {
+              "text": "بِيْسَافِرْ كُلّ سَنَة فْشَهْرْ يُلْيُو، وْبِيِرْجَعْ فِشَهْرْ سِبْتَمْبِرْ.",
+              "tr": {
+                "eng": "He travels every year in July and returns in September."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃahrˤ",
+      "root": "ش ه ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shahar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

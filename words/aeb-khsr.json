@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-khsr",
+  "rasm": "خسر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْسَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to loose; to suffer a loss; to invest",
+            "deu": "verlieren; eine Einbuße erleiden; investieren",
+            "fra": "perdre; investir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to invest",
+            "deu": "investieren",
+            "fra": "investir"
+          }
+        }
+      ],
+      "ipa": "xsarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْسَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْسِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 49, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xsar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

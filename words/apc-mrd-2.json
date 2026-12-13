@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-mrd-2",
+  "rasm": "مرض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "disease",
+            "deu": "Krankheit",
+            "spa": "enfermedad"
+          }
+        }
+      ],
+      "ipa": "maradˤ",
+      "root": "م ر ض",
+      "noun": {
+        "plural": "أَمْرَاضْ"
+      }
+    },
+    {
+      "form": "مِرِضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be or get ill",
+            "deu": "krank sein; werden",
+            "spa": "enfermarse; estar enfermo"
+          }
+        }
+      ],
+      "ipa": "məredˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِرِضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْرَضْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.marad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

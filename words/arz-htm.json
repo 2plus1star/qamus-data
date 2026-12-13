@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-htm",
+  "rasm": "حطم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَطَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break; to shatter"
+          }
+        }
+      ],
+      "ipa": "ħatˤtˤam",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ط م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَطَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَطَّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hattam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-haja",
+  "rasm": "حاجة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حاجة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حاجة تعني شيء أو أمر ما مثل استخدامها في اللهجة المصرية غير أن نطقها كما الفصحى وحاجة تقال للمرأة الكبيرة في السن مثلما يستخدم في اللهجة المصرية يا حجَّة"
+          },
+          "examples": [
+            {
+              "text": "قالتها ليا الحاجة مرعية\nتو نقول لك على حاجة تحل لك الموضوع\n-عصير موز ولا مانجه\n-أي حاجة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حاجة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

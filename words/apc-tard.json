@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tard",
+  "rasm": "طارد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَارَد",
+      "pos": "verb",
+      "root": "ط ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "chase; go back and forth; keep moving from one place to another in order to finish tasks quickly"
+          },
+          "examples": [
+            {
+              "text": "أنو بده يطارِدلك بالمستشفيات والأحوال المدنية غيري؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَارَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَارِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَارِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طارد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

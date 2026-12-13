@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-red",
+  "rasm": "رعد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَعَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to thunder",
+            "deu": "donnern",
+            "fra": "tonner"
+          }
+        }
+      ],
+      "ipa": "raʕʕad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَعَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَعَّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رْعَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thunder",
+            "deu": "Donner",
+            "fra": "tonnerre"
+          }
+        }
+      ],
+      "ipa": "rˤʕad",
+      "root": "ر ع د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 501 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raccad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

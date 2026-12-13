@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "arz-kht",
+  "rasm": "خط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "line"
+          },
+          "examples": [
+            {
+              "text": "فِمُعْظَمْ فِدْيُهَاتِي بَحِبّ اِنّ السَّرْدْ يِكُونْ فِيهْ خَطّ دِرَامِي كَئِنِّنَة نِحْكِي إِصَّة.",
+              "tr": {
+                "eng": "In most of my videos, I like the narration to have a dramatic line as if we are telling a story."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "script; writing"
+          },
+          "examples": [
+            {
+              "text": "الخَطّ الكُوفِي هُوَّة أَأْدَمْ نَوعْ مِنْ الخَطّ العَرَبِي.",
+              "tr": {
+                "eng": "Kufic script is the oldest type of Arabic script."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "route"
+          }
+        }
+      ],
+      "ipa": "xatˤtˤ",
+      "noun": {
+        "plural": "خُطُوطْ"
+      }
+    },
+    {
+      "form": "خَطّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to draw lines"
+          }
+        }
+      ],
+      "ipa": "xatˤtˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخُطّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xatt_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

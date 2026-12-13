@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-aljzayr-blad-zby",
+  "rasm": "الجزائر بلاد زبي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الجزائر بلاد زبي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "بلاد زبي غبارة تعبر عن سوء الامور في البلد كالانترنات(اتصالات بلاد زبي) او بعض الامور ولا تقال امام العائلة لكي لا تنيك القدر"
+          },
+          "examples": [
+            {
+              "text": "صديقي : البينق راه طالع يزبي\nانا: الله غالب واش حبيت بلاد زبي\nاو مثل اخر\nصديقي : 3 مرات محبوش يمدولي لفيزا\nانا: اك تشو بلاد زبي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الجزائر بلاد زبي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

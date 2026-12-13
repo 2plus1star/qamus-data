@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "arb-amn-3",
+  "rasm": "امن",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "security; safety",
+            "deu": "Sicherheit"
+          }
+        }
+      ],
+      "ipa": "ʔamn",
+      "root": "ء م ن"
+    },
+    {
+      "form": "أَمِنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be safe"
+          }
+        }
+      ],
+      "ipa": "ʔamina",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمِنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَأْمَنُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَمُنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be reliable; to be trustworthy"
+          }
+        }
+      ],
+      "ipa": "ʔamuna",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمُنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَأْمُنُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.amn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

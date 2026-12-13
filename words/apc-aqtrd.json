@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aqtrd",
+  "rasm": "اقترض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِقْتَرَض",
+      "pos": "verb",
+      "root": "ق ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "borrow",
+            "arb": "يَقْتَرِض"
+          },
+          "examples": [
+            {
+              "text": "اِقْتِرِض مبلغ من البنك وأنا رح أحاول ادبرك مبلغ تتداينه من هون لشهر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِقْتَرَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْتِرِض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْتِرِض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اقترض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tsyd",
+  "rasm": "تصيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْصَيَّد",
+      "pos": "verb",
+      "root": "ص ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "nitpick",
+            "arb": "يَتَصَيَّد الأخطاء"
+          },
+          "examples": [
+            {
+              "text": "طول الوقت بحسه بيحاول يِتْصَيَّد شغلات تافهة ويعمل منها قصة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْصَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْصَيَّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تصيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

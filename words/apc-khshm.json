@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-khshm",
+  "rasm": "خشم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَشِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "nose",
+            "arb": "أنْف"
+          },
+          "examples": [
+            {
+              "text": "يا كُبُر خَشْمَك!"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خْشُوم"
+      }
+    },
+    {
+      "form": "خَشَم",
+      "pos": "verb",
+      "root": "خ ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "injure",
+            "arb": "يُصِيب"
+          },
+          "examples": [
+            {
+              "text": "اِخْشِمها عالخفيف. مش تعمللها عاهة مستديمة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَشَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْشِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْشِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خشم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

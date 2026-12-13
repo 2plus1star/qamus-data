@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-twe",
+  "rasm": "طوع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوَّع",
+      "pos": "verb",
+      "root": "ط و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "defeat sb; make sb acquiesce"
+          },
+          "examples": [
+            {
+              "text": "مش مضطر لا تدعس بوجهه ولا تطَوِّعه. خلاص اتركه بحاله."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَوِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَوِّع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَوع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "sb's rules and regulations"
+          },
+          "examples": [
+            {
+              "text": "أهم شي تخرجش عن طوعي لو شو ما صار"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طوع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

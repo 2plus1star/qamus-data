@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tlf",
+  "rasm": "تلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَلَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "damage",
+            "arb": "دَمار"
+          },
+          "examples": [
+            {
+              "text": "شامبو بعالج تَلَف الشعر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تِلِف",
+      "pos": "verb",
+      "root": "ت ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "break down; stop functioning",
+            "arb": "يتعطَّل"
+          },
+          "examples": [
+            {
+              "text": "تِلِف القمح بس رطَّب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِلِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْلَف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

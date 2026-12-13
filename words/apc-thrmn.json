@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thrmn",
+  "rasm": "تحرمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَرْمَن",
+      "pos": "verb",
+      "root": "ح ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "steal; embezzle",
+            "arb": "يَسْرِق؛ يختَلِس"
+          },
+          "examples": [
+            {
+              "text": "لما كشفه المدير إِنه بيِتْحَرْمَن عطول طحاه من الشغل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَرْمَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَرْمَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَرْمَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحرمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

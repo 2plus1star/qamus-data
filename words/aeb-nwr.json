@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-nwr",
+  "rasm": "نور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bloom; to be in bloom",
+            "deu": "blühen; in Blüte stehen",
+            "fra": "fleurir; être en fleur"
+          }
+        }
+      ],
+      "ipa": "nawwarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَوَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نُورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "light",
+            "deu": "Licht",
+            "fra": "lumière"
+          }
+        }
+      ],
+      "ipa": "nuːrˤ",
+      "root": "ن و ر",
+      "noun": {
+        "plural": "نْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 69 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-mead",
+  "rasm": "معاد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعَادْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "appointment; date",
+            "deu": "Termin; Verabredung"
+          },
+          "examples": [
+            {
+              "text": "المَعَادْ سُهِي عَلَيهْ.",
+              "tr": {
+                "eng": "The appointment slipped his mind."
+              }
+            },
+            {
+              "text": "المَعَادْ مِشْ مُنَاسِبْ.",
+              "tr": {
+                "eng": "The date is not suitable."
+              }
+            },
+            {
+              "text": "اليَومْ دَا مِشْ مُنَاسِبْ، لَازِمْ تَاخُدْ مَعَادْ تَانِي.",
+              "tr": {
+                "eng": "This day is not suitable, you need to make another appointment."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maʕaːd",
+      "root": "و ع د",
+      "noun": {
+        "plural": "مَوَاعِيدْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.macaad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

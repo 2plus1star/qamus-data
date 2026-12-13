@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twfa",
+  "rasm": "توفى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْوَفَّى",
+      "pos": "verb",
+      "root": "و ف ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pass away; die",
+            "arb": "يَتَوَفَّى"
+          },
+          "examples": [
+            {
+              "text": "مافهمت عليهم. هي كيف تْوَفَّت؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْوَفَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْوَفَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْوَفَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:توفى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

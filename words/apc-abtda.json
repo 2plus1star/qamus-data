@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-abtda",
+  "rasm": "ابتدا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْتَدَا",
+      "pos": "verb",
+      "root": "ب د ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "start; commence"
+          },
+          "examples": [
+            {
+              "text": "هو نهى الموضوع من قبل ما يِبْتِدِي أصلاً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِبْتَدَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْتِدِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْتِدِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ابتدا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-wsa",
+  "rasm": "وصى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصِى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "guardian; custodian"
+          },
+          "examples": [
+            {
+              "text": "اِكْتَشَفْ عَلِي اِنّ عَمُّو هُوَّة الوَصِي عَلَة السَّرْوَة بْتَعْتُو.",
+              "tr": {
+                "eng": "Ali discovered that his uncle was the guardian of his wealth."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wasˤi",
+      "noun": {
+        "plural": "اَوْصِيَة"
+      }
+    },
+    {
+      "form": "وَصَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to recommend"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَصِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wasi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

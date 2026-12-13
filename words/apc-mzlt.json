@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-mzlt",
+  "rasm": "مزلط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْزَلَّط",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "revealing; immodest; see-through"
+          },
+          "examples": [
+            {
+              "text": "لابسة مْزَلَّط عالعرس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَزْلَط",
+      "pos": "verb",
+      "root": "ز ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "slip; slide; spill",
+            "arb": "يَنْزَلِق"
+          },
+          "examples": [
+            {
+              "text": "والله العظيم انها لحالها مَزْلَطت من ايدي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَزْلَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَزْلِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَزْلِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مزلط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khs",
+  "rasm": "كحس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كحس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : النحس و قلّة الحظ.\nشخص مَكْحُوسْ بالجزائرية يعني : منحوس و يعاكسه الحظ.\nشيء مْكَحَّسْ بالجزائرية يعني : مشؤوم و لا حظّ فيه.\nالفعل يْكَحَّسْ بالجزائرية يعني : ينحس , يجلب الشؤم و ينزع الحظ.\nالفعل يَتْكَحَّسْ بالجزائرية يعني : يعاكسه الحظ, يقضي عليه النحس ههههه."
+          },
+          "examples": [
+            {
+              "text": "حْيَاتُو غِيرْ كَحْسْ, مَا كَاشْ حَاجَة دَارْهَا وْ صَدْقَتْلُو = حياته كلها نحس, لا يوجد شيء فعله و نجح فيه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كحس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

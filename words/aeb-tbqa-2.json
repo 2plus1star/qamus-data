@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-tbqa-2",
+  "rasm": "تبقى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَقَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remain; to subsist",
+            "deu": "als Rest gelassen werden; (übrig)bleiben; bestehenbleiben; bleiben",
+            "fra": "rester; subsister"
+          }
+        }
+      ],
+      "ipa": "tbaqqa",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ب ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَقَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَقَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 378 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tbaqqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

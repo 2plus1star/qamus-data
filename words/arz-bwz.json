@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-bwz",
+  "rasm": "بوظ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَوَّظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to damage; to spoil; to corrupt",
+            "deu": "kaputt machen; ruinieren"
+          },
+          "examples": [
+            {
+              "text": "اِسْتِعْمَالْ الخَلّ فِالتَّخْسِيسْ غَلَطْ لِئَنّ شُرْبُو بِسْتِمْرَارْ خَطَرْ عَشَانْ الحَامِضْ مُمْكِنْ يِبَوَّاظْ المِعْدَة وِالأَسْنَانْ.",
+              "tr": {
+                "eng": "Using vinegar for weight loss is wrong, because drinking it constantly is wrong because the acid can damage the stomach and the teeth."
+              }
+            },
+            {
+              "text": "يَتَرَة مُمْكِنْ الكَبْلْ المَضْرُوبْ يِبَوَّظْ التِّلِفُونْ؟",
+              "tr": {
+                "eng": "I wonder, if a bad cable can damage the phone?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bawwazˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب و ظ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَوَّظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَوَّظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bawwaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-fls",
+  "rasm": "فلس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فْلِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be broke; to go broke; to be financilly ruined",
+            "deu": "pleite sein; pleitegehen; finanziell ruiniert sein",
+            "fra": "être fauché; faire faillite; être ruiné financièrement"
+          }
+        }
+      ],
+      "ipa": "flis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ل س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْلِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْلِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.flis_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

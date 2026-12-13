@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tshle",
+  "rasm": "تشلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَشَلَّع",
+      "pos": "verb",
+      "root": "ش ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "rupture (muscles)",
+            "arb": "يتمزَّق"
+          },
+          "examples": [
+            {
+              "text": "تَشَلَّعت الأوتار عنده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَشَلَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَشَلَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتَشَلَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تشلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anqal",
+  "rasm": "انقال",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْقَال",
+      "pos": "verb",
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be said"
+          },
+          "examples": [
+            {
+              "text": "اللي بيِنْقال عنهم كله تهجيص بتهجيص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْقَال",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْقَال",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْقَال"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انقال",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

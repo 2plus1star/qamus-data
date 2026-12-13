@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-amts",
+  "rasm": "امتص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِمْتَصّ",
+      "pos": "verb",
+      "root": "م ص ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "absorb",
+            "arb": "يَمْتَص"
+          },
+          "examples": [
+            {
+              "text": "يا يما حاول اِمْتَص غضبها بتضلها مرتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِمْتَصّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْتَصّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْتَصّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:امتص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

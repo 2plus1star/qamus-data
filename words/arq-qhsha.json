@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qhsha",
+  "rasm": "قحشة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قحشة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اي بمعنى مجموعة كبيرة من نفس الشيء"
+          },
+          "examples": [
+            {
+              "text": "مثال: عندما نقول قحش محمد الحلويات\nاي اخذ مجموعة كبيرة منها"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قحشة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

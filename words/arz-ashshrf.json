@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-ashshrf",
+  "rasm": "اششرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِششَّرَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be honoured"
+          },
+          "examples": [
+            {
+              "text": "تَشَرَّفْنَة!",
+              "tr": {
+                "eng": "Pleased to meet you!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iʃʃarˤrˤaf",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِششَّرَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِششَّرَّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsharraf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

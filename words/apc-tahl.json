@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tahl",
+  "rasm": "تأهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْأَهَّل",
+      "pos": "verb",
+      "root": "ء ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "qualify for",
+            "arb": "يَتَأهَّل"
+          },
+          "examples": [
+            {
+              "text": "حابين نحكيلك إِنك نجحت بالإِمتحان وتْأهَّلت للمقابلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْأَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْأَهَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

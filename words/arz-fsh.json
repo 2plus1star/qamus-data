@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "arz-fsh",
+  "rasm": "فسح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to clear"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ يِفْسَحُو الطَّرِيئْ.",
+              "tr": {
+                "eng": "They have to clear the street."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fasaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَسَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take for a stroll; to show around"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة تِيجِي مَصْرْ، حَنْفَسَّحْهَة كْوَيِّسْ.",
+              "tr": {
+                "eng": "When she comes to Cairo, we will show her around well."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fassaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَسَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fasah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

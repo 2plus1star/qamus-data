@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-hbl",
+  "rasm": "حبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "rope",
+            "arb": "حَبْل"
+          },
+          "examples": [
+            {
+              "text": "الحَبِل اللي بقيت أربط فيه الشناطي انقطع"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حْبَال"
+      }
+    },
+    {
+      "form": "حَبَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pregnancy",
+            "arb": "حَمْل"
+          },
+          "examples": [
+            {
+              "text": "الحَبَل عكبر متعب جداً"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَبَّل",
+      "pos": "verb",
+      "root": "ح ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "get a woman pregnent",
+            "arb": "يتسَبَّب بحَمْل"
+          },
+          "examples": [
+            {
+              "text": "حَبِّلها وقعدها بالدار وهيك بتخلص من مشاويرها الكثيرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَبِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

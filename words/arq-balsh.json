@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balsh",
+  "rasm": "بالصح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالصح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تستعمل بمعنى :\n1- لكن, غير أن (للإستدراك). مرادف أكثر إستعمالا : مِي من الفرنسية mais.\n2- بحقّ, بجد, حقّا, فعلا."
+          },
+          "examples": [
+            {
+              "text": "صَبَّاطْ شْبَابْ بَالصَّحْ غَالِي =حذاء جميل لكنّه غال الثمن.\nدَرْنَا تَحْوِيسَة فُورْ بَالصَّحْ عْيِينَا = قمنا بجولة رائعة لكنّها متعبة.\nوَاشْ صَاحْبِي ! مَنَّكْ بَالصَّحْ هَاذْ الهَدْرَة ؟ = ماذا ! هل تتحدث بجد ؟\nسْمَعْتْ بَلِّي رَاكْ رَاحَلْ, زَعْمَا بَالصَّحْ ؟ = سمعت أنك ستنتقل الى بيت جديد, أ حقّا ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالصح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

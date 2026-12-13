@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "arz-eda",
+  "rasm": "عدى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to infect",
+            "deu": "anstecken; infizieren"
+          }
+        }
+      ],
+      "ipa": "ʕada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْدِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مُعْدِى"
+        }
+      }
+    },
+    {
+      "form": "عَدَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cross",
+            "deu": "überqueren"
+          },
+          "examples": [
+            {
+              "text": "رُحْتْ أَعَدِّي الشَّارِعْ.",
+              "tr": {
+                "eng": "I crossed the street."
+              }
+            },
+            {
+              "text": "البِنْتْ بِتْخَافْ تْعَدِّي الكُبْرِي.",
+              "tr": {
+                "eng": "The girl is afraid to cross the bridge."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to pass",
+            "deu": "vergehen"
+          },
+          "examples": [
+            {
+              "text": "اللَيلَة عَدِّتْ.",
+              "tr": {
+                "eng": "The night passed.",
+                "deu": "Die Nacht verging."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕadda",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَدِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

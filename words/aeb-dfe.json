@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "aeb-dfe",
+  "rasm": "دفع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دْفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen",
+            "fra": "payer"
+          }
+        },
+        {
+          "def": {
+            "deu": "einreichen (Papiere)"
+          }
+        }
+      ],
+      "ipa": "dfaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دْفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dfac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

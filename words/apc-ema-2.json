@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ema-2",
+  "rasm": "عمى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَى",
+      "pos": "verb",
+      "root": "ع م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb blind; make sb unseen; give a blind eye to sth",
+            "arb": "يُصيب بالعمى؛ يغض النظر عن شيء"
+          },
+          "examples": [
+            {
+              "text": "الله يِعْمِي عنك ولاد الحرام"
+            },
+            {
+              "text": "كمل طريقك عادي واِعْمِي حالك عنهم مع الوقت بتتعود"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْمِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَمَى",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "blindness",
+            "arb": "عَمَى"
+          },
+          "examples": [
+            {
+              "text": "إِذا بتضلك تفرك بعينك وهي مشحبرة يمكن يصير معك عَمَى"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عمى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

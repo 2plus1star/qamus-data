@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-bq",
+  "rasm": "بق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَقّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to burst; to cause to split open",
+            "deu": "zerplatzen lassen"
+          }
+        }
+      ],
+      "ipa": "baqq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَقّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبُقّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bedbugs",
+            "deu": "Wanzen; Bettwanzen"
+          }
+        }
+      ],
+      "ipa": "baqq",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ب ق ق"
+    },
+    {
+      "form": "بُقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mouth",
+            "deu": "Mund"
+          }
+        }
+      ],
+      "ipa": "buʔʔ",
+      "root": "ب ق ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

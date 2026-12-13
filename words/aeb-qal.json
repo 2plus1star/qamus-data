@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-qal",
+  "rasm": "قال",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to say; to tell",
+            "deu": "sagen",
+            "fra": "dire"
+          }
+        }
+      ],
+      "ipa": "qaːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 57, p. 357 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

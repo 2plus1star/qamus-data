@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-swy",
+  "rasm": "سوي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِوِي",
+      "pos": "verb",
+      "root": "س و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "be priced; have a value",
+            "arb": "يُعْطَى سِعر؛ يُعْطَى قيمة"
+          },
+          "examples": [
+            {
+              "text": "البيت بيِسواش حقه 20 ألف بده يبيعني إِيان ب80 ألف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِوِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْوَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْوَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سوي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

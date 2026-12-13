@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-gdm",
+  "rasm": "ڨدم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڨْدِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bite",
+            "deu": "beißen",
+            "fra": "mordre"
+          }
+        }
+      ],
+      "ipa": "gdim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ڨْدِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِڨْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 13, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.gdim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

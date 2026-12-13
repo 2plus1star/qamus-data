@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twa",
+  "rasm": "طوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوَى",
+      "pos": "verb",
+      "root": "ط و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "fold",
+            "arb": "يَطْوِي"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي طَوَى الأوراق وجعلكها هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْوِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طوى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

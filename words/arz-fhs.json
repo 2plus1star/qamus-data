@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-fhs",
+  "rasm": "فحص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَحَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to examine"
+          },
+          "examples": [
+            {
+              "text": "فَحَصْتْ التَّأْرِيرْ أَبْلْ مَى حَطَّيتْ اِمْضِتِي عَلَيهْ.",
+              "tr": {
+                "eng": "I checked the report before I put my signiture on it."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to check up; to have a check-up"
+          },
+          "examples": [
+            {
+              "text": "فَحَصْتْ عَنْدْ دُكْتُورْ مَشْهُورْ وِئَالِّي إِنِّي عَيَّانْ أَوِي.",
+              "tr": {
+                "eng": "I had a check-up with a famous doctor and he told me that I was really sick."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faħasˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ح ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَحَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْحَصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَحْصْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "examination; check-up"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ يِعْمِلْ فَحْصْ.",
+              "tr": {
+                "eng": "He has to have a check-up."
+              }
+            },
+            {
+              "text": "لَمَّة عَمَلُو الفُحُصَاتْ اِكْتَشَفُو إِنّ عَنْدَهَا سَرَطَانْ وِصَرْعِءَ المَرَضْ فِءَاخِرْ تَلَءَ سِنِينْ مِنْ حَيَتْهَة.",
+              "tr": {
+                "eng": "When they made the tests, the discovered that she had cancer, and she battled the disease for the last three years of her life."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faħsˤ",
+      "root": "ف ح ص",
+      "noun": {
+        "plural": "فُحُوصْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fahas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

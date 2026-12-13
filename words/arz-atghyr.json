@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-atghyr",
+  "rasm": "اتغير",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْغَيَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to change",
+            "deu": "sich verändern"
+          },
+          "examples": [
+            {
+              "text": "كُلّ حَاجَة تْغَيَّرِتْ.",
+              "tr": {
+                "eng": "Everything changed."
+              }
+            },
+            {
+              "text": "المَوَعِيدْ اِتْغَيَّرِءَ فِالصَّيفْ.",
+              "tr": {
+                "eng": "The dates changed in the summer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itɣajjarˤ",
+      "root": "غ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْغَيَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَيَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itgayyar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

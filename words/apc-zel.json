@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-zel",
+  "rasm": "زعل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَعَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadness; anger"
+          },
+          "examples": [
+            {
+              "text": "والله مابيهون علي زَعَلك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زِعِل",
+      "pos": "verb",
+      "root": "ز ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be angry with sb; be sad",
+            "arb": "يَغْضب من شخص؛ يحزن"
+          },
+          "examples": [
+            {
+              "text": "وليش لحتى يِزْعَل منك؟ أنت شو عامليتله؟"
+            },
+            {
+              "text": "هو زِعِل مني عشان طلبت منه مصاري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زِعِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْعَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْعَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَعَّل",
+      "pos": "verb",
+      "root": "ز ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb angry with wth or sb",
+            "arb": "يُغْضِب شخص"
+          },
+          "examples": [
+            {
+              "text": "مين زَعَّل إِمك لحتى ماترضى تحكي معي هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَعَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَعِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَعِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زعل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

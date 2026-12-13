@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-ghzl",
+  "rasm": "غزل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَزَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "flirtation",
+            "arb": "غَزَل"
+          },
+          "examples": [
+            {
+              "text": "نفسي أسمع حكي حب وغَزَل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَزَل",
+      "pos": "verb",
+      "root": "غ ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "spin; weave",
+            "arb": "يَغْزِل"
+          },
+          "examples": [
+            {
+              "text": "إِمي الله يطول بعمرها علمتني كيف أغزِل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَزَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْزِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْزِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غزل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

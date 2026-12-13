@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khfd",
+  "rasm": "خفض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَفَّض",
+      "pos": "verb",
+      "root": "خ ف ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "lower",
+            "arb": "يُخَفِّض"
+          },
+          "examples": [
+            {
+              "text": "ياعمي خَفِّض السعر كمان نتوفة والله هيك غالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَفِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَفِّض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خفض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

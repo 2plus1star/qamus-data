@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-fra",
+  "rasm": "فرى",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فرى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فْرَى يَفْرِي، مَفْرِي.\nمعناها:\nأنجز، أدّى، أكمل، أنهَى عَملاً صعْباً أو عالِقاً، قضى حاجة صعبة.\nأصلها:\nفصيحة: من فَرِيٌّ. يقال: هُوَ يَفْرِي الفَرِيَّ أي إِذَا جَادَ عَمَلَهُ وَأَتَى فِيهِ بِالعَجِيبِ؛ إِنَّهُ لَأَمْرٌ فَرِيٌّ أي لَأَمْرٌ عَجِيبٌ؛ \"قَالُوا يَا مَرْيَمَ لَقَدْ جِئْتِ شَيْئاً فَرِيّاً\" (مريم، 27) (معجم الغني)."
+          },
+          "examples": [
+            {
+              "text": "خَلِّيهَا عَلَيَّ، غَادِي نَفْرِيهَا\nدعها لي، سوف أنجزها.\nحَاجْتَكْ رَاهَا مَفْرِيَّة، إِنْ شَاءَ الله\nحاجتك مقضية بإذن الله."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فرى",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tdawl",
+  "rasm": "تداول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْدَاوَل",
+      "pos": "verb",
+      "root": "د و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be in circulation",
+            "arb": "يَتَداوَل"
+          },
+          "note": {
+            "eng": "voicing"
+          },
+          "examples": [
+            {
+              "text": "الإِعلانات هاي تْداوَلوها الشباب هالأيام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْدَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْدَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْدَاوَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تداول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

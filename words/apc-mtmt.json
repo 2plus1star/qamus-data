@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-mtmt",
+  "rasm": "مطمط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَطْمَط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ط م ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "the person who tarries or lingers"
+          },
+          "examples": [
+            {
+              "text": "ما إِجاش مَطْمَط لسة؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَطْمَط",
+      "pos": "verb",
+      "root": "م ط م ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "stretch; tarry; linger; procrastinate"
+          },
+          "examples": [
+            {
+              "text": "مادامك مش موافق ليش ضليتك تمَطْمِط بالموضوع؟ ليش ماحكيتلي بالأول؟"
+            },
+            {
+              "text": "مَطْمِط بالعجينة وبعدين كبها عشان ايديك وسخات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَطْمَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَطْمِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَطْمِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مطمط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

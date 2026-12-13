@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-slt",
+  "rasm": "سلط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلَّط",
+      "pos": "verb",
+      "root": "س ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb boss sb around",
+            "arb": "يُسَلِّط"
+          },
+          "examples": [
+            {
+              "text": "الله يسَلِّط عليه أرذل خلقُه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

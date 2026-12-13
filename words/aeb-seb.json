@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-seb",
+  "rasm": "صعب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَعِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to complicate",
+            "deu": "erschweren; (ver)komplizieren",
+            "fra": "compliquer; complexifier"
+          }
+        }
+      ],
+      "ipa": "sˤaʕʕib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَعِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَعِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صْعُبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be difficult; to become difficult",
+            "deu": "schwierig sein; schwierig werden",
+            "fra": "être difficile"
+          }
+        }
+      ],
+      "ipa": "sˤʕub",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صْعُبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْعُبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 164, p. 346 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saccib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alzf",
+  "rasm": "الزف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الزف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالجزائرية تعني : ذبذبات, أزيز, طنين.\nإنتبه :\nلا يجب الخلط بين الزَّف بمعنى الطنين و صفة زَفَّافْ بالدارجة الجزائرية,\nزَفَّافْ تعني شخص لا يؤتمن و ينقل الكلام بين النّاس, و هي مأخوذة من اللغة العربية من الفعل يَزِفُّ أي ينقل, مثلا : يزف لك خبرا سارا أي ينقله."
+          },
+          "examples": [
+            {
+              "text": "عَنْدِي الزَّفْ فِي وَذْنِيَّا = أعاني من طنين الأذن.\nالزَّفْ تَاعْ الرِّيحْ = صوت الرياح."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الزف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

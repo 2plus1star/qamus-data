@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-sws",
+  "rasm": "سوس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُوس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "caries; liquorice; sweets"
+          },
+          "examples": [
+            {
+              "text": "شوف كيف سناني فيها سوس!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَوَّس",
+      "pos": "verb",
+      "root": "س و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "decay; have caries"
+          },
+          "examples": [
+            {
+              "text": "اذا بضل الرز مكشَّف برَّة بيسَوِّس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَوَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَوِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَوِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سوس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

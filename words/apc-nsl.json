@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-nsl",
+  "rasm": "نسل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "offspring",
+            "arb": "ذُرِّيَّة"
+          },
+          "examples": [
+            {
+              "text": "يمكن يطلع من نَسِلهم قائد عظيم مثل ثلاح الدين الأيوبي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْسَال"
+      }
+    },
+    {
+      "form": "نَسَّل",
+      "pos": "verb",
+      "root": "ن س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "become frayed"
+          },
+          "examples": [
+            {
+              "text": "خايفة جلبابي ينَسِّل من مبرومتك"
+            },
+            {
+              "text": "نَسَّلت بلوزتي من ورا مباريمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَسِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَسِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

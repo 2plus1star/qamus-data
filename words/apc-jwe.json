@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-jwe",
+  "rasm": "جوع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُوع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "hunger",
+            "arb": "جُوع"
+          },
+          "examples": [
+            {
+              "text": "شوف كيف فحَّم عياط من الجُوع مسكين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَوَّع",
+      "pos": "verb",
+      "root": "ج و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "starve",
+            "arb": "يُجَوِّع"
+          },
+          "examples": [
+            {
+              "text": "أوعك تجَوِّع مرتك وولادك عشان الله يعلم شو ممكن يعملوا عشان يشبعوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَوَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَوِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَوِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جوع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

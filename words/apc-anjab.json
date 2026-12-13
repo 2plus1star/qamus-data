@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-anjab",
+  "rasm": "انجاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْجَاب",
+      "pos": "verb",
+      "root": "ج ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be brought; be scored; be picked up from a place"
+          },
+          "examples": [
+            {
+              "text": "أي شي رح يِنْجاب عالغدا رح يروح معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْجَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْجَاب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْجَاب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اِنْجَاب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ج ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "giving birth to kids"
+          },
+          "examples": [
+            {
+              "text": "اليوم اجت دكتورة عنا عالمخيم تعطي محاضرة عن زواج القاصرات والاِنْجاب المبكِّر"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انجاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

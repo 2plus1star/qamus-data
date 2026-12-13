@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "apc-skr-3",
+  "rasm": "سكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to close; to shut",
+            "deu": "schließen; zumachen",
+            "spa": "cerrar"
+          }
+        }
+      ],
+      "ipa": "sakkar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَكِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِكِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get drunk",
+            "deu": "betrunken werden",
+            "spa": "emborracharse"
+          }
+        }
+      ],
+      "ipa": "səker",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِكِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكَرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِكَّرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sugar; diabetes",
+            "deu": "Zucker; Zuckerkrankheit; Diabetes",
+            "spa": "azúcar; diabetes"
+          }
+        }
+      ],
+      "ipa": "səkkar",
+      "root": "س ك ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000222",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

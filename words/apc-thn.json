@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-thn",
+  "rasm": "طحن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَحَن",
+      "pos": "verb",
+      "root": "ط ح ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "grind; crush",
+            "arb": "يَطْحَن"
+          },
+          "examples": [
+            {
+              "text": "اِطْحَنلي هالرزات يا قاسِم. المرة عندي بدها تعمل مغلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَحَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطْحَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْحَن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَحَّن",
+      "pos": "verb",
+      "root": "ط ح ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "grind; crush (into very small pieces and for repeated times)",
+            "arb": "يَطْحَن إِلى جزيئات صغيرة جداً"
+          },
+          "examples": [
+            {
+              "text": "مسك كيس الشبس وضله يطَحِّن في باسنانه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَحَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَحِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَحِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طحن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

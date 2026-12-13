@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ahrn",
+  "rasm": "أحرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحْرَن",
+      "pos": "verb",
+      "root": "ح ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "refrain from moving on; refrain from doing sth",
+            "arb": "يَمْتَنِع عن التقدم؛ يَمْتَنِع عن فعل شيئ"
+          },
+          "examples": [
+            {
+              "text": "تحْرَنِش ولا"
+            },
+            {
+              "text": "لما يأّحْرَن الحمار معناتها بيكون في شي مضايقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحْرَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

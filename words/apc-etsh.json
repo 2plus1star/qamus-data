@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-etsh",
+  "rasm": "عطش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَطَش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "thirst",
+            "arb": "عَطَش"
+          },
+          "examples": [
+            {
+              "text": "الجوع وقت الصيام مقدور عليه بس العَطَش مصيبة!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عِطِش",
+      "pos": "verb",
+      "root": "ع ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "become thirsty",
+            "arb": "يَعْطَش"
+          },
+          "examples": [
+            {
+              "text": "عطشت وما كان في أب دكانة بالطريق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِطِش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْطَش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْطَش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَطَّش",
+      "pos": "verb",
+      "root": "ع ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb thirsty"
+          },
+          "examples": [
+            {
+              "text": "بلاش تتسحَّر على مسخَّن عشا رح يعَطْشك وأنت صايم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَطَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَطِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَطِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عطش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

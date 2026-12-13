@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-drjh",
+  "rasm": "درجح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْجَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to swing; to seesaw",
+            "deu": "(sich) schaukeln",
+            "fra": "(se) balancer"
+          }
+        }
+      ],
+      "ipa": "darʒaħ",
+      "root": "د ر ج ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرْجَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَرْجَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.darzhah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-kys",
+  "rasm": "كيس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِيسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sack; bag",
+            "deu": "Sack; Tüte"
+          },
+          "examples": [
+            {
+              "text": "حَطّ كُلّ الحَجَاتْ فْكِيسْ كِبِيرْ.",
+              "tr": {
+                "eng": "He put all the things in a big bag."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "cyst"
+          },
+          "examples": [
+            {
+              "text": "الدُّكْتُورَة أَلَّهَة إِنّ عَنْدَهَة أَكْيَاسْ عَلَة المَبَايِضْ.",
+              "tr": {
+                "eng": "The doctor told her that she had cysts on the ovaries."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kiːs",
+      "noun": {
+        "plural": "كِيَاسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kiis_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

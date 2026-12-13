@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-lhth",
+  "rasm": "لهث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَهِث",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ه ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "running after",
+            "arb": "لَهْث"
+          },
+          "examples": [
+            {
+              "text": "الشيخ اليوم أعطانا خطبة عن الدنيا زوال واللهث ورا الملذات وهالقصص الفارطة اللي ملينا نسمعها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَهَث",
+      "pos": "verb",
+      "root": "ل ه ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "pant; breathe quickly with short and noisy breaths; run after",
+            "arb": "يَلْهَث؛ يجري خلف"
+          },
+          "examples": [
+            {
+              "text": "البس تبعنا بيمشي شوي وبصير يِلْهَث يمكن عشان قرَّب يودع عشانه كبير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَهَث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْهَث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْهَث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لهث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-hlk",
+  "rasm": "هلك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هِلِك",
+      "pos": "verb",
+      "root": "ه ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "feel very tired",
+            "arb": "يشعُر بالتعب"
+          },
+          "examples": [
+            {
+              "text": "والله هِلِك مسكين وهو يحرث بهالأرض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هِلِك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْلَك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْلَك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَلَك",
+      "pos": "verb",
+      "root": "ه ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "tire sb out",
+            "arb": "يُتعِب شخص"
+          },
+          "examples": [
+            {
+              "text": "اِهْلِكيه شغل وتعزيل"
+            },
+            {
+              "text": "أبوكم هَلَكْني طلبات كل شوي بيطلب شي شكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَلَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْلِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْلِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هلك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

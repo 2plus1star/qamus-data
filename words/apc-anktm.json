@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-anktm",
+  "rasm": "انكتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْكَتَم",
+      "pos": "verb",
+      "root": "ك ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "shut up!"
+          },
+          "examples": [
+            {
+              "text": "اِنْكِتِم خليني أفهم منيح شو بيحي"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "be muffled; be silenced; be muted"
+          }
+        },
+        {
+          "def": {
+            "eng": "be silenced; be muffled"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْكَتَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْكِتِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْكِتِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انكتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

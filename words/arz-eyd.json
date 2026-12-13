@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-eyd",
+  "rasm": "عيد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to celebrate"
+          }
+        }
+      ],
+      "ipa": "ʕajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَيِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِيدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Eid; feast; festival; holiday",
+            "deu": "Fest; Feiertag"
+          },
+          "examples": [
+            {
+              "text": "فِالعِيدْ سَفِرْنَة تَلَءَ تِيَامْ.",
+              "tr": {
+                "eng": "During the holidays, we went away for three days."
+              }
+            },
+            {
+              "text": "أَكْتَرْ النَّاسْ بِتِدْبَحْ فِالعِيدْ.",
+              "tr": {
+                "eng": "Most people slaughter on Eid."
+              }
+            },
+            {
+              "text": "مَعَنْدُهُمْشْ أَكْلْ كْفَايَة.",
+              "tr": {
+                "eng": "They don't have enough food."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕiːd",
+      "root": "ع ي د",
+      "noun": {
+        "plural": "اَعْيَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cayyid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-la-dyn-la-mla",
+  "rasm": "لا دين لا ملة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لا دين لا ملة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني : لا عهد و لا أخلاق له, لا حرمة و لا أمان له.\nتستعمل لوصف الشخص الذي يضرب بالأخلاق و الأعراف عرض الحائط, الشخص الخائن الذي لا يؤتمن والذي لا تزجره عقيدة أو قانون."
+          },
+          "examples": [
+            {
+              "text": "بْنَادَمْ خَامَجْ لَا دِينْ لَا مَلَّة = إنسان فاجر لا يؤتمن.\nهَاذُو غَاشِي رَاشِي , مَا يَعَرْفُو لَا دِينْ لَا مَلَّة = هاؤلاء أراذل القوم , لا يردعهم لا دين و لا أخلاق."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لا دين لا ملة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

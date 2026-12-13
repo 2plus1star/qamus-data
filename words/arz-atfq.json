@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-atfq",
+  "rasm": "اتفق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتَّفَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to agree",
+            "deu": "sich einigen; übereinkommen"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَبَينَة يَعْنِي خَلَاصْ اِتَّفَأْنَة.",
+              "tr": {
+                "eng": "\"istabēna\" means \"ok agreed\"."
+              }
+            },
+            {
+              "text": "اِتَّفَأْتْ مَعَاهْ نِتْآبِلْ أُدَّامْ المَدْرَسَة.",
+              "tr": {
+                "eng": "I agreed with him to meet in front of the school."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ittafaʔ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "و ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتَّفَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتِّفِقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ittafaq_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khasm",
+  "rasm": "خاصم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاصَم",
+      "pos": "verb",
+      "root": "خ ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "wrangle; be angry with sb",
+            "arb": "يُخاصِم شخص"
+          },
+          "examples": [
+            {
+              "text": "هالبندوق خاصَمني شهر ولارضي يرد عليه فيه أبداً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَاصَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَاصِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَاصِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خاصم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

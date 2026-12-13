@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-etl",
+  "rasm": "عتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَتَل",
+      "pos": "verb",
+      "root": "ع ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "carry (luggage)",
+            "arb": "يَحمِل العفش"
+          },
+          "examples": [
+            {
+              "text": "اِعْتِل هالشنطة معك وأنت رايح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَتَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَتَّل",
+      "pos": "verb",
+      "root": "ع ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "carry (luggage) from and to"
+          },
+          "examples": [
+            {
+              "text": "صليتني أعَتِّل بهالأغراض لحديث ما استقرينا بدار حماي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَتَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَتِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَتِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

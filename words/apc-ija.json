@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-ija",
+  "rasm": "إجى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "إِجَى",
+      "pos": "verb",
+      "root": "ج ي ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "come",
+            "arb": "يَأتي"
+          },
+          "note": {
+            "eng": "Wrong/Used by some children; No command verb"
+          },
+          "examples": [
+            {
+              "text": "اقلُط بسرعة قبل ما تيجي سيارة"
+            },
+            {
+              "text": "هئِّيت باجي عندك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "إِجَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "إِيجِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:إجى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

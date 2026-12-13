@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "slug": "arz-ela",
+  "rasm": "على",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَى",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "on",
+            "deu": "auf"
+          },
+          "examples": [
+            {
+              "text": "الكِتَابْ عَالطَّرَبَيزَة.",
+              "tr": {
+                "eng": "The book is on the table.",
+                "deu": "Das Buch liegt auf dem Tisch."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to; towards",
+            "deu": "zu; nach; in Richtung zu…; in; auf"
+          },
+          "examples": [
+            {
+              "text": "مَاشِي عَلَة فَينْ؟ رَايِحْ فَرَحْ وَاحِدْ زِمِيلِي.",
+              "tr": {
+                "eng": "Where are you going? - I am going to the wedding of a friend of mine.",
+                "deu": "Wohin gehst du? - Ich gehe zur Hochzeitsfeier eines Freundes von mir."
+              }
+            },
+            {
+              "text": "حَنْطِيرْ عَلَة مَصْرْ بُكْرَة.",
+              "tr": {
+                "eng": "We will fly to Cairo tomorrow."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "for",
+            "deu": "für"
+          },
+          "examples": [
+            {
+              "text": "العَمَلْ دَا صَعْبْ عَلَيهْ.",
+              "tr": {
+                "eng": "This work is difficult for him."
+              }
+            },
+            {
+              "text": "العَرَبِيَّة دِي غَلْيَة عَلَيَّة.",
+              "tr": {
+                "eng": "The car is too expensive for me."
+              }
+            },
+            {
+              "text": "الفُسْتَانْ طَوِيلْ عَلَيهَة.",
+              "tr": {
+                "eng": "The dress is too long for her."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "about; concerning"
+          },
+          "examples": [
+            {
+              "text": "كُنْتْ مِكَلِّمُو عَلَة عُضْوِيِّءَ الحِزْبْ.",
+              "tr": {
+                "eng": "I was talking to him about membership in the party."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "like; according to"
+          },
+          "examples": [
+            {
+              "text": "عَلَة كِدَة مِشْ حَيِشْتَغَلْ.",
+              "tr": {
+                "eng": "Like this it will not work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕala",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ع ل ي"
+    },
+    {
+      "form": "عِلِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get higher"
+          }
+        }
+      ],
+      "ipa": "ʕili",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِلِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "عَالِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-shrb-2",
+  "rasm": "شرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give so. to drink; to water",
+            "deu": "zu trinken geben; tränken",
+            "spa": "dar de beber; regar"
+          }
+        }
+      ],
+      "ipa": "ʃarrab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَرِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِرِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drink",
+            "deu": "trinken",
+            "spa": "beber"
+          }
+        },
+        {
+          "def": {
+            "eng": "to smoke (cigarette)",
+            "deu": "rauchen (Zigarette)",
+            "spa": "fumar (un cigarro)"
+          }
+        }
+      ],
+      "ipa": "ʃəreb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِرِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْرَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِرْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "drinking",
+            "deu": "Trinken",
+            "spa": "acción de beber"
+          }
+        }
+      ],
+      "ipa": "ʃərb",
+      "root": "ش ر ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.sharrab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

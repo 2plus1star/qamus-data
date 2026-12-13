@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ejaja",
+  "rasm": "عجاجة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عجاجة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..عجاجة..بفتح العين والجيم..تعني في مدينة سطيف الجزائرية..زوابع الغبار..\nوهي مذكورة في الشعر الجاهلي للحارث بن حلزة. بكسر الحاء واللام وفتح الزاي مشددة...\nوهي مذكورة عند من شرحوا شعره بنفس المعنى المذكور ..أي الغبار."
+          },
+          "examples": [
+            {
+              "text": "نقول ..اليوم نهار عجاج.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عجاجة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

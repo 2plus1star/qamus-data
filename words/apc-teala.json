@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-teala",
+  "rasm": "تعالى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَالَى",
+      "pos": "verb",
+      "root": "ع ل و",
+      "senses": [
+        {
+          "def": {
+            "eng": "act arrogantly",
+            "arb": "يَتَكبَّر"
+          },
+          "examples": [
+            {
+              "text": "من وهو شب وهو بيِتْعالَى عالناس عشان شقفة المصنع اللي ورثه عن أبوه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَالَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَالَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَالَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعالى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "slug": "arb-bed-3",
+  "rasm": "بعد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَّدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remove"
+          }
+        },
+        {
+          "def": {
+            "eng": "to banish; to exile"
+          }
+        }
+      ],
+      "ipa": "baʕʕada",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَّدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبَعِّدُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَعْدَ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "after; nach"
+          }
+        },
+        {
+          "def": {
+            "eng": "in addition to; beside"
+          }
+        }
+      ],
+      "ipa": "baʕda",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ع د"
+    },
+    {
+      "form": "بَعْدُ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "(not) yet",
+            "deu": "noch (nicht)"
+          }
+        }
+      ],
+      "ipa": "baʕdu",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ب ع د"
+    },
+    {
+      "form": "بَعُدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be distant (from); to be far away (from)",
+            "deu": "entfernt sein (von)"
+          }
+        }
+      ],
+      "ipa": "baʕuda",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعُدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْعُدُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بُعْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "remoteness; farness"
+          }
+        },
+        {
+          "def": {
+            "eng": "distance; interval"
+          }
+        },
+        {
+          "def": {
+            "eng": "dimension"
+          }
+        }
+      ],
+      "ipa": "buʕd",
+      "root": "ب ع د",
+      "noun": {
+        "plural": "أَبْعَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.baccada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

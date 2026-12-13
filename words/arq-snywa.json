@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-snywa",
+  "rasm": "سنيوة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سنيوة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "صينية أو طبق كبير .أصل الكلمة فارسي\nفي بعض المناطق في الشرق الجزائري يقال: سِینِي .\nالجمع: سْنَاوِي / سْنِيوَاتْ."
+          },
+          "examples": [
+            {
+              "text": "سْنِيوَة تَاعْ الڨَاطُو : صينية الحلوى ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سنيوة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

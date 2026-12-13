@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thdrs",
+  "rasm": "تهضرس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَهَضْرَس",
+      "pos": "verb",
+      "root": "ه ض ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "waddle down",
+            "arb": "يتمايل"
+          },
+          "examples": [
+            {
+              "text": "شايفين كيف حبيبي بِيتْهَضْرَس هَضْرَسِة؟ اسم الله عليه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَهَضْرَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَهَضْرَس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتَهَضْرَس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تهضرس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-asher",
+  "rasm": "أشعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَشْعَر",
+      "pos": "verb",
+      "root": "ش ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb feel; write poetry; recite poetry",
+            "arb": "يُشْعِر؛ يكتب شِعِر؛ يلقي شِعِر"
+          },
+          "examples": [
+            {
+              "text": "اِشْعِر ياخوي شو وراك أنت أصلا غير إِنك تِشْعِر وتغني"
+            },
+            {
+              "text": "ما أشْعَرته بفرق المستوى اللي بيننا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَشْعَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْعِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْعِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أشعر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

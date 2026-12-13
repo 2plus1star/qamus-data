@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-fqs",
+  "rasm": "فقس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَقَّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break open (eggs; melon; pumpkin)",
+            "deu": "aufschlagen (Ei); aufhauen (Melone; Kürbis); aufhacken",
+            "fra": "casser (oef; melon; potiron); éclore"
+          }
+        }
+      ],
+      "ipa": "faqqas",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ق س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَقَّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَقَّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْقَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "j-m (l-) ein Auge ausquetschen; ein Ei aufschlagen"
+          }
+        }
+      ],
+      "ipa": "fqas",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ق س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْقَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْقِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 341 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.faqqas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-awsa",
+  "rasm": "أوصى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَوْصَى",
+      "pos": "verb",
+      "root": "و ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "recommend",
+            "arb": "يوصِي"
+          },
+          "examples": [
+            {
+              "text": "بعد المناقشة اللجنة أوْصَت بشوية تعديلات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَوْصَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوصِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوصِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أوصى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

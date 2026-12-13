@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-qtl",
+  "rasm": "قتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَتِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "killing; murder",
+            "arb": "قَتْل"
+          },
+          "examples": [
+            {
+              "text": "صارت جريمة قَتِل قبل يومين ببيتا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَتَل",
+      "pos": "verb",
+      "root": "ق ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "kill; murder; hit; beat sb severely",
+            "arb": "يَقْتَل؛ يَضْرِب ضَرْب عنيف"
+          },
+          "examples": [
+            {
+              "text": "أبوي قَتَلني امبارح عشان شافني بتوتوت مع ابن الجيران من الشباك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَتَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْتُل، يُقْتُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْتُل، اُقْتُل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَتَّل",
+      "pos": "verb",
+      "root": "ق ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "kill",
+            "arb": "يَقْتُل"
+          },
+          "examples": [
+            {
+              "text": "دخلوا اليهود عالقرية وقَتَّلوا النساء والأطفال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَتَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَتِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَتِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

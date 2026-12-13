@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-elash-lash",
+  "rasm": "علاش لاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "علاش لاش",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "علاش تعني: لماذا\nاو تعني : لهذا السبب"
+          },
+          "examples": [
+            {
+              "text": "علاش ماجيتيش لبارح ؟ : لماذا لم تأت البارحة؟\nكنت مريض هادشي علاش : لقد كنت مريضا هذا هو السبب"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:علاش لاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

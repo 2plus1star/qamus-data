@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alhwawya-alhwawy",
+  "rasm": "الهواوية الهواوي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الهواوية الهواوي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري يعني : كذّاب, لا أمان له.\nمن الهوى, أي شخص يتبع أهواءه ولا أمان له."
+          },
+          "examples": [
+            {
+              "text": "السْيَّدْ هَاذَا هْوَاوِي مَا تَامْنُوشْ بْزَّافْ = هاذا الشخص كاذب لا تصدقه."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الهواوية الهواوي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

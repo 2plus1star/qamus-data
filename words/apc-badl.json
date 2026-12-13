@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-badl",
+  "rasm": "بادل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَادَل",
+      "pos": "verb",
+      "root": "ب د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "reciprocate",
+            "arb": "يُبادِل"
+          },
+          "examples": [
+            {
+              "text": "هو ما بيبادِلني نفس المشاعر عشان هيك أنا طلبت الطلاق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَادَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَادِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَادِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بادل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

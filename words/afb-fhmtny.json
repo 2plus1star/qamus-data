@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "afb-fhmtny",
+  "rasm": "فهمتني",
+  "dialects": [
+    "afb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فهمتني",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "did you understand me"
+          },
+          "note": {
+            "eng": "Gulf inquiry"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فهمتني؟",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "Did you understand me?"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "واش فهمتيني",
+        "واش فهمتيني؟"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "فهمت عليي"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "هل فهمتني",
+        "هل فهمتني؟"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "afb:فهمتني",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-qht",
+  "rasm": "قحط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَحِط",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ح ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "arid; the state of having no luxurious stuff; the state of having no food or water"
+          },
+          "examples": [
+            {
+              "text": "الوضع عنا بالمعهد قَحِط فش لا أكل ولا شرب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَحَّط",
+      "pos": "verb",
+      "root": "ق ح ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "إِذهب من هنا"
+          },
+          "note": {
+            "eng": "Source: الضفة الغربية"
+          },
+          "examples": [
+            {
+              "text": "ما بدنا مشاكل يالله قحط من هون"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "puncture; cut; lacerate"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَحَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَحِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَحِّط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَحَط",
+      "pos": "verb",
+      "root": "ق ح ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "remove sth by continuous rubbing using a sharp tool or nail; scrape sth off"
+          },
+          "examples": [
+            {
+              "text": "اِقْحَطيه بأظافرك عادي بيروح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَحَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْحَط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْحَط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قحط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

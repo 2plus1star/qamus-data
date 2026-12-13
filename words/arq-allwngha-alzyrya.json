@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-allwngha-alzyrya",
+  "rasm": "اللونغة الزيرية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اللونغة الزيرية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "اللونغة الزيرية هو مصطلح يستعمله الجزائريون لوصف اللغة الجزائرية المعيارية الأكاديمية التي بدأت تتشكل حديثا من مزيج قواعد و معاجم اللهجات الجزائرية المختلفة ( التارقية ، الدارجة الشمالية ، الشاوية ، القبايلية ، الدارجة الصحراوية ، المزابية ، الشلحية ، الكورانجية الخ ... ) إضافة إلى مزيج اللغات الأخرى ( البونية ، الرومانية ، العثمانية ، الاسبانية و الفرنسية )"
+          },
+          "examples": [
+            {
+              "text": "ارواح تلمد التاجرومة ناللونغة الزيرية دوكا"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اللونغة الزيرية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

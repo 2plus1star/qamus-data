@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "arz-jrb",
+  "rasm": "جرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "scabies; mange",
+            "deu": "Krätze; Räude"
+          }
+        }
+      ],
+      "ipa": "garˤab",
+      "root": "ج ر ب"
+    },
+    {
+      "form": "جَرَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to try; to test"
+          },
+          "examples": [
+            {
+              "text": "جَرَّبْ حَظَّكْ!",
+              "tr": {
+                "eng": "Try your luck!"
+              }
+            },
+            {
+              "text": "بَفَكَّرْ أَبِيعْ الوَرْشَة وَجَرَّبْ حَظِّي فِالتِّجَارَة.",
+              "tr": {
+                "eng": "I am thinking of selling the workshop to try my luck in commerce.",
+                "deu": "Ich denke darüber nach den Betrieb zu verkaufen; um mein Glück im Handel zu versuchen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garˤrˤab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَرَّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جِرِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become shabby; to be mangy"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fade"
+          }
+        }
+      ],
+      "ipa": "girib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِرِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.garab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

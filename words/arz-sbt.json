@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "arz-sbt",
+  "rasm": "سبت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبَتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prove",
+            "deu": "beweisen"
+          },
+          "examples": [
+            {
+              "text": "مِشْ حَيِئْدَرْ يِسْبِءَ كَلَامُو.",
+              "tr": {
+                "eng": "He won’t be able to prove what he said.",
+                "deu": "Er wird nicht beweisen können; was er gesagt hat."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to write down; to record"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be proved; to become clear"
+          }
+        }
+      ],
+      "ipa": "sabat",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ث ب ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبَتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْبِتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَبَتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "basket"
+          },
+          "examples": [
+            {
+              "text": "يِحْفَظُو العَيشْ فِئَوْعِيَة زَيّ المِشَنَّة وِالمَآطِفْ وِالأُفَفْ وِالسّبِتَّة.",
+              "tr": {
+                "eng": "They keep the bread in containers such as breadbaskets, palm-fronds baskets, big baskets, and cane baskets."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sabat",
+      "noun": {
+        "plural": "اِسْبِتَة"
+      }
+    },
+    {
+      "form": "سِبِتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remain in place; to be fixed; to stay"
+          }
+        }
+      ],
+      "ipa": "sibit",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ث ب ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِبِتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْبَتْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "ثَابِتْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sabat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

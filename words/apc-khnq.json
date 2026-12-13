@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-khnq",
+  "rasm": "خنق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَنِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ن ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "suffocating sb"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَنَق",
+      "pos": "verb",
+      "root": "خ ن ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "suffocate; strangle; frustrate",
+            "arb": "يَخْنُق؛ يُحبِط"
+          },
+          "examples": [
+            {
+              "text": "أقسم بالله خَنَقْني بالتعقيد والتزمت تبعه."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَنَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْنُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْنُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خنق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

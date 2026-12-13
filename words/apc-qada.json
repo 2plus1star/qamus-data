@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-qada",
+  "rasm": "قاضى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاضَى",
+      "pos": "verb",
+      "root": "ق ض ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "file a lawsuit against sb"
+          },
+          "examples": [
+            {
+              "text": "جارتها هددتني انها تقاضِيني في حال صار لابنها شي كاينة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاضَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَاضِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَاضِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاضى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

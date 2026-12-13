@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-fet",
+  "rasm": "فعط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَعَط",
+      "pos": "verb",
+      "root": "ف ع ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away; jump",
+            "arb": "يَهْرُب؛ يَقْفِز"
+          },
+          "examples": [
+            {
+              "text": "أول ما شاف جيب الجيش فَعَط بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَعَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْعَط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْعَط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فعط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

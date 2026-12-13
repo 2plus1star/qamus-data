@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "aeb-skr-2",
+  "rasm": "سكر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get drunk sb.",
+            "deu": "j-n betrunken machen",
+            "fra": "rendre ivre"
+          }
+        }
+      ],
+      "ipa": "sakkir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَكِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْكِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get drunk; to get hammered",
+            "deu": "sich betrinken; sich besaufen; betrunken werden",
+            "fra": "devenir ivre; s’enivrer; se soûler"
+          }
+        }
+      ],
+      "ipa": "skir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْكِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكِرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سُكُّرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sugar",
+            "deu": "Zucker",
+            "fra": "sucre"
+          }
+        }
+      ],
+      "ipa": "sukkurˤ",
+      "root": "س ك ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 85, p. 515 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sakkir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

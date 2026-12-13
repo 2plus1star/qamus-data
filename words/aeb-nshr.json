@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-nshr",
+  "rasm": "نشر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْشَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to publish; to edit; to spread",
+            "deu": "veröffentlichen; herausgeben; verbreiten",
+            "fra": "publier; propager"
+          }
+        },
+        {
+          "def": {
+            "eng": "to hang to dry",
+            "deu": "zum Trocknen ausbreiten bzw. aufhängen",
+            "fra": "étendre pour sécher"
+          }
+        }
+      ],
+      "ipa": "nʃarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ش ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْشَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْشُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nshar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

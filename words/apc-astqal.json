@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astqal",
+  "rasm": "استقال",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَقَال",
+      "pos": "verb",
+      "root": "ق ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "resign",
+            "arb": "يَسْتَقِيل"
+          },
+          "examples": [
+            {
+              "text": "ناوي أسْتَقِيل مع نهاية السنة هاي عشان أتفرَّغ لولادي وعيلتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَقَال",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَقِيل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَقِيل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استقال",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

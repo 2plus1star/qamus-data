@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-kfta",
+  "rasm": "كفتة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كفتة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني :\n1-اللحم المفروم المتبّل الذي يستعمل للطبخ كحشو في الدُولْمَة أو يُطبخ على شكل كريات للقلي أو تضاف الى المرق مثل المثَوَّمْ.\n2- نوع من الحلويات الجزائرية مصنوع و محشوّ بعجين من اللوز (كَفْتَة اللُّوزْ) .\nالكلمة من اللغة التركية : köfte . و هي أكلة تركية أساسها اللحم المفروم المتبل."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كفتة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

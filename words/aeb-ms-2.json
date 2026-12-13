@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-ms-2",
+  "rasm": "مص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَصّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suck",
+            "deu": "saugen; lutschen",
+            "fra": "téter; sucer"
+          }
+        }
+      ],
+      "ipa": "masˤsˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ص ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَصّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمُصّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 51, p. 149, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.mass_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

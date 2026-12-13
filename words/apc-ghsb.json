@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-ghsb",
+  "rasm": "غصب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَصِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "by force",
+            "arb": "بالقوَّة"
+          },
+          "examples": [
+            {
+              "text": "بدك تيجي عالعرس غَصِب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَصَب",
+      "pos": "verb",
+      "root": "غ ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "force; compell",
+            "arb": "يُجْبِر"
+          },
+          "examples": [
+            {
+              "text": "تِغْصِبوش عشي خليه براحته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَصَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْصِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْصِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَصَّب",
+      "pos": "verb",
+      "root": "غ ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "force; compell; coerce",
+            "arb": "يُجْبِر بالاكراه"
+          },
+          "examples": [
+            {
+              "text": "غَصِّب عحالك تشربها كلها تراها مفيدة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَصَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَصِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَصِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غصب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

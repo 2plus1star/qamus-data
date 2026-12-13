@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ya-dra",
+  "rasm": "يا درا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يا درا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية للتساؤل و الإستفهام بمعنى : يا ترى ! أو يا هل ترى!\nتستعمل أيضا للتمنى و الرجاء بمعنى : علّ و عسّى."
+          },
+          "examples": [
+            {
+              "text": "عَنْدَهْ يُومِينْ مَا بَانْشْ, يَا دْرَا وَاشْ كَايَنْ = لم يظهر منذ يومين, يا ترى ماذا حدث له !\nيَا دْرَا وِينْ رَايَحْ بْ هَاذْ العَقْلِيَة = يا ترى أين سيصل بطريقة تفكيره هذه !\nالغَالِي رَاحْ, يَا دْرَا ايلَا مَازَال مَتْفَكَرّْنَا ! = غاب عنّا الغالي, عساه لم ينسانا!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يا درا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

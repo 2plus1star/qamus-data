@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-sal",
+  "rasm": "سأل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَأَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ask (about)",
+            "deu": "fragen (nach)"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة حَدّ يِسْأَلْ عَنُّو، اِدِّينِي خَبَرْ!",
+              "tr": {
+                "eng": "If somebody inquires about him, let me know!"
+              }
+            },
+            {
+              "text": "العَسْكَرِي سَأَلْهَة عَلَة الحَدْسَة لِّي حَصَلِتْ.",
+              "tr": {
+                "eng": "The officer asked her about the accident that had happened."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saʔal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ء ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَأَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْأَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sa0al_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

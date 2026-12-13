@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-khwl",
+  "rasm": "خول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَوَل",
+      "pos": "verb",
+      "root": "خ و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "confound",
+            "arb": "يُحَيِّر"
+          },
+          "examples": [
+            {
+              "text": "يازم خَوَلْني من الصبح رايح جاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْوِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْوِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَوَّل",
+      "pos": "verb",
+      "root": "خ و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "entitle; authorize",
+            "arb": "يُخَوِّل"
+          },
+          "examples": [
+            {
+              "text": "شهادته خَوَّلته انه يفتح مركز أبحاث بالضفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَوِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَوِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "arz-bal",
+  "rasm": "بال",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mind; memory"
+          },
+          "examples": [
+            {
+              "text": "مِشْ عَرْفَة اِزَّايْ رَاحِءَ عَنْ بَالِي الفِكْرَة دِي.",
+              "tr": {
+                "eng": "I don't know how I missed that idea."
+              }
+            },
+            {
+              "text": "دِي حَاجَة مَجَتْشْ عَلَة بَالِي.",
+              "tr": {
+                "eng": "This is something that I have never thought of."
+              }
+            },
+            {
+              "text": "لَازِمْ تِطَوِّلْ بَالَكْ.",
+              "tr": {
+                "eng": "You have to be patient."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːl"
+    },
+    {
+      "form": "بَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to urinate; to piss; to make water"
+          }
+        }
+      ],
+      "ipa": "baːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

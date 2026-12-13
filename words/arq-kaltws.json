@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kaltws",
+  "rasm": "كالتوس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كالتوس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كَالِيتُوسْ شجرة أوكالبتوس و هي التسمية أيضاً للمدينة الجزائرية كَالِيتُوسْ نسبة لكثرة هذه الأشجار فيها. تعرفُ في الجزائر باستعمالها الطبي لمعالجة نزلة البرد عبر نقعها في الماء واستنشاق البخار الصاعد."
+          },
+          "examples": [
+            {
+              "text": "رَاهُو ضَارْبْنِي الهْوَا، لُوكَانْ غِيرْ جِيبْلِي شْوِيَّا كَالِيتُوسْ.\n(عندي نزلة برد، يا ليت لو تجلب لي شوية أوراق أوكالبتوس.)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كالتوس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

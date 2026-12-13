@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-maly",
+  "rasm": "مالي",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَالِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "es ist Flut"
+          }
+        }
+      ],
+      "ipa": "maːli",
+      "root": "م ل ي"
+    },
+    {
+      "form": "مَّالِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "people",
+            "deu": "Leute",
+            "fra": "gens"
+          }
+        }
+      ],
+      "ipa": "mmaːli",
+      "pos_note": {
+        "eng": "plural noun"
+      },
+      "root": "و ل ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 519 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 587 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maali_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

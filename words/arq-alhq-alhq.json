@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alhq-alhq",
+  "rasm": "الحق الحق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الحق الحق",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"الحَقّْ الحَقّْ \" هي عبارة بالجزائرية تعني : بكل صدق, بكل صراحة, بدون لف و دوران.\nصيغة أخرى : \"الصَّحْ الصَّحْ\"."
+          },
+          "examples": [
+            {
+              "text": "نْقُولَّكْ الحَقّْ الحَقّْ , حَالْتَكْ مَارَاهِيشْ تَعْجَبْ = أصدقك القول, وضعك لا يبشّر بالخير."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الحق الحق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

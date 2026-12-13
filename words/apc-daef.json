@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-daef",
+  "rasm": "ضاعف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَاعَف",
+      "pos": "verb",
+      "root": "ض ع ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "double",
+            "arb": "يُضاعِف"
+          },
+          "examples": [
+            {
+              "text": "المعلم عرض علي انه يضاعِف شهريتي مقابل إِني أضل عندهم متخيل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَاعَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَاعِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَاعِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضاعف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

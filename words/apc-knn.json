@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-knn",
+  "rasm": "كنن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَنَّن",
+      "pos": "verb",
+      "root": "ك ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "married sb's son off; have a son's wife"
+          },
+          "examples": [
+            {
+              "text": "ديري بالك أنا كَنَّنت عبكير. جوزت ابني وأنا عمري 40"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَنَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَنِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَنِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كنن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

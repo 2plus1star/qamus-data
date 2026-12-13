@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-hwj",
+  "rasm": "حوج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوَّج",
+      "pos": "verb",
+      "root": "ح و ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb need; do shopping and buy important stuff for home"
+          },
+          "examples": [
+            {
+              "text": "بدي أحوِّج شوية أغراض للدّار"
+            },
+            {
+              "text": "أنت حَوَّجتني لغيرك وخليتني أركض ورا اللي بيسوى واللي مابيسوى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوَّج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَوِّج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَوِّج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حوج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

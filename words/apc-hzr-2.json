@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hzr-2",
+  "rasm": "حظر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَظِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ظ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "block",
+            "arb": "حَظْر"
+          },
+          "examples": [
+            {
+              "text": "ان شاء الله بس ينفك الحَظِر بخبرك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَظَر",
+      "pos": "verb",
+      "root": "ح ظ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "block; forbid",
+            "arb": "يَحْظِر"
+          },
+          "examples": [
+            {
+              "text": "حَظَروني الكلاب اللي عالفيس من التعليق عشان بضل أعلق عموضوع الشيخ جراح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَظَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْظُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْظُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حظر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

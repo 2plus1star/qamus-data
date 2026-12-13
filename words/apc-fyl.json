@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-fyl",
+  "rasm": "فيل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَيَّل",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "put papers in a file"
+          },
+          "note": {
+            "eng": "English loan-word"
+          },
+          "examples": [
+            {
+              "text": "خلي أحمد يفَيِّللي هالأوراق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَيِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَيِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَيَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "file",
+            "arb": "ملف"
+          },
+          "note": {
+            "eng": "English loan-word"
+          },
+          "examples": [
+            {
+              "text": "ضل علي آخر فَيَل من هالمجموعة وبكرة ان شاء الله بكمل المجموعة الثانية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فِيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "elephant",
+            "arb": "فِيل"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "فِيلَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فيل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

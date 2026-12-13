@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khyama",
+  "rasm": "خيامة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خيامة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى الكوزينة أو المطبخ ومكان الاكل وهي كلمة تستخدم عند كبار السن عامة"
+          },
+          "examples": [
+            {
+              "text": "عندكم خيامة لوكس بمعنى عنكم مطبخ جميل وفخم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خيامة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

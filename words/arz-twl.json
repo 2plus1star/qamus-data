@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "arz-twl",
+  "rasm": "طول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lengthen; to stretch"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِطَوِّلْ بَالَكْ.",
+              "tr": {
+                "eng": "You have to be patient."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤawwil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَوِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طُولْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "length; height",
+            "deu": "Länge; Höhe"
+          },
+          "examples": [
+            {
+              "text": "طُولُو نَفْسْ طُولَكْ.",
+              "tr": {
+                "eng": "He is as tall as you."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤuːl",
+      "root": "ط و ل",
+      "noun": {
+        "plural": "اَطْوَالْ"
+      }
+    },
+    {
+      "form": "طُولْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "during the complete"
+          },
+          "examples": [
+            {
+              "text": "فِضِلْ هِنَاكْ طُولْ النَّهَارْ.",
+              "tr": {
+                "eng": "He stayed there all day."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤuːl",
+      "pos_note": {
+        "eng": "conjunction"
+      }
+    },
+    {
+      "form": "طُولْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "during all"
+          },
+          "examples": [
+            {
+              "text": "فِضِلْ هِنَاكْ طُولْ النَّهَارْ.",
+              "tr": {
+                "eng": "He stayed there all day."
+              }
+            },
+            {
+              "text": "وِهُوَّة عَنْدُو تِسَعْ سِنِينْ جَتْلُو أَوِّلْ نَوبِءَ رَبْوْ وِفِضِلْ عَايِشْ بِيهْ طُولْ عُمْرُو لِحَدّ مَا مَاتْ.",
+              "tr": {
+                "eng": "When he was 9 years old, he had his first asthma attack and lived with it his whole life until he died."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤuːl",
+      "pos_note": {
+        "eng": "preposition"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tawwil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

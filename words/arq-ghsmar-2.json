@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghsmar-2",
+  "rasm": "غصمار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غصمار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عظم الذقن او الفك السفلي . الجمع : غْصَامْرْ.\nالكلمة من الامازيغية : Ɣusmar (بالتِفِينَاغْ : ⵖⵓⵙⵎⴰⵔ) تنطق : غْسْمَارْ ، و هي كلمة مركبة من جزئين : Iɣes إِيغْسْ و تعني العظم ، و Amar أَمَارْ التي تعني اللحية او الذقن."
+          },
+          "examples": [
+            {
+              "text": "طَاحْ عْلَى وْجْهُو غُصْمَارُو تْكْسَّرْ = سقط على وجهه فكسر عظام الفك ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غصمار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "slug": "arz-emr",
+  "rasm": "عمر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let prosper"
+          }
+        },
+        {
+          "def": {
+            "eng": "to repair"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fill; to load"
+          }
+        },
+        {
+          "def": {
+            "eng": "to last; to remain functioning"
+          },
+          "examples": [
+            {
+              "text": "خَلِّي بَالِكْ عَشَانْ تِعَمَّرْ مَعَاكِي الغَسَّالَة.",
+              "tr": {
+                "eng": "Take care to keep your washing machine for a long time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕammarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَمَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِمِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prosper; to flourish"
+          }
+        }
+      ],
+      "ipa": "ʕimir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِمِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "عَامِرْ"
+        }
+      }
+    },
+    {
+      "form": "عُمَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Omar"
+          }
+        }
+      ],
+      "ipa": "ʕumarˤ",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ع م ر"
+    },
+    {
+      "form": "عُمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "age"
+          },
+          "examples": [
+            {
+              "text": "عُمْرُو كَامْ( سَنَة)؟",
+              "tr": {
+                "eng": "How old is he?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "life"
+          },
+          "examples": [
+            {
+              "text": "ضَيَّعْتْ سِنِينْ مِنْ عُمْرِي بِدُونْ أَيّ فَيْدَة.",
+              "tr": {
+                "eng": "I squandered years of my life to no avail."
+              }
+            },
+            {
+              "text": "فِيهْ نَاسْ تُصْمُلْ مَعَاكْ العُمْرْ كُلُّو.",
+              "tr": {
+                "eng": "Some people stay with you for a lifetime."
+              }
+            },
+            {
+              "text": "عُمْرْ الشَّئِي بَئِي.",
+              "tr": {
+                "eng": "Bad weeds grow tall.; The life of the wicked lasts long.",
+                "deu": "Unkraut vergeht nicht."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "ever; never",
+            "deu": "jemals; niemals"
+          },
+          "examples": [
+            {
+              "text": "عُمْرِي مَرُحْتْ هْنَاكْ.",
+              "tr": {
+                "eng": "I have never gone there."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕumr",
+      "root": "ع م ر",
+      "noun": {
+        "plural": "اَعْمَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cammar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-nqt",
+  "rasm": "نقط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cover with spots",
+            "deu": "tröpfeln"
+          }
+        },
+        {
+          "def": {
+            "eng": "to drip"
+          }
+        }
+      ],
+      "ipa": "naʔʔatˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ق ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَقَّطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.na_at_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-lt-2",
+  "rasm": "لط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَطّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "hitting; wearing make up"
+          },
+          "examples": [
+            {
+              "text": "والله خدي تعب من كثر اللَّط"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَطّ",
+      "pos": "verb",
+      "root": "ل ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; kiss; wear make-up",
+            "arb": "يضرب؛ يبوس"
+          },
+          "examples": [
+            {
+              "text": "لما بتلُطُّه بصير يعيط"
+            },
+            {
+              "text": "لُطي وتغندري يختي شو راك غير اللط"
+            },
+            {
+              "text": "مسكين أبوه لَطُّه مية مرة بس عالفاضي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلُطّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لُطّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

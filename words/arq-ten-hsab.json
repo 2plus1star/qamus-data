@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ten-hsab",
+  "rasm": "طعن حساب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طعن حساب",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "طعن حساب أدخل رمز التأكيد عني الأن يتابع تبديل الملف الشخصي"
+          },
+          "examples": [
+            {
+              "text": "لا مواضيع امثلة تشعيبيه"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طعن حساب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

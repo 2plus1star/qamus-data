@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-ahl",
+  "rasm": "أهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَهِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "family; relatives",
+            "arb": "عائِلَة؛ أَقارِب"
+          },
+          "examples": [
+            {
+              "text": "يختي أنت مالكيش أَهِل يسألوا عنِّك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَهَالِي"
+      }
+    },
+    {
+      "form": "أَهَّل",
+      "pos": "verb",
+      "root": "ء ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "welcome sb by saying \"2 a h l a n\" (welcome)"
+          },
+          "examples": [
+            {
+              "text": "وأنا بقول ليش أول ما شافني صار يأهِّل فيني هيك. قلت أكيد بده مصلحة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يأَهِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَهِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

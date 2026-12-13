@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "apc-shtb",
+  "rasm": "شطب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَطِب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ش ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "crazy; brainless",
+            "arb": "مجنون أو بدون عقل"
+          },
+          "examples": [
+            {
+              "text": "جوزها شَطِب عالأخير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَطَب",
+      "pos": "verb",
+      "root": "ش ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "cross sth out; smash sth completely"
+          },
+          "examples": [
+            {
+              "text": "اشْطُب اسمي مش رح أقدر أطلع معكم عرحلة القدس يوم الجمعة بنت حماي جاي عندي من زيتا"
+            },
+            {
+              "text": "شَطَبلي السيارة ابن الحرام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْطُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْطُب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَطَّب",
+      "pos": "verb",
+      "root": "ش ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "finish off; finish work on; deform; bruise sb's face"
+          },
+          "examples": [
+            {
+              "text": "هددها إنه يشَطِّبلها وجهها بالكامل"
+            },
+            {
+              "text": "شَطَّبنا الشقق كلهن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَطِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَطِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شطب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

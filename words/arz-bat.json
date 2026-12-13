@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-bat",
+  "rasm": "بات",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spend the night; to stay over; übernachten",
+            "deu": "über Nacht bleiben"
+          },
+          "examples": [
+            {
+              "text": "مَكَنِتْشْ فِيهْ لُكَنْضَاتْ، بَاتُو عَنْدِنَة.",
+              "tr": {
+                "eng": "There were no hotels, they stayed with us overnight."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be stale; to be old"
+          },
+          "examples": [
+            {
+              "text": "كَلُو شْوَيِّءَ عَيشْ، بَسّ كَانْ بَايِتْ.",
+              "tr": {
+                "eng": "They ate some bread, but it was old."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ي ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَاتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

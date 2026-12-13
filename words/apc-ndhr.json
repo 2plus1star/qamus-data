@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-ndhr",
+  "rasm": "نذر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَذِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of making an oath to perform any act of worship as a promise; oath; vow"
+          },
+          "examples": [
+            {
+              "text": "علي نَذِر ولازم أوفي فيه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَذَر",
+      "pos": "verb",
+      "root": "ن ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make an oath to perform any act of worship as a promise; vow; dedicate"
+          },
+          "examples": [
+            {
+              "text": "بحبش المرة اللي بتنْذُر حياتها كلها لزوجها وولادها وتنسى حالها"
+            },
+            {
+              "text": "نذرت اني أذبح خروف وأوزعه عالمحتاجين إِن نجح ابني عمر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَذَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْذِر، يُنْذُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْذُر، اُنْذُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نذر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-asdr",
+  "rasm": "اصدر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَصْدَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to publish",
+            "deu": "veröffentlichen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to issue"
+          },
+          "examples": [
+            {
+              "text": "الوِلَيَاتْ المُتَّحِدَة رَفَضِءَ اِصْدَارْ تَأْشِيرَة لِاللَاعِبَة.",
+              "tr": {
+                "eng": "The United ṣtates refused to issue a visa to the player."
+              }
+            },
+            {
+              "text": "أَدِّمُو طَلَبْ بِئِصْدَارْ أَنُونْ يِخَلِّي النُّبَلَة وِرِجَالْ الدِّينْ يِدْفَعُو ضَرَايِبْ زَيّ النَّاسْ التَّنْيَة.",
+              "tr": {
+                "eng": "They petitioned for a law to make the nobles and clergy pay taxes like other people."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔasˤdar",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ص د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَصْدَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْدِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.asdar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

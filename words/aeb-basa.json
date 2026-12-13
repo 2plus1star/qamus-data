@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-basa",
+  "rasm": "باصى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاصَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be taken to court; to be put on trial; to be condemned/sentenced to a certain penalty/punishment; to be imprisoned",
+            "deu": "vor Gericht kommen; zu e-r Strafe veruteilt werden; eingesperrt werden",
+            "fra": "passer au tribunal; passer devant la justice; être condamné à une peine; être emprisonné"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get sb. into trouble",
+            "deu": "j-n in Schwierigkeiten bringen",
+            "fra": "mettre qn. dans le pétrin"
+          }
+        }
+      ],
+      "ipa": "bˤaːsˤa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ب ص ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاصَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَاصِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

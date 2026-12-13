@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-wda",
+  "rasm": "ودى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَدَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take; to convey; to send"
+          },
+          "examples": [
+            {
+              "text": "وَدُّوهْ غُرْفِءَ العَمَلِيَّاتْ.",
+              "tr": {
+                "eng": "They took him to the operating theatre."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wadda",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء د ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَدَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَدِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wadda_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

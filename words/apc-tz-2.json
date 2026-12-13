@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-tz-2",
+  "rasm": "طز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طُزّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ط ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "so what!"
+          },
+          "examples": [
+            {
+              "text": "طُزْ! ولا حركلي ساكِن هالخبر!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَزّ",
+      "pos": "verb",
+      "root": "ط ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "inject; sting; give birth; deliver; have babies; get stuck (ball); give birth to a baby"
+          },
+          "examples": [
+            {
+              "text": "بدي أوخذك للدكتور أخليه يطُزك ابرة"
+            },
+            {
+              "text": "وعد غير أسملك بدنها وأخليها تطُزُّه للولد من أول صوت"
+            },
+            {
+              "text": "إِمي قالتلي \"طُزيلك 10 ولاد ورا بعض اشي بيطلع مليح واشي بيطلع عاطل\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطُزّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طُزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-frz-2",
+  "rasm": "فرز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فْرِزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grade; to sort (out)",
+            "deu": "sortieren; einsortieren; aussortieren",
+            "fra": "trier; faire le tri"
+          }
+        }
+      ],
+      "ipa": "friz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْرِزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.friz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

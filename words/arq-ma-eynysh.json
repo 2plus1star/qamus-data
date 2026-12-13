@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ma-eynysh",
+  "rasm": "ما عينيش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ما عينيش",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الدارجة الجزائرية تعني : ليس في نيتي, لا أنوي ."
+          },
+          "examples": [
+            {
+              "text": "مَا نْجِيشْ بَكْرِي, مَا عَيْنِيشْ نَبْقَى نَتْلَاوَحْ حَتَى يَفَتْحُو السْطَادْ = لن آتي باكرا, ليس في نيتي البقاء متسكعا حتى موعد المقابلة."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ما عينيش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

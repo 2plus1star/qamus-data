@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-dakh",
+  "rasm": "داخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَاخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to feel dizzy; to get giddy",
+            "deu": "schwindlig werden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to have a bad time; to experience difficulties"
+          }
+        }
+      ],
+      "ipa": "daːx",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د و خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَاخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدُوخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "slug": "arq-khrty-khwrwtw",
+  "rasm": "خرطي خوروطو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خرطي خوروطو",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "خُرْطِي او خُورُوطُو = هراء ، كذب ، كلام عار من الصحة\nالفعل يُخْرْطْ = يكذب ، خُرَّاطْ = كَذَّابْ\nاصل الكلمة تركي : خوراطة باللغة العثمانية (التركية القديمة) هي المزاح .\nالجزائر كانت ايالة عثمانية من 1515م الى 1830م (315 سنة)"
+          },
+          "examples": [
+            {
+              "text": "الهَدْرَة هَاذِي غِيرْ خُرْطِي فِي خُرْطِي = هاذا الكلام كله كذب و هراء"
+            }
+          ]
+        },
+        {
+          "def": {
+            "arb": "كذب و كلام عار من الصحة ."
+          },
+          "examples": [
+            {
+              "text": "الهَدْرَا هادي غِيرْ خرطي في خرطي : هاذا الكلام كذب ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خرطي خوروطو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-nbz",
+  "rasm": "نبز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبْزْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "humiliations",
+            "deu": "Beleidigungen",
+            "fra": "vexations"
+          }
+        }
+      ],
+      "ipa": "nabz",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ن ب ز",
+      "noun": {
+        "plural": "نَبْزَاتْ"
+      }
+    },
+    {
+      "form": "نْبِزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to offend sb.",
+            "deu": "j-n beleidigen; j-n kränken",
+            "fra": "vexer qn."
+          }
+        }
+      ],
+      "ipa": "nbiz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ب ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْبِزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nabz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

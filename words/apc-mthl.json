@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-mthl",
+  "rasm": "مثل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِثِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ث ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "like; as"
+          },
+          "examples": [
+            {
+              "text": "وجهك مِثِل الصرماية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَثَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ث ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "saying; proverb"
+          },
+          "examples": [
+            {
+              "text": "شو حافظ أمْثال عن الصداقة؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَمْثَال"
+      }
+    },
+    {
+      "form": "مَثَّل",
+      "pos": "verb",
+      "root": "م ث ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "act; pretend",
+            "arb": "يُمَثِّل"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَثَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَثِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَثِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مثل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

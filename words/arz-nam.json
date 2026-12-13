@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-nam",
+  "rasm": "نام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sleep",
+            "deu": "schlafen"
+          },
+          "examples": [
+            {
+              "text": "تِعِبْتْ كْتِيرْ وِلَازِمْ أَنَامْ.",
+              "tr": {
+                "eng": "I got very tired and have to sleep."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَامْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

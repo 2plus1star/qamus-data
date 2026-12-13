@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sar",
+  "rasm": "سار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَار",
+      "pos": "verb",
+      "root": "س ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "go; proceed",
+            "arb": "يَسِير"
+          },
+          "examples": [
+            {
+              "text": "الحمدلله كل الأمور سارَت بشكل جيد مع انه مش كثير مبسوطين بالنتيجة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسِير",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِير"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

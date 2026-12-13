@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ql-wallh",
+  "rasm": "قل والله",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قل والله",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تقال اذا سمعت خبر محزن او سئ ف الشخص يقول قل والله"
+          },
+          "examples": [
+            {
+              "text": "اسمع يا صاحبي ابن خالتي مات الله يرحمه\nقل والله مات"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قل والله",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "arz-qam",
+  "rasm": "قام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stand up",
+            "deu": "aufstehen; aufheben; losfahren"
+          }
+        }
+      ],
+      "ipa": "ʔaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقُومْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to raise; to lift"
+          }
+        }
+      ],
+      "ipa": "ʔaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقِيمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

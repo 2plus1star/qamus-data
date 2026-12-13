@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-rdy-2",
+  "rasm": "رضي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِضِي",
+      "pos": "verb",
+      "root": "ر ض ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "be satisfied; agree to do sth",
+            "arb": "يَرْضَى؛ يوافِق على"
+          },
+          "examples": [
+            {
+              "text": "خطيبي راسه يابس بعرف انه مش رح يِرْضَى أطلع معكم نأرجِل"
+            },
+            {
+              "text": "الحمدلله إِنه رِضِي عني أخيراً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِضِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْضَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْضَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رضي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

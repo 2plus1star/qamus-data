@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-qla-3",
+  "rasm": "قلا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fry; to deep-fry",
+            "deu": "(in einer Pfanne) braten; frittieren",
+            "fra": "frire; faire frire"
+          }
+        }
+      ],
+      "ipa": "qlaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qlaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

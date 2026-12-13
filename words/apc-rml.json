@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-rml",
+  "rasm": "رمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sand",
+            "arb": "رِمال"
+          },
+          "note": {
+            "eng": "Mass Nouns"
+          },
+          "examples": [
+            {
+              "text": "دخل بالمشاية البيت تعبى رَمِل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَمَّل",
+      "pos": "verb",
+      "root": "ر م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb widowed",
+            "arb": "يجعل شخص أرمل"
+          },
+          "examples": [
+            {
+              "text": "الله يْرَملك يا آية!"
+            },
+            {
+              "text": "يارب رَمِّل نسوانهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَمِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

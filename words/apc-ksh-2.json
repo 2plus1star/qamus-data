@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-ksh-2",
+  "rasm": "كش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِشّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ك ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "checkmate!"
+          },
+          "examples": [
+            {
+              "text": "كِش عليك!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَشّ",
+      "pos": "verb",
+      "root": "ك ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "shrink; flinch; feel scared; feel disguested; take umbrage at sth; swat; drive the flies away"
+          },
+          "examples": [
+            {
+              "text": "خليه يكِش الذبانه اللي هون سطحتني"
+            },
+            {
+              "text": "كِش الذبانة الذبانة هاي اللي عالمشاوي"
+            },
+            {
+              "text": "لمّا فات عالدار كَشِّلي بدني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكِشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كِشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

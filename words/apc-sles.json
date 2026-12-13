@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sles",
+  "rasm": "سلعس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلْعَس",
+      "pos": "verb",
+      "root": "س ل ع س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose a lot of weight",
+            "arb": "يَخسر الكثير من الوزن"
+          },
+          "examples": [
+            {
+              "text": "مالك سَلْعَست هيك يا أخوي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلْعَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلْعِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلْعِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلعس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

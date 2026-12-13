@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-asteml",
+  "rasm": "استعمل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَعْمِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to use; to employ",
+            "deu": "verwenden"
+          },
+          "examples": [
+            {
+              "text": "المَوْسْ هِيَّة جِهَازْ الاِدْخَالْ فِالكُمْبِيُوتَرْ بِتُسْتَعْمَلْ بِاليَدّ عَشَانْ تِئَشَّرْ بِيهَة فِالوَجْهَة الرُّسُمِيَّة.",
+              "tr": {
+                "eng": "The mouse is an input device on a computer that is used by hand to point with it in the graphical interface."
+              }
+            },
+            {
+              "text": "كَانُو الفَرَعْنَة يِسْتَعْمِلُو الصَّبْرْ فِي تَحْنِيطْ المَيِّتِينْ.",
+              "tr": {
+                "eng": "The pharaos used aloe in embalming the dead."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaʕmil",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَعْمِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَعْمِلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِسْتَعَمِلْ",
+          "اسم الفاعل": "مِسْتَعَمِلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istacmil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

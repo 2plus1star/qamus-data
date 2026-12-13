@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-shr-2",
+  "rasm": "سهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "staying up late"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سِهِر",
+      "pos": "verb",
+      "root": "س ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "stay up late",
+            "arb": "يَسْهَر"
+          },
+          "examples": [
+            {
+              "text": "اِسْهَر طول الليل أنو سائل عنك أو قلقان بامتحانك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِهِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْهَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْهَر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَهَّر",
+      "pos": "verb",
+      "root": "س ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb stay up late (causative)",
+            "arb": "يُسَهِّر"
+          },
+          "examples": [
+            {
+              "text": "سَهَّرني للفجر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَهِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَهِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سهر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

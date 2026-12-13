@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jabr",
+  "rasm": "جابر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَابَر",
+      "pos": "verb",
+      "root": "ج ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "tolerate pain and pretend that everything is OK",
+            "arb": "يَتَحَمَّل الألم ويتظاهر بأن كل شيء على ما يرام"
+          },
+          "examples": [
+            {
+              "text": "ضله يجابِر عحاله عبين ما طاح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَابَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَابِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَابِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جابر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

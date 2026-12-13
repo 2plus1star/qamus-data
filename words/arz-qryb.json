@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-qryb",
+  "rasm": "قريب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرِيبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "relative",
+            "deu": "Verwandte(rI"
+          }
+        }
+      ],
+      "ipa": "ʔariːb",
+      "root": "ق ر ب",
+      "noun": {
+        "plural": "قَرَايِبْ"
+      }
+    },
+    {
+      "form": "قُرَيِّبْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "near",
+            "deu": "nah"
+          },
+          "examples": [
+            {
+              "text": "النَّايْتْكِلَبّ أُرَيِّبْ مِنْ اِكُّرْنِيشْ.",
+              "tr": {
+                "eng": "The night club is near the esplanade."
+              }
+            },
+            {
+              "text": "الدُّخَّانْ الأُرَيِّبْ يِعْمِي.",
+              "tr": {
+                "eng": "It is dangerous to get too close/involved.",
+                "deu": "Es ist nicht gut; etwas zu Nahe an sich heranzulassen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "soon; in the near future"
+          },
+          "examples": [
+            {
+              "text": "حَتْشُوفُو أُرَيِّبْ؟",
+              "tr": {
+                "eng": "Will you see him any time soon?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔurˤajjib",
+      "root": "ق ر ب",
+      "noun": {
+        "plural": "قُرَيِّبِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qariib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

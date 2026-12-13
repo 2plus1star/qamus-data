@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yarbk",
+  "rasm": "ياربك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ياربك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"ياربك\" يا هي كلمة جزائرية وهي تدل على شخص\nاصابه ذهول برؤية او سماع شيئ ما !!"
+          },
+          "examples": [
+            {
+              "text": "\"ياربك جامي شفت حمار كيما نتا\"\n\"ياربك عندها واحد ترمة\""
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ياربك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dkhasa",
+  "rasm": "دخاصة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دخاصة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "وقح او لايحترم حدود الغير"
+          },
+          "examples": [
+            {
+              "text": "هو: اعطيني 10.000دج نرَدّهالك كيما نسلك **= اعطيني 10.000دج ساُعيدها عندما احصل على الأجر\nانت: ايَّا تحرك بركا بلا دخاصة **= اذهب بعيدا لا تتعدا حدودك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دخاصة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

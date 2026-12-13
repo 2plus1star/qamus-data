@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-msaefa",
+  "rasm": "مساعفة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مساعفة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : الحِلم, التسامح و التغاضي عن الأخطاء, المرونة في التعامل مع الآخرين.\nو الفعل هو : يْسَاعَفْ, أي يتسامح و يتغاضى عن الأخطاء. مرادفه : يْسَايَسْ.\nو بَالمْسَاعْفَة تعني : برويّة, بتفهّم. مرادفها : بَالسْيَاسَة."
+          },
+          "examples": [
+            {
+              "text": "كَايَنْ غَاشِي تَاعْ دَبْزَة مَاشِي تَاعْ مْسَاعْفَة = هناك أشخاص لا ينفع معهم الحِلم ولا تصلح معهم إلّا لغة العنف."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مساعفة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

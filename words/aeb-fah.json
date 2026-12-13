@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-fah",
+  "rasm": "فاح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to permeate; to spread (smell); to spread one's aroma",
+            "deu": "sich verbreiten (Geruch); sein Aroma verbreiten",
+            "fra": "se répandre (odeur); répandre son arôme"
+          }
+        }
+      ],
+      "ipa": "faːħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفُوحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَّاحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "smell; perfume; spice(s)",
+            "deu": "Geruch; Parfum; Gewürz(e)",
+            "fra": "odeur; parfum; épice(s)"
+          }
+        }
+      ],
+      "ipa": "ffaːħ",
+      "pos_note": {
+        "eng": "plural noun"
+      },
+      "root": "ف و ح",
+      "noun": {
+        "plural": "فَّاحَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 100, p. 190, p. 524, p. 540, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.faah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

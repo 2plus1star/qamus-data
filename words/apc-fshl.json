@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-fshl",
+  "rasm": "فشل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَشَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ش ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "failure"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فِشِل",
+      "pos": "verb",
+      "root": "ف ش ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "fail",
+            "arb": "يَفْشَل"
+          },
+          "examples": [
+            {
+              "text": "فْشِلت بتربايتكم عشلن هيك طلعتوا هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِشِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْشَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْشَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَشَّل",
+      "pos": "verb",
+      "root": "ف ش ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth fail; fail sth; disappoint; embarrass"
+          },
+          "examples": [
+            {
+              "text": "والله شارب قهوة عند دار أبو تحسين بس مابدي أفِّشلك وهي كما بشرب عندكم"
+            },
+            {
+              "text": "هو اللي فَشَّل المشروع بغباؤه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَشَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَشِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَشِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فشل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

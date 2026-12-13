@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-braka",
+  "rasm": "براكة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "براكة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى كوخ أو تطلق ايضا على المحلات الصغيرة المتنقلة التي تغلق بواسطة قفل .\nمن الإسبانية : barraca"
+          },
+          "examples": [
+            {
+              "text": "سَاكْنْ فْبَرَّاكَة : يسكن في كوخ .\nدَارْ* بَرَّاكَة وْ رَاهْ يْبِيعْ : إفتتح متجرا متنقلا و هو الان يمارس التجارة.\n(الدال و الراء في دَارْ مخففتين)\nدْرْنَا سَهْرَا فِي بَرَّاكَة مْرَنِكَا (أغنية راي جزائرية مشهورة من أداء الشاب صحراي و الشابة فضيلة) ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:براكة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

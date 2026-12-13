@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "apc-nzl-2",
+  "rasm": "نزل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَزَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let s.o. off; to drop s.o. (at)",
+            "deu": "j-n- aussteigen lassen",
+            "spa": "hacer que alguien baje"
+          }
+        },
+        {
+          "def": {
+            "eng": "to loose (weight)",
+            "deu": "abnehmen (Gewicht)",
+            "spa": "perder (peso)"
+          }
+        }
+      ],
+      "ipa": "nazzal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَزَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَزِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نِزِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go down; to descend; to get off; to dismount",
+            "deu": "hinuntergehen; hinabgehen; aussteigen; absteigen",
+            "spa": "bajar"
+          }
+        }
+      ],
+      "ipa": "nəzel",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِزِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْزِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000669",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

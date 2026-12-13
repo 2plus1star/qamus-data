@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-mrabt",
+  "rasm": "مرابط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مرابط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني : زاهد, ناسك, متصوّف .\nاشتقت الكلمة من المرابطين, و هم فرع من بربر صنهاجة تعود اصولهم الى بلاد شنقيط (موريطانيا حاليا), أسسوا حركة دينية بين موريطانيا و السينغال امتدت لتصبح دولة دينية قائمة على الزهد و التديّن و حكمت جزءا من بلاد المغرب و الاندلس و افريقيا الغربية.\nدام حكمهم حوالي 90 سنة, منها 50 سنة في الأندلس, و كانت عاصمتهم مدينة ازوكي في موريطانيا ثم مراكش في المغرب الاقصى ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مرابط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

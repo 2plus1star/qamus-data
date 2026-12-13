@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-nak",
+  "rasm": "ناك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to copulate; to fuck",
+            "deu": "beschlafen (Frau; vulgär); ficken; copuler; baiser"
+          }
+        }
+      ],
+      "ipa": "naːk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ي ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنِيكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naak_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

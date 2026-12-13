@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-jra-2",
+  "rasm": "جرى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shed; to cause to flow",
+            "deu": "vergießen; fließen lassen",
+            "fra": "faire couler"
+          }
+        }
+      ],
+      "ipa": "ʒarra",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجَرِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zharra_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

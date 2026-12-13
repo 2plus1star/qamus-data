@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-wskh",
+  "rasm": "وسخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِسِخ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "dirty; filthy",
+            "arb": "قَذِر"
+          },
+          "examples": [
+            {
+              "text": "أنت واحد وِسِخ أصلا ورح أفرجيك كيف تتربى من اول وجديد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَسَخ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "garbage; filth; dirt",
+            "arb": "قاذورات"
+          },
+          "examples": [
+            {
+              "text": "الكَوّاش عنا بنلم فيه القش والوسخ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَسَّخ",
+      "pos": "verb",
+      "root": "و س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "dirty; spoil"
+          },
+          "examples": [
+            {
+              "text": "كل بس توسِّخش وراك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَسِّخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَسِّخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وسخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

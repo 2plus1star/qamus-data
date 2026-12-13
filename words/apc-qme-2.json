@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-qme-2",
+  "rasm": "قمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَمَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to oppress",
+            "deu": "unterdrücken",
+            "spa": "oprimir"
+          }
+        }
+      ],
+      "ipa": "qamaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَمَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْمَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَمْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppression",
+            "deu": "Unterdrückung",
+            "spa": "opresión"
+          }
+        }
+      ],
+      "ipa": "qamʕ",
+      "root": "ق م ع"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.qamac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

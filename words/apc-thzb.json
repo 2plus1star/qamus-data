@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thzb",
+  "rasm": "تحزب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَزَّب",
+      "pos": "verb",
+      "root": "ح ز ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "take sides; be biased",
+            "arb": "يَتَحيَّز"
+          },
+          "examples": [
+            {
+              "text": "وقتها هو تْحَزَّب لجماعة روابي وطقَّع للكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَزَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَزَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَزَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحزب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

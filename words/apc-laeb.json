@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-laeb",
+  "rasm": "لاعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاعَب",
+      "pos": "verb",
+      "root": "ل ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "play with; know how to deal with sb properly"
+          },
+          "examples": [
+            {
+              "text": "الزلمة لازم تعرفي تلاعبيه مش تهاجميه وتنكدي عليه عيشته يا هبلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاعَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَاعِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَاعِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَاعِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ل ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "playing"
+          },
+          "examples": [
+            {
+              "text": "مش لاعِب كثير أنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَاعِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "player; athlete"
+          },
+          "examples": [
+            {
+              "text": "كل لَعِّيبِة الفريق من مخيم الفارعة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "لَعِّيبِة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

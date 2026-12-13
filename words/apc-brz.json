@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-brz",
+  "rasm": "برز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَز",
+      "pos": "verb",
+      "root": "ب ر ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "emerge; become salient",
+            "arb": "يَبْرُز"
+          },
+          "examples": [
+            {
+              "text": "هو شاطر وشغيل ورح يِبْرُز بمجاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرُز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْرُز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:برز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

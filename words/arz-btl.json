@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-btl",
+  "rasm": "بطل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَطَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hero; champion",
+            "deu": "Held; Champion"
+          }
+        }
+      ],
+      "ipa": "batˤal",
+      "root": "ب ط ل",
+      "noun": {
+        "plural": "اَبْطَالْ"
+      }
+    },
+    {
+      "form": "بَطَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop",
+            "deu": "stoppen; zum Stehen bringen; aufhören"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مِشْ عَاوِزْ يِبَطَّلْ السَّجَايِرْ.",
+              "tr": {
+                "eng": "He does not want to stop smoking."
+              }
+            },
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "batˤtˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ط ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَطَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَطَّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.batal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

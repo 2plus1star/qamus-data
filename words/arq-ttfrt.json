@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ttfrt",
+  "rasm": "تطفرت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تطفرت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها: ضاعت الفرصة، لا رجعة في ذلك، انقضى الأمر.\nأصلها:\nفصيحة: من طَفَّره يُطَفِّرُ تَطْفيراً. يقال: طَفَّرَهُ أي جعله طَفْرَاناً بلا مال [أي أنه قد أفلس] (قاموس المعاني)؛ من طفَرَ يَطفِر طَفْرًا وطُفورًا. يقال: طفَر الشَّيءَ أي قفز من فوقه وتخطّاه إلى ما وراءه (قاموس المعاني)؛ وطَفَرَ الحائطَ: وَثَبَه إِلى ما وراءه (لسان العرب). فالجذر طفر يفيد الإفلاس والتخطي الذي يقترب من المعنى الدارج له."
+          },
+          "examples": [
+            {
+              "text": "تْطَفِّرَت، مَا عَنْدَكْ مَا تْدِيرْ.\nانقضى الأمر، لا يمكنك القيام بأي شيء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تطفرت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

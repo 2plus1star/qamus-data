@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-shlh",
+  "rasm": "شلح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَلِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "taking off",
+            "arb": "خَلْع"
+          },
+          "examples": [
+            {
+              "text": "شَلْح الأواعي عنده مش بالساهل فخلاص لبسه اياها فوق أواعيه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شِلِح",
+      "pos": "verb",
+      "root": "ش ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "take off",
+            "arb": "يَخْلَع"
+          },
+          "examples": [
+            {
+              "text": "اشْلَح الجاكيت نصيحة عشان كمان شوي الدنيا رح تحمى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِلِح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْلَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْلَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَلَّح",
+      "pos": "verb",
+      "root": "ش ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb take off clothes or shoes (causative)"
+          },
+          "examples": [
+            {
+              "text": "بحبش أشَلِّح حدا من رجله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَلَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَلِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَلِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شلح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

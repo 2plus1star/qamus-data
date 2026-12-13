@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "aeb-wsa",
+  "rasm": "وصى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to recommend",
+            "deu": "empfehlen",
+            "fra": "recommander"
+          }
+        },
+        {
+          "def": {
+            "eng": "to charge with; to put in charge of; to ask (sb.) to take care of",
+            "deu": "beauftragen mit; die Verantwortung übertragen für; (j-n) bitten; sich zu kümmern um",
+            "fra": "charger de; demander (à qn.) de s'occuper de"
+          }
+        },
+        {
+          "def": {
+            "eng": "to warn",
+            "deu": "warnen",
+            "fra": "avertir"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ص ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَصِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wassa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

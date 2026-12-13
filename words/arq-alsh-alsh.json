@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alsh-alsh",
+  "rasm": "الصح الصح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الصح الصح",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"الصَّحْ الصَّحْ\" هي عبارة بالجزائرية تعني : بصدق, بصراحة, بدون لف و دوران.\nصيغة أخرى : \"الحَقّْ الحَقّْ \"."
+          },
+          "examples": [
+            {
+              "text": "قُولّلي الصَّحْ الصَّحْ, شْكُونْ كَسَّرْ التَّاقَة ؟ = أصدقني القول, من كسر النافذة ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الصح الصح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

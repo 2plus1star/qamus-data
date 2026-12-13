@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-lhth",
+  "rasm": "لهث",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لْهِثْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pant; to gasp",
+            "deu": "keuchen; hecheln",
+            "fra": "haleter; panteler"
+          }
+        }
+      ],
+      "ipa": "lhiθ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ه ث",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْهِثْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْهِثْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 102, p. 130, p. 161 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lhit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

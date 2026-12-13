@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-shet",
+  "rasm": "شعط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعَط",
+      "pos": "verb",
+      "root": "ش ع ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "taste hot; cause tongue burn; brown sth; get an electrical shock",
+            "arb": "يحرق اللسان؛ يحمِّر؛ يصاب بصدمة كهربائية"
+          },
+          "examples": [
+            {
+              "text": "شَعَطَتْنِي الكهربا وأنا صغير"
+            },
+            {
+              "text": "اشعط الجاجة شوي بحبها مقرمشة"
+            },
+            {
+              "text": "شعطه بالقداحة على أصبعه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْعَط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْعَط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شعط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-whl",
+  "rasm": "وحل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَحِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "mudd",
+            "arb": "وَحْل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "وَحَل",
+      "pos": "verb",
+      "root": "و ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "entangle sb; embroil",
+            "arb": "يورِّط شخص"
+          },
+          "examples": [
+            {
+              "text": "انتو بدكن توحلوني؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَحَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوحِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوحِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَحَّل",
+      "pos": "verb",
+      "root": "و ح ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stain sth with mud; make troubles and have a bad reputation; be entangled; be embroiled",
+            "arb": "يلطِّخ بالوحل؛ يتسبب بمشاكل ويكون له سمعة سيئة؛ يتورَّط"
+          },
+          "examples": [
+            {
+              "text": "وين مايروح بيوَحِّل بطل حدا بده يشغله عنده من سمعته اللي زي الزفت"
+            },
+            {
+              "text": "فات عالدار بالبوت ووَحَّل الصالة"
+            },
+            {
+              "text": "بعد ما وَحَّل بشغله هيك أنو بده يرضى يوظفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَحَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَحِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَحِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وحل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

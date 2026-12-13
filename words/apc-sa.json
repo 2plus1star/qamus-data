@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sa",
+  "rasm": "ساء",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاء",
+      "pos": "verb",
+      "root": "س و ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "worsen; aggravate",
+            "arb": "يَسُوء"
+          },
+          "examples": [
+            {
+              "text": "لما يبلِّش الوضع يسُوء اسحب حالك وارجع لعنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاء",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسُوء",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سُوء"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ساء",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

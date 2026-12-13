@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-dq",
+  "rasm": "دق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "the core of the olive which is used for heating as an alternative to charcoal",
+            "arb": "نواة حبة الزيتون وتستخدم للتدفئة كبديل عن الفحم"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "knocking",
+            "arb": "طَرْق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَقّ",
+      "pos": "verb",
+      "root": "د ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "knock; ring; grind; be pedantic about sth; nitpick; beat; hit; devour",
+            "arb": "يَطْرُق؛ يَرِن؛ يتصيَّد الأخطاء؛ يضرب؛ يلتهم"
+          },
+          "examples": [
+            {
+              "text": "روح دُق عأخوك الباب شوف ماله تأخر"
+            },
+            {
+              "text": "يعني بِيدُق بشغلات وبترك المهم"
+            },
+            {
+              "text": "أنا دَقِّيت بالدوالي والكوسا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدُقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دُقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

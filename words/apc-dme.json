@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-dme",
+  "rasm": "دمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَمِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "tears",
+            "arb": "دَمْع"
+          },
+          "note": {
+            "eng": "uncountable"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَمَع",
+      "pos": "verb",
+      "root": "د م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "shed tears",
+            "arb": "يَدْمَع"
+          },
+          "examples": [
+            {
+              "text": "يختي اِدْمَعي عرجل بيستاهل مش خيخة زي هذا"
+            },
+            {
+              "text": "دَمَعت عيني أقسم بالله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْمَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْمَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَمَّع",
+      "pos": "verb",
+      "root": "د م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "shed tears",
+            "arb": "يَدْمَع"
+          },
+          "examples": [
+            {
+              "text": "بتدَمِّع زي النساوين ولا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَمِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

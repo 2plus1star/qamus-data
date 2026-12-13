@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-mne-2",
+  "rasm": "منع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prevent (sb from st)",
+            "deu": "abhalten (j-n von etwas)"
+          }
+        }
+      ],
+      "ipa": "manaʕa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ن ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَمْنَعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.manaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

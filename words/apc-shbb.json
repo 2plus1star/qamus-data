@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shbb",
+  "rasm": "شبب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَبَّب",
+      "pos": "verb",
+      "root": "ش ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "play the Shababa flute",
+            "arb": "يعزف على آلة الشَّبّابِة الموسيقية"
+          },
+          "examples": [
+            {
+              "text": "أنت بتعرف تشَبِّب زي أبوك؟ والله أبوك بقى معلِّم شَبّابِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَبَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَبِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَبِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شبب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

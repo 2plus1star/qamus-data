@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-jhl",
+  "rasm": "جهل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَهْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ignorance",
+            "deu": "Unwissenheit; Ignoranz",
+            "fra": "ignorance"
+          }
+        }
+      ],
+      "ipa": "ʒahl",
+      "root": "ج ه ل"
+    },
+    {
+      "form": "جْهَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to not know; to be unfamiliar (with); to be ignorant",
+            "deu": "nicht wissen; nicht vertraut sein (mit); unwissend sein",
+            "fra": "ne pas savoir; ne pas être familier (à)"
+          }
+        }
+      ],
+      "ipa": "ʒhal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ه ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْهَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجْهَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhahl_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

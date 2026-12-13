@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-ngz",
+  "rasm": "نڨز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَڨِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jump",
+            "deu": "springen; hüpfen",
+            "fra": "sauter"
+          }
+        }
+      ],
+      "ipa": "naggiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ق ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَڨِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَڨِّزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 78, p. 371 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naggiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

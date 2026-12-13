@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-len",
+  "rasm": "لعن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَعَنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to curse",
+            "deu": "verfluchen"
+          },
+          "examples": [
+            {
+              "text": "لَعَنْ السَّاعَة لِّي تْوَلَدْ فِيهَة.",
+              "tr": {
+                "eng": "He cursed the hour he was born."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "laʕan",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ع ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَعَنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْعَنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lacan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

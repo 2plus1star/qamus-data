@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mwh",
+  "rasm": "موح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "موح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو اكبر ڨمرة و عطاي عرفته الجزائر عبر العصور يتميز بعشقه للقضيب البلاستيكي و يمدها باطل اشكپ"
+          },
+          "examples": [
+            {
+              "text": "يا موح ايا\nاو جا موح النخش"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:موح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qrfs",
+  "rasm": "قرفص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرْفَص",
+      "pos": "verb",
+      "root": "ق ر ف ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "squat",
+            "arb": "يُقَرْفِص"
+          },
+          "examples": [
+            {
+              "text": "سمعت من جارتنا انه مابصير الحامل تقَرْفِص عشان بتطرح بعدين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرْفَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرْفِص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرْفِص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرفص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

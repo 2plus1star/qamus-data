@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "apc-etl-2",
+  "rasm": "عطل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُطُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "failure; malfunction"
+          },
+          "examples": [
+            {
+              "text": "العُطُل بالسقاعة من جوة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَطَّل",
+      "pos": "verb",
+      "root": "ع ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "hold up sth; delay sth; be on break; be on holiday; give sb a break; use black magic to hurt sb (divorce, death, accident, etc)"
+          },
+          "examples": [
+            {
+              "text": "شو رأيك تعَطِّل بكرة بحكم انه فش علينا شغل كثير؟"
+            },
+            {
+              "text": "عَطِّل عليهم الشغل وخليهم يتأخروا بالتسليم"
+            },
+            {
+              "text": "عملت لبناته عَمل عَطَّلت عليهم ولا وحدة فيهن تجوزن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَطَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَطِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَطِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِطِل",
+      "pos": "verb",
+      "root": "ع ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "break down",
+            "arb": "يَعْطَل؛ يَتَعَطَّل عن العمل"
+          },
+          "examples": [
+            {
+              "text": "شوي شوي بلاش ما ييِعْطَل التوكتوك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِطِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْطَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْطَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عطل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

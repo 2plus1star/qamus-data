@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-lwbya",
+  "rasm": "لوبيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لوبيا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فاصوليا (نوع من البقول) . من اللغة الفارسية : لوبيا .\nملاحظة : فاصوليا كلمة تركية الأصل : fasulye ."
+          },
+          "examples": [
+            {
+              "text": "طَبْسِي لُوبْيَا بَالهْرِيسَة = طبق الفاصولياء الحريفة (لاذعة الطعم)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لوبيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-shyk",
+  "rasm": "شيك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِيك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش و ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "barbed wire",
+            "arb": "الأسلاك الشائكة"
+          },
+          "examples": [
+            {
+              "text": "وقع على الشيك وانجرحت ايده"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شِيك",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "elegant",
+            "arb": "أنيق"
+          },
+          "note": {
+            "eng": "loanword"
+          },
+          "examples": [
+            {
+              "text": "طول عمرها لبسها شِيك ومرستق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَيَّك",
+      "pos": "verb",
+      "root": "ش ي ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "check"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شيِّك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَيَّك",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "check",
+            "arb": "يتفحَّص"
+          },
+          "note": {
+            "eng": "English loanword"
+          },
+          "examples": [
+            {
+              "text": "خليني أشيِّك معها وبرجعلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشيِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شيك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

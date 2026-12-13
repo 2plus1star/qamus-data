@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-raz",
+  "rasm": "راظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become calm; to become good/well-behaved",
+            "deu": "ruhig werden; brav werden",
+            "fra": "se calmer; devenir calme; devenir sage"
+          }
+        }
+      ],
+      "ipa": "rˤaːðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر و ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرِيظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raadh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

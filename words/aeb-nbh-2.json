@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-nbh-2",
+  "rasm": "نبح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْبَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bark",
+            "deu": "bellen",
+            "fra": "aboyer"
+          }
+        }
+      ],
+      "ipa": "nbaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ب ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْبَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 62 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nbah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

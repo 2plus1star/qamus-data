@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-atkwn",
+  "rasm": "اتكون",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْكَوِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to consist (in); to be made up (of)"
+          },
+          "examples": [
+            {
+              "text": "بَأْلَاوَة بِتِتْكَوِّنْ مِنْ طَبَآتْ رَئِيئَة مِنْ عَجِينَة وِتِتْحِشِي عَسَلْ وِمُكَسَّرَاتْ زَيّ فُزْدُقْ وِجَوزْ.",
+              "tr": {
+                "eng": "Baqlawa consists of thin layers of dough and is stuffed with honey and nuts such as pistachios and walnuts."
+              }
+            },
+            {
+              "text": "بِيِتْكَوِّنْ اِنَاءْ التَّاجِنْ التَّأْلِيدِي كُلِّيَّنْ مِنْ الطِّينْ التِّئِيلْ اِلِّي يِكُونْ أَحْيَانَنْ مِزَرْكَشْ أَوْ مِزَجِّجْ.",
+              "tr": {
+                "eng": "The traditional tagine pot is made entirely of heavy clay, sometimes decorated or glazed."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itkawwin",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْكَوِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكَوِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itkawwin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

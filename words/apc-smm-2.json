@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-smm-2",
+  "rasm": "صمم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَمَّم",
+      "pos": "verb",
+      "root": "ص م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "design; insist",
+            "arb": "يُصَمِّم"
+          },
+          "examples": [
+            {
+              "text": "ليش صَمَّمِت تيجي علينا لحالك بدون المرة والأولاد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَمَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَمِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَمِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صمم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-erby",
+  "rasm": "عربي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عربي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اللباس التقليدي الليبي الأبيض الطويل مع الفرملة وهي ما يلبس فوق اللباس الطويل والبسكلة وهي القبعة والسروال الواسع قليلا\nوهو مثل الذي يرتديه العريفي هنا : http://www.nawasreh.com/vb/imgcache/4542nawasreh.jpg\nوهنا : http://www.nawasreh.com/vb/imgcache/4540nawasreh.jpg\nوقد يستخدم الجرد وهو قماش يلف به الجسم مثل هنا : http://www.nawasreh.com/vb/imgcache/4544nawasreh.jpg"
+          },
+          "examples": [
+            {
+              "text": "لابس عربي أو لبسة عربية بفتح العين"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عربي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

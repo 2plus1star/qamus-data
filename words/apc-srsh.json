@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-srsh",
+  "rasm": "سرسح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرْسَح",
+      "pos": "verb",
+      "root": "س ر س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "spill",
+            "arb": "يَسْكِب"
+          },
+          "examples": [
+            {
+              "text": "سَرْسَح علي صحن العدس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرْسَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَرْسِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَرْسِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سرسح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

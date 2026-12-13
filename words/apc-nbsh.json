@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-nbsh",
+  "rasm": "نبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "digging sth; searching; open sthing"
+          },
+          "examples": [
+            {
+              "text": "مازهقتيش نَبِش بالماضي أنتِ؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَبَش",
+      "pos": "verb",
+      "root": "ن ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "search; open sth; make sb cry or curse",
+            "arb": "يبحث ويفتش؛ يفتح شي"
+          },
+          "examples": [
+            {
+              "text": "صار يِنْبُش بالشنطة قدام الناس لحد مالقى المبرومة اللي كانت سارقيتها"
+            },
+            {
+              "text": "أنو اللي نَبَشْلنا اياه هلا. والله ولا اشي بيسكته هلا!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْبُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَبَّش",
+      "pos": "verb",
+      "root": "ن ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "search; rummage around",
+            "arb": "يبحث ويفتش"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَبِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَبِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

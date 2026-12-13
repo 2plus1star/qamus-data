@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-shle",
+  "rasm": "شلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَلَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "genitals (males and females)",
+            "arb": "الأعضاء الجنسية (للذكر والأنثى)"
+          },
+          "note": {
+            "eng": "taboo; Source: الخليل > الظاهرية > الرماضين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَلَع",
+      "pos": "verb",
+      "root": "ش ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "twist; sprain; remove",
+            "arb": "يَلْوي؛ يزيد"
+          },
+          "examples": [
+            {
+              "text": "وك دير بالك يِشْلَع ايدك"
+            },
+            {
+              "text": "أقسم بالله عدنه شَلَع قلبي من مكانه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَلَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْلَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْلَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

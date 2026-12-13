@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-kwm",
+  "rasm": "كوم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَوم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "pile",
+            "arb": "كَوْمَة"
+          },
+          "examples": [
+            {
+              "text": "عندي كُوْم غسيل بده تسفيط"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَوَّم",
+      "pos": "verb",
+      "root": "ك و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "heap; amass; gather",
+            "arb": "يُكَوِّم"
+          },
+          "examples": [
+            {
+              "text": "ضله يكَوِّم بهالفلوس لحد ما مات وورثوه الأحفاد وتبرطعوا بفلوسه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَوَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَوِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَوِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كوم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-rq",
+  "rasm": "رق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَقّ",
+      "pos": "verb",
+      "root": "ر ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "evenly flatten the dough; stretch the dough"
+          },
+          "examples": [
+            {
+              "text": "أوَّل ما ترُقِّي العجين بالشوبك ديري شوية زيت"
+            },
+            {
+              "text": "أول شي رُقِّي العجينة مليح بالشوبك وضلك ديري عليها طحين لحديت ما تتماسك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

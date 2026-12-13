@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arb-eam-2",
+  "rasm": "عام",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "year",
+            "deu": "Jahr"
+          }
+        }
+      ],
+      "ipa": "ʕaːm",
+      "root": "ع و م",
+      "noun": {
+        "plural": "أَعْوَامْ"
+      }
+    },
+    {
+      "form": "عَامّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "public",
+            "deu": "öffentlich"
+          }
+        }
+      ],
+      "ipa": "ʕaːmm",
+      "root": "ع م م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.caam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

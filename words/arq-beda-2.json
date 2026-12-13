@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-beda-2",
+  "rasm": "بعدة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بعدة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من قبل , لقد .. (بالإنكليزية : already)\nمرادف : دِيجَا من الفرنسية : déjà ."
+          },
+          "examples": [
+            {
+              "text": "نَعَرْفَهْ بَعْدَة = أنا أعرفه من قبل .\nسَيِّيتْهَا بَعْدَة = لقد جربتها قبلا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بعدة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

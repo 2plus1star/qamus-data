@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arb-alam",
+  "rasm": "الأم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الأم",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "the mother"
+          },
+          "note": {
+            "eng": "Formal term"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "الواليدة"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "الإم",
+        "الماما"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "الوالدة"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "arb:الأم",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rme",
+  "rasm": "رمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمَّع",
+      "pos": "verb",
+      "root": "ر م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "beat sb severely; hit sb severely",
+            "arb": "يضرب شخص أو شيء بقسوة شديدة"
+          },
+          "examples": [
+            {
+              "text": "رَمِّع هالثور خليه يمشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَمِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

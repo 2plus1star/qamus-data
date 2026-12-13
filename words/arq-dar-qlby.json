@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-dar-qlby",
+  "rasm": "دار قلبي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دار قلبي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني : أشعر بالغثيان, أشعر برغبة في التقيؤ ."
+          },
+          "examples": [
+            {
+              "text": "نْعِيفْ الفْرَارَة نْتَاعْ الحْلِيبْ, كِي نْشُوفْهَا يْدُورْ قَلْبِي = أشمئز من الطبقة الفوقية للحليب المغلى, عندما أراها أشعر بالغثيان ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دار قلبي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

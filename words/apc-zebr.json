@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-zebr",
+  "rasm": "زعبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَعْبَر",
+      "pos": "verb",
+      "root": "ز ع ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "yell at sb; speak quickly",
+            "arb": "يصرخ على شخص؛ يتكلم بشكل سريع"
+          },
+          "examples": [
+            {
+              "text": "أخرى شوي بِزَعْبِر وبصير بده يطلع برات الدار"
+            },
+            {
+              "text": "سألته شو صار زعبر وما فهمت اشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَعْبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَعْبِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَعْبِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زعبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

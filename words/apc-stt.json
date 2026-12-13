@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-stt",
+  "rasm": "ستت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَتَّت",
+      "pos": "verb",
+      "root": "س ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "give a woman her due as a feminine creature (usually with the implication of relieving a woman of the necessity of doing tiring tasks by providing servants or appliances)."
+          },
+          "examples": [
+            {
+              "text": "أنا بدِّي زلمة يسَتِّتني مش يحرث علي وأشقى معه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَتَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَتِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَتِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ستت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

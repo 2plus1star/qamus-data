@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-manysh-mna",
+  "rasm": "مانيش منا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مانيش منا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية أصلها : \"مَا رَانِيشْ مَنْ هْنَا\" أي أنني لست من هنا أو لست من هته المنطقة .\nلكن الجزائريين يدغمون الحروف في بعضها فتنطق مَانِيشْ مْنَّا.\nهذه العبارة هي عنوان لأغنية جزائرية قديمة للفنانة نورة الجزائرية إخترقت شهرتها حدود الجزائر نحو دول الجوار و أعادها كثير من مغنييهم الشباب المتطفلين على التراث الجزائري دون ذكر الأصل كالعادة ..."
+          },
+          "examples": [
+            {
+              "text": "مقطع من أغنية نورة الجزائرية الخالدة عن الغربة \"مَانِيشْ مْنَّا\" :\nمَانِيشْ مَنَّا غِيرْ البَابُورْ جَابْنِي = لست من هنا انا مجرد قادم بالباخرة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مانيش منا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

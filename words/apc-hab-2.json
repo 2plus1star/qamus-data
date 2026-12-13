@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hab-2",
+  "rasm": "هاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاب",
+      "pos": "verb",
+      "root": "ه ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be afraid; stand in awe of sth or sb; hold sb in awe"
+          },
+          "examples": [
+            {
+              "text": "مش قصدي إِني بخاف منه لأنه مش منيح أو بخوِّف لا سمح الله. قصدي اني بهابه لأن إِله هيبِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَاب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَاب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

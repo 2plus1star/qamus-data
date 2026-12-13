@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "apc-bld",
+  "rasm": "بلد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular, masculine singular"
+      },
+      "root": "ب ل د",
+      "senses": [
+        {
+          "def": {
+            "eng": "country; village; the market; down town",
+            "arb": "بِلاد؛ قرية؛ السوق/وسط المدينة"
+          },
+          "examples": [
+            {
+              "text": "والله البلد حلوة رح تشتهي تضلك فيها وماتروِّح"
+            },
+            {
+              "text": "البلد حلوة وناسها طيبين"
+            },
+            {
+              "text": "انا هسا طايحة على البلد يعني"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بُلْدَان"
+      }
+    },
+    {
+      "form": "بَلَّد",
+      "pos": "verb",
+      "root": "ب ل د",
+      "senses": [
+        {
+          "def": {
+            "eng": "act sluggishly; does not move",
+            "arb": "يتصرف ببلادة؛ لا يتحرك"
+          },
+          "examples": [
+            {
+              "text": "بعد الأكل هو بَلَّد شوي"
+            },
+            {
+              "text": "مالك بَلَّدِت هيك؟ صاير معك شي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَلِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

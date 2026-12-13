@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-qrn",
+  "rasm": "قرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "century; horn",
+            "arb": "قَرْن"
+          },
+          "examples": [
+            {
+              "text": "صارلي قَرِن بحكيلك تدخلش ببوتك عالسجاد"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "قْرُون"
+      }
+    },
+    {
+      "form": "قَرَن",
+      "pos": "verb",
+      "root": "ق ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "connect; match"
+          },
+          "examples": [
+            {
+              "text": "إِذا بتركز معه بالكلام دايما بيِقْرِن السعادة بالمصاري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْرِن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّن",
+      "pos": "verb",
+      "root": "ق ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "become worldly-wise and hard-bitten"
+          },
+          "examples": [
+            {
+              "text": "أما جوزها قَرَّن منيح بعد السفرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "قَرِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

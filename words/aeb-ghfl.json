@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghfl",
+  "rasm": "غفل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غْفَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "unachtsam sein; nicht aufpassen"
+          }
+        },
+        {
+          "def": {
+            "deu": "nachlässig/schlampig arbeiten"
+          }
+        }
+      ],
+      "ipa": "ɣfal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ف ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غْفَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَغْفِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 335, p. 344 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghfal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-almghrbya",
+  "rasm": "المغربية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "المغربية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "المغربية وصف راقي لعبارة عاهرة"
+          },
+          "examples": [
+            {
+              "text": "جزائري مقيم بفرنسا أراد الزواج بمغربية محجبة وملتزمة.\nالجزائري لوالديه : راني تعرفت على شابة مروكية وراح نتزوج بيها.\nالمغربية لوالدي الجزائري : كونوا هانيين من جهة ولدكم أنا غادة نتهلا ليكم فيه مزيان الرجال دياول فرنسا كلهم قراو حروف رجليا وشكروا ليا الحتون ديالي سخون وحلوى كعب الغزال. وقال رسول الله صلى الله عليه وسلم من ترضوا دينه وخلقه فزوجوه.\nوالدي الجزائري لإبنهم : واش ترضى ولدي يصيروا ولادك ولاد المغربية (ولاد القحبة)."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:المغربية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

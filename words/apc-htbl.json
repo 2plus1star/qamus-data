@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-htbl",
+  "rasm": "هطبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَطْبَل",
+      "pos": "verb",
+      "root": "ه ط ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be available",
+            "arb": "تَوَفَّرَت"
+          },
+          "examples": [
+            {
+              "text": "السنة البندورة هطبلت كثير بالسوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَطْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَطْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَطْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هطبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-matl",
+  "rasm": "ماطل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَاطَل",
+      "pos": "verb",
+      "root": "م ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "procrastinate",
+            "arb": "يُماطِل"
+          },
+          "examples": [
+            {
+              "text": "قلتله يسلمني الشغل كله بكرة فصار يماطِل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَاطَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَاطِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَاطِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ماطل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tefshk",
+  "rasm": "تعفشك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَفْشَك",
+      "pos": "verb",
+      "root": "ع ف ش ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "be in disarray; be messy; be disorganized"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَفْشَك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْعَفْشَك",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "be in disarray; be messy; be disorganized"
+          },
+          "examples": [
+            {
+              "text": "أنا آسفة! ماكانش قصدي إِنه المطبخ يِتْعَفْشَك هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَفْشَك"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَفْشَك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعفشك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

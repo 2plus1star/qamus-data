@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-brz",
+  "rasm": "برز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come into view; to protrude; to jut out; to stand out; to excel"
+          }
+        }
+      ],
+      "ipa": "baraz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبْرُزْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "بَارِزْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baraz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

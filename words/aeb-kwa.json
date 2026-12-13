@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-kwa",
+  "rasm": "كوا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْوَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tattoo; to brand",
+            "deu": "tätowieren; einbrennen",
+            "fra": "tatouer; marquer au fer"
+          }
+        }
+      ],
+      "ipa": "kwaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْوَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kwaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

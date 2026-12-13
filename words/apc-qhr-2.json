@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-qhr-2",
+  "rasm": "قهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَهِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "frustration and grief"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَهَر",
+      "pos": "verb",
+      "root": "ق ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cause frustration and grief"
+          },
+          "examples": [
+            {
+              "text": "حاول يِقْهَر فيني بس فشر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَهَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْهَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْهَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قهر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

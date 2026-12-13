@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khba",
+  "rasm": "خبا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَّا",
+      "pos": "verb",
+      "root": "خ ب ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "hide; conceal",
+            "arb": "خبَّأ"
+          },
+          "examples": [
+            {
+              "text": "خَبِّيها قبل مايجوا إِخوتك ويشوفوها معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَّا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَبِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَبِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خبا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

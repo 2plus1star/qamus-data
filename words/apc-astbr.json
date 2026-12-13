@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astbr",
+  "rasm": "اصطبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِصْطَبَر",
+      "pos": "verb",
+      "root": "ص ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be patient",
+            "arb": "يَصْبِر"
+          },
+          "examples": [
+            {
+              "text": "اِصْطَبِر يازلمة بحكي تلفون استنى علي شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِصْطَبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْطَبِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْطَبِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اصطبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

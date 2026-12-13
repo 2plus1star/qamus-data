@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-frshyta",
+  "rasm": "فرشيطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فرشيطة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "-شوكة\nكلمة مأخوذة أساسا من اللغة الفرنسية fourchette"
+          },
+          "examples": [
+            {
+              "text": "جيب لي فرشيطة (احضر إلي شوكة)\nهاد الفرشيطة ما تنفع لوالو (هذه الشوكة لا تصلح لشيء)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فرشيطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

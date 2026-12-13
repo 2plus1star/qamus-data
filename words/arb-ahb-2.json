@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-ahb-2",
+  "rasm": "أحب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحَبَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to love; to like",
+            "deu": "lieben; gern haben"
+          }
+        }
+      ],
+      "ipa": "ʔaħabba",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ح ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحَبَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحِبُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qahabba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-swlf",
+  "rasm": "سولف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَولَف",
+      "pos": "verb",
+      "root": "س ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "speak; talk; have a chit-chat",
+            "arb": "يَتَكلَّم"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "سولِف زين ولا تقعد تصارِخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَولَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَولِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَولِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سولف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

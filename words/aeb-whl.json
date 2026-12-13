@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-whl",
+  "rasm": "وحل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَحَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wedge; to put someone in a difficult situation",
+            "deu": "stecken bleiben machen; stecken bleiben; einklemmen; in eine schwierige Situation bringen; jem. hineinreiten",
+            "fra": "coincer; bloquer; mettre quelqu’un dans une situation difficile"
+          }
+        }
+      ],
+      "ipa": "waħħal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ح ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَحَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَحَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْحِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get stuck; to get tangled up",
+            "deu": "stecken bleiben; sich verstricken",
+            "fra": "se coincer; s’empêtrer"
+          }
+        }
+      ],
+      "ipa": "wħil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ح ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْحِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوحِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 355 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wahhal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

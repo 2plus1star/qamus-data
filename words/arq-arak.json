@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-arak",
+  "rasm": "ڃاراك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڃاراك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حلوى جزائرية تقليدية أصلها تركي عبارة عن هلال محشي باللوز. (ڃَ تنطق تْشَ)\nالڃَارَاكْ (التْشَارَاكْ) نوعان:\n1- لْعَرْيَانْ : يكون الحربوش ملفوف بشكل مدرج (مثلث من العجين يتم حشوه باللوز و لفه بالدحرجة ثم تشكيل هلال) و يزين سطحه باللوز أوالفستق او الفول السوداني المكسر .\n2- لمْلَبَّسْ : يكون الحربوش املس (مربع من العجين يتم حشوه باللوز ثم لفه بالدحرجة و تشكيل هلال ) عندما ينضج يتم تبليله بماء الزهر و ترميده مرتين في السكر الناعم ليكتسي غطاء ابيض ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ڃاراك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

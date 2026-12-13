@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghrbl",
+  "rasm": "غربل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرْبِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sift; to sieve",
+            "deu": "sieben; durchsieben",
+            "fra": "tamiser; cribler"
+          }
+        }
+      ],
+      "ipa": "ɣarbil",
+      "root": "غ ر ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرْبِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَرْبِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.gharbil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

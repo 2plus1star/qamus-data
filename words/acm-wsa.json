@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "acm-wsa",
+  "rasm": "وصى",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ask for sth.; to order sth.",
+            "deu": "j-m um etw. bitten; etw. bestellen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to advise sb. sth.",
+            "deu": "j-m etw. raten"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ص ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَصِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.wassa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

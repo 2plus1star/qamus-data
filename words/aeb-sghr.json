@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-sghr",
+  "rasm": "صغر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صْغُرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get small(er); to rejuvenate",
+            "deu": "klein(er) werden; jung/jünger werden",
+            "fra": "se rapetisser; devenir jeune; rajeunir"
+          }
+        }
+      ],
+      "ipa": "sˤɣurˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص غ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صْغُرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْغُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صُغْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "childhood",
+            "deu": "Kleinsein; Kindheit",
+            "fra": "enfance"
+          }
+        }
+      ],
+      "ipa": "sˤuɣrˤ",
+      "root": "ص غ ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sghur_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

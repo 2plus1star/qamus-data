@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-eawn-2",
+  "rasm": "عاون",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاوَنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to help (s.b.); to support (s.b.)",
+            "deu": "unterstützen (j-n ); helfen (j-m)"
+          }
+        }
+      ],
+      "ipa": "ʕaːwana",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاوَنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَاوِنُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.caawana_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

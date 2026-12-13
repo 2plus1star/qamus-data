@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-blgh",
+  "rasm": "بلغ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَّغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pass on",
+            "deu": "weitersagen; weiterleiten",
+            "fra": "transmettre"
+          }
+        }
+      ],
+      "ipa": "ballaɣ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ل غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَلَّغْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بْلُغْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reach/hit puberty",
+            "deu": "in die Pubertät kommen",
+            "fra": "atteindre la puberté"
+          }
+        }
+      ],
+      "ipa": "bluɣ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ل غ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْلُغْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبْلُغْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ballagh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

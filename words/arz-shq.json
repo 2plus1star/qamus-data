@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-shq",
+  "rasm": "شق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to split"
+          },
+          "examples": [
+            {
+              "text": "الخَنْزِيرْ هُوَّة حَيَوَانْ سَدْيِي مَشْؤُوؤْ الظِّلْفْ.",
+              "tr": {
+                "eng": "A pig is a cloven-hoofed mammal."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to force"
+          },
+          "examples": [
+            {
+              "text": "الخَلَايَة السَّرَطَنِيَّة بِتُدْخُلْ عَلَة أَنْسِجِءَ السَّدْيْ وِبِتْشُؤّ طَرِئْهَة لِالغُدَدْ اللِمْفَوِيَّة.",
+              "tr": {
+                "eng": "The cancer cells enter breast tissue and make their way to the lymph nodes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaʔʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشُقّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَشْؤُوؤْ",
+          "اسم الفاعل": "شَاقِقْ"
+        }
+      }
+    },
+    {
+      "form": "شَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "split"
+          }
+        }
+      ],
+      "ipa": "ʃaʔʔ",
+      "noun": {
+        "plural": "شُقُوقْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shaqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

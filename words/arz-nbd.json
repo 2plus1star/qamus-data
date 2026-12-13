@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-nbd",
+  "rasm": "نبض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to palpitate; to beat"
+          },
+          "examples": [
+            {
+              "text": "الدُّكْتَورْ جَسّ نَبْضَهَة، أَلْبَهَة كَانْ لِسَّة بِيُنْبُضْ.",
+              "tr": {
+                "eng": "The doctor took her pulse, the heart was still palpitating."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nabadˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ب ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْبُضْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "نَابِضْ"
+        }
+      }
+    },
+    {
+      "form": "نَبْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pulse"
+          },
+          "examples": [
+            {
+              "text": "الدُّكْتَورْ جَسّ نَبْضَهَة، أَلْبَهَة كَانْ لِسَّة بِيُنْبُضْ.",
+              "tr": {
+                "eng": "The doctor took her pulse, the heart was still palpitating."
+              }
+            },
+            {
+              "text": "أَلَّا يْجِسّ النَّبْضْ وِيِعْطِي الدَّوَة.",
+              "tr": {
+                "eng": "God takes the pulse and gives the medicine.; All healing comes from God."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nabdˤ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nabad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

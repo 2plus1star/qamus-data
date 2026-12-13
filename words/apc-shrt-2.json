@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-shrt-2",
+  "rasm": "شرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "term; condition",
+            "arb": "شَرْط"
+          },
+          "examples": [
+            {
+              "text": "ماعنديش شْرُوط كثيرة بس عندي شَرْط بس وهو إِنه إِمك تسكنش معنا"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "شْرُوط"
+      }
+    },
+    {
+      "form": "شَرَط",
+      "pos": "verb",
+      "root": "ش ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "stipulate; tear sth off",
+            "arb": "يَشْتَرِط؛ يُمزِّق"
+          },
+          "examples": [
+            {
+              "text": "اشْرُط زي مابدك. كل شي بتحكي عليه رح ينعمل زي مابدك وزيتدة"
+            },
+            {
+              "text": "مِسِك الخِرْقَة وشرَطْها بالنص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْرُط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شرط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

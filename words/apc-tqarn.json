@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tqarn",
+  "rasm": "تقارن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَارَن",
+      "pos": "verb",
+      "root": "ق ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be compared"
+          },
+          "examples": [
+            {
+              "text": "ما بيِتْقارَن وضع الداخل بوضع القرى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَارَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَارَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَارَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقارن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arb-ahmr-3",
+  "rasm": "احمر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحْمَرُ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "red",
+            "eng": "rot"
+          }
+        }
+      ],
+      "ipa": "ʔaħmaru",
+      "root": "ح م ر",
+      "noun": {
+        "plural": "حُمْرْ"
+      }
+    },
+    {
+      "form": "اِحْمَرَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn red",
+            "deu": "rot werden; erröten"
+          }
+        }
+      ],
+      "ipa": "ʔiħmarra",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "ح م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْمَرَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْمَرُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ahmaru_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

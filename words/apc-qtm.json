@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qtm",
+  "rasm": "قتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَتَّم",
+      "pos": "verb",
+      "root": "ق ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "darken",
+            "arb": "يَجْعل اللون غامِق"
+          },
+          "examples": [
+            {
+              "text": "بس دهنا الغرفة حسيتا قَتَّمت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَتِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَتِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

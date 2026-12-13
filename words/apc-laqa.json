@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-laqa",
+  "rasm": "لاقى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاقَى",
+      "pos": "verb",
+      "root": "ل ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "meet; come across; encounter"
+          },
+          "examples": [
+            {
+              "text": "اتفقت معها ألاقِيها يوم الأربعاء بالسوق"
+            },
+            {
+              "text": "لاقيت بطريقي عقبات كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاقَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَاقِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَاقِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاقى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-lwn",
+  "rasm": "لون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَون",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "colour; type",
+            "arb": "لَوْن؛ نوع"
+          },
+          "examples": [
+            {
+              "text": "اللون اللي بتغنيه هدى هو لون شعبي مش طربي"
+            },
+            {
+              "text": "ألْوان السيارات عنا برام الله محدودة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَلْوَان"
+      }
+    },
+    {
+      "form": "لَوَّن",
+      "pos": "verb",
+      "root": "ل و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "colour; wear coloured clothes (after the death of sb)",
+            "arb": "يُلَوِّن؛ يرتدي ثياب ملوَّنة من بعد وفاة شخص"
+          },
+          "examples": [
+            {
+              "text": "تيجي تلَوِّن معي الأشكال"
+            },
+            {
+              "text": "يادوب لبست أسود أسبوع بعدين لَوَّنت عطول وهلا يخرب بيتها صايرة تلبس لبِس كاشِح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَوِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَوِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

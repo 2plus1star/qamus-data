@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arb-twqf-3",
+  "rasm": "توقف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَوَقَّفَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop",
+            "deu": "stehenbleiben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to quit (s.th.); to cease (s.th.); to stop (doing s.th.)",
+            "deu": "aufhören (etw. zu tun); stehenbleiben; anhalten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to depend (on s.th./s.b.)",
+            "deu": "abhängen (von etw./j-m)"
+          }
+        }
+      ],
+      "ipa": "tawaqqafa",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "و ق ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَوَقَّفَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَوَقَّفُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَوَقُّفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "halt; standstill; pause; stop"
+          }
+        }
+      ],
+      "ipa": "tawaqquf",
+      "root": "و ق ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tawaqqafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

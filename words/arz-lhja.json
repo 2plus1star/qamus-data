@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "arz-lhja",
+  "rasm": "لهجة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَهْجَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dialect",
+            "deu": "Dialekt"
+          },
+          "examples": [
+            {
+              "text": "مَفِيشْ مِقْيَاسْ عَالَمِي يِفَرَّأْ بَينْ لُغَة وْلَهْجَة.",
+              "tr": {
+                "eng": "There is no international standard to differentiate a language from a dialect."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "accent",
+            "deu": "Akzent"
+          }
+        }
+      ],
+      "ipa": "lahga",
+      "root": "ل ه ج",
+      "noun": {
+        "plural": "لَهْجَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lahga_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-dkan",
+  "rasm": "دكان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُكَّانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shop; store",
+            "deu": "Geschäft; Laden"
+          },
+          "examples": [
+            {
+              "text": "الدُّكَّانْ جَنْبْ المَدْرَسَة عَلَة طُولْ.",
+              "tr": {
+                "eng": "The shop is right next to the school.",
+                "deu": "Das Geschäft ist gleich neben der Schule."
+              }
+            },
+            {
+              "text": "النَّاسْ بِتِشْتِرِي شَمْعْ مُلَوَّنْ وِتِتْفَنِّنْ فِتَزْوِئُو وِتِعَلَّؤُو فِالأَسْوَاءْ وِالدَّكَكِينْ.",
+              "tr": {
+                "eng": "People buy colored candles, decorate them creatively and hang them up in the markets and shops."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dukkaːn",
+      "root": "د ك ن",
+      "noun": {
+        "plural": "دَكَاكِينْ"
+      }
+    },
+    {
+      "form": "دُكَّانَ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "small shop"
+          },
+          "examples": [
+            {
+              "text": "حَمْدِي مَيِئْدَرْشْ يْسِيبْ الدُّكَّانَة الوَحْدَهَة.",
+              "tr": {
+                "eng": "Hamdi cannot leave the shop alone."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dukkaːna",
+      "root": "د ك ن",
+      "noun": {
+        "plural": "دَكَاكِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dukkaan_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

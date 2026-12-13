@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ttawyn",
+  "rasm": "تطاوين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تطاوين",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تطاوين مدينة تونسية تقع في أقصى الجنوب الشرقي للجمهورية التونسية، وهي ومركز ولاية بنفس الاسم.يبلغ عدد سكانها أكثر من 149453ساكنا بحسب آخر احصائية قامت بها الدولة التونسية في شهر أبريل 2014. يقطن سكان تطاوين أساسا شرق الجهة الذي يحده طبيعيا عن الجهة الغربية الصحراوية سلسلة جبال مطماطة. وتعتبر هذة السلسلة الجبلية هي وسلسلة جبال الظاهر من المشاهد الطبيعية في ولاية تطاوين."
+          },
+          "examples": [
+            {
+              "text": "تطاوين=العشق"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تطاوين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

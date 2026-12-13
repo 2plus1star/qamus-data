@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "arz-frq",
+  "rasm": "فرق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be different"
+          },
+          "examples": [
+            {
+              "text": "كَبْلْ الشَّحْنْ الأَصْلِي بِيِفْرِئْ كِتِيرْ عَنْ أَيّ كَابِلْ تَانِي؟",
+              "tr": {
+                "eng": "Is the original cable very different from any other cable?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faraʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "difference",
+            "deu": "Unterschied"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة الكَبْلْ الأَصْلِي يِسْوَة فَرْءْ السِّعْرْ مَبِنْهُمْ؟",
+              "tr": {
+                "eng": "is the original cable worth the difference in price between the two?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "farʔ",
+      "root": "ف ر ق",
+      "noun": {
+        "plural": "فِرُوقْ"
+      }
+    },
+    {
+      "form": "فَرَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate; to differentiate"
+          },
+          "examples": [
+            {
+              "text": "اِزَّايْ تْفَرَّأْ بَينْ الأَصْلِي وِالمَغْشُوشْ؟",
+              "tr": {
+                "eng": "How do you differentiate between original and fake?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "farraʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَرَّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.faraq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

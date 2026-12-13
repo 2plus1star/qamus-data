@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qadh",
+  "rasm": "قادح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قادح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشخص المتهور الذي يخاطر يتصرف بدون مبالاة ولا يأخذ إذنًا من احد، ويأتي اصل المعنى من كلمة قدح النار او اشتعاله."
+          },
+          "examples": [
+            {
+              "text": "شفت فلان وش سوى؟\nياخي قادح هذا الانسان"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قادح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

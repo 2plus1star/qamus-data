@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-ass",
+  "rasm": "أسس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَسِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to found; to establish",
+            "deu": "gründen"
+          },
+          "examples": [
+            {
+              "text": "الاِمْبَرَطُرِيَّة العُسْمَنِيَّة خَدِءَ اِسْمَهَة مِنْ السُّلْطَانْ المِئَسِّسْ عُسْمَانْ الأَوِّلْ.",
+              "tr": {
+                "eng": "The Ottoman Empire took its name from the founding Sultan, Osman I."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔassis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء س س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَسِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِأَسِّسْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِؤَسِّسْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.0assis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-bebl",
+  "rasm": "بعبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعْبَل",
+      "pos": "verb",
+      "root": "ب ع ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb gain weight; make sth into a ball (especially dough)",
+            "arb": "يرُبْرِب؛ يجعل شيء عشكل كرة"
+          },
+          "examples": [
+            {
+              "text": "أنو بده يبَعْبِلِّي العجين؟"
+            },
+            {
+              "text": "أبوي بَعْبَلْني وجوزي كَبَّرْني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَعْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَعْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بعبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

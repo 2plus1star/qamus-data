@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-sha-rmdank",
+  "rasm": "صحة رمضانك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صحة رمضانك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "صَحَّة رَمْضَانَكْ (للجمع : صَحَّة رَمْضَانْكُمْ) هي عبارة جزائرية تعني : رمضان كريم .\nصَحَّة فْطُورَكْ = إفطارا مقبولا ."
+          },
+          "examples": [
+            {
+              "text": "صَحَّة رَمْضانْكُمْ = رمضان مبارك لكم جميعا ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صحة رمضانك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

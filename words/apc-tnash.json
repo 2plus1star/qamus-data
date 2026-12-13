@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tnash",
+  "rasm": "تناصح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْنَاصَح",
+      "pos": "verb",
+      "root": "ن ص ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "share advice and consult each other"
+          },
+          "examples": [
+            {
+              "text": "اِتْناصَحوا فينا بينكم واحكولي شو بصير معكم بالأخير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَاصَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَاصَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَاصَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تناصح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

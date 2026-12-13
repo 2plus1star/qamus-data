@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-trbsh",
+  "rasm": "طربش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْرُبْش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "an idiot",
+            "arb": "غبي أو بطئ الاستيعاب"
+          },
+          "examples": [
+            {
+              "text": "صرلي ساعة بعيدله بالحكي هذا واحد طْرُبْش جنني"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَرْبَش",
+      "pos": "verb",
+      "root": "ط ر ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "get angry",
+            "arb": "يغصب"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرْبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَرْبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَرْبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طربش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qbs",
+  "rasm": "قبص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَبَّص",
+      "pos": "verb",
+      "root": "ق ب ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "knead (dough)",
+            "arb": "يَعْجِن"
+          },
+          "examples": [
+            {
+              "text": "لما شفت ابنها الصغير بيقَبِّص بالمعمول كان نفسي أفغرله عيونه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَبِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَبِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قبص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

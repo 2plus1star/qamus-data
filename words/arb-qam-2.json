@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arb-qam-2",
+  "rasm": "قام",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَامَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stand; to get up",
+            "deu": "stehen; aufstehen; sich erheben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to do (sth.); to undertake",
+            "deu": "tun; unternehmen"
+          }
+        }
+      ],
+      "ipa": "qaːma",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَامَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقُومُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَامَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get up (from)",
+            "deu": "aufstehen (von)"
+          }
+        }
+      ],
+      "ipa": "qaːma",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَامَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقُومُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qaama_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

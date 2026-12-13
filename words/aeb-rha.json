@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-rha",
+  "rasm": "رحا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْحَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grind",
+            "deu": "mahlen",
+            "fra": "moudre"
+          }
+        }
+      ],
+      "ipa": "rˤħaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ح ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْحَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْحِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رْحَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hand mill; quern",
+            "deu": "Handmühle",
+            "fra": "moulin à main/bras"
+          }
+        }
+      ],
+      "ipa": "rˤħaː",
+      "root": "ر ح ي",
+      "noun": {
+        "plural": "رْحِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 361 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 444, p. 497, p. 513 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rhaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-tqlb",
+  "rasm": "تقلب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقْلِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be turned; to be turned over; to be twisted; to be turned round; to be turned inside out; to be turned upside down; to be upset",
+            "deu": "umgedreht werden; gewendet werden; umgestülpt werden; auf den Kopf gestellt werden; durcheinander gebracht werden",
+            "fra": "être tourné; être retourné; être renversé; être mis sens dessus dessous; être mis en désordre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to turn over (car)",
+            "deu": "sich überschlagen (Auto)",
+            "fra": "se retourner (voiture)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be transformed/converted/turned into; to turn into",
+            "deu": "transformiert werden zu; verwandelt werden in; sich verwandeln in/zu",
+            "fra": "être transformé en; se transformer en"
+          }
+        },
+        {
+          "def": {
+            "eng": "to behave like a lout; to shout at sb.",
+            "deu": "sich j-m gegenüber rüpelhaft verhalten; j-n anschreien"
+          }
+        }
+      ],
+      "ipa": "tqlib",
+      "root": "ق ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقْلِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقْلِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.teqlib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "arz-bdl",
+  "rasm": "بدل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَدَلْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "instead of",
+            "deu": "statt"
+          },
+          "examples": [
+            {
+              "text": "بَدَلْ العَيشْ أَحْمَدْ جَابْ حَلِيبْ.",
+              "tr": {
+                "eng": "Instead of bread Ahmad brought milk.",
+                "deu": "Ahmad brachte statt Brot Milch."
+              }
+            },
+            {
+              "text": "اِدِّينِي بِيرَة بَدَلْ الشَّايْ!",
+              "tr": {
+                "eng": "Give me a beer instead of the tea!"
+              }
+            },
+            {
+              "text": "مَسَأَلْتْشْ الأُسْتَازْ بَدَلْ اِرْرَاجِلْ دَا؟",
+              "tr": {
+                "eng": "Why didn’t you ask the professor instead of this man?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "badal",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب د ل"
+    },
+    {
+      "form": "بَدَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "substitute; replacement",
+            "deu": "Ersatz"
+          }
+        }
+      ],
+      "ipa": "badal",
+      "root": "ب د ل",
+      "noun": {
+        "plural": "بَدَلَاتْ"
+      }
+    },
+    {
+      "form": "بَدَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to substitute; to exchange",
+            "deu": "ersetzen"
+          }
+        }
+      ],
+      "ipa": "badal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَدَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْدِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.badal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

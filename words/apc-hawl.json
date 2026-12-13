@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hawl",
+  "rasm": "حاول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاوَل",
+      "pos": "verb",
+      "root": "ح و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "try",
+            "arb": "يُحاوِل"
+          },
+          "examples": [
+            {
+              "text": "حاولي مع أبوك بلكي وافق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاوِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاوِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "apc-jysh",
+  "rasm": "جيش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَيش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "army; the military",
+            "arb": "الجَيْش"
+          },
+          "note": {
+            "eng": "Non-count"
+          },
+          "examples": [
+            {
+              "text": "خالتك جوّّزت بنتها لشب أردني بيشتغل بالجَيْش"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "troop; army",
+            "arb": "جَيْش"
+          },
+          "examples": [
+            {
+              "text": "وقتها كل الجيوش العربية بقت إِيد وحدة ضد الظلم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْيُوش"
+      }
+    },
+    {
+      "form": "جَيَّش",
+      "pos": "verb",
+      "root": "ج ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "sentimentalize",
+            "arb": "يُؤجِّج المشاعِر"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَيَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَيِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَيِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جيش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

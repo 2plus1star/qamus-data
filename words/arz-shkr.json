@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "arz-shkr",
+  "rasm": "شكر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to thank",
+            "deu": "danken"
+          },
+          "examples": [
+            {
+              "text": "أَشْكُرِكْ! عَلَة إَيهْ؟",
+              "tr": {
+                "eng": "Thank you! - Not at all.",
+                "deu": "Danke! - Aber ich bitte Sie!"
+              }
+            },
+            {
+              "text": "أَشْكُرَكْ! الشُّكْرْ لِلَّاهْ.",
+              "tr": {
+                "eng": "Thank you! - Don’t mention it.",
+                "deu": "Danke! - Bitte, gerne."
+              }
+            },
+            {
+              "text": "تُشْكَرْ!",
+              "tr": {
+                "eng": "Thank you!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃakarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْكُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شُكْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thanks",
+            "deu": "Danke"
+          },
+          "examples": [
+            {
+              "text": "أَلْفْ شُكْرْ!",
+              "tr": {
+                "eng": "Thank you very much!",
+                "deu": "Tausend Dank!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃukrˤ",
+      "root": "ش ك ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shakar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

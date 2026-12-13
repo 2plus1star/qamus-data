@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-rmz",
+  "rasm": "رمز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمْز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "symbol",
+            "arb": "رَمْز"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَمِز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "symbol",
+            "arb": "رَمْز"
+          },
+          "examples": [
+            {
+              "text": "جورج حبش رَمِز من رُمُوز الثورة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رُمُوز"
+      }
+    },
+    {
+      "form": "رَمَز",
+      "pos": "verb",
+      "root": "ر م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "symbolize",
+            "arb": "يَرْمُز"
+          },
+          "examples": [
+            {
+              "text": "اللون الأصفر بالورد بيِرْمُز للغيرة. معناته بيغار عليكِ!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْمُز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْمُز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ysl",
+  "rasm": "يسل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يسل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يستخرج, ينتزع.\nأصله عربي فصيح : إِسْتَلَّ, يَسْتَلُّ.\nو نقول بالجزائرية خِيطْ مَسْلُولْ أي انتزع من مكانه.\nمرادف : يَنَتَّرْ."
+          },
+          "examples": [
+            {
+              "text": "صَامَطْ, مَا يْرُوحْشْ حَتَى يْسَلّْ مَنَّكْ الدْرَاهَمْ =ثقيل الظل, لا يرحل حتى ينتزع منك بعض المال.\nيْسَلّْ مَنَّكْ لَخْبَارْ = يستجوبك و ينتزع منك معلومات."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يسل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

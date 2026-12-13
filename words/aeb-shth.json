@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-shth",
+  "rasm": "شطح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَطَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sb. dance",
+            "deu": "tanzen lassen; zum Tanzen bringen"
+          }
+        }
+      ],
+      "ipa": "ʃatˤtˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ط ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَطَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْطَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dance",
+            "deu": "tanzen",
+            "fra": "danser"
+          }
+        }
+      ],
+      "ipa": "ʃtˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ط ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْطَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْطَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shattah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

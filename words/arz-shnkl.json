@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-shnkl",
+  "rasm": "شنكل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَنْكِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to trip (s-b); to trip up (s-b)",
+            "deu": "(j-m) ein Bein stellen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to hook open",
+            "deu": "(etw.) einhaken"
+          },
+          "examples": [
+            {
+              "text": "أُمُّو شَنْكِلِءَ الشِّبَّاكْ.",
+              "tr": {
+                "eng": "His mother hooked the window open.",
+                "deu": "Seine Mutter hakte das Fenster ein."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to trip",
+            "deu": "stolpern"
+          }
+        }
+      ],
+      "ipa": "ʃankil",
+      "root": "ش ن ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَنْكِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَنْكِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shankil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-qrm",
+  "rasm": "قرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَم",
+      "pos": "verb",
+      "root": "ق ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "rip; make a hole",
+            "arb": "يُمَزِّق"
+          },
+          "examples": [
+            {
+              "text": "الفار قرم بلوزتي"
+            },
+            {
+              "text": "أعطيته القميص يودي للكوَّى صار يِقْرُم فيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرُم، يِقْرُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْرُم، اِقْرُم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّم",
+      "pos": "verb",
+      "root": "ق ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "trim off the tough ends of sth(e.g. green beans)"
+          },
+          "examples": [
+            {
+              "text": "جبنا 3 سحّارات فاصوليا خضرا قرَّمْناهم بنص ساعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

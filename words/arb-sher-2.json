@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arb-sher-2",
+  "rasm": "شعر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sense (s-t); to feel (s-t)",
+            "deu": "fühlen (etw.)"
+          }
+        }
+      ],
+      "ipa": "ʃaʕara",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ع ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَشْعُرُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَعْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hair",
+            "deu": "Haаre"
+          }
+        }
+      ],
+      "ipa": "ʃaʕr",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ش ع ر"
+    },
+    {
+      "form": "شِعْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "poem; poetry",
+            "deu": "Gedicht; Dichtung"
+          }
+        }
+      ],
+      "ipa": "ʃiʕr",
+      "root": "ش ع ر",
+      "noun": {
+        "plural": "أَشْعَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.shacara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

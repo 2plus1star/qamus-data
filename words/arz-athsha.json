@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-athsha",
+  "rasm": "اتحشى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْحَشَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be filled; to be stuffed"
+          },
+          "examples": [
+            {
+              "text": "بَأْلَاوَة بِتِتْكَوِّنْ مِنْ طَبَآتْ رَئِيئَة مِنْ عَجِينَة وِتِتْحِشِي عَسَلْ وِمُكَسَّرَاتْ زَيّ فُزْدُقْ وِجَوزْ.",
+              "tr": {
+                "eng": "Baqlawa consists of thin layers of dough and is stuffed with honey and nuts such as pistachios and walnuts."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itħaʃa",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْحَشَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحِشِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ithasha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

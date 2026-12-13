@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nwsh",
+  "rasm": "نوش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَش",
+      "pos": "verb",
+      "root": "ن و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "confuse; bother"
+          },
+          "examples": [
+            {
+              "text": "نَوَش مخي يا الله منه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْوِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْوِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نوش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

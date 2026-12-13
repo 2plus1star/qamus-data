@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arb-frh-2",
+  "rasm": "فرح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "joy",
+            "deu": "Freude"
+          }
+        }
+      ],
+      "ipa": "faraħ",
+      "root": "ف ر ح",
+      "noun": {
+        "plural": "أَفْرَاحْ"
+      }
+    },
+    {
+      "form": "فَرِحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "froh; fröhlich"
+          }
+        }
+      ],
+      "ipa": "fariħ",
+      "root": "ف ر ح"
+    },
+    {
+      "form": "فَرِحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be happy (about)",
+            "deu": "sich freuen (über etw.)"
+          }
+        }
+      ],
+      "ipa": "fariħa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرِحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْرَحُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.farah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

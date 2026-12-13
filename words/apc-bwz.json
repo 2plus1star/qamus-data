@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-bwz",
+  "rasm": "بوز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُوز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "mouth",
+            "arb": "فَم"
+          },
+          "examples": [
+            {
+              "text": "عليها بُوز! والله إِنه بيقطع الخلف."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بْوَاز"
+      }
+    },
+    {
+      "form": "بَوَّز",
+      "pos": "verb",
+      "root": "ب و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "frown",
+            "arb": "يَعبِس"
+          },
+          "examples": [
+            {
+              "text": "لما شافت أمِّي وأخواتي بَوَّزت وبين انه مش عاجبها الوضع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَوَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَوِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَوِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بوز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

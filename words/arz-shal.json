@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "arz-shal",
+  "rasm": "شال",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to carry"
+          },
+          "examples": [
+            {
+              "text": "صَحْبِي شَالْ اِكِّيسْ عَلَة رَاسُو.",
+              "tr": {
+                "eng": "My friend carried the bag on his head."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to take away; to remove",
+            "deu": "(weg)tragen; (weg)bringen"
+          },
+          "examples": [
+            {
+              "text": "شَالْ اِكُّتُبْ مِنْ عَالطَّرَبَيظَة.",
+              "tr": {
+                "eng": "He removed the books from the table."
+              }
+            },
+            {
+              "text": "شِيلْ الحَجَاتْ اِلِّي عَالطَّرَبَيظَة.",
+              "tr": {
+                "eng": "Remove the things that are on the table!"
+              }
+            },
+            {
+              "text": "اِلِّي شَايِلْ أُفَّة مَخْرُومَة، تْخُرّ عَلَة رَاصُو.",
+              "tr": {
+                "eng": "Who carries an basket with a whole, gets water on their head."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to have removed"
+          },
+          "examples": [
+            {
+              "text": "شَالْ الضِّرْسْ اِمْبَارِحْ.",
+              "tr": {
+                "eng": "he had the molar removed yesterday."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ي ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشِيلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

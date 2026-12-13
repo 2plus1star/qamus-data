@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-dls",
+  "rasm": "دلس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلَس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "pebble; small stone that is used in games",
+            "arb": "حصَى؛ حجَر صغير يُسْتَخْدَم بالألعاب"
+          },
+          "examples": [
+            {
+              "text": "ارمي الدَّلس وبعديها عد للثلاث"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَلَّس",
+      "pos": "verb",
+      "root": "د ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "fabricate; act deceitfully or fraudulently",
+            "arb": "يفبرِك؛ يخدع"
+          },
+          "examples": [
+            {
+              "text": "طول عمرهم اليهود بيدَلْسوا الحقائق عشان يخبوا ععمايلهم بالفلسطينية ليش كل هالقد مصدوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَلِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَلِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دلس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

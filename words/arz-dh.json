@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "arz-dh",
+  "rasm": "ده",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَه",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "this",
+            "deu": "diese(r, -s)"
+          },
+          "examples": [
+            {
+              "text": "مِسْكِينْ أَخِينَة دَا!",
+              "tr": {
+                "eng": "Our poor brother!",
+                "deu": "Unser armer Bruder!"
+              }
+            },
+            {
+              "text": "دَا أَحْدَسْ مَبْنَة فِي البَلَدْ.",
+              "tr": {
+                "eng": "This is the most modern building in the town."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "da",
+      "pos_note": {
+        "eng": "demonstrative pronoun"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.da_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-tshms",
+  "rasm": "تشمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْشَمَّس",
+      "pos": "verb",
+      "root": "ش م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "the sun (beats down/blazes down); sunbathe; put sth in the sun in order to dry"
+          },
+          "examples": [
+            {
+              "text": "روح ورا الدار اِتْشَمَّس شوي"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "sun oneself; sunbathe; put sth in the sun in order to dry",
+            "arb": "يَتَشَمَّس؛ يضع شيء تحت الشمس من أجل أن يتجَفَّف"
+          },
+          "examples": [
+            {
+              "text": "حطي الباميا تحت الشمس خليها تِتْشَمَّس شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْشَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْشَمَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تشمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

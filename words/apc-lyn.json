@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-lyn",
+  "rasm": "لين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَيِّن",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "flexible; pliant"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لِين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "flexibility; pliancy"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لَيَّن",
+      "pos": "verb",
+      "root": "ل ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb flexible; make sb pliant"
+          },
+          "examples": [
+            {
+              "text": "بدي أحاول ألَينه بلكي بيلين ويوافق عروحتك عدار صاحبتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-blet",
+  "rasm": "بلعط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلعط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بَلْعَطْ يْبَلْعَطْ، بَلْعَاطْ.\nمعناها:\nجادل، ساجل؛ خدع؛ ماطل، كذب من أجل المماطلة؛ ثرثار.\nأصلها:\nفصيحة: من لَعَطَ يَلعَطُ لَعْطاً. يقال: لَعَطَهُ فلانا بحقّه أي ماطله به وأَخَّره، اتَّقاهُ به (المعجم الوسيط).\nأما في الدارج، وفضلاً عما سبق، فإن المصطلح يفيد معاني: الجدال، الكذب، والثرثرة."
+          },
+          "examples": [
+            {
+              "text": "مَا تْدِيرْ شِي عْلٍيهْ، رَاهْ يْبَلْعَطْ فِيكْ\nلا تصدقه، إنه يخادعك.\nمِنْ شْهَرْ وهُوَ يْبَلْعَطْ فِيَّ\nهو يماطلني منذ شهر.\nمَا تَقْدَرشْ تَغَّلْبَهْ، رَاهْ بْلَاعْطِي كْبٍيرْ هَذَاكْ\nلا يمكنك غلبته، فهو مُجادل كبير."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلعط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

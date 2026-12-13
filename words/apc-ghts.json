@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-ghts",
+  "rasm": "غطس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَطِس",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "غ ط س",
+      "senses": [
+        {
+          "def": {
+            "eng": "intensifier (very)",
+            "arb": "كثيرا"
+          },
+          "examples": [
+            {
+              "text": "بقى ابن الحجة خضْرا أسود غَطِس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَطَس",
+      "pos": "verb",
+      "root": "غ ط س",
+      "senses": [
+        {
+          "def": {
+            "eng": "dive; submerge; disappear",
+            "arb": "يَغْطُس؛ يَخْتَفِي"
+          },
+          "examples": [
+            {
+              "text": "بيعرفش يُغْطُس بالبحر شو هالهبل كيف بدكم تزتوه يسبح هيك"
+            },
+            {
+              "text": "اُغْطُسلك فترة بعديها ارجع بيِّن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَطَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْطُس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُغْطُس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَطَّس",
+      "pos": "verb",
+      "root": "غ ط س",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth dive; make sth take a bath; make sth immerse (causative)"
+          },
+          "examples": [
+            {
+              "text": "غَطِّس اجريك بالبركة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَطَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَطِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَطِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غطس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

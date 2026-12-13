@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-arsl",
+  "rasm": "أرسل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَرْسَل",
+      "pos": "verb",
+      "root": "ر س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "send",
+            "arb": "يُرْسِل"
+          },
+          "examples": [
+            {
+              "text": "أرْسَلتله رسالة قبل شوي. الحقير قراها وماردِّش. حسيت حالي زي الهسهسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَرْسَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْسِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْسِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أرسل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

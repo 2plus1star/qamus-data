@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-qrt",
+  "rasm": "قرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَط",
+      "pos": "verb",
+      "root": "ق ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut sth off (food); lisp"
+          },
+          "examples": [
+            {
+              "text": "إِمي بدهاش العروس عشانها بتُقْرُط يا حرام"
+            },
+            {
+              "text": "قَرَطت لساني وأنا بحكي. متت وجع."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْرُط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّط",
+      "pos": "verb",
+      "root": "ق ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut sth off (food) repeatedly; strip sth of the leaves"
+          },
+          "examples": [
+            {
+              "text": "أعطيته خيارة يقَرِّط فيها عشان سنانه بتوجعه"
+            },
+            {
+              "text": "قَرِّط الشجرة كلها بديش أشوف ولا ورقة عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alsewdy",
+  "rasm": "السعودي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "السعودي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السُّعُودِيَّة (أو رَسْمِيًّا: الْمَمْلَكَة العَرَبيَّة السُّعُودِيَّة) هي دولة عربية، وتعد أكبر دول الشرق الأوسط مساحة، وتقع تحديدًا في الجنوب الغربي من قارة آسيا، وتشكل الجزء الأكبر من شبه الجزيرة العربية إذ تبلغ مساحتها حوالي مليوني كيلومتر مربع. يحدها من الشمال جمهورية العراق والأردن وتحدها دولة الكويت من الشمال الشرقي، ومن الشرق تحدها كل من دولة قطر والإمارات العربية المتحدة بالإضافة إلى مملكة البحرين التي ترتبط بالسعودية من خلال جسر الملك فهد الواقع على مياه الخليج العربي، ومن الجنوب تحدها اليمن، وسلطنة عُمان من الجنوب الشرقي، كما يحدها البحر الأحمر من جهة الغرب."
+          },
+          "examples": [
+            {
+              "text": "الله يدخل السعودين الصالحين الجنه"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:السعودي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

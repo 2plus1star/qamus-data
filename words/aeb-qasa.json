@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-qasa",
+  "rasm": "قاسى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاسَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suffer; to bear (suffering); to (have to) endure",
+            "deu": "leiden; (Leiden) ertragen; erdulden (müssen)",
+            "fra": "souffrir; subir (souffrance); (devoir) endurer"
+          }
+        }
+      ],
+      "ipa": "qaːsa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق س و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاسَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَاسِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 22, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

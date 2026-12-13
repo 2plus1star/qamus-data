@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-wrth",
+  "rasm": "ورث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِرِث",
+      "pos": "verb",
+      "root": "و ر ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "inherit",
+            "arb": "يَرِث"
+          },
+          "examples": [
+            {
+              "text": "ورِثِت عن أبوي أرض كبيرة ببيت ليد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِرِث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُورَث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُورَث"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَرَّث",
+      "pos": "verb",
+      "root": "و ر ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "bequeathe sb",
+            "arb": "يورِّث"
+          },
+          "examples": [
+            {
+              "text": "مجنون اللي بيوَرِّث حدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَرَّث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَرِّث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَرِّث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ورث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

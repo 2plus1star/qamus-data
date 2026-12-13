@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anstm",
+  "rasm": "انسطم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْسَطَم",
+      "pos": "verb",
+      "root": "س ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be closed; be shut; be clogged"
+          },
+          "examples": [
+            {
+              "text": "اِنْسَطَمن البلاليع اللي عني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْسَطَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسِطِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسِطِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انسطم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

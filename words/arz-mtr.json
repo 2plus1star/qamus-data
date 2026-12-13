@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-mtr",
+  "rasm": "مطر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَطَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "rain",
+            "deu": "Regen"
+          }
+        }
+      ],
+      "ipa": "matˤarˤ",
+      "root": "م ط ر",
+      "noun": {
+        "plural": "اَمْطَارْ"
+      }
+    },
+    {
+      "form": "مَطَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rain",
+            "deu": "regnen"
+          },
+          "examples": [
+            {
+              "text": "الدِّنْيَة كَانِءَ بِتْمَطَّرْ اِمْبَارِحْ.",
+              "tr": {
+                "eng": "Yesterday it rained.",
+                "deu": "Gestern hat es geregnet."
+              }
+            },
+            {
+              "text": "حَتَّة لَوْ مَطَّرِءَ زَلَطْ لَازِمْ نُخْرُجْ.",
+              "tr": {
+                "eng": "Even if it rains cats and dogs, we have to go out."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "matˤtˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَطَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "بِتْمَطَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.matar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

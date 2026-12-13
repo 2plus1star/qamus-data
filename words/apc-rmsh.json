@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-rmsh",
+  "rasm": "رمش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِمِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "a single strand of eyelashes"
+          },
+          "examples": [
+            {
+              "text": "في رِمِش واقع عخدك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رْمُوش"
+      }
+    },
+    {
+      "form": "رَمَش",
+      "pos": "verb",
+      "root": "ر م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "shut and open sb's eyes for once",
+            "arb": "يَرْمِش"
+          },
+          "examples": [
+            {
+              "text": "بيجوز رَمَشت بالحلفة الاولى عشان هيك بدها تعيدها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْمِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْمِش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَمَّش",
+      "pos": "verb",
+      "root": "ر م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "blink (several times)",
+            "arb": "يَرْمِش عدة مرات بوقت قصير"
+          },
+          "examples": [
+            {
+              "text": "ماله ابنك بيرَمَّش هيك مثل الهبايل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَمَّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَمَّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-brd-2",
+  "rasm": "برض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْضُ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "also; too",
+            "deu": "auch; ebenfalls"
+          }
+        },
+        {
+          "def": {
+            "eng": "again"
+          },
+          "examples": [
+            {
+              "text": "مَجَاشْ. بَرْضَكْ مَجَشْ؟",
+              "tr": {
+                "eng": "He didn't come. - Again?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "barˤdˤu",
+      "pos_note": {
+        "eng": "adverb"
+      }
+    },
+    {
+      "form": "بَرْضُ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "but; yet; nevertheless",
+            "deu": "aber; trotzdem"
+          }
+        }
+      ],
+      "ipa": "barˤdˤu",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ب ر ض و"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bardu_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

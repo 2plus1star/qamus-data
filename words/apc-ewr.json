@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-ewr",
+  "rasm": "عور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being one-eyed",
+            "arb": "عَوَر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَوَر",
+      "pos": "verb",
+      "root": "ع و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurt sb's eye and make him one-eyed"
+          },
+          "examples": [
+            {
+              "text": "دير بالك ماسك السكينة بلاش ما يِعْوِرك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْوِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَوَّر",
+      "pos": "verb",
+      "root": "ع و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurt; injure; ache",
+            "arb": "يؤلِم"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "راسي يعَوِّرني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَوِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَوِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

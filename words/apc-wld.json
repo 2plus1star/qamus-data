@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "apc-wld",
+  "rasm": "ولد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَلَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ل د",
+      "senses": [
+        {
+          "def": {
+            "eng": "boy",
+            "arb": "وَلَد"
+          },
+          "examples": [
+            {
+              "text": "ماله الولد كرّز ؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "إِوْلَاد"
+      }
+    },
+    {
+      "form": "وِلِد",
+      "pos": "verb",
+      "root": "و ل د",
+      "senses": [
+        {
+          "def": {
+            "eng": "deliver; give birth to a baby; suffer",
+            "arb": "تَلِد؛ يعاني"
+          },
+          "examples": [
+            {
+              "text": "شو يا عمر قاعد بتولد؟"
+            },
+            {
+              "text": "وْلِدت عالفجر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِلِد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُولَد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُولَد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَلَّد",
+      "pos": "verb",
+      "root": "و ل د",
+      "senses": [
+        {
+          "def": {
+            "eng": "deliver a baby; help a woman give birth to a baby; generate"
+          },
+          "examples": [
+            {
+              "text": "أنو بده يوَلِّد مرة أخوك بمستشفى الزكاة؟"
+            },
+            {
+              "text": "هالخوف وَلَّد عندي شعور بعدم الأمان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَلَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَلِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَلِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ولد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "slug": "apc-ghmr",
+  "rasm": "غمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غِمِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "haystack",
+            "arb": "رزمة من القش"
+          },
+          "note": {
+            "eng": "Source: جنين"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "غُمُر"
+      }
+    },
+    {
+      "form": "غُمُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "plural"
+      },
+      "root": "غ م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "stacks",
+            "arb": "كوم"
+          },
+          "examples": [
+            {
+              "text": "شيلوا غمر القش قبل ما تروحوا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَمَر",
+      "pos": "verb",
+      "root": "غ م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "flood; overwhelm; immerse; hug"
+          },
+          "examples": [
+            {
+              "text": "واحنا واقفين حاول يُغْمُرني بقوة وحكالي انه بيحبني"
+            },
+            {
+              "text": "اُغْمُريها بالمي غمرتين"
+            },
+            {
+              "text": "غَمَرتني بلطفك وكرمك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْمُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُغْمُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَمَّر",
+      "pos": "verb",
+      "root": "غ م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make haystacks",
+            "arb": "يصنع رزم من القش"
+          },
+          "note": {
+            "eng": "Source: جنين"
+          },
+          "examples": [
+            {
+              "text": "والله اليوم غَمَّرنا هالقش اللي بالارض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَمِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَمِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

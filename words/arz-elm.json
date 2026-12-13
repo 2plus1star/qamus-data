@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "arz-elm",
+  "rasm": "علم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "flag"
+          }
+        }
+      ],
+      "ipa": "ʕalam",
+      "noun": {
+        "plural": "اَعْلَامْ"
+      }
+    },
+    {
+      "form": "عَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to teach (s.o. s.th.); beibringen (j-m etw.)"
+          },
+          "examples": [
+            {
+              "text": "المُدَرِّسَة بِتْعَلِّمْ التَّلَمْزَة حَرْفْ جْدِيدْ كُلّ يَومْ.",
+              "tr": {
+                "eng": "The teacher teachers the students a new letter every day."
+              }
+            },
+            {
+              "text": "عَلِّمْتُو قَوَاعِدْ المُرُورْ.",
+              "tr": {
+                "eng": "I taught him the the traffic regulations."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to inform"
+          },
+          "examples": [
+            {
+              "text": "مِينْ عَلِّمَكْ العُلَّيمَة دِي؟",
+              "tr": {
+                "eng": "Who gave you this information?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to put a mark (on)"
+          }
+        }
+      ],
+      "ipa": "ʕallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَلِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِلْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "knowledge"
+          }
+        },
+        {
+          "def": {
+            "eng": "science; scholarship",
+            "deu": "Wissenschaft"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة مُهْتَمّ بِي عِلْمْ النَّفْسْ.",
+              "tr": {
+                "eng": "He is interested in psychology"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "academic discipline"
+          }
+        }
+      ],
+      "ipa": "ʕilm",
+      "root": "ع ل م",
+      "noun": {
+        "plural": "عُلُومْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.calam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

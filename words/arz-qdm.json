@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "slug": "arz-qdm",
+  "rasm": "قدم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "foot",
+            "deu": "Fuß"
+          }
+        },
+        {
+          "def": {
+            "eng": "foot",
+            "deu": "Fuß"
+          }
+        },
+        {
+          "def": {
+            "eng": "foot for linear measurement",
+            "deu": "Fuß (Maßeinheit)"
+          }
+        }
+      ],
+      "ipa": "ʔadam",
+      "root": "ق د م",
+      "noun": {
+        "plural": "اَقْدَامْ"
+      }
+    },
+    {
+      "form": "قَدِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to advance; to move forward",
+            "deu": "vorangehen lassen; zum vorankommen veranlassen; anbieten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to introduce (to); to present (to)",
+            "deu": "präsentieren; vorstellen"
+          },
+          "examples": [
+            {
+              "text": "أَأَدِّمْلَكْ زَمِيلِي حَمِيدْ.",
+              "tr": {
+                "eng": "I present to you my colleague Hamid."
+              }
+            },
+            {
+              "text": "نَجَحْ فِتَقْدِيمْ اِخْتِرَاعُو بَعْدْ سِنِينْ مِنْ اليَأْسْ وِالاِحْبَاطْ.",
+              "tr": {
+                "eng": "He managed to present his invention after many years of hopelessness and frustration."
+              }
+            },
+            {
+              "text": "أَدِّمْ العَالَمْ الاِسْلَامِي كِتِيرْ مِنْ الاِخْتِرَعَاتْ وِالاِكِتِشَفَاتْ فِالقُرُونْ الوُسْطَة.",
+              "tr": {
+                "eng": "The Islamic world produced many inventions and discoveries in the Middle Ages."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to submit; to bring forward; to present"
+          },
+          "examples": [
+            {
+              "text": "صَحْبِي أَدِّمْ طَلَبْ فِيزَة.",
+              "tr": {
+                "eng": "My friend applied for a visa.",
+                "deu": "Mein Freund hat ein Visum beantragt."
+              }
+            },
+            {
+              "text": "اِزَى مَكُنْتْشْ مَبْسُوطْ، أَدِّمْ شَكْوَة.",
+              "tr": {
+                "eng": "If you are not satisfied, file a complaint."
+              }
+            },
+            {
+              "text": "أَدِّمُو طَلَبْ بِئِصْدَارْ أَنُونْ يِخَلِّي النُّبَلَة وِرِجَالْ الدِّينْ يِدْفَعُو ضَرَايِبْ زَيّ النَّاسْ التَّنْيَة.",
+              "tr": {
+                "eng": "They petitioned for a law to make the nobles and clergy pay taxes like other people."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to offer; to serve",
+            "deu": "anbieten"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي فِيهْ الخَيرْ يِئَدِّمُو رَبِّنَة.",
+              "tr": {
+                "eng": "All good things come from God.",
+                "deu": "Alles Gute kommt von Gott."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to proceed; to advance"
+          }
+        }
+      ],
+      "ipa": "ʔaddim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَدِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qadam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

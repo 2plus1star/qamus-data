@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bzm",
+  "rasm": "بزم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَزَّم",
+      "pos": "verb",
+      "root": "ب ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "frown",
+            "arb": "يَعبِس"
+          },
+          "examples": [
+            {
+              "text": "بَزَّم بس شاف خالتي وضله مْبَزِّم طول القعدة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَزَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَزِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَزِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بزم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

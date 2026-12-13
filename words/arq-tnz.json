@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tnz",
+  "rasm": "طنز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طنز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "طْنَزْ يَطْنُزْ طَنَّازْ.\nمعناها:\nسخر، هزأ، استهزأ، تهكّم.\nأصلها:\n1. فصيحة: من طَنَزَ يَطْنِزُ طَنْزاً. طَنَزَ أي كَلَّمَه باستهزاء، فهو طَنَّاز؛ الطَّنْزُ أي السُّخْريَةُ. قال الجوهري: أَظنه مولَّداً أَو معرَّباً (لسان العرب).\n2. فارسية: من طنز أي سخر، سخرية. طناز: كثير المرح والدلال، ساخر (فهرنك فارسي عربي)."
+          },
+          "examples": [
+            {
+              "text": "مَا تْدِيرْ شِي عْلِيهْ، رَاه يَطْنُزْ بَرْكْ. (دارجة جزائرية)\nلا تصدقه، إنه يستهزئ فقط. (فصحى)\nرَاكْ صَحّْ وَلَّا تَطْنُزْ؟ (دارجة جزائرية)\nهل أنت جاد أم أنك تستهزئ فقط؟ (فصحى)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طنز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

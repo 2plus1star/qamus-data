@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-qate-2",
+  "rasm": "قاطع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاطَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate oneself (from s.b.); to part company (with s.b.); to boycott (s.th./s.b.); to interrupt (s.th.)",
+            "deu": "sich trennen (von j-m/etw.); unterbrechen (j-n/etw.)"
+          }
+        }
+      ],
+      "ipa": "qaːtˤaʕa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاطَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقَاطِعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qaataca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

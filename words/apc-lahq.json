@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-lahq",
+  "rasm": "لاحق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاحِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ل ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "chasing"
+          },
+          "examples": [
+            {
+              "text": "شو بدك فيها وحدة قد بناتك لاحِق وراها بدك تتجوزها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَاحَق",
+      "pos": "verb",
+      "root": "ل ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "chase",
+            "arb": "يُلاحِق"
+          },
+          "examples": [
+            {
+              "text": "ولاد الحرام بيلاحقوه بكل مكان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاحَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَاحِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَاحِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاحق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

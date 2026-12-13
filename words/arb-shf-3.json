@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arb-shf-3",
+  "rasm": "سهف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهِفَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be very thirsty; to die of thirst",
+            "deu": "sehr durstig sein; verdursten"
+          }
+        }
+      ],
+      "ipa": "sahifa",
+      "root": "س ه ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهِفَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسْهَفُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sahifa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

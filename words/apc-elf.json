@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "apc-elf",
+  "rasm": "علف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "feed",
+            "arb": "عَلَف"
+          },
+          "note": {
+            "eng": "Mass Noun"
+          }
+        },
+        {
+          "def": {
+            "eng": "a type of feed",
+            "arb": "نوع عَلَف"
+          },
+          "note": {
+            "eng": "Type"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَعْلَاف"
+      }
+    },
+    {
+      "form": "عَلَف",
+      "pos": "verb",
+      "root": "ع ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "feed (animals); feed (people)"
+          },
+          "examples": [
+            {
+              "text": "بدي أروح أعْلِفهم قبل ما يناموا"
+            },
+            {
+              "text": "اِعْلِفها منيح لبقرتك عشان تتربرب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْلِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:علف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

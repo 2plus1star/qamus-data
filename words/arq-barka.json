@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-barka",
+  "rasm": "باركا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باركا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "توقّف عن ...\nكفاك من ...\nنْتَا بَارْكَا\nنْتِي بَارْكَايْ\nنْْتُومَا بَارْكَاوْ"
+          },
+          "examples": [
+            {
+              "text": "بَارْكَا مَا تَاكُلْ فِي رُوحَكْ : توقف عن الغضب و الصراخ\nبَارْكَا ما تُخْرُطْ عْلِينَا : كفاك كذبا علينا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باركا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

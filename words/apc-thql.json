@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "apc-thql",
+  "rasm": "ثقل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثُقُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ث ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "heaviness",
+            "arb": "ثِقْل"
+          },
+          "examples": [
+            {
+              "text": "أوعَك تحُط كل ثُقْلَك عليها ولا بتنخلع"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَثْقَال"
+      }
+    },
+    {
+      "form": "ثِقِل",
+      "pos": "verb",
+      "root": "ث ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "become heavy; ignore sb in order to attract him",
+            "arb": "يُصْبِح ثَقِيل الوزن؛ يتجاهَل شخص من أجل أن يجذب انتباهه"
+          },
+          "examples": [
+            {
+              "text": "اِثْقَل عليها بيتجيك ركاض"
+            },
+            {
+              "text": "بس حطيت كيس الشباشب بالشنطة ثِقْلَت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثِقِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِثْقَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِثْقَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ثَقَّل",
+      "pos": "verb",
+      "root": "ث ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth heavy; eat excessively; burden sb",
+            "arb": "يُثَقِّل من وزن شيء؛ يأكل كثيراََ؛ يُكهِل شخص بالأعباء"
+          },
+          "examples": [
+            {
+              "text": "ثَقِّل حِمِل هالشنطة لسة معك مجال لأخرى أربعة كيلو"
+            },
+            {
+              "text": "حاسس حالي ثَقَّلِت بالأكل كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَقَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يثَقِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ثَقِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثقل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

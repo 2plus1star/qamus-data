@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-hdf-2",
+  "rasm": "هدف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "aim; goal",
+            "arb": "هَدَف"
+          },
+          "examples": [
+            {
+              "text": "لو أنا منك بقعد مع حالي وبحدد الأَهْداف اللي بدي أحققها من هون لسنة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَهْدَاف"
+      }
+    },
+    {
+      "form": "هَدَف",
+      "pos": "verb",
+      "root": "ه د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "aim at",
+            "arb": "يَهْدُف"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْدُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْدِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هدف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

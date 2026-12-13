@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-hm-2",
+  "rasm": "هم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "worry; concern"
+          },
+          "examples": [
+            {
+              "text": "بعرف إِنه كل حدا عنده هَم عقده بس اشكيلي هَمَّك يمكن أقدر أساعدك"
+            },
+            {
+              "text": "شو هي همومك جنب هموم اخواننا بسوريا واليمن"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "هْمُوم"
+      }
+    },
+    {
+      "form": "هَمّ",
+      "pos": "verb",
+      "root": "ه م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "consider sth as important; be significant"
+          },
+          "examples": [
+            {
+              "text": "وشو بيهِمَّك أنت اذا رحت بكرة عالمحكمة ولا لا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

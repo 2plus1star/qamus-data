@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "arz-ema",
+  "rasm": "عمى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "blindness",
+            "deu": "Blindheit"
+          },
+          "examples": [
+            {
+              "text": "مَيِعْرَفْشْ السَّمَة مِالعَمَة.",
+              "tr": {
+                "eng": "He has no clue.",
+                "deu": "Er hat keine Ahnung."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕama",
+      "root": "ع م ي"
+    },
+    {
+      "form": "عَمَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to blind",
+            "deu": "erblinden lassen"
+          },
+          "examples": [
+            {
+              "text": "الشَّمْسْ عَمِتْنِي.",
+              "tr": {
+                "eng": "The sun blinded me."
+              }
+            },
+            {
+              "text": "الدُّخَّانْ الأُرَيِّبْ يِعْمِي.",
+              "tr": {
+                "eng": "It is dangerous to get too close/involved.",
+                "deu": "Es ist nicht gut; etwas zu Nahe an sich heranzulassen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِمِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become blind",
+            "deu": "erblinden"
+          }
+        }
+      ],
+      "ipa": "ʕimi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِمِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "عَمْيَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

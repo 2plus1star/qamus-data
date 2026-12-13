@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-kdr",
+  "rasm": "كدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَدَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "perturbation; disquiet"
+          },
+          "examples": [
+            {
+              "text": "حياته كلها قلبت لكَدَر من ورا موضوع الخلفة طب ماهو مش بإِيدها المسكينة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَدَّر",
+      "pos": "verb",
+      "root": "ك د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "perturb; disturb"
+          },
+          "examples": [
+            {
+              "text": "بكون قاعدة بأمان الله فجأة بيجي الحيوان أحمد وبيكَدِّر علي حياتي كلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَدِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

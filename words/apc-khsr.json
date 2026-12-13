@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-khsr",
+  "rasm": "خسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خِسِر",
+      "pos": "verb",
+      "root": "خ س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose",
+            "arb": "يَخْسَر"
+          },
+          "examples": [
+            {
+              "text": "خْسِرِت كل رأس المال وبدي أبلِّش من الصفر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِسِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْسَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْسَر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَسَّر",
+      "pos": "verb",
+      "root": "خ س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb lose (causative)",
+            "arb": "يَتسبب بخسارة شخص"
+          },
+          "examples": [
+            {
+              "text": "والله أبوك طيب ومش قصده يخَسْرَك هذول الناس بالتحديد بس والله هو بده مصلحتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَسَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَسِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَسِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

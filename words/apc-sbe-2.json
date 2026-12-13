@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-sbe-2",
+  "rasm": "صبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَبَّع",
+      "pos": "verb",
+      "root": "ص ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "freeze (the fingers); have frostbite"
+          },
+          "examples": [
+            {
+              "text": "آخر شتوية قضيتها بعمان أقسم بالله إِني صَبَّعت منها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَبِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَبِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

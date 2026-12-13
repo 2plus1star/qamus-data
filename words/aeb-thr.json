@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "aeb-thr",
+  "rasm": "طهر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَهَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to circumcise",
+            "deu": "beschneiden",
+            "fra": "circoncire"
+          }
+        }
+      ],
+      "ipa": "tˤahharˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَهَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَهَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طُهْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Zustand der rituellen Reinheit"
+          }
+        }
+      ],
+      "ipa": "tˤuhrˤ",
+      "root": "ط ه ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tahhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

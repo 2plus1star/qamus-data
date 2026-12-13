@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ner",
+  "rasm": "نعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَعَر",
+      "pos": "verb",
+      "root": "ن ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "shout; scream",
+            "arb": "يَصْرُخ"
+          },
+          "examples": [
+            {
+              "text": "لما سمعته بيِنْعَر هيك شالت نفسي منه عالأخير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَعَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نعر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

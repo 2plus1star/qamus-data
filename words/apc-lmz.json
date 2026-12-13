@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "apc-lmz",
+  "rasm": "لمز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمِز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "backbiting; speaking ill of sb"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لَمَز",
+      "pos": "verb",
+      "root": "ل م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "backbite; speak ill of sb"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْمِز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْمِز"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَمَّز",
+      "pos": "verb",
+      "root": "ل م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "backbite; speak ill of sb (repeatedly)"
+          },
+          "examples": [
+            {
+              "text": "اللهم عافينا طول الوقت يستهزئ ويلمِّز بالناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَمِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَمِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لمز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

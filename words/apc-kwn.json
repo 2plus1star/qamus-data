@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-kwn",
+  "rasm": "كون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَون",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "universe",
+            "arb": "كَوْن"
+          },
+          "examples": [
+            {
+              "text": "انت اسعى يا ابني وكأنه ربنا بسخرلك الكُون كله لأجلك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَكْوَان"
+      }
+    },
+    {
+      "form": "كَوَّن",
+      "pos": "verb",
+      "root": "ك و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "form sth; give existence to sth; work independently and manage to make wealth without the help of anyone"
+          },
+          "examples": [
+            {
+              "text": "بدي أشتغل وأكَوِّن حالي عشان أتجوَّز بنتكم"
+            },
+            {
+              "text": "كَوَّنت صورة مبدئية عن شكل الشغل عندهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَوِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَوِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

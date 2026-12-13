@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-js",
+  "rasm": "جس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَسّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to touch; to handle; to examine; to test; to probe"
+          },
+          "examples": [
+            {
+              "text": "الدُّكْتَورْ جَسّ نَبْضَهَة، أَلْبَهَة كَانْ لِسَّة بِيُنْبُضْ.",
+              "tr": {
+                "eng": "The doctor took her pulse, the heart was still palpitating."
+              }
+            },
+            {
+              "text": "أَلَّى يْجِسّ النَّبْضْ وِيِعْطِي الدَّوَة.",
+              "tr": {
+                "eng": "God takes the pulse and gives the medicine.; All healing comes from God."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gass",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَسّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجِسّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "جَاسِسْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gass_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dm-2",
+  "rasm": "ضم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَمّ",
+      "pos": "verb",
+      "root": "ض م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "include; hug",
+            "arb": "يَضُم؛ يَحْضُن"
+          },
+          "examples": [
+            {
+              "text": "نفسي أضُمُّه لصدري وأشمشم ريحته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضُمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضُمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

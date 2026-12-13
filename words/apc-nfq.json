@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "slug": "apc-nfq",
+  "rasm": "نفق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "tunnel",
+            "arb": "نَفَق"
+          },
+          "examples": [
+            {
+              "text": "يالله كيف قدروا يحفروا أنفاق بغزة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْفَاق"
+      }
+    },
+    {
+      "form": "نَفَق",
+      "pos": "verb",
+      "root": "ن ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "die; get married"
+          },
+          "examples": [
+            {
+              "text": "يختي اُنْفُقي بالأول وبعديها اصبغي شعرك أحمر وأصفر وتغندري براحتك"
+            },
+            {
+              "text": "نص الحلال نَفَق بالطريق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْفُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْفُق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَفَّق",
+      "pos": "verb",
+      "root": "ن ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "marry sb off",
+            "arb": "يُزَوِّج"
+          },
+          "examples": [
+            {
+              "text": "بدي أروح عالعرس أَنّفِّق بناتي الثنتين اللي ضايلات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَفِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَفِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نفق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

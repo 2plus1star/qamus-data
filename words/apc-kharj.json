@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-kharj",
+  "rasm": "خارج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَارِج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "outside; outer part; overseas; exterior"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَارِج",
+      "pos": "verb",
+      "root": "خ ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "take sb out; save sb",
+            "arb": "يُخْرِج شخص من موقف صعب"
+          },
+          "examples": [
+            {
+              "text": "الله يخارِجنا من هالمصيبة لى خير وسلامة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَارَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَارِج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَارِج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خارج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

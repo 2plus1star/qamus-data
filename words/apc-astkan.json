@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astkan",
+  "rasm": "استكان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَكَان",
+      "pos": "verb",
+      "root": "س ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "calm down",
+            "arb": "يَهْدَأ"
+          },
+          "examples": [
+            {
+              "text": "خلي قلبه يِسْتَكِين بهالجيزة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَكَان",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَكِين",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَكِين"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استكان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ls",
+  "rasm": "لس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَسّ",
+      "pos": "verb",
+      "root": "ل س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "pig out",
+            "arb": "يأكل كثيرا وبشراهة"
+          },
+          "examples": [
+            {
+              "text": "بدِّيش أعزمها بتلِس كثير."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَسّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلِسّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لِسّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

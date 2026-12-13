@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-sad",
+  "rasm": "صاد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hunt; to catch",
+            "deu": "jagen"
+          },
+          "examples": [
+            {
+              "text": "تِيجِي تْصِيدُو يْصِيدَكْ.",
+              "tr": {
+                "eng": "The biter will be bitten.",
+                "deu": "Wer anderen eine Grube gräbt; fällt selbst hinein."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to fish",
+            "deu": "fischen"
+          },
+          "examples": [
+            {
+              "text": "اِكْتَسَبِءَ أَوَارِبْ الصَّيدْ البِلَسْتِكِي شَعْبِيَّة بِفَضْلْ مَتَانِتْهَا وِتَصْمِمْهَا الخَفِيفْ.",
+              "tr": {
+                "eng": "Plastic fishing boats have gained popularity thanks to their durability and light design."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصِيدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَايِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

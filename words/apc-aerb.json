@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-aerb",
+  "rasm": "أعرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَعْرَب",
+      "pos": "verb",
+      "root": "ع ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "express; analyze the components of the sentence \"I'rab\""
+          },
+          "examples": [
+            {
+              "text": "اِعْرِب هاي الجملة \"أكل الولد التفاحة\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَعْرَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْرِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أعرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

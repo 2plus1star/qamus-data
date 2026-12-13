@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-arsl-2",
+  "rasm": "ارسل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَرْسَلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "schicken (j-n/etw.); senden (j-n/etw.)",
+            "eng": "to send (s.o./s.th.); to dispatch (s.o./s.th.)"
+          }
+        }
+      ],
+      "ipa": "ʔarsala",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ر س ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَرْسَلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُرْسِلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.arsala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

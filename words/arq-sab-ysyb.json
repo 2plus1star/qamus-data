@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-sab-ysyb",
+  "rasm": "صاب يصيب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صاب يصيب",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "صاب = وجد , لقي\nيصيب = يجد, يلقى"
+          },
+          "examples": [
+            {
+              "text": "صبت السوق نايضة صباح ربي = وجدت السوق نشطا في الصباح\nالبارح كنا مودرين فالغابة حتى حوسوا علينا الجوارين صابونا = كنا تائهين في الغابة يوم أمس إلى أن بحث عنا الجيران فوجدونا"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صاب يصيب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

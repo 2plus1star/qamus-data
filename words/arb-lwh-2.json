@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-lwh-2",
+  "rasm": "لوح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَوْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "board; slab; tablet; plate; panel",
+            "deu": "Tafel; Platte; Brett; Tablett"
+          }
+        },
+        {
+          "def": {
+            "eng": "shoulder blade; scapula",
+            "deu": "Schulterblatt; Scapula"
+          }
+        }
+      ],
+      "ipa": "lawħ",
+      "root": "ل و ح",
+      "noun": {
+        "plural": "أَلْوَاحْ"
+      }
+    },
+    {
+      "form": "لَوَّحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make a sign; to signal; to swing; to brandish; to beckon (with); to hint (at)",
+            "deu": "schwingen (etw.); schwenken (etw.); winken (mit etw.); anzeigen; ein Zeichen geben; andeuten (etw.)"
+          }
+        }
+      ],
+      "ipa": "lawwaħa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَوَّحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُلَوِّحُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.lawh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

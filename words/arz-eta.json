@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-eta",
+  "rasm": "عطى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَطَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give"
+          },
+          "examples": [
+            {
+              "text": "أَلَّى يْجِسّ النَّبْضْ وِيِعْطِي الدَّوَة.",
+              "tr": {
+                "eng": "God takes the pulse and gives the medicine.; All healing comes from God."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕatˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَطَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْطِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَعْطِى",
+          "اسم الفاعل": "عَاطِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cata_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

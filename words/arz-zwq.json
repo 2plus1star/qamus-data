@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-zwq",
+  "rasm": "زوق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَوقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "taste",
+            "deu": "guter Geschmack"
+          },
+          "examples": [
+            {
+              "text": "زَوئِكْ جَمِيلْ أَوِي.",
+              "tr": {
+                "eng": "You have a very good taste.",
+                "deu": "Du hast einen sehr guten Geschmack."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zoːʔ",
+      "root": "ذ و ق",
+      "noun": {
+        "plural": "اَزْوَاقْ"
+      }
+    },
+    {
+      "form": "زَوَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to decorate"
+          },
+          "examples": [
+            {
+              "text": "النَّاسْ بِتِشْتِرِي شَمْعْ مُلَوَّنْ وِتِتْفَنِّنْ فِتَزْوِئُو وِتِعَلَّؤُو فِالأَسْوَاءْ وِالدَّكَكِينْ.",
+              "tr": {
+                "eng": "People buy colored candles, decorate them creatively and hang them up in the markets and shops."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zawwaʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَوَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَوَّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.id_821",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

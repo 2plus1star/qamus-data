@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-hmar",
+  "rasm": "حمار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْمَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn red; to redden",
+            "deu": "rot werden; erröten",
+            "fra": "rougir"
+          }
+        }
+      ],
+      "ipa": "ħmaːrˤ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ح م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْمَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمَارْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْمَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Bock; (hölzernes) Untergestell"
+          }
+        }
+      ],
+      "ipa": "ħmaːrˤ",
+      "root": "ح م ر",
+      "noun": {
+        "plural": "حْمَارَاتْ"
+      }
+    },
+    {
+      "form": "حْمَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "donkey",
+            "deu": "Esel",
+            "fra": "âne"
+          }
+        }
+      ],
+      "ipa": "ħmaːrˤ",
+      "root": "ح م ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 523, p. 583 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hmaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

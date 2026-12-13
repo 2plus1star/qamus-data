@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tsme",
+  "rasm": "تسمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَمَّع",
+      "pos": "verb",
+      "root": "س م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "eavesdrop",
+            "arb": "يَسْتَرِق السَّمْع"
+          },
+          "examples": [
+            {
+              "text": "ولا! ليش واقف بتِتْسَمَّع ورا الباب؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَمَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

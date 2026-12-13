@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-km-2",
+  "rasm": "كم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "some; a few",
+            "deu": "ein paar; einige",
+            "spa": "algunos; unos/as pocos/as"
+          }
+        }
+      ],
+      "ipa": "kam",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "ك م"
+    },
+    {
+      "form": "كَمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "how many?",
+            "deu": "wie viele?",
+            "spa": "cuántos/cuántas"
+          }
+        }
+      ],
+      "ipa": "kam",
+      "pos_note": {
+        "eng": "interrogative adverb"
+      },
+      "root": "ك م"
+    },
+    {
+      "form": "كِمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleeve",
+            "deu": "Ärmel",
+            "spa": "manga"
+          }
+        }
+      ],
+      "ipa": "kəmm",
+      "root": "ك م م",
+      "noun": {
+        "plural": "كْمَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000440",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

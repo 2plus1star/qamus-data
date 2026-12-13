@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tmrha",
+  "rasm": "طمرها",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طمرها",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "طمرها بمعنى اجاب على كل الاسئلة صحيحة في الامتحان او معضمها و تحصل على نتيجة جيدة"
+          },
+          "examples": [
+            {
+              "text": "عمر طمرها في امتحان الرياضيات اي تحصل على نتيجة ممتازة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طمرها",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

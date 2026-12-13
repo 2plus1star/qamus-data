@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-thya-flstyn",
+  "rasm": "تحيا فلسطين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تحيا فلسطين",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تحيا فلسطين والله يكون مع اهل فلسطين الجزائر مع فلسطين ظالمة او مظلومة"
+          },
+          "examples": [
+            {
+              "text": "لا لابادة الاسرى عاشت فلسطين حرة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تحيا فلسطين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

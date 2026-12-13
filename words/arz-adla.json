@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-adla",
+  "rasm": "ادلى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَدْلَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to express; to voice; to speak out"
+          },
+          "examples": [
+            {
+              "text": "الرَّئِيسْ أَدْلَة بِتَصْرِيحْ صَحَفِي مْبَارِحْ.",
+              "tr": {
+                "eng": "The president made a press statement yesterday."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "adla",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "د ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَدْلَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.adla_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

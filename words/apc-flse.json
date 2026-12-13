@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-flse",
+  "rasm": "فلسع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَلْسَع",
+      "pos": "verb",
+      "root": "ف ل س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away",
+            "arb": "يَهْرُب"
+          },
+          "examples": [
+            {
+              "text": "منيح فَلْسَعِت ولا كان استلمني ساعة عالأقل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَلْسَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَلْسِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَلْسِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فلسع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

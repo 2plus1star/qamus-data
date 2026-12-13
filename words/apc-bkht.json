@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "apc-bkht",
+  "rasm": "بخت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَخْت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب خ ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "luck",
+            "arb": "حَظ"
+          },
+          "examples": [
+            {
+              "text": "ياويلي عبخوت بنات كفر عبوش. الله يبخِّتلنا زيهم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بْخُوت"
+      }
+    },
+    {
+      "form": "بَخِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب خ ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "luck",
+            "arb": "حَظ"
+          },
+          "examples": [
+            {
+              "text": "أما شو عليها بَخِت بسم الله ما شاء الله."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَخَّت",
+      "pos": "verb",
+      "root": "ب خ ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "reward sb with a good luck (especially in marriage)"
+          },
+          "examples": [
+            {
+              "text": "الله ييَخِّتْلِك يا بنتي!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَخَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَخِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَخِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بخت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

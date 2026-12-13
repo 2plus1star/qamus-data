@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-qyd",
+  "rasm": "قيد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bind"
+          }
+        }
+      ],
+      "ipa": "ʔajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَيِّدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِقَيِّدْ",
+          "اسم الفاعل": "مِقَيِّدْ"
+        }
+      }
+    },
+    {
+      "form": "قَيدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fetter; shackle; bond; tie"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة تِخَالِفْ عَمْدْ بَعْضْ أُيُودْ القَنُونْ.",
+              "tr": {
+                "eng": "She deliberately violates some of the restrictions of the law."
+              }
+            },
+            {
+              "text": "تَخْفِيفْ الأُيُودْ عَلَة العُمْلَة الصَّعْبَة وِتَعْدِيلْ السِّيَسَاتْ خَلُّو الجَوّ الاِسْتِسْمَارِي يِبْأَة أَحْسَنْ شُوَيَّة.",
+              "tr": {
+                "eng": "Easing restrictions on hard currency and adjusting policies made the investment climate slightly better."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔeːd",
+      "noun": {
+        "plural": "قُيُودْ"
+      }
+    },
+    {
+      "form": "قَيدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "entry; registering"
+          },
+          "examples": [
+            {
+              "text": "بِيْسَجِّلُو المَوَلِيدْ فِدَفْتَرْ الأُيُدَاتْ.",
+              "tr": {
+                "eng": "They record the births in the registry book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔeːd",
+      "noun": {
+        "plural": "قُيُودَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qayyid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

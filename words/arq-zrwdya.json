@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zrwdya",
+  "rasm": "زروديا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زروديا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "جزر"
+          },
+          "examples": [
+            {
+              "text": "بالعربية : أكلت الجزر\nبالجزائرية : كليت الزروديا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زروديا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

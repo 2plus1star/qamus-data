@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-sahb-2",
+  "rasm": "صاحب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَاحِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ح ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "friend; companion",
+            "arb": "صديق؛ رفيق"
+          },
+          "examples": [
+            {
+              "text": "احنا مش مجرد أصْحاب. احنا إِخوة"
+            },
+            {
+              "text": "ما أظنش حدا من أَصْحابين المحل يرضى يوظفه"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَصْحَاب، أَصْحَابِين"
+      }
+    },
+    {
+      "form": "صَاحَب",
+      "pos": "verb",
+      "root": "ص ح ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "befriend; have a relationship with",
+            "arb": "يُصادِق؛ يُقِيم علاقة مع"
+          },
+          "examples": [
+            {
+              "text": "دايما كان يصاحِب الحجات والختيارية"
+            },
+            {
+              "text": "صاحِبلك أجنبية يومين وبعدين اتركها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَاحَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَاحِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَاحِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صاحب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

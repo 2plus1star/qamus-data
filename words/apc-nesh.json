@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "apc-nesh",
+  "rasm": "نعش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَعِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ع ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "coffin"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "نُعُوش"
+      }
+    },
+    {
+      "form": "نَعَش",
+      "pos": "verb",
+      "root": "ن ع ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "refresh; revive"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَعَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نعش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

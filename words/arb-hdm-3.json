@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arb-hdm-3",
+  "rasm": "هدم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tear down (sth); to pull down (sth); to destroy (sth)",
+            "deu": "abbrechen; abreißen; zerstören"
+          }
+        }
+      ],
+      "ipa": "hadama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهْدِمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَدَّمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tear down (sth); to pull down (sth); to destroy (sth)",
+            "deu": "abbrechen; abreißen; zerstören"
+          }
+        }
+      ],
+      "ipa": "haddama",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَّمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهَدِّمُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hadama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

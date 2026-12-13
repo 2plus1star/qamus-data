@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-jkh",
+  "rasm": "جخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُخّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "an impressive thing"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَخّ",
+      "pos": "verb",
+      "root": "ج خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "show off; lead a luxurious life",
+            "arb": "يتَباهَى"
+          },
+          "examples": [
+            {
+              "text": "ماله الأفندي بيجُخ علينا ببيته الجديد؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَخّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجُخّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جُخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

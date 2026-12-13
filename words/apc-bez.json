@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-bez",
+  "rasm": "بعز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَز",
+      "pos": "verb",
+      "root": "ب ع ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "insert his finger with force",
+            "arb": "يُدْخِل إِصْبَعه بِقُوَّة"
+          },
+          "examples": [
+            {
+              "text": "دير بالك عالفلين لايروم ما يبعزها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَعَز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْعَز"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَعَّز",
+      "pos": "verb",
+      "root": "ب ع ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "insert his finger with force (repeatedly)"
+          },
+          "examples": [
+            {
+              "text": "ضله يبَعِّز بعيون الدبدوب لحد ما طلع القطن من عيونه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَعِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَعِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بعز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

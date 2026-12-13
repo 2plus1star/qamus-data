@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-qmash",
+  "rasm": "قماش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَمَّاشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cloth vendor",
+            "deu": "Stoffverkäufer"
+          }
+        }
+      ],
+      "ipa": "ʔammaːʃ",
+      "root": "ق م ش",
+      "noun": {
+        "plural": "قَمَّاشِينْ"
+      }
+    },
+    {
+      "form": "قُمَاشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cloth; fabric",
+            "deu": "Stoff; Tuch"
+          },
+          "examples": [
+            {
+              "text": "فِالعَادَة بِتْكُونْ مَصْنُوعَة مِنْ الأُمَاشْ مَعَة أُبَّة مِدَوَّرَة وِحَافَّة أُدَّمَنِيَّة مُمْتَدَّة لِحْمَيْتْ الوِشّ مِنْ الشَّمْسْ.",
+              "tr": {
+                "eng": "It is usually made of cloth with a rounded upper part and an extended front brim to protect the face from the sun."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔumaːʃ",
+      "root": "ق م ش",
+      "noun": {
+        "plural": "قُمَاشَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qammaash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

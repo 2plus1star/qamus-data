@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "aeb-qdm",
+  "rasm": "قدم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to introduce; to present; to bring forward; to hand in; to submit; to advance sth.",
+            "deu": "vorstellen; präsentieren; vorbringen; einreichen; vorlegen",
+            "fra": "présenter; introduire; soumettre; déposer; avancer qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to go forward; to step forward; to move forward; to advance",
+            "deu": "vorgehen; nach vor gehen",
+            "fra": "avancer; aller en avant"
+          }
+        }
+      ],
+      "ipa": "qaddim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَدِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْدَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heel",
+            "deu": "Ferse; Schuhabsatz",
+            "fra": "talon"
+          }
+        }
+      ],
+      "ipa": "qdam",
+      "root": "ق د م",
+      "noun": {
+        "plural": "قْدَمَّاتْ"
+      }
+    },
+    {
+      "form": "قْدِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arrive",
+            "deu": "ankommen",
+            "fra": "arriver"
+          }
+        }
+      ],
+      "ipa": "qdim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْدِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 460 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 57 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaddim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-trjm",
+  "rasm": "ترجم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَرْجِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to translate",
+            "deu": "übersetzen"
+          },
+          "examples": [
+            {
+              "text": "مُمْكِنْ تِتَرْجِمْلِي كَلَامْ الأُسْتَازْ؟ مِنْ عِنَيَّة!",
+              "tr": {
+                "eng": "Can you translate for me what the gentleman said? - With pleasure.",
+                "deu": "Können Sie mir übersetzen; was der Herr gesagt hat? - (Aber) gerne."
+              }
+            },
+            {
+              "text": "اِهْتَمُّو الأُرُبِّيِّينْ بِمُؤَلَّفَاتْ المُؤَرِّخِينْ المَصْرِيِّينْ وِتَرْجِمُوهَة مِنْ المَخْطُطَاتْ المَوْجُودَة فِالمَكْتَبَاتْ وِمَتَاحِفْ المَصْرِيَّة.",
+              "tr": {
+                "eng": "The Europeans took an interest in the writings of Egyptian historians and translated them from manuscripts in the Egyptian libraries and museums."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "targim",
+      "root": "ت ر ج م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَرْجِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَرْجِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.targim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

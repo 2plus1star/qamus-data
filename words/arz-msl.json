@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-msl",
+  "rasm": "مسل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to play"
+          },
+          "examples": [
+            {
+              "text": "بِتْمَسِّلْ فِمَسْرَحِيَّة فِالمَسْرَحْ المَدْرَسَة.",
+              "tr": {
+                "eng": "She plays in a play of the school theatre."
+              }
+            },
+            {
+              "text": "أَظِنّ اِنّ التَّمْسِيلْ كَانْ مُمْتَازْ.",
+              "tr": {
+                "eng": "I think that the performance was excellent."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to represent"
+          },
+          "examples": [
+            {
+              "text": "يِمَسِّلْ أَبُو دْنَيبَة مَرْحَلِءَ اليَرَأَة فِدَوْرِءَ حَيَاتْ اِضْدَفَاضِعْ.",
+              "tr": {
+                "eng": "The tadpole represents the larval stage in the life cycle of the frogs."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "massil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَسِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.massil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

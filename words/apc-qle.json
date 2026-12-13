@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-qle",
+  "rasm": "قلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَع",
+      "pos": "verb",
+      "root": "ق ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "pluck sth out; pull sth out",
+            "arb": "يَقْتَلِع"
+          },
+          "examples": [
+            {
+              "text": "خليه يقلع كل المسامير عشان بدناش اياهم كلهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْلَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَلَّع",
+      "pos": "verb",
+      "root": "ق ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "pluck sth out; pull sth out (with force); kick sb out",
+            "arb": "يَقْتَلِع؛ يطْرُد شخص"
+          },
+          "examples": [
+            {
+              "text": "هدده انه يقَلِّعْله عيونه إِذا بيفتح ثمه بحرف"
+            },
+            {
+              "text": "اليوم لسا قَلَّعْته من الشغل هو وأبو تيسير الهامل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَلِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَلِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-bkh",
+  "rasm": "بخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِخّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ب خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "A sound made to surprise someone"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَخّ",
+      "pos": "verb",
+      "root": "ب خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "spray",
+            "arb": "يَرُش"
+          },
+          "examples": [
+            {
+              "text": "بدوش يبُخ من العطر اللي جبتله اياه؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَخّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبُخّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بُخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

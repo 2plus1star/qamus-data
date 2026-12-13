@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-slf",
+  "rasm": "سلف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lend; to borrow",
+            "deu": "ausleihen; borgen",
+            "fra": "prêter (qc. à qn.)"
+          }
+        }
+      ],
+      "ipa": "sallif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَلِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِلْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "brother-in-law; brother of the husband",
+            "deu": "Schwager; Bruder des Ehemannes",
+            "fra": "beau-frère; frère du mari"
+          }
+        }
+      ],
+      "ipa": "silf",
+      "root": "س ل ف",
+      "noun": {
+        "plural": "سْلَافْ"
+      }
+    },
+    {
+      "form": "سْلَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "loan; advance (of money)",
+            "deu": "Kredit; Darlehen",
+            "fra": "crédit; prêt"
+          }
+        }
+      ],
+      "ipa": "slaf",
+      "root": "س ل ف",
+      "noun": {
+        "plural": "سْلُوفَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 370 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 505, p. 605 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sallif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

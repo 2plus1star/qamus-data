@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "aeb-qlq",
+  "rasm": "قلق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to annoy; to bother; to disturb; to trouble; to worry",
+            "deu": "ärgern; verdrießen; stören; belästigen; beunruhigen",
+            "fra": "ennuyer; gêner; déranger; troubler; inquiéter"
+          }
+        }
+      ],
+      "ipa": "qallaq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَلَّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْلَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "boredom",
+            "deu": "Langeweile; Unlust",
+            "fra": "ennui"
+          }
+        }
+      ],
+      "ipa": "qlaq",
+      "root": "ق ل ق"
+    },
+    {
+      "form": "قْلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be bored",
+            "deu": "sich langweilen",
+            "fra": "s’ennuyer"
+          }
+        }
+      ],
+      "ipa": "qlaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْلَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qallaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

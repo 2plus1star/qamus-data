@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghraq",
+  "rasm": "غراق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غراق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الغراق هو المدعي العام (ويسمى ايضا وكيل النيابة) وهو الشخص في المحكمة الذي يتهم المتهمين بارتكاب الجرائم ويعرض الأدلة ضدهم"
+          },
+          "examples": [
+            {
+              "text": "\"داك الغراق هو الذي خرج عليه وعلى المحامي.\""
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غراق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

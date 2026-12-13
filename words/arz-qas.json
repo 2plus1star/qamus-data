@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-qas",
+  "rasm": "قاس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قاسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to measure",
+            "deu": "messen"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَخْدِمُو المَصْرِيِّينْ الأُدَمَة قَوَاعِدْ هَنْدَسِيَّة القِيَاسْ المِسَاحَاتْ.",
+              "tr": {
+                "eng": "The ancient Egyptians used geometric rules to measure areas."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to try on",
+            "deu": "anprobieren"
+          },
+          "examples": [
+            {
+              "text": "مُمْكِنْ أَئِيسْ الفُسْتَانْ؟",
+              "tr": {
+                "eng": "May I try on the dress?",
+                "deu": "Darf ich das Kleid anprobieren?"
+              }
+            },
+            {
+              "text": "آسْ جَلَّبِيَّة جَمِيلَة وْعَجَبِتُو.",
+              "tr": {
+                "eng": "He tried on a djellab and he liked it."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaːs",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ي س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قاسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقِيسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

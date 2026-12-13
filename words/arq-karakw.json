@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-karakw",
+  "rasm": "كاراكو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كاراكو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من اللغة التركية : kerake (سترة)\nلباس نسائي تقليدي جزائري (خاص بمدينة الجزائر العاصمة) عبارة عن سترة مطرّزة يتم إرتداؤها مع سروال دائري عريض . يعود اللباس الى الحقبة العثمانية في الجزائر ."
+          },
+          "examples": [
+            {
+              "text": "العْرُوسَة الدْزِيرِيَّة لَابْسَة كَارَاكُو يْهَبَّلْ = العروس الجزائرية ترتدي كاراكو متميّز ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كاراكو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

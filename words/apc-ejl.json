@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "apc-ejl",
+  "rasm": "عجل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِجِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "calf",
+            "arb": "عِجْل"
+          },
+          "examples": [
+            {
+              "text": "جيبلي نص كيلوا لحمة عِجِل طازة من اللحام بدي اعمل صينية باميا"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عْجَول"
+      }
+    },
+    {
+      "form": "عَجَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurry; haste"
+          },
+          "note": {
+            "eng": "Non-count"
+          },
+          "examples": [
+            {
+              "text": "أنت دايما هيك بتاخذ القرارات على عَجَل"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "tyre",
+            "arb": "إِطار السيارة"
+          },
+          "examples": [
+            {
+              "text": "مالهم العْجال منفسات؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عْجَال"
+      }
+    },
+    {
+      "form": "عَجَّل",
+      "pos": "verb",
+      "root": "ع ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "expedite",
+            "arb": "يُسَرِّع"
+          },
+          "examples": [
+            {
+              "text": "احكي مع مؤنس خليه يعَجِّل باجراءات العرس هياته البيت صار جاهز"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَجَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَجِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَجِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عجل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-mat",
+  "rasm": "مات",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَاتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to die",
+            "deu": "sterben",
+            "fra": "mourir"
+          }
+        }
+      ],
+      "ipa": "maːt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَاتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمُوتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَاتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "maths; mathematics",
+            "deu": "Mathe; Mathematik",
+            "fra": "maths; mathématiques"
+          }
+        }
+      ],
+      "ipa": "mˤaːt",
+      "root": "م ء ت"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 39, p. 69, p. 357 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

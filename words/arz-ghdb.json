@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-ghdb",
+  "rasm": "غضب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غِضِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become angry"
+          },
+          "examples": [
+            {
+              "text": "غِضِبْ مِنُّو عَشَانْ الفِلُسْ.",
+              "tr": {
+                "eng": "He got angry with him because of the money."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to run away from one’s husband"
+          },
+          "examples": [
+            {
+              "text": "كُلّ شْوَيِّءَ أَيَّامْ يِضْرَبْهَة وْتِغْضِبْ عَنْدْ أَهْلَهَة.",
+              "tr": {
+                "eng": "Every few days, he beats her and she runs to her parents."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣidˤib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ض ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِضِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْضَبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "غَضْبَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gidib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

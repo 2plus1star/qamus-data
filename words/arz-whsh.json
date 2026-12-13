@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "arz-whsh",
+  "rasm": "وحش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَحَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be missed",
+            "deu": "jem. fehlen; vermisst werden"
+          },
+          "examples": [
+            {
+              "text": "وَحَشْتِنَة!",
+              "tr": {
+                "eng": "We missed you!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waħaʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ح ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَحَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْحَشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِحِشْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "bad; ugly",
+            "deu": "schlecht; häßlich; übel; schlimm"
+          },
+          "examples": [
+            {
+              "text": "اِسْكِنْدِرِيَّة فِي الصَّيفْ وِحْشَة أَوِي أَوِي.",
+              "tr": {
+                "eng": "In summer, Alexandria is very, very bad."
+              }
+            },
+            {
+              "text": "آلُو إِنّ حَظُّو وِحِشْ.",
+              "tr": {
+                "eng": "They say that he was unlucky."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wiħiʃ",
+      "root": "و ح ش",
+      "noun": {
+        "plural": "وِحْشِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wahash_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

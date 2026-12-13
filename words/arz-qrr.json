@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-qrr",
+  "rasm": "قرر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to decide"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة اِلِّي بِيْأَرَّرْ إَيهْ اِلِّي بْيِحْصَلْ.",
+              "tr": {
+                "eng": "He decides what happens."
+              }
+            },
+            {
+              "text": "آلُو إِنّ حَصَلْ تَزْوِيرْ فِتَأْرِيرْ الطِّبّ الشَّرْعِي.",
+              "tr": {
+                "eng": "They said that there had been forgery in the forensic report."
+              }
+            },
+            {
+              "text": "أَرَّرْ الوَزِيرْ إِلْغَأْ تَصَرِيحْ الشُّغْلْ لِفَنَّنِينْ مِنْ غَيرْ أَصْحَابْ الأُصُولْ المَصْرِيَّة لِدَعْمْ الفَنَّنِينْ المَحَلِّيِّينْ.",
+              "tr": {
+                "eng": "The minister decided to cancel work permits for artists who are not of Egyptian origin in order to support local artists."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔarˤrˤarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَرَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qarrar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

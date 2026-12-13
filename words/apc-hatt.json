@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-hatt",
+  "rasm": "حاطط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاطِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ح ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "placing; putting"
+          },
+          "examples": [
+            {
+              "text": "أنا مش حاطِطها هناك شوفلك واحد ثاني يحطلك اياها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَاطَط",
+      "pos": "verb",
+      "root": "ح ط ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "increase the price",
+            "arb": "يزيد الأسْعار"
+          },
+          "examples": [
+            {
+              "text": "التجار مابيضدقوا عالله يصير موسم وهمي يحاطِطوا بهالأسعار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاطَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاطِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاطِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاطط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

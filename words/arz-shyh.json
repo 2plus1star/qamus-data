@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-shyh",
+  "rasm": "صحيح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَحِيحْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "correct; true",
+            "deu": "richtig; wahr"
+          },
+          "examples": [
+            {
+              "text": "الفِدْيُو كَانْ مُمْتَازْ أَوِي. صَحِيحْ؟ مُتْشَكِّرَة أَوِي!",
+              "tr": {
+                "eng": "The video was excellent. - Really? Thank you!"
+              }
+            },
+            {
+              "text": "لَوْ كَانْ اِكَّلَامْ دَا صَحِيحْ، دِي تِبْأَة كَرْسَة.",
+              "tr": {
+                "eng": "If this was true, that would be a catastrophe."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaħiːħ",
+      "root": "ص ح ح",
+      "noun": {
+        "plural": "صُحَاحْ"
+      }
+    },
+    {
+      "form": "صَحِيحْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "really; indeed",
+            "deu": "wirklich; tatsächlich"
+          },
+          "examples": [
+            {
+              "text": "مَجْدِي دَا رَاجِلْ سُوسَة صَحِيحْ.",
+              "tr": {
+                "eng": "Magdi is really a creep.",
+                "deu": "Magdi ist wirklich ein Widerling."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaħiːħ",
+      "pos_note": {
+        "eng": "adverb"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sahiih_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

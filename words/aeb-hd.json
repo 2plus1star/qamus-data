@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-hd",
+  "rasm": "حد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "limit; border; endpoint",
+            "deu": "Grenze; Endpunkt",
+            "fra": "limite; frontière; extrémité"
+          }
+        }
+      ],
+      "ipa": "ħadd",
+      "root": "ح د د",
+      "noun": {
+        "plural": "حْدُودْ"
+      }
+    },
+    {
+      "form": "حَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "person",
+            "deu": "Person",
+            "fra": "personne; individu"
+          }
+        }
+      ],
+      "ipa": "ħadd",
+      "root": "ء ح د"
+    },
+    {
+      "form": "حَدّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "somebody; someone",
+            "deu": "jemand",
+            "fra": "quelqu'un"
+          }
+        },
+        {
+          "def": {
+            "eng": "not anybody; nobody",
+            "deu": "niemand",
+            "fra": "ne...personne"
+          }
+        },
+        {
+          "def": {
+            "eng": "not...anybody at all; nobody at all",
+            "deu": "überhaupt niemand",
+            "fra": "ne... absolument personne"
+          }
+        }
+      ],
+      "ipa": "ħadd",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "ء ح د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 57, p. 70, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 500 (cited by VICAV)"
+    },
+    {
+      "text": "Takrouna, Gloss. 1925, p. 20 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 281sq., p. 497 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-hdm-2",
+  "rasm": "هضم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَضِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ض م",
+      "senses": [
+        {
+          "def": {
+            "eng": "digestion",
+            "arb": "هَضْم"
+          },
+          "examples": [
+            {
+              "text": "هو بيضل يتدرَّع عشان عنده مشكله بالهَضِم والجهاز الهضمي الله يجبره"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَضَم",
+      "pos": "verb",
+      "root": "ه ض م",
+      "senses": [
+        {
+          "def": {
+            "eng": "digest; accept; tolerate"
+          },
+          "examples": [
+            {
+              "text": "شفتها عند حفصة هذاك اليوم. ما هَضَمتها بالمرة."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَضَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهْضُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُهْضُم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَضَّم",
+      "pos": "verb",
+      "root": "ه ض م",
+      "senses": [
+        {
+          "def": {
+            "eng": "digest"
+          },
+          "examples": [
+            {
+              "text": "أنت هَضِّم بالأول بعدين بنجيبلك التحلاية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَضَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَضِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَضِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هضم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

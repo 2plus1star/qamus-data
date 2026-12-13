@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-shkm",
+  "rasm": "شكم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكَم",
+      "pos": "verb",
+      "root": "ش ك م",
+      "senses": [
+        {
+          "def": {
+            "eng": "control sb; share food with sb (split)",
+            "arb": "يَتَحَكَّم بشخص؛ يشارك الطعام مع شخص"
+          },
+          "examples": [
+            {
+              "text": "بنتك بدها رجال يِشْكُمها"
+            },
+            {
+              "text": "اشكُمْلي من سندويتشك شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْكُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْكُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شكم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

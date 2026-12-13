@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-lkh",
+  "rasm": "لخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَخّ",
+      "pos": "verb",
+      "root": "ل خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "be overcooked; melt; beat sb",
+            "arb": "ينضج أكثر من اللازم؛ يذوِّب؛ يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "أبوي كان يلُخ السمنة عالنار"
+            },
+            {
+              "text": "لُخُّه كف وعلمه ان الله حق بلكي بيصير يسمع الكلام"
+            },
+            {
+              "text": "لَخّ الرز من كثر ما طول عالنار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَخّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلُخّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لُخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

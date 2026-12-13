@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-hlt",
+  "rasm": "حلت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ل ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "shaving sb's head completely bald"
+          }
+        }
+      ]
+    },
+    {
+      "form": "حَلَت",
+      "pos": "verb",
+      "root": "ح ل ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "shave sb's head completely bald",
+            "arb": "يحلق الشعر على الصفر"
+          },
+          "examples": [
+            {
+              "text": "اِحْلِت شعرك حَلِت وبشارطك اذا مابفكروك خريج حبوس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْلِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حلت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

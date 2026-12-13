@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-eks",
+  "rasm": "عكس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَكْس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ك س",
+      "senses": [
+        {
+          "def": {
+            "eng": "opposite",
+            "arb": "عَكْس"
+          },
+          "examples": [
+            {
+              "text": "كنت متوقعة شي كبير وغالي بس اللي صار عَكْس ماتوقعت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَكَس",
+      "pos": "verb",
+      "root": "ع ك س",
+      "senses": [
+        {
+          "def": {
+            "eng": "reverse",
+            "arb": "يَعْكِس"
+          },
+          "examples": [
+            {
+              "text": "اِعْكِس الصورة وحاول شومعها وهي معكوسَة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَكَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْكِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْكِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عكس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-asthal",
+  "rasm": "استحال",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَحَال",
+      "pos": "verb",
+      "root": "ح و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be impossible"
+          },
+          "examples": [
+            {
+              "text": "يِسْتَحِيل إِني أكون بكرهك وبطلع معك عادي. بقدرش أعمل هيك أنا."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَحَال",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَحِيل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَحِيل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استحال",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

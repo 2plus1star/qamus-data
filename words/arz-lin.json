@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-lin",
+  "rasm": "لإن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِإَنّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "because",
+            "deu": "weil"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ يِنَامْ عَلَة طُولْ لِئَنُّو طَعْبَانْ أَوِي.",
+              "tr": {
+                "eng": "He has to sleep immediately because he is very tired.",
+                "deu": "Er muss sofort schlafen; weil er sehr müde ist."
+              }
+            },
+            {
+              "text": "مِشْ عَاوِزْ أَرْكِبْ الأُتُبِيسْ لِئَنّ فِيهْ زَحْمَة.",
+              "tr": {
+                "eng": "I did not take the bus because it was crowded."
+              }
+            },
+            {
+              "text": "مَكَنْشْ آدِرْ يِيجِي لِئِنُّو كَانْ لَازِمْ يِشْتَغَلْ.",
+              "tr": {
+                "eng": "He could not come because he had to work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "liʔann",
+      "pos_note": {
+        "eng": "conjunction"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.li_qann_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-ybs",
+  "rasm": "يبس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يْبِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dry up; to dry out",
+            "deu": "vertrocknen; austrocknen",
+            "fra": "sécher; se déssecher"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stiffen; to become hard; to solidify",
+            "deu": "sich verhärten; hart werden; fest werden",
+            "fra": "devenir raide; se durcir; se solidifier"
+          }
+        }
+      ],
+      "ipa": "jbis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ي ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يْبِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِيبِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 354 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ybis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

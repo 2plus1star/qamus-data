@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "arz-shrt",
+  "rasm": "شرط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to demand; to make a condition"
+          }
+        }
+      ],
+      "ipa": "ʃaratˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut; to make an incision; to slit",
+            "deu": "aufschneiden; einen Schnitt machen"
+          }
+        }
+      ],
+      "ipa": "ʃaratˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرْطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "condition; stipulation",
+            "deu": "Bedingung; Abmachung"
+          },
+          "examples": [
+            {
+              "text": "مِشْ شَرْطْ.",
+              "tr": {
+                "eng": "Not necessarily.",
+                "deu": "Nicht unbedingt."
+              }
+            },
+            {
+              "text": "طَلَّعُوهْ مِنْ السِّجْنْ بِشَرْطْ اِنُّو يِمْشِي، مِشْ مِنْ بَرِيسْ بَسّ لَاكِنْ مِنْ فَرَنْسَة بِحَلْهَة.",
+              "tr": {
+                "eng": "They released hium from prison on the condition that he leaves, not just Paris but France as a whole."
+              }
+            },
+            {
+              "text": "الشَّرْطْ نُورْ.",
+              "tr": {
+                "eng": "It’s good to make stipulations.",
+                "deu": "Feste Absprachen sind gut."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃarˤtˤ",
+      "root": "ش ر ط",
+      "noun": {
+        "plural": "شُرُوطْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sharat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

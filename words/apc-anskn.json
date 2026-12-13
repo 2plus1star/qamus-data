@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-anskn",
+  "rasm": "انسكن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْسَكَن",
+      "pos": "verb",
+      "root": "س ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be inhabited",
+            "arb": "يُسْكَن"
+          },
+          "examples": [
+            {
+              "text": "المخيم هاد ما بيِنْسَكَن فيه بالذات إِذا خلفتك كلها بنات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْسَكَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسَكَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسَكَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انسكن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

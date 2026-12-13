@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-twta",
+  "rasm": "طوطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طوطة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "طوطة يعني زب صغير او زب الطفل الصغير و قد تكون احيانا شتم او لقب و قظ تعني الشخص التافه"
+          },
+          "examples": [
+            {
+              "text": "عندك طوطة = عند زب صغير\nفلان طوطة = بمعنى تافه و باسل\nتشبه ل طوطة تاع خويا الصغير = انت طوطة و صامط و تافه"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طوطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

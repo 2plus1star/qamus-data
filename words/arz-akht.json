@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-akht",
+  "rasm": "اخت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اُخْتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sister",
+            "deu": "Schwester"
+          },
+          "examples": [
+            {
+              "text": "أُخْتِي مَجَتْشْ.",
+              "tr": {
+                "eng": "My sister did not come.",
+                "deu": "Meine Schwester ist nicht gekommen."
+              }
+            },
+            {
+              "text": "أَحْمَدْ عَنْدُو تَلَءَ تِخْوَاتْ وِلَادْ( صُبْيَانْ) وِءَرْبَعْ تِخْوَاتْ بَنَاتْ.",
+              "tr": {
+                "eng": "Ahmad has three brothers and four sisters.",
+                "deu": "Ahmad hat drei Brüder und vier Schwestern."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "Madam",
+            "deu": "meine Dame"
+          },
+          "examples": [
+            {
+              "text": "الأُخْتْ عَيْزَة تُخْرُجْ؟",
+              "tr": {
+                "eng": "Madam wants to go out?",
+                "deu": "Sie möchten hinausgehen?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "the same as"
+          },
+          "examples": [
+            {
+              "text": "الكَمِرَة بْتَعْتُو هِيَّة أُخْتْ اِلِّي شْتَرِتْهَة مْبَارِحْ.",
+              "tr": {
+                "eng": "His camera is the same one I bought yesterday."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "uxt",
+      "root": "ء خ ت",
+      "noun": {
+        "plural": "اِخْوَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.uxt_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

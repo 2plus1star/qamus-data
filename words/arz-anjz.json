@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-anjz",
+  "rasm": "انجز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَنْجَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to carry out; to execute; to perform",
+            "deu": "durchführen; ausführen"
+          }
+        }
+      ],
+      "ipa": "angaz",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ن ج ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَنْجَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْجِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.angaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

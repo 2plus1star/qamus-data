@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "apc-mntj",
+  "rasm": "منتج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنْتَج",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "do montage; select, edit, and piece together separate sections of film to form a continuous whole"
+          },
+          "examples": [
+            {
+              "text": "بدي اياك تمَنْتَجلي هالفلم القصير من بعد إِذنك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنْتَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَنْتَج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَنْتَج"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مُنْتِج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ت ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "manufacturer; maker; producer"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:منتج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

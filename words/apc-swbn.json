@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-swbn",
+  "rasm": "صوبن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَوبَن",
+      "pos": "verb",
+      "root": "ص ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "soap",
+            "arb": "يغسل بالصابون"
+          },
+          "examples": [
+            {
+              "text": "بدي اياه يصوبِن ايديه قبل ما يوكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَوبَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَوبِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَوبِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صوبن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

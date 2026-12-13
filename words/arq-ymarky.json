@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ymarky",
+  "rasm": "يماركي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يماركي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من الفعل الفرنسي :marquer بمعنى :\n1-يُسجّل، يُحرِز .\n2- يؤشر ، يُعلِّم (يترك علامة على الشيء) ."
+          },
+          "examples": [
+            {
+              "text": "1- مَارْكَا زُوجْ بْيُوتْ فْالْمَاتْشْ : سجل هدفين في المباراة.\nمَارْكِي النِيمِيرُو نْتَاعِي عْنْدْكْ فْالتِيلِيفُونْ: سجل رقمي عندك في الهاتف.\n2- يْمَارْكِي لْمَالْ بَاشْ اِدَا تْبَحْرُو يَعْقْلُوهْمْ بْلِّي نْتَاعُو (نْتَاعْهْ) : يؤشر على الخرفان ليعرف الناس أنهم ملكه في حالة ما اذا ضاعوا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يماركي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

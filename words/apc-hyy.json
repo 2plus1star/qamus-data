@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hyy",
+  "rasm": "حيي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِيِي",
+      "pos": "verb",
+      "root": "ح ي ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "go back to life",
+            "arb": "رجع للحياة"
+          },
+          "examples": [
+            {
+              "text": "أول ما حطوله جهاز الصعق الكهربائي هو حِيي بلحظتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِيِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْيَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْيَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حيي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

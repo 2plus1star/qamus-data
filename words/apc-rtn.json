@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-rtn",
+  "rasm": "رطن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَطَن",
+      "pos": "verb",
+      "root": "ر ط ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "speak in an incomprehensible language; babble",
+            "arb": "يتكلم كلام غير مفهوم؛ يثرثر كلام غير مفهوم"
+          },
+          "examples": [
+            {
+              "text": "تعال أبو سند اِرْطُنلها بالانجليزي"
+            },
+            {
+              "text": "صرت أَرْطُن أشياء مش مفهومة فكروني فتّاحة ولا مخاوية أعوذ بالله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَطَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْطُن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْطُن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رطن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-drb",
+  "rasm": "درب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "way",
+            "arb": "طريق"
+          },
+          "examples": [
+            {
+              "text": "في شركة سياحية اسمها على دَرْب الأردن. خذ تلفونهم. أتوقع انهم يقدروا يفيدوك."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دْرُوب"
+      }
+    },
+    {
+      "form": "دَرَّب",
+      "pos": "verb",
+      "root": "د ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "train",
+            "arb": "يُدَرِّب"
+          },
+          "examples": [
+            {
+              "text": "أخوي بيدَرِّب معلمين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:درب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

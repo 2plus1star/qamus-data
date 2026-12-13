@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rmdan-mbark",
+  "rasm": "رمضان مبارك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رمضان مبارك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كل عام وانتم بخير\nتهنئه خاصه برمضان تقال عند كل اللهجات"
+          },
+          "examples": [
+            {
+              "text": "دعونا نبتعد عن كل الامور التي تتعلق بالعورات في شهر رمضان الكريم\nدعونا نتوقف عن كتابه اي شي يخص الخصيتين او مايجاورهما\nدعونا نرى هذا الشهر وناخذ فائدته عسى ربنا يتقبلنا من الاوابين"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:رمضان مبارك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

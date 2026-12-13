@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hsn",
+  "rasm": "حسن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَّن",
+      "pos": "verb",
+      "root": "ح س ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "enhance; improve",
+            "arb": "يُحَسِّن"
+          },
+          "examples": [
+            {
+              "text": "حَسِّن وضعم وبكرة مية وحدة بتتمناك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَسِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَسِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حسن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

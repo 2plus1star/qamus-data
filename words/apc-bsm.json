@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-bsm",
+  "rasm": "بصم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَصَم",
+      "pos": "verb",
+      "root": "ب ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "fingerprint; memorize",
+            "arb": "يَبْصُم؛ يحفظ معلومات"
+          },
+          "examples": [
+            {
+              "text": "ابْصُم أول سبع صفحات مثل اسمك"
+            },
+            {
+              "text": "بَصَمِت تحت الختم؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَصَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبْصُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْصُم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَصَّم",
+      "pos": "verb",
+      "root": "ب ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb fingerprint; prove attendance",
+            "arb": "يجعل شخص يَبْصُم؛ يثبت حضور"
+          },
+          "examples": [
+            {
+              "text": "لازم أبصِّم عندك كل يوم؟ والله مشغول وعندي التزامات"
+            },
+            {
+              "text": "أخوك بَصَّمَك عأي أوراق؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَصَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَصِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَصِّم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَصِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "memorization",
+            "arb": "الحِفِظ"
+          },
+          "examples": [
+            {
+              "text": "الدراسة مش كلها بَصِمْ. لازم يكون فيها فهم كمان"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بصم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

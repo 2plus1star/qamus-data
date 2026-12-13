@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "aeb-wahd",
+  "rasm": "واحد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَّاحِدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "and stuff (like that)",
+            "deu": "und so",
+            "fra": "et le reste; et tout ça; et ce genre de choses; et un truc/des trucs comme ça; et ainsi de suite"
+          }
+        }
+      ],
+      "ipa": "wwaːħid"
+    },
+    {
+      "form": "وَاحِدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "one",
+            "deu": "eins; ein; eine",
+            "fra": "un; une"
+          }
+        }
+      ],
+      "ipa": "waːħid",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "و ح د"
+    },
+    {
+      "form": "وَاحِدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "one; someone",
+            "deu": "einer; eine; jemand",
+            "fra": "une; quelqu'un; quelqu'une"
+          }
+        },
+        {
+          "def": {
+            "eng": "not...anybody at all; nobody at all",
+            "deu": "überhaupt niemand",
+            "fra": "ne... absolument personne"
+          }
+        }
+      ],
+      "ipa": "waːħid",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "و ح د"
+    },
+    {
+      "form": "وَاحِدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "individual; copy; piece",
+            "deu": "Person; Körper; Exemplar; Stück",
+            "fra": "individu; exemplaire; pièce"
+          }
+        }
+      ],
+      "ipa": "waːħid",
+      "root": "و ح د",
+      "noun": {
+        "plural": "وْحُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 608 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 281sq., p. 432, p. 435 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.w_waahid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

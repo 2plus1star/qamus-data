@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-jrf",
+  "rasm": "جرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَف",
+      "pos": "verb",
+      "root": "ج ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "shovel; scoop",
+            "arb": "يَجْرُف؛ يَغْرُف"
+          },
+          "examples": [
+            {
+              "text": "سمعت انهم بدهم يُجْرُفوا كل التراب اللي هون"
+            },
+            {
+              "text": "ما شاء الله جَرَف نص الصينية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجْرُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْرُف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرَّف",
+      "pos": "verb",
+      "root": "ج ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "shovel",
+            "arb": "يَجْرُف"
+          },
+          "examples": [
+            {
+              "text": "استأجروا جَرّافِة عشان تجَرِّفلهم الردم والحجر اللي عالأرض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَرِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

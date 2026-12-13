@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "slug": "aeb-frj",
+  "rasm": "فرج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show",
+            "deu": "zeigen",
+            "fra": "montrer"
+          }
+        }
+      ],
+      "ipa": "farˤrˤaʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرَّجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرِّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to heal; to ease; to relieve; to console",
+            "deu": "heilen; erleichtern; lindern; trösten",
+            "fra": "guérir; soulager; consoler"
+          }
+        },
+        {
+          "def": {
+            "deu": "ergötzen"
+          }
+        }
+      ],
+      "ipa": "farˤrˤiʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرِّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرِّجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْرَجْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "relief; ease; comfort; solace; consolation",
+            "deu": "Erleichterung; Erlösung; Trost",
+            "fra": "soulagement; délivrance; réconfort; consolation"
+          }
+        }
+      ],
+      "ipa": "frˤaʒ",
+      "root": "ف ر ج"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 53 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farrazh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

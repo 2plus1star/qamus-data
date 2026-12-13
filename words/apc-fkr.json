@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-fkr",
+  "rasm": "فكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِكِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "mentality; thinking; intellect"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَكَّر",
+      "pos": "verb",
+      "root": "ف ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "think",
+            "arb": "يُفَكِّر"
+          },
+          "examples": [
+            {
+              "text": "فَكِّر بالعرض اللي عطيتك اياه مش رح تلاقي مثله هالأيام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَكِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَكِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

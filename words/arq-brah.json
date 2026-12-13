@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-brah",
+  "rasm": "براح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "براح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو بالدارجة الجزائرية المنادي أو الشخص الذي ينادي بأعلى صوته.\nمن الفعل يْبَرَّحْ بالجزائرية و يعني : ينادي, يصرخ عاليا . و بالإسقاط : ينشر الخبر على الملأ.\nالتَبْرَاحْ = مصطلح خاص بعالم الفن و الموسيقى في الجزائر, حيث يقوم المغني بإلقاء تحايا و عبارات يطلبها منه معجبوه خلال الأداء مقابل مبالغ مالية لكي تصبح جزء من الأغنية المسجّلة.\nاذا كنت ممن يستمعون الى الموسيقى الجزائرية قد تلاحظ ان المغني يبدأ بذكر أسماء أشخاص و إرسال التحيات أثناء المقاطع الموسيقية في الأغنية, ذلك هو التَبْرَاحْ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:براح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

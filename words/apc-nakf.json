@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-nakf",
+  "rasm": "ناكف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاكِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ن ك ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "refraining from; abstaining from"
+          },
+          "examples": [
+            {
+              "text": "خالد ناكِف عن موضوع الجيزة كلها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَاكَف",
+      "pos": "verb",
+      "root": "ن ك ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "tease",
+            "arb": "يُغِيظ"
+          },
+          "examples": [
+            {
+              "text": "الصغير بيضل يناكِف بالكبير وفش حدا بيحترم حدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاكَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَاكِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاكِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناكف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

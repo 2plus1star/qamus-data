@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "acm-ghla",
+  "rasm": "غلى",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غِلَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to boil",
+            "deu": "kochen; sieden",
+            "spa": "hervir"
+          }
+        }
+      ],
+      "ipa": "ɣila",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غِلَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become expensive; to increase in price",
+            "deu": "teuer werden; sich verteuern",
+            "spa": "ser caro"
+          }
+        }
+      ],
+      "ipa": "ɣila",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.ghila_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

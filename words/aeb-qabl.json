@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-qabl",
+  "rasm": "قابل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَابِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to meet sb.; to encounter sb.",
+            "deu": "j-n (nach Verabredung) treffen; j-m begegnen",
+            "fra": "rencontrer qn."
+          }
+        }
+      ],
+      "ipa": "qaːbil",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَابِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَابِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَابِلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "welcoming; accepting",
+            "deu": "aufnehmend; annehmend",
+            "fra": "accueillant; acceptant"
+          }
+        }
+      ],
+      "ipa": "qaːbil",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ق ب ل",
+      "noun": {
+        "plural": "قَابْلِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 380 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 237, p. 244, p. 440, p. 306 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaabil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

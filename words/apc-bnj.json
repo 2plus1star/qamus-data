@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-bnj",
+  "rasm": "بنج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَنْج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ن ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "anesthetic",
+            "arb": "مُخَدِّر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَنَّج",
+      "pos": "verb",
+      "root": "ب ن ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "anesthetize sb",
+            "arb": "يُخَدِّر"
+          },
+          "examples": [
+            {
+              "text": "ما رضي الدكتور يبَنِّجني وهو بيشتغل بأسناني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَنَّج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَنِّج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَنِّج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بنج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

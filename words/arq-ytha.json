@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ytha",
+  "rasm": "يتحى",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يتحى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يتوسّل أو يطلب معونة شخص آخر."
+          },
+          "examples": [
+            {
+              "text": "مَا نَتَّحى حَتَى وَاحَد = لا أعتمد على مساعدة أحد ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يتحى",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

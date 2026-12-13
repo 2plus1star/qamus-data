@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-dmj",
+  "rasm": "دمج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَمِج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د م ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "integration; combining",
+            "arb": "دَمْج"
+          },
+          "examples": [
+            {
+              "text": "شرحولنا عن دَمِج التمثيل بالتدريس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَمَج",
+      "pos": "verb",
+      "root": "د م ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "integrate; include; combine"
+          },
+          "examples": [
+            {
+              "text": "اِدْمِج الغناني والرقص مع التعليم وشوف النتيجة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْمِج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْمِج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دمج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

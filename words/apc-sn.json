@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-sn",
+  "rasm": "سن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "tooth",
+            "arb": "سِن"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَسْنَان، سْنُون، سْنَان"
+      }
+    },
+    {
+      "form": "سَنّ",
+      "pos": "verb",
+      "root": "س ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "sharpen tools; cut the cloves of garlic into small pieces; launch or initiate sth",
+            "arb": "يزيد حدة الأدوات الحادة؛ يقطِّع سن ثوم؛ يبدأ أو يطلق شيء جديد"
+          },
+          "examples": [
+            {
+              "text": "أنو بده يسن ثوم عالطَّبخة؟"
+            },
+            {
+              "text": "سِن السكينة والحقني"
+            },
+            {
+              "text": "احنا سَنَّينا هالعادة وكلهم صاروا يعملوا مثلنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sha-2",
+  "rasm": "صحة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صحة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : شكرا . تستعمل دون صرف أو تصرّف مع ضمائر المخاطب حصرا :\nأنتَ : نْتَا(نْتَايَا) صَحِّيتْ , أنتِ : نْتِي (نْتِيَّا) صَحِّيتِي , أنتم/أنتن : نْتُومَا صَحِّيتُو ."
+          },
+          "examples": [
+            {
+              "text": "A : صَحَّة عْلَى المْعَاوْنَة نْتَاعَكْ اليُومْ .\nB : بْلَا مْزِيَّة , كِي تَسْتْحَقّْنِي رَانِي هْنَا .\nA : شكرا على مساعدتك لي اليوم .\nB : لا شكر على واجب , أنا دوما في الخدمة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صحة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

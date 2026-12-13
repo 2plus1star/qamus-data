@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-sbe",
+  "rasm": "سبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "lion; a brave man",
+            "arb": "أسَد؛ رجل شجاع"
+          },
+          "examples": [
+            {
+              "text": "إِجى السَّبِع ولا بعده بالحراث؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سْبَاع"
+      }
+    },
+    {
+      "form": "سَبَّع",
+      "pos": "verb",
+      "root": "س ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "wash sb or sth for seventh times"
+          },
+          "examples": [
+            {
+              "text": "سَبِّع الصحن منيح صار نجس من الكلب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَبِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَبِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

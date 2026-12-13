@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ble",
+  "rasm": "بلع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "لها معنيين الاول بمعنى ابتلع\nوالثانية بشد اللام وتعني اغلق"
+          },
+          "examples": [
+            {
+              "text": "المعنى الاول ... ماقدرتش نبلع قراچمي منفوخين ... لم استطع الابتلاع اللوزتين ملتهبتين .\nالمعنى الثاني ... بلع الباب .... اغلق الباب\nايّا بلّع فمّك علينا ... اغلق فمك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

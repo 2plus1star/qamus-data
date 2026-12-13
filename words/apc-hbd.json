@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-hbd",
+  "rasm": "هبد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "hitting",
+            "arb": "ضَرْب"
+          },
+          "examples": [
+            {
+              "text": "والله مسكه نزل فيه هَبِد كان قتله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَبَد",
+      "pos": "verb",
+      "root": "ه ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit",
+            "arb": "يضرب"
+          },
+          "examples": [
+            {
+              "text": "إِهبد وما ترحمه بستاهل"
+            },
+            {
+              "text": "هَبََد الولد الصغير خلاه يعيط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْبِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْبِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هبد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

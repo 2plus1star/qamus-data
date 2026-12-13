@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-makash",
+  "rasm": "ماكاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ماكاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "\"ماكاش\" هي كلمة جزائرية/توتسية و هي اختصار ل\"ماكاينش\" أي تعني \"لايوجد\" أو \"بدون جدوى\"."
+          },
+          "examples": [
+            {
+              "text": "ماكاش منك =انك بدون جدوى أو فائدة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ماكاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-jasa",
+  "rasm": "جاصى",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاصَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dive (into s.th.); to plunge (into s.th.)",
+            "deu": "tauchen (in etw.); hineinspringen (in etw.)"
+          }
+        }
+      ],
+      "ipa": "gaːsˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ و ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاصَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَغُوصُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.gaasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

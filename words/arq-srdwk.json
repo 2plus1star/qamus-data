@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-srdwk",
+  "rasm": "سردوك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سردوك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السردوك جمعه سرادك هو الديك\nأنثاه الجاجة و هي الدجاجة"
+          },
+          "examples": [
+            {
+              "text": "لو كان تجيني نذبحلك سردوك\nأي لو تأتي لزيارتي في بيتي لأذبحن لك ديكا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سردوك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

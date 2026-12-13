@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "aeb-dhaq",
+  "rasm": "ذاق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَاقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to taste; to have a taste; to try",
+            "deu": "kosten (versuchen); probieren",
+            "fra": "goûter; essayer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to experience",
+            "deu": "durchleben; erfahren; zu spüren bekommen",
+            "fra": "vivre; ressentir"
+          }
+        }
+      ],
+      "ipa": "ðaːq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ذ و ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَاقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْذُوقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 43 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhaaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

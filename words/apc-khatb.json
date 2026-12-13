@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "apc-khatb",
+  "rasm": "خاطب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاطِب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "engaged"
+          },
+          "examples": [
+            {
+              "text": "أنا هسه خاطِب!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَاطِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "being engaged; proposing"
+          },
+          "examples": [
+            {
+              "text": "هو باقي خاطِب عوحدة من عتِّيل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَاطِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "suitor"
+          },
+          "examples": [
+            {
+              "text": "كانوا بيجوها كثير خُطّاب وهي اللي كانت تتجعمص عليهم مش عاجبها العجب"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خُطَّاب"
+      }
+    },
+    {
+      "form": "خَاطَب",
+      "pos": "verb",
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "address; talk to; write to",
+            "arb": "يُخاطِب بالكلام أو بالكتابة"
+          },
+          "examples": [
+            {
+              "text": "لازم الجامعة هي اللي تخاطِب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَاطَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَاطِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَاطِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خاطب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

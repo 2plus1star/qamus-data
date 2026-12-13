@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-rsb-2",
+  "rasm": "رسب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَسَبَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sink to the bottom; to settle",
+            "deu": "auf den Boden sinken; sich setzen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fail",
+            "deu": "durchfallen"
+          }
+        }
+      ],
+      "ipa": "rasaba",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر س ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَسَبَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْسُبُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.rasaba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

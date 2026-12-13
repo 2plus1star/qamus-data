@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-rshqa",
+  "rasm": "رشقة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رشقة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تٌنطق (رَشْقَة) أو (رْشْقَة)تعني رائع\nوهي صفة تُطلق على البشر فيقال:\" هذا بنادم رشقة\nو ربما تُطلق على الجماد في بعض الأحيان، لكن ذلك يكون فقط من باب المجاز و الاستعارة ذلك أنها صفة في أصلها مخصصة للبشر دون الجماد و الحيوان، كما أنها نادرة الاستخدام و كثير من الجزائريين يجهلونها"
+          },
+          "examples": [
+            {
+              "text": "هذا بنادم رشقة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:رشقة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

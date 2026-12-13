@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-khdr",
+  "rasm": "خدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَدَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "numbness",
+            "arb": "خَدَر"
+          },
+          "examples": [
+            {
+              "text": "حاسة بخَدَر باجري"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَدَّر",
+      "pos": "verb",
+      "root": "خ د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "anesthetize sb; give someone a placebo; give sb unreal promises about dreams"
+          },
+          "examples": [
+            {
+              "text": "كان بيحاول يخَدِّرني بوعود كاذبة بس عشان ما أطلب الطلاق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَدِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِدِر",
+      "pos": "verb",
+      "root": "خ د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "numb",
+            "arb": "يتَخَدَّر"
+          },
+          "examples": [
+            {
+              "text": "خِدْرَت إِجري. استنى علي شوي."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِدِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْدَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْدَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

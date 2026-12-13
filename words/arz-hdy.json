@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-hdy",
+  "rasm": "هدي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give a present"
+          }
+        }
+      ],
+      "ipa": "hada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْدِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَدَي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to guide"
+          }
+        }
+      ],
+      "ipa": "hada",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "participles": {
+          "اسم الفاعل": "هَادِى",
+          "اسم المفعول": "مَهْدِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hada_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

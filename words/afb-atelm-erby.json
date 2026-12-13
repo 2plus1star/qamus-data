@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "afb-atelm-erby",
+  "rasm": "أتعلم عربي",
+  "dialects": [
+    "afb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أتعلم عربي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "I'm learning Arabic"
+          },
+          "note": {
+            "eng": "Gulf expression"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "كنتعلم العربية"
+      ]
+    },
+    {
+      "dialects": [
+        "apc"
+      ],
+      "forms": [
+        "عم بتعلم عربي"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "أتعلم اللغة العربية"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "afb:أتعلم عربي",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qlt",
+  "rasm": "قلت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قلت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..قلت..بفتح القاف واللام .وقد تسكن اللام..وهذه الكلمة وجدتها في شعر واحد من شعراء المعلقات..وتعني في مدينة سطيف الجزائرية..ما تمسكه الأرض بعد سقوط المطر .وهي كالحفر الصغيرة ..يقلت فيها الماء.."
+          },
+          "examples": [
+            {
+              "text": "طاح في قلتت ماء..\nبفتح القاف وإسكان اللام وفتح التاء الأولى وإسكان الثانية.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قلت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

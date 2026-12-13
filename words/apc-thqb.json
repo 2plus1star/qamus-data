@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-thqb",
+  "rasm": "ثقب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثُقُب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ث ق ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "hole",
+            "arb": "حُفرَة"
+          },
+          "examples": [
+            {
+              "text": "جيب أي علبة كولا بلاستيك واعمل فيها ثُقَب صغيرة وصير عبيها مية ودشرها جنب الزَّرعَة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "ثُقَب"
+      }
+    },
+    {
+      "form": "ثَقَب",
+      "pos": "verb",
+      "root": "ث ق ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "pierce; dig a hole",
+            "arb": "يَخْرُم"
+          },
+          "examples": [
+            {
+              "text": "ثَقَب آخر البابودخل فيه سلك حديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَقَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُثْقُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِثْقُب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثقب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

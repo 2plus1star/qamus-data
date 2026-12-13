@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tmshwr",
+  "rasm": "تمشور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَشْوَر",
+      "pos": "verb",
+      "root": "ش و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "go for a stroll; go to a particular place"
+          },
+          "examples": [
+            {
+              "text": "هو احنا بعثناك تدرس وتتعلم ولا تِتمشور هون وهون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَشْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَشْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَشْوَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمشور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

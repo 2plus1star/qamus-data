@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "arb-msrf",
+  "rasm": "مصرف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَصْرِف",
+      "pos": "noun",
+      "ipa": "masˤ.rif",
+      "root": "ص ر ف",
+      "noun": {
+        "plural": "مَصَارِف"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "bank (institution)"
+          },
+          "examples": [
+            {
+              "text": "الْمَصْرِف الْمَرْكَزِيّ",
+              "tr": {
+                "eng": "The Central Bank"
+              }
+            }
+          ],
+          "synonyms": [
+            {
+              "form": "بَنْك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "water channel, conduit"
+          }
+        },
+        {
+          "def": {
+            "eng": "escape, way out"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مُصَرَّف",
+      "pos": "verb",
+      "ipa": "mu.sˤar.raf",
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "exchanged"
+          }
+        },
+        {
+          "def": {
+            "eng": "drained"
+          }
+        },
+        {
+          "def": {
+            "eng": "compiled (of code)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مُصَرِّف",
+      "pos": "verb",
+      "ipa": "mu.sˤar.rif",
+      "senses": [
+        {
+          "def": {
+            "eng": "compiler"
+          },
+          "examples": [
+            {
+              "text": "مصرّف سي الجديد المحمول الأمثل صرّف نفسه وقد يُصدر هذه السنة. توجد نواة مبدئية لكن ثمة مزايا كثيرة أخرى مطلوبة لمحاكاة يونكس",
+              "tr": {
+                "eng": "A new portable optimizing C compiler has compiled itself and may be released this year. An initial kernel exists but many more features are needed to emulate Unix."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "English Wiktionary (Arabic), via kaikki.org/wiktextract, CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B1%D9%81#Arabic"
+    }
+  ],
+  "credits": [
+    "Wiktionary (imported)"
+  ],
+  "imported": {
+    "source": "wiktionary-arb",
+    "id": "arb:مصرف",
+    "url": "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D8%B1%D9%81#Arabic"
+  }
+}

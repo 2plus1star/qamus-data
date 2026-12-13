@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "aeb-hml",
+  "rasm": "همل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deprave sb.; to lead sb. astray; to have a bad influence on sb.",
+            "deu": "j-n verderben; j-n auf die schiefe Bahn bringen; auf j-n schlechten Einfluss haben",
+            "fra": "dépraver qn.; détourner qn. du droit chemin; avoir une mauvaise influence sur qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to neglect",
+            "deu": "vernachlässigen",
+            "fra": "négliger"
+          }
+        }
+      ],
+      "ipa": "hammil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ه م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَمِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هْمِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hang about/around; to wander about/around",
+            "deu": "sich herumtreiben",
+            "fra": "rôder; traînasser; traîner; trainailler"
+          }
+        }
+      ],
+      "ipa": "hmil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْمِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hammil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

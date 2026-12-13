@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-khjl",
+  "rasm": "خجل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَجَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "shyness",
+            "arb": "خَجَل"
+          },
+          "examples": [
+            {
+              "text": "كل هاد خَجَل؟ كيف لونِّي بستك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خِجِل",
+      "pos": "verb",
+      "root": "خ ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be ashamed; be embarrassed",
+            "arb": "يَخْجَل"
+          },
+          "examples": [
+            {
+              "text": "اخْجَل من حالك إِنك تحكي هيك كلام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِجِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْجَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْجَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَجَّل",
+      "pos": "verb",
+      "root": "خ ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "embarrass; angle for",
+            "arb": "يُحرِج"
+          },
+          "examples": [
+            {
+              "text": "بصراحة خَجَّلني كثير لما طلب مني أجيبله صحن طبيخ كل يوم"
+            },
+            {
+              "text": "خجَّلتني بلطفك."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَجَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَجِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَجِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خجل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

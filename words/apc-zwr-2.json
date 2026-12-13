@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-zwr-2",
+  "rasm": "زور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَوَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make s.o. visit something; to show s.o. (a place)",
+            "deu": "j-n (einen Platz) besuchen lassen; j-m (einen Platz) zeigen",
+            "spa": "hacer a alguien que visite (algo); mostrar a alguien (un lugar)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to falsify; to counterfeit",
+            "deu": "fälschen",
+            "spa": "falsificar"
+          }
+        }
+      ],
+      "ipa": "zawwar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَوَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزَوِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.zawwar_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

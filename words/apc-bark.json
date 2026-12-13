@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-bark",
+  "rasm": "بارك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَارَك",
+      "pos": "verb",
+      "root": "ب ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "congratulate; bless",
+            "arb": "يُهنِّي؛ يُبارِك"
+          },
+          "examples": [
+            {
+              "text": "الله يبارِك فيك يا خال"
+            },
+            {
+              "text": "بارَكْتي لبنت عمتك؟ جابت بالتوجيهي 98 ورح تدرس طب أسنان بالنجاح ما شاء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَارَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَارِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَارِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بارك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "slug": "apc-dhbh",
+  "rasm": "ذبح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَبِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ذ ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "slitting; killing; hitting"
+          },
+          "examples": [
+            {
+              "text": "احنا بنوكلش يختي الا ذَبِح عالطريقة الاسلامية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ذَبَح",
+      "pos": "verb",
+      "root": "ذ ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "slit; slaughter; bother(figurative)",
+            "arb": "يَذْبَح؛ يزعِج"
+          },
+          "examples": [
+            {
+              "text": "اِذْبَحها بسكينة ماضية ولا حرام بتعذبها"
+            },
+            {
+              "text": "ذَبَحني أسئلة عن العرس وشو كنا لابسين وشو أكلنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَبَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذْبَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِذْبَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذَبَّح",
+      "pos": "verb",
+      "root": "ذ ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "slaughter; beat sb severely and mercilessly",
+            "arb": "يَذْبَح؛ يضرُب بقوَّة"
+          },
+          "examples": [
+            {
+              "text": "شفت أبوي وهو بيذَبِّح بهالجاجات المنظر بخوِّف"
+            },
+            {
+              "text": "ذَبَّحنا بعض مثل الكلاب الصعرانة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَبَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَبِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَبِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذبح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

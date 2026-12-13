@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astdaf",
+  "rasm": "استضاف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَضَاف",
+      "pos": "verb",
+      "root": "ض ي ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "host",
+            "arb": "يَسْتَضِيف"
+          },
+          "examples": [
+            {
+              "text": "عبد المغني اِسْتَضافنا بداره أسبوع ريته سالم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَضَاف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَضِيف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَضِيف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استضاف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

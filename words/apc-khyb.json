@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-khyb",
+  "rasm": "خيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَيَّب",
+      "pos": "verb",
+      "root": "خ ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "let sb down; disappoint"
+          },
+          "examples": [
+            {
+              "text": "خَيَّبِت ظني فيك يا أحمد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَيِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَيِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

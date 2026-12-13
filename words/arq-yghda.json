@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yghda",
+  "rasm": "يغدا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يغدا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يذهب ، يرحل . ( تستعمل خصوصا في مناطق الغرب و بعض مناطق الوسط و الجنوب)\nمرادفات : يْرُوحْ ( الأكثر استعمالا في كل الجزائر) ، يْرْوَّحْ ( في الشرق) ."
+          },
+          "examples": [
+            {
+              "text": "نْشَالله تُغْدَا لْمْحَايْنْ : ان شاء الله تذهب المشاكل و المحن.\nمَا عْرْفْتْ وِينْ نُغْدَا : لم أعرف أين أذهب !"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يغدا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

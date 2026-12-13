@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-sna",
+  "rasm": "سنة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِنَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tooth; incisor",
+            "deu": "Zahn; Schneidezahn",
+            "fra": "dent; incisive"
+          }
+        }
+      ],
+      "ipa": "sinna",
+      "root": "س ن ن",
+      "noun": {
+        "plural": "سِنِّينْ"
+      }
+    },
+    {
+      "form": "سُنَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sunnah",
+            "deu": "Sunna",
+            "fra": "sunna"
+          }
+        }
+      ],
+      "ipa": "sunna",
+      "root": "س ن ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 54, p. 67, p. 152, p. 160, p. 454, p. 508 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 67, p. 511 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sinna_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

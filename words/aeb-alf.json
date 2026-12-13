@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "aeb-alf",
+  "rasm": "ألف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَلْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thousand",
+            "deu": "tausend",
+            "fra": "mille"
+          }
+        }
+      ],
+      "ipa": "alf",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ء ل ف",
+      "noun": {
+        "plural": "آلَافْ"
+      }
+    },
+    {
+      "form": "أَلِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to write; to compose (book; paper; document)",
+            "deu": "(Buch; Schrift) verfassen",
+            "fra": "composer; rédiger (livre; écrit)"
+          }
+        }
+      ],
+      "ipa": "allif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلِّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 451, p. 531, p. 582, p. 615 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 59 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.alf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

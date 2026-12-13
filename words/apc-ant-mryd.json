@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "slug": "apc-ant-mryd",
+  "rasm": "انت مريض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "انت مريض؟",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "Are you sick?"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "واش نتا مريض؟"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "هل أنت مريض؟"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:انت مريض",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-seb",
+  "rasm": "صعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَعِب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "difficult",
+            "arb": "صَعْب"
+          },
+          "examples": [
+            {
+              "text": "صَعِب أجي بكرة خليها لنهاية الأسبوع بكون مروِّق"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صِعِب",
+      "pos": "verb",
+      "root": "ص ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "become more difficult; sth evokes pity",
+            "arb": "يَصْعُب"
+          },
+          "examples": [
+            {
+              "text": "الموضوع كل ماله بيِصْعَب وهالشي فوق طاقتي"
+            },
+            {
+              "text": "تبكبي شوي واصْعَبي عليه ورح تشوفي كيف رح يفتح حنفية مصاري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِعِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْعَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْعَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَعَّب",
+      "pos": "verb",
+      "root": "ص ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth more difficult",
+            "arb": "يُصَعِّب"
+          },
+          "examples": [
+            {
+              "text": "بديش أصَعِّبها عليكي بس أنت عنجد مش قد خدمة ببيوت العالم وبهدلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَعِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَعِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

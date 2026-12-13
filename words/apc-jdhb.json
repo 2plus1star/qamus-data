@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-jdhb",
+  "rasm": "جذب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَذِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ذ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "attraction; gravitation"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَذَب",
+      "pos": "verb",
+      "root": "ج ذ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "attract",
+            "arb": "يَجْذِب"
+          },
+          "examples": [
+            {
+              "text": "شو أكثر شي بيِجْذِب السياح بالبلد؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَذَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْذِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْذِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جذب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

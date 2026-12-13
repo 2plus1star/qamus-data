@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-qlq",
+  "rasm": "قلق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to worry; to make uneasy"
+          }
+        }
+      ],
+      "ipa": "ʔalaʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلِقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِلِقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to worry; to become uneasy; to become anxious"
+          }
+        }
+      ],
+      "ipa": "ʔiliʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِلِقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلَقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "قَلْقانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qalaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

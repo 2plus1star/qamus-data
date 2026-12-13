@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tr",
+  "rasm": "طر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرّ",
+      "pos": "verb",
+      "root": "ط ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "kick out",
+            "arb": "يطرُد"
+          },
+          "examples": [
+            {
+              "text": "كل ما يجي عنده واسطة بيطُرُّه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطُرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

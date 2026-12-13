@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "aeb-teb",
+  "rasm": "تعب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tire; to strain; to fatigue",
+            "deu": "ermüden; strapazieren",
+            "fra": "fatiguer"
+          }
+        }
+      ],
+      "ipa": "taʕʕib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ت ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْتَعِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْعَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be tired; to get tired; to become tired; to be exhausted; to become exhausted",
+            "deu": "müde sein; müde werden; erschöpft sein; erschöpft werden",
+            "fra": "être fatigué; devenir fatigué; être fourbu; devenir fourbu"
+          }
+        }
+      ],
+      "ipa": "tʕab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْعَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tiredness; fatigue",
+            "deu": "Müdesein; Müdigkeit; Erschöpfung",
+            "fra": "fatigue"
+          }
+        }
+      ],
+      "ipa": "tʕab",
+      "root": "ت ع ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 420 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taccib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

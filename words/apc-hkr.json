@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hkr",
+  "rasm": "حكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِكِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "monopoly",
+            "arb": "اِحْتِكار"
+          },
+          "examples": [
+            {
+              "text": "محمد أمين ماخذ هالبضاعة حِكِر طول السنة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَكَر",
+      "pos": "verb",
+      "root": "ح ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "provoke",
+            "arb": "يَسْتَفِز"
+          },
+          "examples": [
+            {
+              "text": "احْكُره عشان يصير يتبرقط ويتشرشح وتشوف وساخة المخيم كلها فيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْكُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْكُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

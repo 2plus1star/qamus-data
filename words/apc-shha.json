@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-shha",
+  "rasm": "شهى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَهَّى",
+      "pos": "verb",
+      "root": "ش ه ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb crave sth"
+          },
+          "examples": [
+            {
+              "text": "شَهّاني الحيوان جاي عبالي أوكل مقادِم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَهَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَهِّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَهِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شهى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

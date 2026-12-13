@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-qrma",
+  "rasm": "قرمة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قرمة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "القرمة :\n- ما بقي من أسفل جِذع الشجرة إذا قطعت (المعنى الأوّلي المتعارف عليه في القواميس).\n- والخشبة يُقطَّع عليها اللحم.\n- والكرسية الصغيرة أوالمقعد الخشبي (ربما يترواح ارتفاعها 20-40سم) وقد تسمى بالطابوري من الفرنسية tabouret.\n- ويقال قرمة وراس القرمة بمعنى ثقيل الفهم أو أبله.\n- وتستعمل للهرواة ذات الرأس الكبير."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قرمة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

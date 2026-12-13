@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-etf",
+  "rasm": "عطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَطِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "sympathy",
+            "arb": "عَطِف"
+          },
+          "examples": [
+            {
+              "text": "ورجيهم الحب والعَطِف وشوفي كيف رح يحبوك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَطَف",
+      "pos": "verb",
+      "root": "ع ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "sympathize with sb; show sympathy",
+            "arb": "يَعْطِف"
+          },
+          "examples": [
+            {
+              "text": "اولاد أخوك مساكين زي الأيتام أبوهم بجهة وامهم بجهة . اِعْطِفي عليهم من شان الله."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْطِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْطِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

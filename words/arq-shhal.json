@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shhal",
+  "rasm": "شحال",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شحال",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كم؟"
+          },
+          "examples": [
+            {
+              "text": "شحال رح تقعد في الماريكان؟ = كم ستبقى في أمريكا؟\nشحال باهية هاد الطفلة! يا لجمال هذه الفتاة!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شحال",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

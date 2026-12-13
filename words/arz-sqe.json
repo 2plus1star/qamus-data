@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-sqe",
+  "rasm": "سقع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُقُعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get chilled; to be cold; to get cooled down",
+            "deu": "abkühlen"
+          },
+          "examples": [
+            {
+              "text": "عَاوِزْ حَاجَة سَأْعَة.",
+              "tr": {
+                "eng": "I want something cold."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to feel cold; to shiver",
+            "deu": "frieren; zittern"
+          }
+        }
+      ],
+      "ipa": "suʔuʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ق ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سُقُعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْقَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.suquc_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

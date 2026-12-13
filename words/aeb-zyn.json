@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-zyn",
+  "rasm": "زين",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to decorate; to beautify; to garnish; to embellish",
+            "deu": "dekorieren; verschönern; verzieren; schmücken",
+            "fra": "décorer; faire beau; embellir"
+          }
+        }
+      ],
+      "ipa": "zajjin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزَيِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زِينْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "beauty",
+            "deu": "Schönheit; Dekoration",
+            "fra": "beauté"
+          }
+        }
+      ],
+      "ipa": "ziːn",
+      "root": "ز ي ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 45 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

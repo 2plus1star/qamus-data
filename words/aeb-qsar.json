@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-qsar",
+  "rasm": "قصار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْصَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be short; to be shorter; to become short; to become shorter",
+            "deu": "kurz sein; kürzer sein; kurz werden; kürzer werden",
+            "fra": "être court; être plus court; devenir court; devenir plus court; raccourcir"
+          }
+        }
+      ],
+      "ipa": "qsˤaːrˤ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ق ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْصَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصَارْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 396 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qsaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

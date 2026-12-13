@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-nfa",
+  "rasm": "نفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deny"
+          }
+        },
+        {
+          "def": {
+            "eng": "to exile"
+          }
+        },
+        {
+          "def": {
+            "eng": "to negate"
+          },
+          "examples": [
+            {
+              "text": "اِنْفِي الأَفْعَالْ دِي!",
+              "tr": {
+                "eng": "Negate these verbs!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nafa_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

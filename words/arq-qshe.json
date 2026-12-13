@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qshe",
+  "rasm": "قشع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قشع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قشع و هذا الفعل يعني اني استطعت ان أرى الشيئ من بعيد و ايضا يعني إستوعبت .\nقشع = رأى من بعيد و ايضا إستوعب"
+          },
+          "examples": [
+            {
+              "text": "-واش قشعتي شي حاجة مْ دَّرس\nهل فهمت شيئ من الدرس\n- قشعت واحد النسر كِطير بعيد فسّْما\nاستطعت ان ارى نسرا يحلق عاليا في السماء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قشع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

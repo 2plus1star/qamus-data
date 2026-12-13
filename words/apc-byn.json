@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-byn",
+  "rasm": "بين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "between",
+            "arb": "بَيْن"
+          },
+          "examples": [
+            {
+              "text": "حطيها بين الكتاب والدفة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "blindness",
+            "arb": "العَمَى"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَيَّن",
+      "pos": "verb",
+      "root": "ب ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "show; demonstrate; appear",
+            "arb": "يُرِي؛ يَظْهَر"
+          },
+          "examples": [
+            {
+              "text": "تى جوزك ناوي يْبَِيِّن ويسد الديون اللي عليه ان شاء الله؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

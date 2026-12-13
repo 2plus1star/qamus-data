@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-anem",
+  "rasm": "أنعم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْعَم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "comparative"
+      },
+      "root": "ن ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "smoother; smoothest; softer; softest; most feminine in features and behaviour"
+          },
+          "examples": [
+            {
+              "text": "يا الله ما أنْعَمها هالبنت!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَنْعَم",
+      "pos": "verb",
+      "root": "ن ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bless sb; reward sb with a blessing",
+            "arb": "يُنْعَم"
+          },
+          "examples": [
+            {
+              "text": "ربنا أنْعَم عليها بنعم كثيرة عشان هيك الواحد لازم يضل يجمد الله ويشكره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْعَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنعم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

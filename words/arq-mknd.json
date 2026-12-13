@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mknd",
+  "rasm": "مكند",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مكند",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشيء الذي تم تكنيده\nوالتكنيد مذكور في القرآن\n{ان الانسان لربه لكنود} : اي يتذكر السلبي وينسى الايجابي"
+          },
+          "examples": [
+            {
+              "text": "كل فضلك تكنّد: لم يُعتَرف به/ أُلْغي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مكند",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

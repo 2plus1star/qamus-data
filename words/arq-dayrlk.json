@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dayrlk",
+  "rasm": "ضايرلك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضايرلك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة لوصف شخص لا يكحل على النساء مما يجعل زبه ضاير مما يعني به عطب ما ."
+          },
+          "examples": [
+            {
+              "text": "خليل يا زبي نتا ما تكحل ما تنمم دايرلك ولا دشبيك !"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ضايرلك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

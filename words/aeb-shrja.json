@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-shrja",
+  "rasm": "شرجى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرْجَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to charge (e.g. batterie; mobile phone)",
+            "deu": "laden; aufladen (z.B. Batterien; Mobiltelefon)",
+            "fra": "charger (p. ex. piles; portable)"
+          }
+        }
+      ],
+      "ipa": "ʃarˤʒa",
+      "root": "ش ر ج ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرْجَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَرْجِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sharzha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrk",
+  "rasm": "حرك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرِّكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to move; to actuate; to stir; to shift",
+            "deu": "in Bewegung setzen; bewegen; umrühren; etw. verrücken",
+            "fra": "actionner; faire bouger; remuer; pousser"
+          }
+        }
+      ],
+      "ipa": "ħarrik",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ر ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرِّكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَرِّكْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حْرُكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "eine Arbeit tun; schaffen"
+          }
+        }
+      ],
+      "ipa": "ħrˤuk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ر ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْرُكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْرُكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 370 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 346 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.harrik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

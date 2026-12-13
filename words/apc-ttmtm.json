@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ttmtm",
+  "rasm": "تطمطم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْطَمْطَم",
+      "pos": "verb",
+      "root": "ط م ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "hide",
+            "arb": "يختبئ"
+          },
+          "examples": [
+            {
+              "text": "بس فتنا عليه الغرفة تْطَمْطَم وكان منخزي من حاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْطَمْطَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْطَمْطَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْطَمْطَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تطمطم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

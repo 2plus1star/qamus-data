@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-shyb",
+  "rasm": "شيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being gray-haired"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَيَّب",
+      "pos": "verb",
+      "root": "ش ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "become gray-haired; start to have gray hair; be a trouble maker and hurt sb",
+            "arb": "يبدأ الشِّيب بالظهور عليه"
+          },
+          "examples": [
+            {
+              "text": "شَيَّبِت عبكير أنا"
+            },
+            {
+              "text": "يا إِنه إِسلام شَيَّب أستاذ العربي عنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَيِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَيِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "apc-ansrf",
+  "rasm": "انصرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْصَرَف",
+      "pos": "verb",
+      "root": "ص ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost!"
+          },
+          "examples": [
+            {
+              "text": "روح اِنْصِرِف! مش ناقص علي غير ولاد صغار"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go away; leave"
+          },
+          "note": {
+            "eng": "disapproving"
+          },
+          "examples": [
+            {
+              "text": "خليه يِنْصِرِف بديش أشوفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْصَرَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْصِرِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْصِرِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انصرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

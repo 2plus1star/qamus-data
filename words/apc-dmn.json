@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-dmn",
+  "rasm": "ضمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضِمِن",
+      "pos": "verb",
+      "root": "ض م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "guarantee",
+            "arb": "يَضْمَن"
+          },
+          "examples": [
+            {
+              "text": "بدي أضمن حقي بالأول بعديها لكل حادث حديث"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضِمِن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْمَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِضْمَن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضَمَّن",
+      "pos": "verb",
+      "root": "ض م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "guarantee; have a rental agreement to take over a property from the landlord (especially a shop) where the landlord is responsible for all the taxes and license. The owner does not change. However, in return, a large portion of the money goes to the landlord in exchange of this."
+          },
+          "examples": [
+            {
+              "text": "شو بيضَمِّني انه مايغدر فيني"
+            },
+            {
+              "text": "فش داعي يشتريه منك وقصص وغلبة وضايب خلاص ضَمِّنله المحل تضمين وهيك الأمور ان شاء الله محلولة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَمِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَمِّن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضِمِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "within; inside; among"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

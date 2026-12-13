@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-dbl",
+  "rasm": "دبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَبَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "double",
+            "arb": "ضِعْف"
+          },
+          "examples": [
+            {
+              "text": "الشغل الجديد دفعلي دَبَل الأجرة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَبَّل",
+      "pos": "verb",
+      "root": "د ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "double",
+            "arb": "يُضاعِف"
+          },
+          "examples": [
+            {
+              "text": "دَبِّلي الأجرة وبشتغل عندك ليل نهار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَبِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

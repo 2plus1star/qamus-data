@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-frqe",
+  "rasm": "فرقع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْقَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to burst; to explode"
+          },
+          "examples": [
+            {
+              "text": "العَجَلَة فَرْأَعِءَ وِهُمَّة فْنُصّ السِّكَّة.",
+              "tr": {
+                "eng": "The tire burst when they were halfway there."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to cause to burst"
+          }
+        }
+      ],
+      "ipa": "farʔaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرْقَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَرْقَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِفَرْقَعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.farqac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

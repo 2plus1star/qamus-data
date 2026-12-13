@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tstr",
+  "rasm": "تستر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَسَتُّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cover-up"
+          },
+          "examples": [
+            {
+              "text": "هاد اسمه تَسَتُّر والقانون بعاقب عليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْسَتَّر",
+      "pos": "verb",
+      "root": "س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cover up",
+            "arb": "يَتَسَتَّر"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَتَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَتَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تْسَتَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تستر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

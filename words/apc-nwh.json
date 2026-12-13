@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nwh",
+  "rasm": "نوح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَّح",
+      "pos": "verb",
+      "root": "ن و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wail; lament over sth (repeatedly)"
+          },
+          "examples": [
+            {
+              "text": "طجيته قتلة وبعديها ضله ينَوِّح للفجر صرع العمارة بصوته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَوِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَوِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نوح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

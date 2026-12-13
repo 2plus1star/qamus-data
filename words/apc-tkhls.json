@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-tkhls",
+  "rasm": "تخلص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَخَلُّص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ل ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "getting rid of; disposing of"
+          },
+          "examples": [
+            {
+              "text": "أنت بهالوقت حاول التَّخَلُّص من كل الذكريات القديمة البشعة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْخَلَّص",
+      "pos": "verb",
+      "root": "خ ل ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "get rid of; dispose of"
+          },
+          "examples": [
+            {
+              "text": "حاول يِتْخَلَّص من الأوراق بأي طريقة بس ماقدرش"
+            },
+            {
+              "text": "استخدمتهم مرتين وبعدين تْخَلَّصت منهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْخَلَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْخَلَّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْخَلَّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تخلص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

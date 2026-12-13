@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astqte",
+  "rasm": "استقطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَقْطَع",
+      "pos": "verb",
+      "root": "ق ط ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "deduct",
+            "arb": "يَسْتَقْطِع"
+          },
+          "examples": [
+            {
+              "text": "شرط الضمان تبعهم عهوا القانون الجديد هو إِنهم يِسْتَقْطِعوا أكثر من 40 بالمية من راتب كل شهر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَقْطَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَقْطِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَقْطِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استقطع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

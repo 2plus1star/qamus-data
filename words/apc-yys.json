@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-yys",
+  "rasm": "يئس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يِئِس",
+      "pos": "verb",
+      "root": "ي ء س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose hope; give up hope",
+            "arb": "يشعر باليأس"
+          },
+          "examples": [
+            {
+              "text": "تيئسش لسة في أمل انهم يغيروا رأيهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يِئِس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِيْأَس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِيْأَس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:يئس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

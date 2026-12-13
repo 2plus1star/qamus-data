@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ahy",
+  "rasm": "آحي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "آحي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- أداة إستنكار و تحسّر و تأسّف .\n2- أداة تضاف للتقليل من قيمة الشيء المحكي عنه ."
+          },
+          "examples": [
+            {
+              "text": "آحَيْ عْلِيَّا رَانِي حَاصْلْ = يا ويلي (يا ويحي) أنا في ورطة .\nA : سْمَعْتْ بْالخْبَرْ التَّالِي ؟\nB : آحَيْ شْحَالْ عَنْدِي مْلِّي سْمَعْتْ .\nA : هل سمعت أخر خبر ؟\nB : يوهوو عندي علم به منذ مدة طويلة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:آحي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

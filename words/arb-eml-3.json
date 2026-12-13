@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "arb-eml-3",
+  "rasm": "عمل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "acting; doing; deed",
+            "deu": "Handeln; Tun; Tat"
+          }
+        },
+        {
+          "def": {
+            "eng": "action; work; operation; job; chore",
+            "deu": "Arbeit; Aufgabe; Job; Aktion; Operation"
+          }
+        },
+        {
+          "def": {
+            "eng": "occupation; business; trade",
+            "deu": "Beschäftigung; Geschäft; Gewerbe"
+          }
+        },
+        {
+          "def": {
+            "eng": "province; district",
+            "deu": "Provinz; Verwaltungsbezirk"
+          }
+        }
+      ],
+      "ipa": "ʕamal",
+      "root": "ع م ل",
+      "noun": {
+        "plural": "أَعْمَالْ"
+      }
+    },
+    {
+      "form": "عَمِلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to work; to do",
+            "deu": "arbeiten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to function"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be driven (by); to run (on)"
+          }
+        }
+      ],
+      "ipa": "ʕamila",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمِلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْمَلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.camal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

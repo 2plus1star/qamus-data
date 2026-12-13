@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-atass",
+  "rasm": "اتأسس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْأَسِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be founded; to be established"
+          },
+          "examples": [
+            {
+              "text": "اِتْأَسِّسْ كُرْنِيشْ بَيْرُوتْ فِالاِسْتِعْمَارْ الفَرَنْسِي عَلَة لُبْنَانْ.",
+              "tr": {
+                "eng": "The Corniche of Bayrut was established during the French colonial period in Lebanon."
+              }
+            },
+            {
+              "text": "كُلِّيِّءَ الصَّيْدَلَة اِتْأَسِّسِءَ سَنَّءَ.",
+              "tr": {
+                "eng": "The Faculty of Pharmacy was established in 1956."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʔassis",
+      "root": "ء س س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْأَسِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَسِّسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.it0assis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

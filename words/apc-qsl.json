@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-qsl",
+  "rasm": "قصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stalk",
+            "arb": "ساق النَّبات"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "ليش بتكبوا القَصِل يا هبايل؟ أعطوني اياه بطعميه للجاجات اللي عندي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَصَل",
+      "pos": "verb",
+      "root": "ق ص ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "guillotine",
+            "arb": "يُعْدِم شخص بالمِقْصَلَة"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْصُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْصُل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

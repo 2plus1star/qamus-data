@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rahn",
+  "rasm": "راهن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاهَن",
+      "pos": "verb",
+      "root": "ر ه ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "bet",
+            "arb": "يُراهِن"
+          },
+          "examples": [
+            {
+              "text": "خالي بس دري إِنه كتبنا الكتاب صار يراهِن عاستمرارية زواجنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاهَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَاهِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَاهِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:راهن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

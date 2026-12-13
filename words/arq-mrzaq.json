@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mrzaq",
+  "rasm": "مرزاق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مرزاق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مرزاق اتت من الامازيغية ميزراg\nمعناها : شخص داهية . ذكي . ذو حيلة ......"
+          },
+          "examples": [
+            {
+              "text": "انت : طاحتلي طاكسي اونبان ولا واحد قدر يعدلها غير محمد = لم يستطع احد ان يصلح السيارة الا محمد\nصديقك : محمد مرزاق مرزاق حتا عليا = محمد ذو حيلة اكثرا حتى مني"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مرزاق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

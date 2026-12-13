@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "aeb-shlq",
+  "rasm": "شلق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَلِّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remark; to point out",
+            "deu": "aufmerksam machen; auf etw. hinweisen; anmerken",
+            "fra": "faire remarquer"
+          }
+        }
+      ],
+      "ipa": "ʃalliq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَلِّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَلِّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to realize; to notice; to become aware of; to find out; to find sb. out; to get on to (the track of ) sb.",
+            "deu": "realisieren; bemerken; erkennen; herausfinden; j-m auf die Schliche kommen; j-n jählings erwischen",
+            "fra": "se rendre compte de; découvrir le pot aux roses"
+          }
+        }
+      ],
+      "ipa": "ʃlaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْلَقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْلَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "end",
+            "deu": "Ende",
+            "fra": "bout"
+          }
+        }
+      ],
+      "ipa": "ʃlaq",
+      "root": "ش ل ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 452 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shalliq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

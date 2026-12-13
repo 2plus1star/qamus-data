@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-rj",
+  "rasm": "رج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَجّ",
+      "pos": "verb",
+      "root": "ر ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "shake; quiver; worry about",
+            "arb": "يرجٌف؛ يقلق"
+          },
+          "examples": [
+            {
+              "text": "لو تشوفوا كيف بيرجُّوا عأخوهم وبيخافوا عليه"
+            },
+            {
+              "text": "رُج العلبة منيح قبل لا تشرب العصير اللي فيها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَجّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُجّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُجّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

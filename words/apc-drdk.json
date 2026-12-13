@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-drdk",
+  "rasm": "دردك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْدَك",
+      "pos": "verb",
+      "root": "د ر د ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "be messy; be in a state of disarray; make sth messsy; make sth in a state of disarray"
+          },
+          "examples": [
+            {
+              "text": "دَرْدِكلهم الدار قبل ما تطلع"
+            },
+            {
+              "text": "دَرْدَكِت الدنيا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرْدَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَرْدِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَرْدِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دردك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

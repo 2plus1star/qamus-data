@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arb-aqtrb-2",
+  "rasm": "اقترب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِقْتَرَبَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "to get closer (to); sich nähern (jem./einer Sache)"
+          }
+        }
+      ],
+      "ipa": "ʔiqtaraba",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ق ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِقْتَرَبَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْتَرِبُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.iqtaraba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

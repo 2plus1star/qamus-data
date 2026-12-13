@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-atlaeb",
+  "rasm": "اتلاعب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْلَاعِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to play with one another"
+          }
+        },
+        {
+          "def": {
+            "eng": "to play around; to manipulate; to play tricks",
+            "deu": "herumspielen; manipulieren"
+          },
+          "examples": [
+            {
+              "text": "بِيْتْلَعْبُو بِالأَسْعَارْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "They manipulate the prices all the time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itlaːʕib",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْلَاعِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَاعِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itlaacib_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

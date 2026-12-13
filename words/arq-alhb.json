@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alhb",
+  "rasm": "الحب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الحب",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو حب وصال الى يوسف كا حب الاسدة الى الاسد وكا حب ليلى الى قيس وحب وكا حب عبلة الى عنتر كاين غير حب وصال ولباقي غير خرطي"
+          },
+          "examples": [
+            {
+              "text": "وصال = نحبك\nيوسف = صاي قودي يزبي تحلتلك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الحب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

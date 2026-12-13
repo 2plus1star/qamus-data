@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-blala",
+  "rasm": "بلالة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلالة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و هي عضو الذكري باللهجة العامة في الجزائر غالبية عند الصغار\nتستخدم لعدم نكح لقدر فتقول بلالتي عوض زبي"
+          },
+          "examples": [
+            {
+              "text": "انا : وين رانا رايحين بابا\nبابا : اسكت نكمك رح نقصولك بلالتك تهدر نيكلك امك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلالة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

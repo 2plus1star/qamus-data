@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-srabs",
+  "rasm": "سرابس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سرابس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سربس سرباس سربساً اي بمعنى ضفك ياسبي"
+          },
+          "examples": [
+            {
+              "text": "ايام الاسبوع ضفكة نبدئها بيوم الجمعه سبت جوغو و الاثنين يقسم لوغو نصفين ثم يقول الثلاثاء نكسبي يالاربعاء ثم خميس ثم نمة ايام سرباسي سبعة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سرابس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

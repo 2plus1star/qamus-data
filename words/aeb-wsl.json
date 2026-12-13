@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-wsl",
+  "rasm": "وصل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to accompany; to bring; to bring in; to take in; to take to; to get to; to lead to; to convey; to deliver; to forward; to send; to transfer; to make reach",
+            "deu": "begleiten; hinbringen; hineinbringen; hintragen; hinführen; abliefern; überbringen; übermitteln; (an e-n Ort; e-e Stelle) gelangen lassen; zukommen lassen; erreichen lassen",
+            "fra": "accompagner; emmener; amener; mener à; conduire à; apporter; faire parvenir; transférer"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَصَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْصِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get to; to arrive; to reach; to attain; to achieve; to get at; to manage to",
+            "deu": "ankommen; gelangen nach; erreichen; etw. schaffen",
+            "fra": "arriver; accéder; atteindre; arriver à; parvenir à"
+          }
+        }
+      ],
+      "ipa": "wsˤil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْصِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوصِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 74, p. 163, p. 355 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wassal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

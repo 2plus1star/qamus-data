@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mskhr",
+  "rasm": "مسخر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسْخَر",
+      "pos": "verb",
+      "root": "س خ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "mock; make fun of",
+            "arb": "يستَهزِئ"
+          },
+          "examples": [
+            {
+              "text": "تخيل انه مَسْخَرني وأنا ختيارة كبيرة ثدام كل الضيوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسْخَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَسْخِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَسْخِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مسخر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khrt",
+  "rasm": "خرط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خرط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "خرَط أي كذب ولفّق في كذبه أو جاء بشيء صعب التصديق، والخُرْطي الكذب والمكذوب والخرّاط الكذّاب والخرْطة الكذبة.\nو لفظة خْرُطْ (لعلها من فعل الأمر أُخْرُط) بمعنى تُرَّهات.\n(الاستعمال الغالب في مناطق الوسط)\n- وفي المعاجم خرط في حديثه أي كذب."
+          },
+          "examples": [
+            {
+              "text": "بديت تخرط = بدأت الكذب."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خرط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

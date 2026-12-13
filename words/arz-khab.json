@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-khab",
+  "rasm": "خاب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fail; to be without success; to be unsuccessful"
+          },
+          "examples": [
+            {
+              "text": "خَابُو خَيبَة كْبِيرَة.",
+              "tr": {
+                "eng": "The failed gloriously."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخِيبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "خَايِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

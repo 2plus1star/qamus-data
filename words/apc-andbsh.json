@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-andbsh",
+  "rasm": "اندبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَبَش",
+      "pos": "verb",
+      "root": "د ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "be stoned"
+          },
+          "examples": [
+            {
+              "text": "الحزين ابنها بقى يلعب بأمان الله وفجأة اِنْدَبَش عراسه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدِبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدِبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اندبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

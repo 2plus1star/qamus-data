@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-saed-3",
+  "rasm": "ساعد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاعَدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to help (sb.); to assist (sb.)",
+            "deu": "helfen (j-m)"
+          }
+        }
+      ],
+      "ipa": "saːʕada",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاعَدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَاعِدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saacada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-wey",
+  "rasm": "وعي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَعِي",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "awareness",
+            "arb": "وَعي"
+          },
+          "examples": [
+            {
+              "text": "النسوان زمان بقن جاهلات فش عندهن وَعي بالوسايط وتأجيل الخلفة. كانن نازلات طزع طزع بهالخلفة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وِعِي",
+      "pos": "verb",
+      "root": "و ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "become aware"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِعِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوعَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوعَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وعي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

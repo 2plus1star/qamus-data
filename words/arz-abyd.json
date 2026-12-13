@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-abyd",
+  "rasm": "ابيض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْيَضّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become white",
+            "deu": "weiß werden"
+          }
+        }
+      ],
+      "ipa": "ibjadˤdˤ",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "ب ي ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِبْيَضّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْيَضّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اَبْيَضْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "white",
+            "deu": "weiß"
+          },
+          "examples": [
+            {
+              "text": "النِّيلْ بِيْصُبّ فِالبَحْرْ الأَبْيَضْ المُتَوَّسِطْ.",
+              "tr": {
+                "eng": "The Nile flows into the Mediterranean Sea."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "abjadˤ",
+      "root": "ب ي ض",
+      "noun": {
+        "plural": "بِيضْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ibyadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

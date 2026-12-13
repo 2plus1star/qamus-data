@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "apc-khlq",
+  "rasm": "خلق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خُلُق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "manners; mood"
+          },
+          "note": {
+            "eng": "Non-count"
+          }
+        },
+        {
+          "def": {
+            "eng": "manners"
+          },
+          "note": {
+            "eng": "Count"
+          },
+          "examples": [
+            {
+              "text": "أَخْلاقه زبالة الله وكيلك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَخْلَاق"
+      }
+    },
+    {
+      "form": "خَلَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "gown",
+            "arb": "ثوب"
+          },
+          "note": {
+            "eng": "Source: الضفة الغربية"
+          },
+          "examples": [
+            {
+              "text": "هذاك الدور شرالي ابني خَلَق جديد"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خِلْقَان"
+      }
+    },
+    {
+      "form": "خَلَق",
+      "pos": "verb",
+      "root": "خ ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "create",
+            "arb": "يَخْلِق"
+          },
+          "examples": [
+            {
+              "text": "اِخْلِقلها جو بالمزرعة بلكي بتروق النفوس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْلُق، يِخْلِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُخْلُق، اِخْلِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خلق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

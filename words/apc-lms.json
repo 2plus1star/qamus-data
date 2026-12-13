@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "slug": "apc-lms",
+  "rasm": "لمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "touching"
+          },
+          "examples": [
+            {
+              "text": "تعرفت عليها من خلال اللمس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَمَس",
+      "pos": "verb",
+      "root": "ل م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "touch; frighten",
+            "arb": "يَلْمَس؛ يُخِيف"
+          },
+          "examples": [
+            {
+              "text": "اِلْمَسْها شوف قديش ناعمة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "frightened me",
+            "arb": "أخافني"
+          },
+          "examples": [
+            {
+              "text": "لَمَسني بس حط الشرشف عراسه وقال \"عووووو\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْمَس، يِلْمِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْمَس، اِلْمِس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَمَّس",
+      "pos": "verb",
+      "root": "ل م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "touch repeatedly",
+            "arb": "يَلْمَس بتكرار"
+          },
+          "examples": [
+            {
+              "text": "بحبش حدا يضله يلَمِّس براسي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَمِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَمِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

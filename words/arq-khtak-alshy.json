@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-khtak-alshy",
+  "rasm": "خطاك الشي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خطاك الشي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : دع عنك سأتولى الأمر ، سأهتم بالأمر، سأتكفل بالمسألة ."
+          },
+          "examples": [
+            {
+              "text": "فِي قَضِيَّة فْلَانْ، خْطَاكْ الشِّي غَدْوَة نَفْرِيهَا = فيما يخص فلان، سأهتم بالأمر و غدا أعالج المشكلة ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خطاك الشي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-atsrf",
+  "rasm": "اتصرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْصَرَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to act; to take steps"
+          }
+        },
+        {
+          "def": {
+            "eng": "to manage; to deal with a problem",
+            "deu": "selbst eine Lösung finden; ohne Hilfe zurechtkommen"
+          }
+        }
+      ],
+      "ipa": "itsˤarˤrˤaf",
+      "root": "ص ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْصَرَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَرَّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsarraf_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

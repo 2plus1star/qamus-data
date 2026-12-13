@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "arz-dayma",
+  "rasm": "دايما",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَايْمًا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "always",
+            "deu": "immer"
+          },
+          "examples": [
+            {
+              "text": "اِنْتَة دَيْمَنْ كِدَة كَسْفَانَة.",
+              "tr": {
+                "eng": "You always make us feel ashamed.",
+                "deu": "Du beschämst uns immer so."
+              }
+            },
+            {
+              "text": "الطَّرِيئْ دَا دَيْمَنْ مَأْفُولْ.",
+              "tr": {
+                "eng": "This road is always closed.",
+                "deu": "Diese Straße ist immer geschlossen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dajman",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "د و م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daym_an_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

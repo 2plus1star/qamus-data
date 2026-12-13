@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-aftrd",
+  "rasm": "افترض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِفْتَرَض",
+      "pos": "verb",
+      "root": "ف ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "assume; suppose",
+            "arb": "يًفْتَرِض"
+          },
+          "examples": [
+            {
+              "text": "مابيصير من راسك تِفْتِرضي إِنه معي مصاري ومابدي مساعدته"
+            },
+            {
+              "text": "اِفْتِرِض انه احنا نساوين لحالنا وفات علينا حرامي ابن حرام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِفْتَرَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتِرِض، يِفْتَرِض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْتِرِض، اِفْتَرِض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:افترض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

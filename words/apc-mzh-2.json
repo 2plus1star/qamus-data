@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-mzh-2",
+  "rasm": "مزح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَزَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make fun of s.b.",
+            "deu": "sich über j-n lustig machen; sich mit j-m einen Spaß machen",
+            "spa": "reírse de alguien"
+          }
+        }
+      ],
+      "ipa": "mazaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ز ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَزَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْزَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَزْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "joke",
+            "deu": "Scherz",
+            "spa": "broma"
+          }
+        }
+      ],
+      "ipa": "mazħ",
+      "root": "م ز ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.mazah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

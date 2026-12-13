@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-eyd",
+  "rasm": "عيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِيد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "Eid",
+            "arb": "عِيد"
+          },
+          "examples": [
+            {
+              "text": "العِيد بيجي يوم سبت ان شاء الله"
+            },
+            {
+              "text": "الوكالة بتعطي اجازات بالأَعْياد الرسمية للمسلمين والمسيحيين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْيَاد"
+      }
+    },
+    {
+      "form": "عَيَّد",
+      "pos": "verb",
+      "root": "ع ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb repeat (causative); spend Eid; give sb a present (of money) on Eid"
+          },
+          "examples": [
+            {
+              "text": "تعال عَيِّد عنا من شان الله"
+            },
+            {
+              "text": "الله لايباركله عَيَّدني الشغل من أول وجديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَيِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَيِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

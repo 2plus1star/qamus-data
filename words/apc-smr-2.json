@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-smr-2",
+  "rasm": "سمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْمَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become dark (skin); to become brown",
+            "deu": "dunkel werden (Haut); braun werden",
+            "spa": "ponerse moreno"
+          }
+        }
+      ],
+      "ipa": "smarr",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "س م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْمَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمَرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.smarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

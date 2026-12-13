@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-khdh-alray",
+  "rasm": "خذ الراي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خذ الراي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "خُذ الراي من الأخذ بالرأي بمعنى أطع وأذعن للأمر.\n(العبارة ليس جامدة والفعل يصرف فيها)"
+          },
+          "examples": [
+            {
+              "text": "- يا ولد خُذ الراي !\n- ماتخذش الراي أنت !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خذ الراي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

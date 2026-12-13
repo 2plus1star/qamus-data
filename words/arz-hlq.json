@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "arz-hlq",
+  "rasm": "حلق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "rings"
+          }
+        }
+      ],
+      "ipa": "ħalaʔ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ح ل ق"
+    },
+    {
+      "form": "حَلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shave"
+          }
+        }
+      ],
+      "ipa": "ħalaʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلَقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْلُوقْ",
+          "اسم الفاعل": "حَالِقْ"
+        }
+      }
+    },
+    {
+      "form": "حَلَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to circle"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة كَانْ بِيْحَلَّأْ عَلَة اِرْتِفَاعْ كِلُمِتْرَينْ، الطَّيَّارْ لَاحِظْ شَيئْ صُغَيَّرْ بِيِتْحَرَّكْ أُرَيِّبْ مِنْ الطَّيَّارَة."
+            }
+          ]
+        }
+      ],
+      "ipa": "ħallaʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَلَّقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحَلَّقْ"
+        }
+      }
+    },
+    {
+      "form": "حَلْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "throat"
+          },
+          "examples": [
+            {
+              "text": "الاِنْفِلْوَنْزَة هُوَّة مَرَضْ مُعْدِي بِتْسَبِّبُو فِرُسَاتْ تِهَاجِمْ الأَنْفْ وِالحَلْءْ وِالجِهَازْ التَّنَفُّسِي بِشَكْلْءْ عَامّ.",
+              "tr": {
+                "eng": "Influenza is an infectious disease caused by viruses that attack the nose, throat, and respiratory system in general."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħalʔ",
+      "noun": {
+        "plural": "حُلُوقْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.halaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jadl",
+  "rasm": "جادل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَادَل",
+      "pos": "verb",
+      "root": "ج د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "argue",
+            "arb": "يُجادِل"
+          },
+          "examples": [
+            {
+              "text": "هذا الزلمة بيحب يضل يجادِل ويناقش حتى لو هو غلطان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَادَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَادِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَادِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جادل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

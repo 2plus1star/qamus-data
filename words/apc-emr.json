@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "slug": "apc-emr",
+  "rasm": "عمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُمُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "age",
+            "arb": "عُمْر"
+          },
+          "examples": [
+            {
+              "text": "كم عُمُر العروس اللي دلَّت عليها إِم عامر؟"
+            },
+            {
+              "text": "أعْمار ولادنا قريبة من بعض"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "lifelong; long time",
+            "arb": "مدى الحياة؛ وقت طويل"
+          },
+          "examples": [
+            {
+              "text": "صارنا عايشين مع بعض عُمُر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْمَار"
+      }
+    },
+    {
+      "form": "عَمَّر",
+      "pos": "verb",
+      "root": "ع م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "build",
+            "arb": "يبني"
+          },
+          "examples": [
+            {
+              "text": "بدنا نعمِّر بيت عالجبل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَمِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَمِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَمَر",
+      "pos": "verb",
+      "root": "ع م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "prosper; thrive"
+          },
+          "examples": [
+            {
+              "text": "المنطقة كمان أخرى خمس سنين رح تِعْمَر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْمَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

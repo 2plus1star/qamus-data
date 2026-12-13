@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ntsmr",
+  "rasm": "نتصمر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نتصمر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اجلس نقولها عندما شخص يزعجك بالقول اجلس و تصمر هي اجلس بالجزائرية"
+          },
+          "examples": [
+            {
+              "text": "حميد ارواح تتصمر قدامي يا وليد الجاج"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نتصمر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

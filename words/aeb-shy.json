@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-shy",
+  "rasm": "شي",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "something; anything",
+            "deu": "etwas; irgendetwas",
+            "fra": "quelque chose"
+          }
+        },
+        {
+          "def": {
+            "eng": "nothing",
+            "deu": "nichts",
+            "fra": "rien"
+          }
+        },
+        {
+          "def": {
+            "eng": "nothing; not...anything",
+            "deu": "nichts",
+            "fra": "ne... rien"
+          }
+        }
+      ],
+      "ipa": "ʃajj",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "ش ي ء"
+    },
+    {
+      "form": "شَيّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thing",
+            "deu": "Sache",
+            "fra": "chose"
+          }
+        }
+      ],
+      "ipa": "ʃajj",
+      "root": "ش ي ء",
+      "noun": {
+        "plural": "أَشْيَا"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 283, p. 714 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 498, p. 500 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shayy_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

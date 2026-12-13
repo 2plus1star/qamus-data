@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-dmdr",
+  "rasm": "دمدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَمْدَر",
+      "pos": "verb",
+      "root": "د م د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "rummage through",
+            "arb": "يبحث ويفتش"
+          },
+          "note": {
+            "eng": "Source: جنين"
+          },
+          "examples": [
+            {
+              "text": "عشو بتدَمْدِر قاعد الك ساعة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمْدَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَمْدِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَمْدِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دمدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

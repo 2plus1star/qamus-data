@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-jaz-2",
+  "rasm": "جاز",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَازَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "it is allowed (for sb. to)",
+            "deu": "es ist еrlaubt (j-m etw)"
+          }
+        }
+      ],
+      "ipa": "dʒaːza",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَازَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجُوزُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.gaaza_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

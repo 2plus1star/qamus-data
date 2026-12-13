@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-jhr",
+  "rasm": "جهر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جْهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dazzle",
+            "deu": "blenden",
+            "fra": "éblouir; aveugler"
+          }
+        }
+      ],
+      "ipa": "ʒharˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجْهَرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جْهَرْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "publicly; in public; obviously",
+            "deu": "öffentlich; offensichtlich; coram publico",
+            "fra": "publiquement; en public; évidemment"
+          }
+        }
+      ],
+      "ipa": "ʒharˤ",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ج ه ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 675 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

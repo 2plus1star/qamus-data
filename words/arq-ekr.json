@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-ekr",
+  "rasm": "عكر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عكر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الصباغ الأحمر القان أو القرمزي بالدارجة الجزائرية.\nو منه اللون عَكْرِي أي : أحمر شديد الحمرة.\nمْعَكَّرْ = محمرّ, تشوبه الحمرة.\nالعَكْرِي أيضا هو الفلفل الأحمر المطحون (بابريكا)."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عكر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

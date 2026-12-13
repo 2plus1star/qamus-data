@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alnw",
+  "rasm": "النو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "النو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "النوع في اللهجة الجزاىرية تعني المطر\nوهي فصيحة من النوء ، والنوء في لغة العرب المطر"
+          },
+          "examples": [
+            {
+              "text": "اليوم صبت النو\nصبت من فعل صب يصب ، النو ،النوء"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:النو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

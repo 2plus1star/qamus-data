@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-zhr-2",
+  "rasm": "زهر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَهَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to blossom; to bloom; to flower"
+          },
+          "examples": [
+            {
+              "text": "الجَرُنْيَة مِنْ النَّبَتَاتْ الأُلَيِّلَة اِلِّي مُمْكِنْ تِفْضَلْ مِزَهَّرَة أَغْلَبْ شُهُورْ السَّنَة.",
+              "tr": {
+                "eng": "Geraniums are one of the few plants that can remain in flower most months of the year."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zahharˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَهَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَهَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَهْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "flowers; blossoms"
+          }
+        }
+      ],
+      "ipa": "zahr",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ز ه ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zahhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

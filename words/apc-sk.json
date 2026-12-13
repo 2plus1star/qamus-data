@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sk",
+  "rasm": "سك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكّ",
+      "pos": "verb",
+      "root": "س ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "eat",
+            "arb": "يأكُل"
+          },
+          "examples": [
+            {
+              "text": "خلص تناقشش! سُكها لحالك واسكت الله لا يشبعك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسُكّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سُكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

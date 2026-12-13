@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-jamea",
+  "rasm": "جامعة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَامْعَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "university",
+            "deu": "Universität"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ بِيِدْرِسْ فِي جَمْعِءَ القَاهِرَة.",
+              "tr": {
+                "eng": "Ahmad studies at the the University of Cairo."
+              }
+            },
+            {
+              "text": "بَعْدْ مَا سَابْ الجَمْعَة، اِبْتَدَة يِشْتَغَلْ فِي الوِزَارَة.",
+              "tr": {
+                "eng": "After he left the university he started to work in the ministry."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "league",
+            "deu": "Liga"
+          }
+        }
+      ],
+      "ipa": "gamʕa",
+      "root": "ج م ع",
+      "noun": {
+        "plural": "جَامْعَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gamca_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

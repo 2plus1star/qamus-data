@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-adthd",
+  "rasm": "اضطهد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِضْطَهَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "to suppress; unterdrücken",
+            "eng": "to persecute"
+          },
+          "examples": [
+            {
+              "text": "اِضْطَهَدْ النِّظَامْ عُلَمَة وِبَحِسِينْ وِئِضْطَرِّءَ أَعْدَادْ مِنْهُمْ لِالهُرُوبْ.",
+              "tr": {
+                "eng": "The regime persecuted scientists and researchers many of them were forced to flee."
+              }
+            },
+            {
+              "text": "عَانُو بَحِسِينْ كِتِيرْ مِنْ الاِضْطِهَادْ وِالتَّعَسُّفْ فِالمَنَاطِئْ اِلِّي سَيْطَرْ عَلَيهَة الاِرْهَبِيِّينْ.",
+              "tr": {
+                "eng": "Many researchers suffered persecution and oppression in the areas controlled by the terrorists."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "idˤtˤahad",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ض ه د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِضْطَهَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْطَهِدْه"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُضْطَهَدْ",
+          "اسم الفاعل": "مِضْطَهِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.idtahada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

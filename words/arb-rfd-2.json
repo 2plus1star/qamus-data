@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-rfd-2",
+  "rasm": "رفض",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَفَضَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to discard (s.th.); to dismiss (s.th.); to reject (s.th.); to turn down (s.th.); to decline (s.th.)",
+            "deu": "ablehnen (etw.); absagen (etw.); verwerfen (etw.); aufgeben (etw.)"
+          }
+        }
+      ],
+      "ipa": "rafadˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ف ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَضَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْفُضُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.rafada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

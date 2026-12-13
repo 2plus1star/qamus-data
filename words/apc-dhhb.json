@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-dhhb",
+  "rasm": "ذهب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَهَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ذ ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "gold; gold accessories",
+            "arb": "ذَهَب"
+          },
+          "examples": [
+            {
+              "text": "بَلفني الحقير وسرق الذهبات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ذَهَب",
+      "pos": "verb",
+      "root": "ذ ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يَذْهَب"
+          },
+          "examples": [
+            {
+              "text": "إِيش أجواء ذَهَب ولن يعُد هاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَهَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذْهَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِذْهَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذَهَّب",
+      "pos": "verb",
+      "root": "ذ ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "paint with gold",
+            "arb": "يطلي بالذهب"
+          },
+          "examples": [
+            {
+              "text": "رحت للخيّاطَة خليتها تذَهِّبلي الأكمام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَهَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَهِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَهِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذهب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

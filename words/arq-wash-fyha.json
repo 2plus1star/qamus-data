@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-wash-fyha",
+  "rasm": "واش فيها",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "واش فيها",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الدارجة الجزائرية تعني : ما العيب في ؟, ما المانع ؟, لم لا ؟ ..\nترجمتها الحرفية : ماذا فيها ."
+          },
+          "examples": [
+            {
+              "text": "وَاشْ فِيهَا مَا تَعْرَفْشْ, وَاحَدْ مَا زَادْ مْعَلَّمْ = ما العيب في كونك تجهل بعض الأمور, لا أحد ولد عالما بكل شيء ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:واش فيها",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

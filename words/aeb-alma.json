@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "aeb-alma",
+  "rasm": "الما",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلَّمَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "except that; without (+ present participle); apart from the fact that; unless",
+            "deu": "ausgenommen; dass; ohne; abgesehen davon; (nur) es sei denn",
+            "fra": "sauf que; sans que; mis à part (le fait) que; à moins que"
+          }
+        },
+        {
+          "def": {
+            "eng": "when; not until; only after",
+            "deu": "(erst); wenn",
+            "fra": "lorsque; alors seulement; qand; seulement/que après que"
+          }
+        }
+      ],
+      "ipa": "illama",
+      "pos_note": {
+        "eng": "conjunction"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 686sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.illa_ma_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

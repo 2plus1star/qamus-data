@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-ahtm",
+  "rasm": "اهتم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَهْتَمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "toothless"
+          }
+        }
+      ],
+      "ipa": "ahtam",
+      "noun": {
+        "plural": "هُتْمْ"
+      }
+    },
+    {
+      "form": "اِهْتَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be interested (in)",
+            "deu": "sich interessieren (für)"
+          },
+          "examples": [
+            {
+              "text": "صَحْبِي مُهْتَمّ بِالسِّيَاحَة الأُبْرُصِيَّة.",
+              "tr": {
+                "eng": "My friend is interested in Cyprian tourism."
+              }
+            },
+            {
+              "text": "الحِكَايَة دِي بِتْوَضَّحْ اِزَّايْ النَّاسْ بَدَؤُو يِهْتَمُّو بِالتَّرِيخْ.",
+              "tr": {
+                "eng": "This story shows how the people started to get interested in history."
+              }
+            },
+            {
+              "text": "اِهْتَمُّو الأُرُبِّيِّينْ بِمُؤَلَّفَاتْ المُؤَرِّخِينْ المَصْرِيِّينْ وِتَرْجِمُوهَة مِنْ المَخْطُطَاتْ المَوْجُودَة فِالمَكْتَبَاتْ وِمَتَاحِفْ المَصْرِيَّة.",
+              "tr": {
+                "eng": "The Europeans took an interest in the writings of Egyptian historians and translated them from manuscripts in the Egyptian libraries and museums."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ihtamm",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ه م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِهْتَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْتَمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ahtam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

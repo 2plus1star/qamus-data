@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-ghym",
+  "rasm": "غيم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَيِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become cloudy"
+          }
+        }
+      ],
+      "ipa": "ɣajjim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "غ ي م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَيِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغَيِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَيمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "clouds"
+          }
+        }
+      ],
+      "ipa": "ɣeːm",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "غ ي م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ghayyim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

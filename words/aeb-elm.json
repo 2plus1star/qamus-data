@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "aeb-elm",
+  "rasm": "علم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "flag",
+            "deu": "Fahne; Flagge",
+            "fra": "drapeau"
+          }
+        }
+      ],
+      "ipa": "ʕalam",
+      "root": "ع ل م",
+      "noun": {
+        "plural": "عَلَمَّاتْ"
+      }
+    },
+    {
+      "form": "عَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to educate; to teach; to train; to instruct",
+            "deu": "lehren; unterrichten; ausbilden; instruieren",
+            "fra": "enseigner; instruire; former"
+          }
+        }
+      ],
+      "ipa": "ʕallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَلِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِلْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "knowledge",
+            "deu": "(Bescheid-)Wissen",
+            "fra": "savoir"
+          }
+        }
+      ],
+      "ipa": "ʕilm",
+      "root": "ع ل م"
+    },
+    {
+      "form": "عْلِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to inform; to notify",
+            "deu": "wissen lassen; benachrichtigen",
+            "fra": "faire savoir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to learn; to find out",
+            "deu": "erfahren; herausfinden",
+            "fra": "apprendre; avoir vent de"
+          }
+        }
+      ],
+      "ipa": "ʕlim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْلِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 58, p. 205, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.calam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

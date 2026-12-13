@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-shfa-2",
+  "rasm": "شفا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شْفَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cure; to heal",
+            "deu": "heilen",
+            "fra": "guérir"
+          }
+        },
+        {
+          "def": {
+            "eng": "answer to b-iš-šfā; May God give you health.",
+            "deu": "Antwort auf b-iš-šfā; Gott möge dir Gesundheit geben.",
+            "fra": "réponse à b-iš-šfā; Que Dieu te donne la santé."
+          }
+        }
+      ],
+      "ipa": "ʃfaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْفَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْفِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْفَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cure",
+            "deu": "Heilung",
+            "fra": "guérison"
+          }
+        }
+      ],
+      "ipa": "ʃfaː",
+      "root": "ش ف ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shfaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

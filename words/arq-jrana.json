@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jrana",
+  "rasm": "جرانة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جرانة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ضفدع ، علجوم .\nالكلمة أمازيغية .\nمرادف : مُڨُرْڨُرْ ( ضفدع من الحجم الكبير) ."
+          },
+          "examples": [
+            {
+              "text": "الجراين يقرقرو في الواد.اي الضفادع تنقنق في الغدير.\nمثل جزائري : صام الدهر و فطر على جرانة. اي صام سنة كاملة و لما افطر اكل اكلا رديئا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جرانة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

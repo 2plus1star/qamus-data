@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-rzq",
+  "rasm": "رزق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِزِق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ز ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "livelihood; sustenance; living; daily bread livelihood; sustenance"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَزَق",
+      "pos": "verb",
+      "root": "ر ز ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "reward sb with wealth; bestow livelihood"
+          },
+          "examples": [
+            {
+              "text": "الله يِرْزُقَك بزقتهم يمّا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَزَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْزُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْزُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رزق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

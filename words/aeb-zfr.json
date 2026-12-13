@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-zfr",
+  "rasm": "ظفر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْفَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to braid",
+            "deu": "flechten",
+            "fra": "tresser"
+          }
+        }
+      ],
+      "ipa": "ðˤfarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ف ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْفَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُظْفُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظْفَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(finger/toe) nail; claw",
+            "deu": "(Finger-/Zehen)nagel; Kralle",
+            "fra": "ongle; griffe"
+          }
+        }
+      ],
+      "ipa": "ðˤfarˤ",
+      "root": "ظ ف ر",
+      "noun": {
+        "plural": "ظْوَافِرْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 79, p. 481, p. 502, p. 593, p. 599 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhfar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

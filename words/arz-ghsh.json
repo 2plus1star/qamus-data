@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-ghsh",
+  "rasm": "غش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَشّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deceive"
+          },
+          "examples": [
+            {
+              "text": "اِزَّايْ تْفَرَّأْ بَينْ الأَصْلِي وِالمَغْشُوشْ؟",
+              "tr": {
+                "eng": "How do you differentiate between original and fake?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣaʃʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَشّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغِشّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَغْشُوشْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gashsh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

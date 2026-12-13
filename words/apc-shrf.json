@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-shrf",
+  "rasm": "شرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "honour",
+            "arb": "شَرَف"
+          },
+          "examples": [
+            {
+              "text": "أي شَرَف بتتكلم عنه يا بلا شَرَف أنت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَرَّف",
+      "pos": "verb",
+      "root": "ش ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "honour; visit sb; show up",
+            "arb": "يُشَرِّف؛ يزور شخص؛ يظهر"
+          },
+          "examples": [
+            {
+              "text": "بيشَرِّفني أطلب إِيد بنتك المصونة أزهار على سنة الله ورسوله"
+            },
+            {
+              "text": "شَرِّف عنا عالمحل أهلا وسهلا"
+            },
+            {
+              "text": "هيه شَرَّف الأخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَرِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

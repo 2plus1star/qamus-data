@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dns",
+  "rasm": "دنس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَنَّس",
+      "pos": "verb",
+      "root": "د ن س",
+      "senses": [
+        {
+          "def": {
+            "eng": "desecrate; defile",
+            "arb": "يُدَنِِّس"
+          },
+          "examples": [
+            {
+              "text": "يعني اليهود يفوتوا عالمسجد الأقصى ويدَنِِّسوا حرمته وما حدا يحكي شي من الإِعلام عادي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَنَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَنِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَنِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دنس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-nwr",
+  "rasm": "نور",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَّرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lighten",
+            "deu": "erleuchtet; erhellt werden"
+          }
+        }
+      ],
+      "ipa": "nawwarˤ",
+      "root": "ن و ر"
+    },
+    {
+      "form": "نُورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "light",
+            "deu": "Licht"
+          },
+          "examples": [
+            {
+              "text": "اِفْتَحْ النُّورْ!",
+              "tr": {
+                "eng": "Turn the light on!",
+                "deu": "Schalte das Licht ein!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nuːr",
+      "root": "ن و ر",
+      "noun": {
+        "plural": "اَنْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-bsr",
+  "rasm": "بصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَصَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "sight; vision",
+            "arb": "بَصَر"
+          },
+          "examples": [
+            {
+              "text": "يارب ياقادر ياكريم يردلها بَصَرها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَصَّر",
+      "pos": "verb",
+      "root": "ب ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "predict the future through magic",
+            "arb": "يتنبّا بالمستقبل من خلال السِّحر"
+          },
+          "examples": [
+            {
+              "text": "شغلتها تبصِّر يعني؟ قديش بتوخذ عأةل مرة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَصَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَصِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَصِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بصر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

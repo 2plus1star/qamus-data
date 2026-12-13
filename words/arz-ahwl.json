@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-ahwl",
+  "rasm": "احول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَحْوَلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "squint-eyed; cross-eyed",
+            "deu": "schielend"
+          }
+        }
+      ],
+      "ipa": "aħwal",
+      "root": "ح و ل",
+      "noun": {
+        "plural": "حُولْ"
+      }
+    },
+    {
+      "form": "اِحْوَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be squint-eyed",
+            "deu": "schielend werden"
+          }
+        }
+      ],
+      "ipa": "iħwall",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "ح و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْوَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْوَلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ahwal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

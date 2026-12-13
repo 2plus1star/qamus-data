@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-eshq",
+  "rasm": "عشق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِشْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "love; passion",
+            "deu": "Liebe; Leidenschaft",
+            "fra": "amour; passion"
+          }
+        }
+      ],
+      "ipa": "ʕiʃq",
+      "root": "ع ش ق"
+    },
+    {
+      "form": "عْشَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to love; to adore; to admire",
+            "deu": "lieben; vergöttern; bewundern",
+            "fra": "aimer; adorer; admirer"
+          }
+        }
+      ],
+      "ipa": "ʕʃaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ش ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْشَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْشَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cishq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

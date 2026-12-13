@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-saea",
+  "rasm": "ساعة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاعَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "watch; clock",
+            "deu": "Uhr; Stunde"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرَة سَاعَة جْدِيدَة.",
+              "tr": {
+                "eng": "He bought a new watch."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "hour",
+            "deu": "Stunde"
+          },
+          "examples": [
+            {
+              "text": "حَيِوْصَلْ السَّاعَة كَامْ؟",
+              "tr": {
+                "eng": "At what time will he arrive?",
+                "deu": "Um wieviel Uhr wird er ankommen?"
+              }
+            },
+            {
+              "text": "بَآلُو سَعْتَينْ وِهُوَّة وَائِفْ أُدَّامْ المَدْرَسَة.",
+              "tr": {
+                "eng": "He has been standing in front of the school for two hours."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "time"
+          },
+          "examples": [
+            {
+              "text": "دِي كَانِءَ فِكْرَة عَمَلِيَّة جِدَّنْ سَعِتْهَة.",
+              "tr": {
+                "eng": "This was a very practivcal thought at the time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saːʕa",
+      "noun": {
+        "plural": "سَاعَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nyshan",
+  "rasm": "نيشان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نيشان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مباشرة ،على طول الخط ،بشكل مستقيم."
+          },
+          "examples": [
+            {
+              "text": "خو كيفاش نلحق لسبيطار مصطفى باشا؟\nامشي نيشان تلقاه عاليمنا .\nاخي كيف اصل الى مستشفى مصطفى باشا (العاصمة)؟\nسر في خط مستقيم تجده على يمينك ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نيشان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

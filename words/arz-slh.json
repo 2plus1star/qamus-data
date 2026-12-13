@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "slug": "arz-slh",
+  "rasm": "صلح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَلَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be suitable; to be adequate"
+          }
+        }
+      ],
+      "ipa": "sˤalaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْلُحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَالِحْ"
+        }
+      }
+    },
+    {
+      "form": "صَلَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make right"
+          }
+        }
+      ],
+      "ipa": "sˤalaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْلِحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَصْلُوحْ",
+          "اسم الفاعل": "صَالِحْ"
+        }
+      }
+    },
+    {
+      "form": "صَلَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to repair",
+            "deu": "reparieren"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تْصَلَّحْ الكُمْبِيُوتَرْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "You have to repair the computer immediately."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤallaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَلَّحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِصَلَّحْ"
+        }
+      }
+    },
+    {
+      "form": "صُلْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "peace; reconcilliation"
+          }
+        }
+      ],
+      "ipa": "sˤulħ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.salah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-khf",
+  "rasm": "خف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خُفّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "hoof",
+            "arb": "خُف"
+          },
+          "examples": [
+            {
+              "text": "رجليهم مثل أَخْفاف الجمال ههههه"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَخْفَاف"
+      }
+    },
+    {
+      "form": "خَفّ",
+      "pos": "verb",
+      "root": "خ ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "become light or lighter; recover",
+            "arb": "يُصْبِح أخف وزنا؛ يَقِل؛ يُشفى"
+          },
+          "examples": [
+            {
+              "text": "خلينا نأجل الطلعة بس يخِف المطر"
+            },
+            {
+              "text": "ان شاء الله باجي عندكم بس أخِف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخِفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

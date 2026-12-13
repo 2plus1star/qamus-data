@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ghny",
+  "rasm": "غني",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَنِي",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "wealthy; rich",
+            "arb": "غَنِي؛ ثري"
+          },
+          "examples": [
+            {
+              "text": "عمامها أَغْنِياء وربنا فاتحها عليهم ما شاء الله"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَغْنِيَاء"
+      }
+    },
+    {
+      "form": "غِنِي",
+      "pos": "verb",
+      "root": "غ ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "become rich",
+            "arb": "يُصْبِح غَني"
+          },
+          "examples": [
+            {
+              "text": "لما غِنِي بطل يحكي مع حدا فينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِنِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْنِى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْنَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غني",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

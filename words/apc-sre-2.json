@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-sre-2",
+  "rasm": "صرع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "epilepsy",
+            "arb": "صَرَع"
+          },
+          "examples": [
+            {
+              "text": "في صبية عندها صَرَع الله يشفيها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَرَع",
+      "pos": "verb",
+      "root": "ص ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "complain; keep nagging; insist; badger",
+            "arb": "يَشْتَكِي؛ يتذمَّر"
+          },
+          "examples": [
+            {
+              "text": "صَرَعني من الصبح برن علي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْرَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْرَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صرع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

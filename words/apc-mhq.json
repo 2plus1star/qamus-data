@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mhq",
+  "rasm": "محق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَحَق",
+      "pos": "verb",
+      "root": "م ح ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "destroy",
+            "arb": "يُدَمِّر"
+          },
+          "examples": [
+            {
+              "text": "اللي ما بتشكر الله عالنعمة ربنا بيِمْحَقها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَحَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْحَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْحَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:محق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

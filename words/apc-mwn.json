@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-mwn",
+  "rasm": "مون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَوَّن",
+      "pos": "verb",
+      "root": "م و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "provision; supply with food, water and the necessary stuff"
+          },
+          "examples": [
+            {
+              "text": "لازم نمَوِّن عشان رمضان جاي عالأبواب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَوِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَوِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

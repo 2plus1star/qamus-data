@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-zalm",
+  "rasm": "ظالم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَالِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppressing; opressive; unjust",
+            "deu": "unterdrückend; ungerecht; tyrannisch",
+            "fra": "opprimant; oppressant; oppressif; injuste"
+          }
+        }
+      ],
+      "ipa": "ðˤaːlim",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ظ ل م",
+      "noun": {
+        "plural": "ظَالْمِينْ"
+      }
+    },
+    {
+      "form": "ظَالِمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppressor; unjust person (m); tyrant",
+            "deu": "Unterdrücker; ungerechte Person (m); Tyrann",
+            "fra": "oppresseur; individu injuste (m); tyran"
+          }
+        }
+      ],
+      "ipa": "ðˤaːlim",
+      "root": "ظ ل م",
+      "noun": {
+        "plural": "ظُلَّامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhaalim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

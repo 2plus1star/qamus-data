@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tets",
+  "rasm": "تعتس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعْتَس",
+      "pos": "verb",
+      "root": "ت ع ت س",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb suffer",
+            "arb": "يجعل شخص يُعانِي"
+          },
+          "examples": [
+            {
+              "text": "أنا ماكانش قصدي أتَعْتِسهُم معي أبدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعْتَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَعْتِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَعْتِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعتس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

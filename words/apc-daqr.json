@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-daqr",
+  "rasm": "داقر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَاقَر",
+      "pos": "verb",
+      "root": "د ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "tease; challenge; provoke"
+          },
+          "examples": [
+            {
+              "text": "هو بحب يضل يداقِرني وأنا طبعي بحبش أسكت وبحطش واطي لحدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَاقَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَاقِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَاقِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:داقر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

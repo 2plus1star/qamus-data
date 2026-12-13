@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arb-ras-2",
+  "rasm": "رأس",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَأَسَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chair (s.th.); to preside (over s.th.); to lead (s.th.); to manage (s.th.); to run (s.th.)",
+            "deu": "vorstehen (einer Einrichtung); leiten (etw.); führen (etw.); managen (etw.)"
+          }
+        }
+      ],
+      "ipa": "raʔasa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ء س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَأَسَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْأَسُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَأْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "head",
+            "deu": "Kopf"
+          }
+        }
+      ],
+      "ipa": "raʔs",
+      "root": "ر ء س",
+      "noun": {
+        "plural": "رُؤُوسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.raqasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

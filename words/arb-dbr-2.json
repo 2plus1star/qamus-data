@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arb-dbr-2",
+  "rasm": "دبر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَبَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to direct; to manage; to run; to conduct; to be in charge of"
+          }
+        },
+        {
+          "def": {
+            "eng": "to think out; to contrive; to plan; to design; to arrange; to organize"
+          }
+        }
+      ],
+      "ipa": "dabbara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُدَبِّرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.dabbara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

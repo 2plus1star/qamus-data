@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-brwz",
+  "rasm": "بروز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُرُوز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ر ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "prominence; salience",
+            "arb": "بُرُوز"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَرْوَز",
+      "pos": "verb",
+      "root": "ب ر و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "frame sth because sb is very proud of sth (sarcastically); frame",
+            "arb": "يؤطِّر (تهكُّمياََ)؛ يؤطِّر"
+          },
+          "examples": [
+            {
+              "text": "هو أنت كاين بدك تبَرْوِزها؟ خلصني كلها بسرعة بدنا نلحق نرجع قبل آذان العصر"
+            },
+            {
+              "text": "هي بَرْوَزت صورة عرسها وعلقتها عندها بغرفة النوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرْوَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَرْوِز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَرْوِز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بروز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

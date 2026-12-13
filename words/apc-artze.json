@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-artze",
+  "rasm": "ارتزع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَزَع",
+      "pos": "verb",
+      "root": "ر ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "wait; sit down (not wilfully)",
+            "arb": "ينتَظِر؛ يجلِس"
+          },
+          "examples": [
+            {
+              "text": "اِرتْزِع مكانك ولا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَزَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتِزِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْتِزِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ارتزع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

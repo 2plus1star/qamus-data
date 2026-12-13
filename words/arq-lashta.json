@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-lashta",
+  "rasm": "لاشتا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لاشتا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- لابأس ، لا مشكلة ، مرادف : مَعْلِيشْ / مَعْلِيهْشْ / نُورْمَالْ\n2- و لو ،حتى لو ، حتى إذا .. مرادف : لَابْغَا"
+          },
+          "examples": [
+            {
+              "text": "1-أَحَّيْ ! كْسَرْتْ الْپَاصْ تَاعْ الْبَابْ\nلاَشْتَا ، پَاصْ بَرْكْ!\nأوبس ! لقد كسرت مقبض الباب\nلابأس ،انه مجرد مقبض .\n2- نشْرِيهَا لاَشْتَا تْكُونْ غَالْيَة : أشتريها ولو كانت غالية الثمن ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لاشتا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

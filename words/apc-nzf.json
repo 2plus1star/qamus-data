@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nzf",
+  "rasm": "نزف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَزَف",
+      "pos": "verb",
+      "root": "ن ز ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "bleed"
+          },
+          "examples": [
+            {
+              "text": "عالولادة نَزَفِت كثير بجوز ضليتني نفاس 44 يوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَزَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْزِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْزِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نزف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

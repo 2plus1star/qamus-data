@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-fkhr",
+  "rasm": "فخر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَخِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف خ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "boasting; bragging; pride"
+          },
+          "examples": [
+            {
+              "text": "الواحد بيحس بالفَخِر انه شبابنا ملاح وبيرفعوا الراس زي هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فِخِر",
+      "pos": "verb",
+      "root": "ف خ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be proud",
+            "arb": "يَفْتَخِر"
+          },
+          "examples": [
+            {
+              "text": "لازم الواحد يِفْخَر بأصله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِخِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْخَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْخَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فخر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

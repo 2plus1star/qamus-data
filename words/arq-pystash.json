@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-pystash",
+  "rasm": "پيسطاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "پيسطاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة فرنسية الاصل (pistache) معناه الفستق و يراد بها احيانا اللون الخضر الفاتح (الاخضر الفستقي) او القريب من لون الفستق"
+          },
+          "examples": [
+            {
+              "text": "الپيسطاش بنين"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:پيسطاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

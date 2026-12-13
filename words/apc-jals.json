@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-jals",
+  "rasm": "جالس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَالِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "sitting",
+            "arb": "جالِس"
+          },
+          "examples": [
+            {
+              "text": "يعني زلمة جالِس مع نساوين شو متوقع منه يكون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَالَس",
+      "pos": "verb",
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "sit with; befriend",
+            "arb": "يُجالِس؛ يُراقِب"
+          },
+          "examples": [
+            {
+              "text": "بحب أجالِس اللي أكبر مني ونقعد مع بعض نخرِّف خراريف أيام زمان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَالَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَالِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَالِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جالس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

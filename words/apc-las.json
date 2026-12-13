@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-las",
+  "rasm": "لاص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاص",
+      "pos": "verb",
+      "root": "ل و ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "move back and forth or move around quickly; be in the muddle"
+          },
+          "examples": [
+            {
+              "text": "وك مالك بِتلوص هيك بالدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلُوص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لُوص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

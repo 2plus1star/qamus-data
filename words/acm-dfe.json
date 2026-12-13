@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "acm-dfe",
+  "rasm": "دفع",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen; bezahlen",
+            "spa": "pagar"
+          }
+        }
+      ],
+      "ipa": "difaʕ",
+      "root": "د ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دِفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَفِعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "paying; payment",
+            "deu": "Zahlen; Bezahlung"
+          }
+        }
+      ],
+      "ipa": "dafiʕ",
+      "pos_note": {
+        "eng": "verbal noun"
+      },
+      "root": "د ف ع"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.difac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

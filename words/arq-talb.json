@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-talb",
+  "rasm": "تالب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تالب",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تَالَبْ يْتَالَبْ مْتَالَبْ\nمعناها:\nانشغال فلان بفلان قصد مضايقته وأذيّته بدافع الحسد أو الغيرة أو الانتقام، تآمر على فلان، تربّض بفلانٍ، تحرش مستمر بفلان، أزعج فلان على نحو متواصل.\nأصلها:\nفصيحة: من تألَّبَ على يتألَّب، تألُّبًا. يقال: تألَّبوا على، أي تعاونوا وتضافروا عليه، تألّبوا على الظُّلم (معجم اللغة العربية المعاصرة). تَّأَلُّبُ عَلَى الخَصْمِ أي تَآمُرَ عَلَيْهِ، تَأَلَّبَ عَلَى زَمِيلِهِ (معجم الغني). الأَلْبُ أي القوم يجتمعون على عداوة إنسان (المعجم الوسيط)."
+          },
+          "examples": [
+            {
+              "text": "تَالْبُونِي العَدْيَانْ\nتآمر عليّ الأعداء.\nهَذَا مَالَهْ يْتَالَبْنِي؟\nما باله مشغول بي؟\nوِينْ مَا تْرُوحْ يْتَالْبُوكْ\nأينما تذهب تجدهم يتربصون بك."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تالب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

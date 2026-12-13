@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qmry",
+  "rasm": "قمري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قمري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قُمْرِي و النطق : ڨُمْرِي (حيث القاف تنطق جيما مصرية)\nتعني : حمامة، يمامة .\nمن اللغة التركية : kumru بنفس المعنى .\nالرسم العثماني : قمرى ."
+          },
+          "examples": [
+            {
+              "text": "مَنْ صَابْنِي قُمْرِي وْ نْطِيرْ\nوْ نْعَلِّي فَالسْمَا وْ نَبْقَى .\nيا ليتني كنت حمامة أطير\nو ارتفع في السماء و ابقى .\nمقطع من قصيدة \"مولات العين الزرقا\" ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قمري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

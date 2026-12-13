@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "arz-shaf",
+  "rasm": "شاف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَافْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to see",
+            "deu": "sehen"
+          },
+          "examples": [
+            {
+              "text": "عَاشْ مِنْ شَافَكْ!",
+              "tr": {
+                "eng": "It’s good to see you! (~ long time no see)",
+                "deu": "Schön dich zu sehen! (~ lange nicht gesehen)"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to watch",
+            "deu": "ansehen"
+          },
+          "examples": [
+            {
+              "text": "عَجَبْكُو الفِلْمْ اِلِّي شُفْنَاهْ اِمْبَارِحْ بِي اللَيلْ؟",
+              "tr": {
+                "eng": "Did you like the film that we watched yesterday in the evening?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to think; to be of the opinion (that)"
+          },
+          "examples": [
+            {
+              "text": "مَدَامْ اِنْتُو شَيْفِينْ اِنّ التَّدْخِينْ غَلَطْ، طَيِّبْ، مَتِمْنَعُو السَّجَايِرْ أَصْلَنْ.",
+              "tr": {
+                "eng": "Since you think smoking is wrong, why don't you ban cigarettes all together?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaːf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش و ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَافْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشُوفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "شَايِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shaaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "slug": "apc-qlt",
+  "rasm": "قلط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَط",
+      "pos": "verb",
+      "root": "ق ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "go fast; pass quickly",
+            "arb": "يمر بسرعة"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "اقلُط بسرعة قبل ما تيجي سيارة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْلُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْلُط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَلَّط",
+      "pos": "verb",
+      "root": "ق ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "give sb a ride; pick sb up from a place; let sb pass"
+          },
+          "examples": [
+            {
+              "text": "أنو قال بده يقَلِّطهم عالسهل؟"
+            },
+            {
+              "text": "يا من شان الله قَلِّطني بدي أشوف بنتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَلِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَلِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

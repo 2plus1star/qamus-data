@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "slug": "arz-qrb",
+  "rasm": "قرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to approach; to come near",
+            "deu": "sich nähern; nahe kommen"
+          },
+          "examples": [
+            {
+              "text": "أَرَّبُو عَلَة بَيتْ العُمْدَة.",
+              "tr": {
+                "eng": "They approached the house of the mayor.",
+                "deu": "Sie näherten sich dem Haus des Bürgermeisters."
+              }
+            },
+            {
+              "text": "أَرَّبْ عَلَيهْ.",
+              "tr": {
+                "eng": "He approached him."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to almost do; to reach the point (of)",
+            "deu": "etwas fast tun; nahe daran sein"
+          },
+          "examples": [
+            {
+              "text": "كَانْ أَرَّبْ يِمُوتْ.",
+              "tr": {
+                "eng": "He almost died.",
+                "deu": "Er wäre fast gestorben."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔarˤrˤab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَرَّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قُرْبْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "near",
+            "deu": "nahe; in der Nähe von"
+          }
+        }
+      ],
+      "ipa": "ʔurb",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ق ر ب"
+    },
+    {
+      "form": "قُرْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "closeness",
+            "deu": "Nähe"
+          }
+        }
+      ],
+      "ipa": "ʔurb",
+      "root": "ق ر ب"
+    },
+    {
+      "form": "قُرُبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become near",
+            "deu": "in die Nähe kommen; nahe kommen"
+          }
+        }
+      ],
+      "ipa": "ʔurub",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قُرُبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qarrab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

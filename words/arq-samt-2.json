@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-samt-2",
+  "rasm": "سامط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سامط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "لا يقال سامط أو سامطة للأكل السمج فقط بل تقال للأشخاص أيضا"
+          },
+          "examples": [
+            {
+              "text": "هذاك الرجل سامط أي ذلك الرجل مزعج\nبركا من السماطة أي توقف عن إزعاجي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سامط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

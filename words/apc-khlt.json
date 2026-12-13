@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khlt",
+  "rasm": "خلط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَط",
+      "pos": "verb",
+      "root": "خ ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "mix; blend",
+            "arb": "يَخْلُط"
+          },
+          "examples": [
+            {
+              "text": "اخْلُط الطحين مع البيكنج باودر مع بعض بعدين حط عليهم الخليط اللي خفقته قبل شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْلُط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خلط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

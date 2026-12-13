@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tlys",
+  "rasm": "تليس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْلَيَّس",
+      "pos": "verb",
+      "root": "ل ي س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be plastered"
+          },
+          "examples": [
+            {
+              "text": "ليش مش كل الحيطان تْلَيَّست منيح؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْلَيَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَيَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْلَيَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تليس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

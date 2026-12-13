@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-eawn-2",
+  "rasm": "عاون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاوَنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to help (doing s.th.)",
+            "deu": "j-m (bei etw.) helfen",
+            "spa": "ayudar (a alguien a hacer algo)"
+          }
+        }
+      ],
+      "ipa": "ʕaːwan",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاوَنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَاوِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.caawan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

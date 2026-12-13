@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "slug": "apc-dle",
+  "rasm": "دلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِلِع",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "unsalted",
+            "arb": "غير مملح أو يحتاج الى زيادة ملح"
+          },
+          "examples": [
+            {
+              "text": "الأكل دِلِعْ, ناولني المملحة من عندك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَلَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "pamper; luxury",
+            "arb": "دَلَع؛ رَفاهِيَّة"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَلَع",
+      "pos": "verb",
+      "root": "د ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "show part of sb's bodies"
+          },
+          "examples": [
+            {
+              "text": "بصيرش تِدْلَعي صدرك هيك يعني احتشمي شوي عشان قدرك وقيمتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْلَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْلَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَلَّع",
+      "pos": "verb",
+      "root": "د ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "pamper",
+            "arb": "يُدَلِّل"
+          },
+          "examples": [
+            {
+              "text": "شو بدلعوك أهلك بالدار؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَلِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَلِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

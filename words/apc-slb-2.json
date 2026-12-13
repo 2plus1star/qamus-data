@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "apc-slb-2",
+  "rasm": "صلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَلْب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "rigid; stiff"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صُلْب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "core; central part",
+            "arb": "صُلْب"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صَلَب",
+      "pos": "verb",
+      "root": "ص ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be crucified",
+            "arb": "يَصْلُب"
+          },
+          "examples": [
+            {
+              "text": "دخلوا عالمخيم وصَلَبوه وصَفُّوه قدام أهله الله يرحمه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْلُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُصْلُب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

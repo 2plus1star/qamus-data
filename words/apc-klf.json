@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-klf",
+  "rasm": "كلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "melasma",
+            "arb": "كَلَف"
+          }
+        }
+      ]
+    },
+    {
+      "form": "كَلَّف",
+      "pos": "verb",
+      "root": "ك ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "go to the expense; cost"
+          },
+          "examples": [
+            {
+              "text": "العرس كَلَّفْني اشي وشويات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

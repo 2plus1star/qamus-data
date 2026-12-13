@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-atha",
+  "rasm": "اتهأ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْهَأْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get prepared"
+          }
+        },
+        {
+          "def": {
+            "eng": "to appear; to seem"
+          },
+          "examples": [
+            {
+              "text": "بِيِتْهَيَّأْلِي نِّي شُفْتُو فِالسُّوؤْ.",
+              "tr": {
+                "eng": "It seems that I have seen him in the market."
+              }
+            },
+            {
+              "text": "مِتْهَيَّأْلِي اِنُّو عَيَّانْ.",
+              "tr": {
+                "eng": "I have the impression that he is sick."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ithajjaʔ",
+      "root": "ه ي ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْهَأْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْهَأْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ithayya_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

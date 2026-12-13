@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nada-2",
+  "rasm": "نادى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَادَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to call; to shout",
+            "deu": "rufen",
+            "spa": "llamar"
+          }
+        }
+      ],
+      "ipa": "naːda",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ن د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَادَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَادِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000585",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mshtl",
+  "rasm": "مسهتل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مسهتل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مسهتل تعني:\n- أبله\n- بليد\n- شارد الذهن أغلب الاوقات"
+          },
+          "examples": [
+            {
+              "text": "روح يا مسهتل الناس راهي فاقت.\nفلان انسان مسهتل بصح ناس ملاح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مسهتل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

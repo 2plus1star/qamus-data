@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-hbl-2",
+  "rasm": "هبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "naivety and innocence; stupidity; silliness; idiocy"
+          },
+          "examples": [
+            {
+              "text": "معليش هذا هَبَل منك يا معلم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَبَّل",
+      "pos": "verb",
+      "root": "ه ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb a sucker; make sb silly; make sb simple-minded; make sb crazy; make sb an idiot; steam the Maftoul with a steamer pan"
+          },
+          "examples": [
+            {
+              "text": "ماحدا بِيهَبِّل المفتول هيك يا الله لا يجبرك."
+            },
+            {
+              "text": "أنو اللي هَبَّل الولد زي هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَبِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

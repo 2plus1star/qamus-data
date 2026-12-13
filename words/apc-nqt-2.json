@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nqt-2",
+  "rasm": "نقط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give sb. a present (esp. on the occassion of a wedding and birth of a child)",
+            "deu": "j-m ein Geschenk geben (insb. zur Hochzeit oder Geburt eines Kindes)",
+            "spa": "dar un regalo (de boda o de nacimiento)"
+          }
+        }
+      ],
+      "ipa": "naʔʔatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ق ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَقِّطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.na_at_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

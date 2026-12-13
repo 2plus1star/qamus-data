@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-qsd",
+  "rasm": "قصد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص د",
+      "senses": [
+        {
+          "def": {
+            "eng": "intention; purpose",
+            "arb": "قَصْد"
+          },
+          "examples": [
+            {
+              "text": "مش القَصِد انه نفضحها أبدا ما عاذ الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَصَد",
+      "pos": "verb",
+      "root": "ق ص د",
+      "senses": [
+        {
+          "def": {
+            "eng": "mean; approach sb",
+            "arb": "يَقْصِد"
+          },
+          "examples": [
+            {
+              "text": "اِقْصِد أبو محمد بهالخدمة وان شاء الله مابيردك"
+            },
+            {
+              "text": "أنا ما قَصَدِت هيك أكيد بس قصدي كان انه نروح كلنا سوا عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْصِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tmayl",
+  "rasm": "تمايل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَمَايُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sway",
+            "arb": "تَمايُل"
+          },
+          "examples": [
+            {
+              "text": "عيب يصير زي هيك تَمايُل قدام الزلام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْمَايَل",
+      "pos": "verb",
+      "root": "م ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sway",
+            "arb": "يَتَمايَل"
+          },
+          "examples": [
+            {
+              "text": "ارقصي واِتْمايَلي يختي يجعل لا حدا تْمايَل غيرك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَايَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَايَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَايَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمايل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

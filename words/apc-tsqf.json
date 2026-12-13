@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tsqf",
+  "rasm": "تسقف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَقَّف",
+      "pos": "verb",
+      "root": "س ق ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "be roofed"
+          },
+          "examples": [
+            {
+              "text": "الحمدلله تْسَقَّفت دارنا وهلا ضايل علينا نشطبها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَقَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَقَّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَقَّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسقف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

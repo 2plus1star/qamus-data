@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-altzm",
+  "rasm": "التزم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَزَم",
+      "pos": "verb",
+      "root": "ل ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be committed; become pious; become religious",
+            "arb": "يَلْتَزِم؛ يَتَدَيَّن"
+          },
+          "examples": [
+            {
+              "text": "بصراحة أنا اِلْتَزَمت عكبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَزَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْتِزِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْتِزِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:التزم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

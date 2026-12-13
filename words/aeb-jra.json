@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "slug": "aeb-jra",
+  "rasm": "جرا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَّا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "large earthenware jar; amphora",
+            "deu": "großer Tonkrug; Amphore",
+            "fra": "grande jarre; amphore"
+          }
+        }
+      ],
+      "ipa": "ʒarˤrˤa",
+      "root": "ج ر ر",
+      "noun": {
+        "plural": "جَرَّاتْ"
+      }
+    },
+    {
+      "form": "جْرَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to run",
+            "deu": "laufen; rennen",
+            "fra": "courir"
+          }
+        }
+      ],
+      "ipa": "ʒraː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْرَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جْرَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to happen",
+            "deu": "geschehen; passieren",
+            "fra": "se passer"
+          }
+        }
+      ],
+      "ipa": "ʒrˤaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْرَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جُرَّا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "track; trace",
+            "deu": "Spur",
+            "fra": "trace"
+          }
+        }
+      ],
+      "ipa": "ʒurˤrˤa",
+      "root": "ج ر ر",
+      "noun": {
+        "plural": "جُرَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 504, p. 605 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 47, p. 53, p. 361 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 47, p. 362 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 81, p. 154, p. 164, p. 511 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zharra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

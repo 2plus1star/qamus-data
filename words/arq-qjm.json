@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qjm",
+  "rasm": "قجم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قجم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يمزح يتسلى"
+          },
+          "examples": [
+            {
+              "text": "بركا ما تقجم كف مزاحك تقجم بي تتسلى بي نقجم معاك نمزح معك بركا من القجمة كف من المزاح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قجم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

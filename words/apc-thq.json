@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-thq",
+  "rasm": "طهق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَهَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "boredom",
+            "arb": "مَلَل"
+          },
+          "examples": [
+            {
+              "text": "كل هاد من الطَّهق وعمايله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَهَّق",
+      "pos": "verb",
+      "root": "ط ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb feel bored (causative)"
+          },
+          "examples": [
+            {
+              "text": "مش طبيعي هالبني آدم! طَهَّقني عيشتي يا بنت الناس!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَهَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَهِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَهِّق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طِهِق",
+      "pos": "verb",
+      "root": "ط ه ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "get bored",
+            "arb": "يشعر بالملل"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِهِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْهَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْهَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طهق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

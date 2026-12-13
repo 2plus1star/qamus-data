@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "arz-wqf",
+  "rasm": "وقف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَقَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop; to halt"
+          },
+          "examples": [
+            {
+              "text": "كُلّ السِّيَسِيِّينْ كَانْ لَازِمْ يِتَّحِدُو وِيِوَأَّفُو الحَرْبْ.",
+              "tr": {
+                "eng": "All the politicians should have united and stopped the war."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waʔʔaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَقَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَقَّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِقِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop; to halt",
+            "deu": "stehen bleiben"
+          },
+          "examples": [
+            {
+              "text": "المُرُورْ وَائِفْ.",
+              "tr": {
+                "eng": "There is a traffic jam."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "deu": "stehen"
+          },
+          "examples": [
+            {
+              "text": "الأَطْرْ اِلِّي بِيْرُوحْ أَسْوَانْ وَائِفْ عَلَة رَصِيفْ نِمْرَة خَمْسَة.",
+              "tr": {
+                "eng": "The train going to Aswan stands at platform number five."
+              }
+            },
+            {
+              "text": "بَآلُو سَعْتَينْ وِهُوَّة وَائِفْ أُدَّامْ المَدْرَسَة.",
+              "tr": {
+                "eng": "He has been standing in front of the school for two hours."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to stand up",
+            "deu": "aufstehen"
+          }
+        }
+      ],
+      "ipa": "wiʔif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ق ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِقِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْقَفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاقِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.waqqaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

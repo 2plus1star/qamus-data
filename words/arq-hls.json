@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hls",
+  "rasm": "حلس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حلس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..حلاسة--عندنا في مدينة سطيف الجزائرية..تعني الشيئ الرث البالي القديم..كثوب أو بساط ...وقد يوضع على ظهر الدواب عند ركوبها.."
+          },
+          "examples": [
+            {
+              "text": "حط لحلاس فوق ظهر الدابة.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حلس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tewr",
+  "rasm": "تعور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَوَّر",
+      "pos": "verb",
+      "root": "ع و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "get hurt; get injured",
+            "arb": "يُصاب"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          },
+          "examples": [
+            {
+              "text": "كان يسرح مع الحلال ووقع وتْعَوَّر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَوَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

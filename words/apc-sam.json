@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sam",
+  "rasm": "صام",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَام",
+      "pos": "verb",
+      "root": "ص و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "fast",
+            "arb": "يَصُوم"
+          },
+          "examples": [
+            {
+              "text": "مش رح أقدر أصُوم هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَام",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصُوم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صُوم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صام",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

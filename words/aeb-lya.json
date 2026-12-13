@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-lya",
+  "rasm": "لية",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَيَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Umdrehung; Umwickelung"
+          }
+        }
+      ],
+      "ipa": "lajja",
+      "root": "ل و ي"
+    },
+    {
+      "form": "لِيَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Fettschwanz des Schafs; Fettschwanzschaf"
+          }
+        }
+      ],
+      "ipa": "liːja",
+      "root": "ء ل ي",
+      "noun": {
+        "plural": "لْوَايَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 504 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 46sq., p. 142, p. 174, p. 508, p. 585 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.layya_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

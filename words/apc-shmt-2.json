@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-shmt-2",
+  "rasm": "شمط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش م ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "slapping; hitting; beating"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَمَط",
+      "pos": "verb",
+      "root": "ش م ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap; hit",
+            "arb": "يصفع؛ يضرب"
+          },
+          "examples": [
+            {
+              "text": "يا باي لو شفت كيف جوزها شمَطْها كف هرلها سنانها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْمُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْمُط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

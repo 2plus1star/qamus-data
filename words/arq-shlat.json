@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shlat",
+  "rasm": "شلاط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شلاط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "زعموا أن هذه كلمة ابتكرها أحد البطالين . .\nقال لأصحابه يوما سأعمل شَـلاٌط . . تعجبوا وسألوه : ماذا تقصد ؟\nأجاب : سأعمل مع صيدلي ، وهو يبيع الأدوية للمرضى . . يَذكر لي عدد مرات تناول الدواء وأوقاتها وأنا فقط ( أُشلط ) على عُلب الأدوية بالقلم !\nفانفجر صياح أصحابه من شدة الضحك ، حتى كادت تتمزق أشداقهم !"
+          },
+          "examples": [
+            {
+              "text": "السائـــل : واش حبيت تخدم ؟\nالمجــيـب : حاب نخدم شَـلاط . .\nالسائل : يعني تبيع الشلاطة ؟\nالمجيب : لا لا . . نخدم مع الفَـرمَـسيان !\n...........................................\n** الفرمسيان هو الصيدلي ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شلاط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

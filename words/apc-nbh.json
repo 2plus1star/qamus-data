@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-nbh",
+  "rasm": "نبح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "barking"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَبَح",
+      "pos": "verb",
+      "root": "ن ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "bark; make a coarse voice; yell at sb and scold him",
+            "arb": "يَنْبَح؛ يصرخ ويوبخ شخص"
+          },
+          "examples": [
+            {
+              "text": "اذا بدك تخوفه اِنْبَح عليه والله غير يجمد بأرضه"
+            },
+            {
+              "text": "أول ما نَبَح متت رعبة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْبَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

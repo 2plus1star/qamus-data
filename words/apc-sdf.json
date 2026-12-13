@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-sdf",
+  "rasm": "صدف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَدَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "seashell"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "بتقدر تجمِّع صَدَف إِذا بتحب!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَدَف",
+      "pos": "verb",
+      "root": "ص د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "come across sth or meet sb by coincidence",
+            "arb": "يَصْدُف"
+          },
+          "examples": [
+            {
+              "text": "وأنا رايحة عالسوق قبل ما أميِّل عالحسية صَدَفِت أبو محسن جارنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْدُف، يُصْدُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْدُف، اُصْدُف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صدف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

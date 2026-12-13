@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-artkn",
+  "rasm": "ارتكن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَكَن",
+      "pos": "verb",
+      "root": "ر ك ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be relied on; be dependent on",
+            "arb": "يكون مُعْتَمَد عليه"
+          },
+          "examples": [
+            {
+              "text": "أخوكعادل برتَكَنِش عليه بالمرَّة لساته مْولدَن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَكَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتِكِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْتِكِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ارتكن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

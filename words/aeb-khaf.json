@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-khaf",
+  "rasm": "خاف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَافْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be afraid; to fear sb./sth.",
+            "deu": "sich fürchten; Angst haben; j-n/etw. fürchten",
+            "fra": "avoir peur; craindre qn./qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to be afraid of; to be terrified of; to be scared of",
+            "deu": "sich fürchten vor; Angst haben vor",
+            "fra": "avoir peur de"
+          }
+        },
+        {
+          "def": {
+            "eng": "to fear for sb./sth.",
+            "deu": "Angst haben um j-n/etw.; besorgt sein um j-n/etw.",
+            "fra": "avoir peur pour qn./qc."
+          }
+        }
+      ],
+      "ipa": "xaːf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ و ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَافْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَافْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 359 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

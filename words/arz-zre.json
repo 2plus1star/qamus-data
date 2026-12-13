@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-zre",
+  "rasm": "زرع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَرَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plant"
+          },
+          "examples": [
+            {
+              "text": "مِشْ مُمْكِنْ يِزْرَعُو شَجَرِءَ السَّرْوْ فِي المَنْطِئَة دِي.",
+              "tr": {
+                "eng": "They can't plant cypress in this area."
+              }
+            },
+            {
+              "text": "اِلِّي تِزْرَعُو تُحْصُدُو.",
+              "tr": {
+                "eng": "What you sow, you reap."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zaraʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ر ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَرَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْرَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَرْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "crop; plants"
+          }
+        }
+      ],
+      "ipa": "zarʕ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ز ر ع"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zara-_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

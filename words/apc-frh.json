@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-frh",
+  "rasm": "فرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "happiness"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فِرِح",
+      "pos": "verb",
+      "root": "ف ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "be happy; be glad",
+            "arb": "يشعر بالسعادة"
+          },
+          "examples": [
+            {
+              "text": "فرِحِت كثير عشانك والله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِرِح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِْفْرَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرَّح",
+      "pos": "verb",
+      "root": "ف ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb happy; gladden",
+            "arb": "يُسْعِد"
+          },
+          "examples": [
+            {
+              "text": "الله يفَرِّح قلبك زي ما فَرَّحتني بزيارتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-shrb",
+  "rasm": "شرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِرِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drink",
+            "deu": "trinken"
+          },
+          "examples": [
+            {
+              "text": "بِيْحِبّ يِشْرَبْ فِنْجَانْ أَهْوَة الصُّبْحْ.",
+              "tr": {
+                "eng": "He likes to drink a cup of coffee in the morning.",
+                "deu": "Er trinkt gerne eine Tasse Kaffee am Morgen."
+              }
+            },
+            {
+              "text": "اِسْتِعْمَالْ الخَلّ فِالتَّخْسِيسْ غَلَطْ لِئَنّ شُرْبُو بِسْتِمْرَارْ خَطَرْ عَشَانْ الحَامِضْ مُمْكِنْ يِبَوَّاظْ المِعْدَة وِالأَسْنَانْ.",
+              "tr": {
+                "eng": "Using vinegar for weight loss is wrong, because drinking it constantly is wrong because the acid can damage the stomach and the teeth."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to smoke",
+            "deu": "rauchen"
+          },
+          "examples": [
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃirib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِرِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shirib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "aeb-lqm",
+  "rasm": "لقم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَقَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dispense coffee; to brew coffee in portions",
+            "deu": "Kaffee dosieren; portionsweise zubereiten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to devour; to overindulge",
+            "deu": "fressen; Völlerei betreiben"
+          }
+        }
+      ],
+      "ipa": "laqqam",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ق م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَقَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَقَّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 373 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.laqqam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

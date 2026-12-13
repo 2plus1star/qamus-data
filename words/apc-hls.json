@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "slug": "apc-hls",
+  "rasm": "حلس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِلِس",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "shabby",
+            "arb": "رَثّ"
+          },
+          "note": {
+            "eng": "Source: رام الله > عين عريك"
+          },
+          "examples": [
+            {
+              "text": "ماعنديش إِلا ثوب واحد حِلِس ومهرجِل وجالته حالة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حِلِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "saddle (donkeys)",
+            "arb": "مكان مصمم لجلوس ممتطي الحمار"
+          },
+          "note": {
+            "eng": "Animals"
+          },
+          "examples": [
+            {
+              "text": "جبتلك معي حِلِس جديد عشان القديم انهرا"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "the weak man whom his wife controls his wife fully; an effete man"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "حْلُوس، حْلَاس"
+      }
+    },
+    {
+      "form": "حَلَس",
+      "pos": "verb",
+      "root": "ح ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "toady up; suck up with; cajole with; come closer to the wall",
+            "arb": "يَتَودَّد؛ يتملَّق؛ يقترِب من الحيط"
+          },
+          "examples": [
+            {
+              "text": "حمار جيراننا بيِحْلِس عحيطنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْلِس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَلَّس",
+      "pos": "verb",
+      "root": "ح ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceive",
+            "arb": "يَخْدَع"
+          },
+          "examples": [
+            {
+              "text": "ابن أبو مصطفى الحطاب حَلَّس على"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَلِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَلِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حلس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-wkl",
+  "rasm": "وكل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَكَّل",
+      "pos": "verb",
+      "root": "ء ك ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "feed",
+            "arb": "يُطْعِم"
+          },
+          "examples": [
+            {
+              "text": "مين وده يُوَكِّل السعو؟"
+            },
+            {
+              "text": "وكَّل السعو"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَكَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَكِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَكِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَكَّل",
+      "pos": "verb",
+      "root": "و ك ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "authorize",
+            "arb": "يفوِّض"
+          },
+          "examples": [
+            {
+              "text": "مافي الك غير توَكِّل محامي شاطر يترافع عنك بالمحكمة ويكسب القضية غير هيك بيضبطش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَكَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَكِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَكِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وكل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

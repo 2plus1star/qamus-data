@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-sfh-3",
+  "rasm": "صفح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفْح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "forgiveness",
+            "arb": "مُسامَحة"
+          },
+          "examples": [
+            {
+              "text": "ماهو ربنا أمر بالصَّفح والمسامحة مايكونش قلبك أيود هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَفَح",
+      "pos": "verb",
+      "root": "ص ف ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "forgive",
+            "arb": "يُسامح"
+          },
+          "examples": [
+            {
+              "text": "بدي اياه يِصْفَح عني أنا بعرف اني غلطت بحقه والله متندمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَفَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْفَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْفَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صفح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

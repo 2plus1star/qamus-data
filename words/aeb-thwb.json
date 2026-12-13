@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-thwb",
+  "rasm": "ثوب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَوِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "belohnen; vergelten (Gott; ein gutes Werk)"
+          }
+        }
+      ],
+      "ipa": "θawwib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ث و ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَوِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْثَوِّبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 42 (mistakenly tawwib) (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tawwib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

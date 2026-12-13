@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-rtl-2",
+  "rasm": "رطل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِطِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "quantifier, masculine singular"
+      },
+      "root": "ر ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "unit of weight equal to 450 grams"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "رْطَال"
+      }
+    },
+    {
+      "form": "رَطَّل",
+      "pos": "verb",
+      "root": "ر ط ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "spoil; pamper",
+            "arb": "يُدَلِّل"
+          },
+          "examples": [
+            {
+              "text": "بنرَطِّل فيه النا سنة وما شفنا منه لا حمد ولا شكورا"
+            },
+            {
+              "text": "ما احنا رَطَّلْنا فيه وطول الوقت الله واسم الله وياريت عاجِب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَطَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَطِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَطِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رطل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

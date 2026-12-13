@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-fn",
+  "rasm": "فن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَنّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "art; craft",
+            "deu": "Kunst"
+          },
+          "examples": [
+            {
+              "text": "صِيَغْتْ الدَّهَبْ هِيَّة فَنّ تَصْنِيعْ الحُلَة مِنْ الدَّهَبْ.",
+              "tr": {
+                "eng": "Goldsmithing is the art of manufacturing jewelry from gold."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "industry"
+          },
+          "examples": [
+            {
+              "text": "فَنّ نَسِيجْ النَّولْ مِنْ أَأْدَمْ الصِّنَعَاتْ.",
+              "tr": {
+                "eng": "The art of weaving on a loom is one of the oldest industries."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fann",
+      "root": "ف ن ن",
+      "noun": {
+        "plural": "فُنُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fann_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

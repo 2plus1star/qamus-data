@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-mska",
+  "rasm": "مسكى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسْكَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shuffle (cards)",
+            "deu": "(die Karten) mischen",
+            "fra": "mélanger (les cartes)"
+          }
+        }
+      ],
+      "ipa": "maska",
+      "root": "م س ك ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسْكَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَسْكِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maska_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

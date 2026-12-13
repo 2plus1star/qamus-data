@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-astkhdm",
+  "rasm": "استخدم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَخْدِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to use",
+            "deu": "verwenden"
+          },
+          "examples": [
+            {
+              "text": "المُجَمِّعْ الشَّمْسِي هُوَّة جِهَازْ بِيُسْتَخْدَمْ الاِلْتِقَاطْ الاِشْعَاعْ الشَّمْسِي عَشَانْ تِتْحَوِّلْ اِلَى طَاقَة كَهْرَبَائِيَّة.",
+              "tr": {
+                "eng": "A solar collector is a device designed to capture solar radiation in order to be converted into electrical energy."
+              }
+            },
+            {
+              "text": "اِسْتَخْدِمُو المَصْرِيِّينْ الأُدَمَة قَوَاعِدْ هَنْدَسِيَّة القِيَاسْ المِسَاحَاتْ.",
+              "tr": {
+                "eng": "The ancient Egyptians used geometric rules to measure areas."
+              }
+            },
+            {
+              "text": "الكَمُّونْ بِتُسْتَخْدَمْ بُزُورُو فْمَطَابِخْ كِتِيرْ مِنْ سَقَفَاتْ العَالَمْ.",
+              "tr": {
+                "eng": "The seeds of cumin are used in the cuisines of many cultures of the world."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaxdim",
+      "root": "خ د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَخْدِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَخْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istaxdim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-khyt",
+  "rasm": "خيط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَيط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ي ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "thread",
+            "arb": "خَيْط"
+          },
+          "examples": [
+            {
+              "text": "اذا ماعندك خيطان اربطيها بزيق"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خْيُوط، خِيطَان"
+      }
+    },
+    {
+      "form": "خَيَّط",
+      "pos": "verb",
+      "root": "خ ي ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "sew; embroider",
+            "arb": "يُخَيِّط"
+          },
+          "examples": [
+            {
+              "text": "بدي أخيِّط عندك البرنس تبع العرس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَيَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَيِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَيِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خيط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

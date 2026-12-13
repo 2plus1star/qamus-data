@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dae",
+  "rasm": "ضاع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَاع",
+      "pos": "verb",
+      "root": "ض ي ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost; become lost",
+            "arb": "يَضِيع"
+          },
+          "examples": [
+            {
+              "text": "ضِعِت وين صرتوا هلا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَاع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضِيع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضِيع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضاع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

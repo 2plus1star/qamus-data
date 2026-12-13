@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-eshesh",
+  "rasm": "عشعش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَشْعَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "mästen; hätscheln; pflegen; als Nesthäkchen behandeln"
+          }
+        }
+      ],
+      "ipa": "ʕaʃʕaʃ",
+      "root": "ع ش ع ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَشْعَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَشْعَشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cashcash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-matyzanash",
+  "rasm": "ماتيزاناش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ماتيزاناش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح عزابي اصيل اصبح مشهور بفضل عالم اللسانيات العريق و اليوتوبر المشهور عبدو"
+          },
+          "examples": [
+            {
+              "text": "عبدو تشرب تيزانة ؟\nماتيزناااش\nشيء من هذا القبيل"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ماتيزاناش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

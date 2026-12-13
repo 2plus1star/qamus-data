@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-sff",
+  "rasm": "صفف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَفَّف",
+      "pos": "verb",
+      "root": "ص ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "put sth in a row; arrange; line up; straghiten hair (MSA)"
+          },
+          "examples": [
+            {
+              "text": "شو بدك فيكم تصَفِّفهم جنب بعض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَفَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَفِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَفِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صفف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

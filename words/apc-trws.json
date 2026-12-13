@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-trws",
+  "rasm": "تروس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْرَوَّس",
+      "pos": "verb",
+      "root": "ر و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be headed"
+          },
+          "examples": [
+            {
+              "text": "لازم تنطبع وتِتْرَوَّس عشان تتسلم ولا بيرضاش القسم يوخذها منك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْرَوَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْرَوَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْرَوَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تروس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

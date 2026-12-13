@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-snytra",
+  "rasm": "سنيترة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سنيترة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : قيتارة.\nأصلها فارسي : سنتور, و هي آلة موسيقية وترية فارسية تشبه القانون, الكلمة تعود الى حقبة الجزائر العثمانية.\nالفعل : يْسَنْتَرْ يعني يعزف على القيتارة."
+          },
+          "examples": [
+            {
+              "text": "تَعْرَفْ تَلْعَبْ السْنِيتْرَة ؟ = هل تجيد العزف على القيتارة ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سنيترة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

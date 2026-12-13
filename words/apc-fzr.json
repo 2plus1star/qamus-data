@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-fzr",
+  "rasm": "فزر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَزِر",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ف ز ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "It is an expression that means that sb is very angry with someone that he wants him to burst like a balloon"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَزَر",
+      "pos": "verb",
+      "root": "ف ز ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "burst; tear sth off; rip sth off; make sb full; make sb very annoyed"
+          }
+        },
+        {
+          "def": {
+            "eng": "burst sth open; make sb full; make sb very annoyed"
+          },
+          "examples": [
+            {
+              "text": "صير عبي المي بكياس وعلقهم عالشباك وصير اُفْزُرهم قبل ما تطلع عالشغل"
+            },
+            {
+              "text": "أكلت سندويشة كبيرة فزرتني"
+            },
+            {
+              "text": "ما فزرني غير لما جاب مرته الجديدة خاوا عالدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَزَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْزُر، يُفْزُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْزُر، اُفْزُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَزَّر",
+      "pos": "verb",
+      "root": "ف ز ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "burst sth open (repeatedly with great force)"
+          },
+          "examples": [
+            {
+              "text": "مسك السكين وضله يفَزِّر بالكيس عشان يطلع منه الهوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَزَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَزِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَزِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فزر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

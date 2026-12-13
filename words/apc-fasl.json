@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-fasl",
+  "rasm": "فاصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاصَل",
+      "pos": "verb",
+      "root": "ف ص ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "bargain; haggle",
+            "arb": "يُفاصِل"
+          },
+          "examples": [
+            {
+              "text": "بالأول اتفقنا ع20 دينار بعدين صار يفاصِل فيني بالسعر بده 15"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاصَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَاصِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَاصِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فاصل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

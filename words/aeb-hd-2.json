@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-hd-2",
+  "rasm": "هد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lunge at; to bear down on; to swoop down on; to attack; to arrive without a warning",
+            "deu": "sich stürzen auf; attackieren; ohne Warnung auftauchen",
+            "fra": "se précipiter sur; fondre sur; attaquer; arriver sans prévenir"
+          }
+        }
+      ],
+      "ipa": "hadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hadd_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

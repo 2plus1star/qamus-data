@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-shykh",
+  "rasm": "شيخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to please sb.; to delight sb.",
+            "deu": "j-n erfreuen; j-n heiter stimmen; j-n verzücken",
+            "fra": "combler qn. de joie; réjouir qn.; ravir qn."
+          }
+        }
+      ],
+      "ipa": "ʃajjax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ي خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَيَّخْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِيخْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sheikh; professor of Islamic sciences; dignified old man",
+            "deu": "Scheich; Professor der islamischen Wissenschaften; Professor der Zītūna-Hochschule; würdiger Alter; cheik; professeur des sciences islamiques; vieil homme digne"
+          }
+        }
+      ],
+      "ipa": "ʃiːx",
+      "root": "ش ي خ",
+      "noun": {
+        "plural": "مْشَايَخْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 57, p. 506, p. 597 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shayyax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

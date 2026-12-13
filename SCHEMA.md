@@ -81,6 +81,7 @@ said in this dialect, e.g. `حْبَسْ`.
 | `picture` | string | optional | name of a [picture](#pictures): `pictures/<name>.png` must exist |
 | `etym` | string | optional | key in `etym.json` (etymologies are shared by root, so several entries can point to one) |
 | `credits` | list of strings | optional | people or projects credited, e.g. `["Wiktionary (imported)", "a contributor's name"]`. The edit history itself comes from git |
+| `imported` | [imported](#imported) | optional | set on entries copied in by an importer (`imports/`): which source and which of its entries. Hand-made entries have none |
 
 There is no `id` or date: the slug identifies the entry, and git records who
 changed what and when.
@@ -215,6 +216,20 @@ One row of a distribution table.
 
 Native-speaker knowledge is a valid source; say so (`"native speaker, Oran"`).
 
+### Imported
+
+| key | type | | |
+|---|---|---|---|
+| `source` | string | **required** | a key of `imports/sources.json`: `"vicav-cairo"`, `"maknuune"`, `"wiktionary-arz"` … |
+| `id` | string | **required** | the source's own id for what this entry was made from; the same on every re-import |
+| `url` | string | optional | an `http://` or `https://` link to it |
+
+Each importer (`imports/<name>.py`) rewrites only its own entries: it keeps
+their slugs (found by `source` + `id`), and deletes those the source no longer
+has. `python3 imports/takedown.py <source>` deletes every entry from one source
+(`--list` to see them first, `--counts` for all sources). Imported entries are
+`"unreviewed"` and never merged with entries from other sources.
+
 ## Pictures
 
 An entry may have a small drawing (`"picture": "traffic"` →
@@ -256,7 +271,8 @@ python3 validate.py --selftest      # broken examples must be rejected
 - `noun` only on nouns/adjectives, `verb` only on verbs; verb tense forms match the
   persons;
 - `etym` is a key in `etym.json`; `picture` exists in `pictures/`;
-- source URLs are http(s); no empty strings, stray whitespace or control characters.
+- source URLs are http(s); no empty strings, stray whitespace or control characters;
+- `imported.source` is a key of `imports/sources.json`.
 
 Errors name the file and the JSON path, e.g.
 `words/hbs.json: $.readings[0].senses[2].examples: 4 examples, at most 3`.

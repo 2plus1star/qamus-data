@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tnazl",
+  "rasm": "تنازل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنَازُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "concession",
+            "arb": "تَنازُل"
+          },
+          "examples": [
+            {
+              "text": "خليته يوقع عتَنازُل عن حقه بالأرض مقابل 20 ألف دينار"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْنَازَل",
+      "pos": "verb",
+      "root": "ن ز ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make a concession"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَازَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَازَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَازَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنازل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

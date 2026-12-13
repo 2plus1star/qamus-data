@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ma-drna-walw",
+  "rasm": "ما درنا والو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ما درنا والو",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني حرفيا : لم نفعل شيئا , لم ننجز شيئا .\nتستعمل بمعنى : لا شيء تغيّر , لم يتحسّن الامر , قرار غير صائب .\nتستعمل كعبارة ثابتة لا تتغير بتغير الضمير ."
+          },
+          "examples": [
+            {
+              "text": "A : بُعْتْ الپَرْطْمَة تَاعِي بَاشْ نَشْرِي طُونُوبِيلْ شَابَّة .\nB : هَاكَا مَا دَرْنَا وَالُو , لُوكَان خَلِّيتْ الدَّار خِيرْ .\nA : لقد بعت شقتي لأشتري سيارة فارهة .\nB : قرار سيء , لو أبقيت الشقة احسن ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ما درنا والو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

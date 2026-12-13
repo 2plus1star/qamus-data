@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-bwsa",
+  "rasm": "بوصة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُوصَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "inch",
+            "deu": "Zoll"
+          }
+        }
+      ],
+      "ipa": "buːsˤa",
+      "root": "ب و ص",
+      "noun": {
+        "plural": "بُوصَاتْ"
+      }
+    },
+    {
+      "form": "بُوصَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "reed",
+            "deu": "Schilfgras"
+          }
+        }
+      ],
+      "ipa": "buːsˤa",
+      "pos_note": {
+        "eng": "unit noun"
+      },
+      "root": "ب و ص",
+      "noun": {
+        "plural": "بُوصَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.buusa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

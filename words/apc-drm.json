@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-drm",
+  "rasm": "درم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرَم",
+      "pos": "verb",
+      "root": "د ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "crunch on sth",
+            "arb": "يتناول نوع طعام ويصدر صوت تكسير الأشياء أثناء تناوله"
+          },
+          "note": {
+            "eng": "Source: طولكرم"
+          },
+          "examples": [
+            {
+              "text": "هيك قاعد بتُِدْرُم مخلوطة مين قدك يا عمي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْرُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْرُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:درم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

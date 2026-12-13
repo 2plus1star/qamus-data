@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrgl",
+  "rasm": "هرڨل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرْڨِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "wankend gehen"
+          }
+        }
+      ],
+      "ipa": "hargil",
+      "root": "ه ر ق ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرْڨِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهَرْڨِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hargil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

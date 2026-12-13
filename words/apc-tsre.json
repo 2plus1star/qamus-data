@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tsre",
+  "rasm": "تسرع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَرَّع",
+      "pos": "verb",
+      "root": "س ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "rush; hasten",
+            "arb": "يَتَسَرَّع"
+          },
+          "examples": [
+            {
+              "text": "تِتْسَرَّعش بالحكم عالناس استنى بالأول لما يجي مصطفى يمكن يكون معه أخبار مختلفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَرَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَرَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَرَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسرع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

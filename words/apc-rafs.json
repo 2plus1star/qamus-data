@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-rafs",
+  "rasm": "رافس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَافَس",
+      "pos": "verb",
+      "root": "ر ف س",
+      "senses": [
+        {
+          "def": {
+            "eng": "complain that sb is dissatisfied with a good thing"
+          },
+          "examples": [
+            {
+              "text": "كل ما أقوله حرام هاي أختك وعرضك بيصير يرافِس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَافَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَافِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَافِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رافس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

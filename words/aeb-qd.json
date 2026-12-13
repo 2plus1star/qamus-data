@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "aeb-qd",
+  "rasm": "قد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "extent; size; value",
+            "deu": "Ausmaß; Größe; Umfang; Wert",
+            "fra": "ampleur; taille; valeur"
+          }
+        }
+      ],
+      "ipa": "qadd",
+      "root": "ق د د",
+      "noun": {
+        "plural": "قْدُودْ"
+      }
+    },
+    {
+      "form": "قَدّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "deu": "so groß wie; vom Umfang des/der; vom Wert des/der; gleich wie; gleicher (An-)Zahl"
+          }
+        },
+        {
+          "def": {
+            "deu": "ich fühle mich nicht gut; du fühlst dich nicht gut; etc.; ich bin nicht gut drauf; du bist nicht gut drauf"
+          }
+        }
+      ],
+      "ipa": "qadd",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ق د د"
+    },
+    {
+      "form": "قَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suffice",
+            "deu": "genügen",
+            "fra": "suffire"
+          }
+        }
+      ],
+      "ipa": "qadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقُدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 54, p. 57, p. 500, p. 659 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 631sqq. (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 5 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

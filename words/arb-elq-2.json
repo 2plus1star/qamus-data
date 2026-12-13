@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-elq-2",
+  "rasm": "علق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَّقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hang (s.th. on s.th.); to suspend (s.th. on s.th.); to attach (s.th. to s.th.); to fasten (s.th. to s.th.); to tie (s.th. to s.th.)",
+            "deu": "aufhängen (etw. an etw.); hängen (etw. an etw.); anbringen (etw. an etw.); festmachen (etw. an etw.); befestigen (etw. an etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to comment (s.th.); to annotate (s.th.)",
+            "deu": "kommentieren (etw.); annotieren (etw.)"
+          }
+        }
+      ],
+      "ipa": "ʕallaqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَلِّقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.callaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

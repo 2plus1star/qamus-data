@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "arz-ada-2",
+  "rasm": "ادى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَدَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to perform; to execute"
+          },
+          "examples": [
+            {
+              "text": "الجُمْبَازْ هِيَّة رِيَاضَة بِتِتْضَمِّنْ أَدَاءْ مَجْمُوعَة مِنْ الحَرَكَاتْ فِئَجْهِزَة مُخْتَلْفَة.",
+              "tr": {
+                "eng": "Gymnastics is a sport that involves performing a set of movements on different apparatus."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to lead (to)"
+          },
+          "examples": [
+            {
+              "text": "فِيهْ عَدَدْ مِنْ إِيَسَاتْ تَأْرِبِيَّة سَعَاتْ بِتْأَدِّي لِنَتَايِجْ مِتْنَئِضَة.",
+              "tr": {
+                "eng": "There are a number of approximate measurements available, which sometimes lead to contradictory results."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔadda",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَدَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِؤَدِّي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اِدَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give",
+            "deu": "geben"
+          },
+          "examples": [
+            {
+              "text": "اِدَّالَكْ إَيهْ؟ وَلَة حَاجَة.",
+              "tr": {
+                "eng": "What did he give you? - Nothing!"
+              }
+            },
+            {
+              "text": "اِدِّينِي الفِلُوسْ حَالَنْ!",
+              "tr": {
+                "eng": "Give me the money right away!."
+              }
+            },
+            {
+              "text": "الحُكُومَة اِدِّءَ أَرْبَابْ الطَّرِيئَة مَكَانْ آخَرْ فِضَحْيِءَ المَدِينَة.",
+              "tr": {
+                "eng": "The government gave the masters of the order another location in the suburbs of the city."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "idda",
+      "root": "ء د ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِدَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدِّي"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِدِّي"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.adda_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

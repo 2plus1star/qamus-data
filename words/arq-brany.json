@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-brany",
+  "rasm": "براني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "براني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى :\n1- خارجي .\n2- دخيل / أجنبي.\nالجمع : بْرَّانِيّاَ او بْرَاوِيّاَ."
+          },
+          "examples": [
+            {
+              "text": "1-\nالْفَاصَادَا الْبَرَّانِيَّة تَاعْ البْنْيَانْ : الواجهة الخارجية للمبنى .\n2-\n* حْنَا فِي حْنَا وْ الْبَرّاَنِي يْسَامَحْنَا (مثل جزائري) : فيما معناه \"الشأن داخلي ولا مكان للدخيل بيننا\".\n* مَا نْخَلِّيشْ وْلْدِي يْرَبِيهُولِي (يْرَبِيهْلِي) الْبَرَّانِي : لا اترك ابني يتربى عند الغريب."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:براني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

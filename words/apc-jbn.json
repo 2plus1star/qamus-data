@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-jbn",
+  "rasm": "جبن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِبِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "type of cheese",
+            "arb": "نوع واحد من الجُبْن"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَجْبَان"
+      }
+    },
+    {
+      "form": "جُبُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "cowardice",
+            "arb": "جُبْن"
+          },
+          "examples": [
+            {
+              "text": "الجُبُن اللي أنت فيه ياما عملك مشاكل بالشغل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَبَّن",
+      "pos": "verb",
+      "root": "ج ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "make cheese",
+            "arb": "يصنع جُبْنَة"
+          },
+          "examples": [
+            {
+              "text": "سَتِّي بقت تجَبِّن 10 كيلو جبنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَبَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَبِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَبِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جبن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

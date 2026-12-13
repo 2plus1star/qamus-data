@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alhwawya",
+  "rasm": "ألهواوية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ألهواوية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الهواوي أو الهواوية وهي كلمة جزائرية تعني الشخص الغير صادق و الساذج و البليد أي الغير صاح"
+          },
+          "examples": [
+            {
+              "text": "الهواوية منين جاك القفطان منين جاك جاني من الرباط جاني من الرباط اخويا الهواوي جاني من الرباط\nوهنا في اغنيتنا الجزائرية الأخ يسأل الأخت الغير صادقة من أين القفطان الذي ترتديه و هي تقول أنه من الرباط وهي مدينة تقع في المغرب شمال افريقيا لأن القفطان أصله من الجزائر والمغرب يزعم ويدّعي أنه منسوب إليه .فهل يُعقل أن أصل الحذاء مغريبي في نفس المقطع من الأغنية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ألهواوية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

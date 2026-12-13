@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-lsan",
+  "rasm": "لسان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِسَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tongue"
+          },
+          "examples": [
+            {
+              "text": "لِسَانُو سَايِبْ.",
+              "tr": {
+                "eng": "He has a loose tongue.",
+                "deu": "Er hat ein loses Mundwerk."
+              }
+            },
+            {
+              "text": "اِكِّلْمَة كَانِءَ عَلَة طَرْفْ لِسَانِي.",
+              "tr": {
+                "eng": "The word was on the tip of my tongue."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "language"
+          }
+        }
+      ],
+      "ipa": "lisaːn",
+      "root": "ل س ن",
+      "noun": {
+        "plural": "لِسِنَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lisaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

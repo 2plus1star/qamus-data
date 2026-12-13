@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "apc-fath",
+  "rasm": "فاتح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاتِح",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "bright; light"
+          },
+          "examples": [
+            {
+              "text": "يختي البسي فَواتِح بدل هالنكد والأسود اللي أنت بتضلك تلبسيه أكنه عزا!"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "فَوَاتِح"
+      }
+    },
+    {
+      "form": "فَاتِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ف ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "opening"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَاتَح",
+      "pos": "verb",
+      "root": "ف ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "approach sb; raise an issue; discuss sth for the first time"
+          },
+          "examples": [
+            {
+              "text": "وينتا أجي عليكم عالدار؟ بدي أفاتِح أبوك بموضوع الخطبة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاتَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَاتِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَاتِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فاتح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-eshb",
+  "rasm": "عشب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِشِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ش ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "grass",
+            "arb": "عُشْب"
+          },
+          "examples": [
+            {
+              "text": "لو رحت عأرض جنين ما شاء الله عالعِشِب بيجنن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عُشُب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ش ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "grass",
+            "arb": "عُشْب"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَشَّب",
+      "pos": "verb",
+      "root": "ع ش ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "remove the useless and harmful plants"
+          },
+          "note": {
+            "eng": "agriculture"
+          },
+          "examples": [
+            {
+              "text": "أبو كريم الحاتم هو اللي بده يعَشِّبلكم الأرض ولا ابنه أحمد؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَشَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَشِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَشِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عشب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

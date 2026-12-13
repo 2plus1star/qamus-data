@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-dhbl",
+  "rasm": "ذبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَبَّل",
+      "pos": "verb",
+      "root": "ذ ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "brown (food) while cooking"
+          },
+          "examples": [
+            {
+              "text": "ذَبَّلت الثوم مع البصل. شو هلا أعمل؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَبِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذِبِل",
+      "pos": "verb",
+      "root": "ذ ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wither; wilt",
+            "arb": "يَذْبَل"
+          },
+          "examples": [
+            {
+              "text": "شوف كيف ذِبلوا الورود عشان ماسقيناهم من أسبوعين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذِبِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِذْبَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

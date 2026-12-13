@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-qlq",
+  "rasm": "قلق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلِق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "worried",
+            "arb": "قَلِق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قِلِق",
+      "pos": "verb",
+      "root": "ق ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "worry",
+            "arb": "يَقْلَق"
+          },
+          "examples": [
+            {
+              "text": "تقلقش علي أنا منيحة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِلِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْلَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

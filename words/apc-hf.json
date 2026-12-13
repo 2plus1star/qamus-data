@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-hf",
+  "rasm": "حف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَفّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "removing (the unwanted body hair)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "حَفّ",
+      "pos": "verb",
+      "root": "ح ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "remove the unwanted hair from the body",
+            "arb": "يَنْزَع الشعر الغير مَرْغُوب فيه"
+          },
+          "examples": [
+            {
+              "text": "بدي أحِف شعر إِيدي وإِجري اليوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

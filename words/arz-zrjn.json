@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-zrjn",
+  "rasm": "زرجن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَرْجِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get stuck; to jam",
+            "deu": "stecken bleiben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get upset; to become angry"
+          }
+        }
+      ],
+      "ipa": "zargin",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَرْجِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَرْجِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zargin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

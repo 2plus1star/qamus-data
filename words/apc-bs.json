@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "slug": "apc-bs",
+  "rasm": "بس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "subordinating conjunction"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "when",
+            "arb": "عِنْدما"
+          },
+          "examples": [
+            {
+              "text": "توز الطابة بس أرميها عليك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "but",
+            "arb": "وَلَكِن"
+          },
+          "examples": [
+            {
+              "text": "زي مابدك، ماشي! بس صدقني أنا مش جاهز هلا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "only"
+          },
+          "examples": [
+            {
+              "text": "إجوا أهلها وأهلي بَسّ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "just!; enough!"
+          },
+          "examples": [
+            {
+              "text": "ولك بس، بس! بيكفِّي! فضحتونا قدام الجيران."
+            },
+            {
+              "text": "بس هيك!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بِسّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "cat",
+            "arb": "قطة"
+          },
+          "examples": [
+            {
+              "text": "خَطْرة دخلت علينا بسة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بْسَاس، بِسَس"
+      }
+    },
+    {
+      "form": "بَسّ",
+      "pos": "verb",
+      "root": "ب س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "knead the dough with some extra oil"
+          },
+          "examples": [
+            {
+              "text": "علمتك حسنية كيف تبِسِّي المعمول؟ عشان المرة الجاي تعمليلنا اياه زيها ان شاء الله."
+            },
+            {
+              "text": "لازِم تْبِسِّي طحين المعمول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَسّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبِسّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بِسّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

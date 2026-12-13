@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "arz-wey",
+  "rasm": "وعي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِعِي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take care (of)"
+          },
+          "examples": [
+            {
+              "text": "وَعْيِءَ أُمُورْ العَيلَة.",
+              "tr": {
+                "eng": "She took care of the family affairs."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to pay attention (to); to bear in mind; to remember; to be aware of"
+          },
+          "examples": [
+            {
+              "text": "مَيِوْعَاشْ عَالوَقَايِعْ دِي.",
+              "tr": {
+                "eng": "He does not remember these events."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "don't; not"
+          },
+          "examples": [
+            {
+              "text": "اِوْعَاكْ تِتْكَلِّمْ مَعَاهْ!",
+              "tr": {
+                "eng": "Don't speak with him!"
+              }
+            },
+            {
+              "text": "اِوْعَة تْسِيبْ طِفْلَكْ يِدْعَكْ عِنَيهْ!",
+              "tr": {
+                "eng": "Don't let your child rub their eyes!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "beware of; heed"
+          },
+          "examples": [
+            {
+              "text": "اِوْعُوكُو الكَلْبْ!",
+              "tr": {
+                "eng": "Beware of the dog!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wiʕi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ع ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِعِي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْعَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wici_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

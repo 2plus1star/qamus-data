@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-krh",
+  "rasm": "كره",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كُرُه",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ر ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "hate",
+            "arb": "كُرْه"
+          },
+          "examples": [
+            {
+              "text": "من وين بتجيب كل هالكُرُه اللي بقلبك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كِرِه",
+      "pos": "verb",
+      "root": "ك ر ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "hate",
+            "arb": "يَكْرَه"
+          },
+          "examples": [
+            {
+              "text": "أنا مش بس بكْرهه، والله أنا بكره الأرض اللي بيمشي عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِرِه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرَه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْرَه"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَرَّه",
+      "pos": "verb",
+      "root": "ك ر ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb hate (causative)"
+          },
+          "examples": [
+            {
+              "text": "عقد ما كنت بحب الملاتيت أقسم بالله انه كَرَّهني فيها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَرِّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَرِّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كره",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

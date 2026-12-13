@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-rfsh",
+  "rasm": "رفش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَفِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "shovel"
+          },
+          "examples": [
+            {
+              "text": "عندي رفوش من أيام المزرعة الشرقية. إِذا إِلك مصلحة بجيبلك إِياهم."
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رْفُوش"
+      }
+    },
+    {
+      "form": "رَفَّش",
+      "pos": "verb",
+      "root": "ر ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "step with force; tread with force",
+            "arb": "يدوس على شيء بقوة"
+          },
+          "examples": [
+            {
+              "text": "ضله يرَفِّش فيها لحديت ما انفعصت عالأخير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَفِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَفِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رفش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

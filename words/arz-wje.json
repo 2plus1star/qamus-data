@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-wje",
+  "rasm": "وجع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَجَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hurt; to ache",
+            "deu": "schmerzen; weh tun"
+          },
+          "examples": [
+            {
+              "text": "فِيهْ ضِرْسْ بْيِوْجَعْنِي أَوِي.",
+              "tr": {
+                "eng": "There is a molar that hurts me a lot."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wagaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ج ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْجَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَوْجُوعْ",
+          "اسم الفاعل": "وَاجِعْ"
+        }
+      }
+    },
+    {
+      "form": "وَجَعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pain"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة شَفْ الدُّكْتَورْ الوَجَعْ سِكِنْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "When he saw the doctor, the pain went away immediately."
+              }
+            },
+            {
+              "text": "اِزَا كَانْ لِسَّة فِيهْ وَجَعْ، لَازِمْ تْرُوحْ المُسْتَشْفَة.",
+              "tr": {
+                "eng": "If there is still pain, she has to go to the hospital."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wagaʕ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.iwgac_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "arz-qfl",
+  "rasm": "قفل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَفَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to close",
+            "deu": "schließen; zumachen"
+          },
+          "examples": [
+            {
+              "text": "اِئْفِلْ الأَبْوَابْ!",
+              "tr": {
+                "eng": "Close the doors!",
+                "deu": "Mach die Türen zu!"
+              }
+            },
+            {
+              "text": "الطَّرِيئْ دَى دَيْمَنْ مَأْفُولْ.",
+              "tr": {
+                "eng": "This road is always closed.",
+                "deu": "Diese Straße ist immer geschlossen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to turn off; to shut down",
+            "deu": "ausschalten; abschalten"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِئْفِلْ المُتُورْ هِنَة.",
+              "tr": {
+                "eng": "You have to stop the engine here.",
+                "deu": "Du musst den Motor hier abstellen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔafal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ف ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَفَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْفِلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْفُولْ",
+          "اسم الفاعل": "قافِلْ"
+        }
+      }
+    },
+    {
+      "form": "قِفْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lock",
+            "deu": "Schloss"
+          }
+        }
+      ],
+      "ipa": "ʔifl",
+      "noun": {
+        "plural": "اَقْفَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qafal_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

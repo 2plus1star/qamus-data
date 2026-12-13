@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-dye",
+  "rasm": "ضيع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَيَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lose"
+          },
+          "examples": [
+            {
+              "text": "ضَيَّعْ المَفَتِيحْ.",
+              "tr": {
+                "eng": "He lost the keys."
+              }
+            },
+            {
+              "text": "ضَيَّعِءَ الفِلُوسْ اِلِّي كَانِءَ فِالمَحْفَظَة.",
+              "tr": {
+                "eng": "She lost the money which was in the wallet."
+              }
+            },
+            {
+              "text": "اِزَى كَانْ فِيهْ طَبُورْ طَوِيلْ أُدَّامْ المَتْحَفْ، بَلَاشْ نِضَيَّعْ وَأْتِنَة.",
+              "tr": {
+                "eng": "If there is a long queue in front of the museum, let's not waste time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dˤajjaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ي ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَيَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضَيَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dayyac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

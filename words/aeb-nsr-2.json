@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-nsr-2",
+  "rasm": "نصر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْصَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to help sb. to victory; to give/grant sb. victory; to make sb. victorious; to make sb. triumph",
+            "deu": "j-n siegreich machen; j-m zum Sieg verhelfen; j-n siegen lassen",
+            "fra": "rendre victorieux; aider qn. à triompher; assurer le triomphe de qn."
+          }
+        }
+      ],
+      "ipa": "nsˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْصَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْصُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nsar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-ezf",
+  "rasm": "عزف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَزَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to play"
+          },
+          "examples": [
+            {
+              "text": "دَرَسِءَ العَزْفْ عَلَة البِيَانُو مَعَة أُسْتَازْ مَشْهُورْ.",
+              "tr": {
+                "eng": "She studied playing the piano with a famous teacher."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕazaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْزِفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَعْزُوفْ",
+          "اسم الفاعل": "عَازِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cazaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

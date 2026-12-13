@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shark",
+  "rasm": "شارك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَارَك",
+      "pos": "verb",
+      "root": "ش ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "participate; get involved",
+            "arb": "يُيشارِك"
+          },
+          "examples": [
+            {
+              "text": "تعا شارِك معنا بالخُرّاف بدكاش عزيمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَارَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَارِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَارِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شارك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

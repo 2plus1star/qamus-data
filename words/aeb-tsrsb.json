@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-tsrsb",
+  "rasm": "تسرسب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَرْسِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "langsam abfließen; versickern; unter etwas gleiten"
+          }
+        }
+      ],
+      "ipa": "tsarsib",
+      "root": "س ر س ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَرْسِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَرْسِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 403 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tsarsib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

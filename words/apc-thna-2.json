@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-thna-2",
+  "rasm": "ثنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَنَى",
+      "pos": "verb",
+      "root": "ث ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "roll; fold",
+            "arb": "يَثْنِي"
+          },
+          "examples": [
+            {
+              "text": "اثْنِي كمَّك ثنيتين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَنَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِثْنِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِثْنِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ثَنَّى",
+      "pos": "verb",
+      "root": "ث ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "do/make sth for the second time",
+            "arb": "يفعل شيء للمرة الثانية"
+          },
+          "examples": [
+            {
+              "text": "مين بده يثَنِّي ويوكل أخرى كعكة؟"
+            },
+            {
+              "text": "نصيحتي الك ثَنِّي وتجوز وجدة خليلية عام محمد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَنَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يثَنِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ثَنِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

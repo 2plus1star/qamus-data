@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "slug": "arz-seb",
+  "rasm": "صعب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَعْبْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "difficult",
+            "deu": "schwierig"
+          },
+          "examples": [
+            {
+              "text": "العَمَلْ دَا صَعْبْ عَلَيهْ.",
+              "tr": {
+                "eng": "This work is difficult for him."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "hard"
+          },
+          "examples": [
+            {
+              "text": "تَخْفِيفْ الأُيُودْ عَلَة العُمْلَة الصَّعْبَة وِتَعْدِيلْ السِّيَسَاتْ خَلُّو الجَوّ الاِسْتِسْمَارِي يِبْأَة أَحْسَنْ شُوَيَّة.",
+              "tr": {
+                "eng": "Easing restrictions on hard currency and adjusting policies made the investment climate slightly better."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaʕb",
+      "root": "ص ع ب",
+      "noun": {
+        "plural": "صَعْبِينْ"
+      }
+    },
+    {
+      "form": "صَعَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make difficult"
+          }
+        }
+      ],
+      "ipa": "sˤaʕʕab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَعَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَعَّبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِصَعَّبْ",
+          "اسم الفاعل": "مِصَعَّبْ"
+        }
+      }
+    },
+    {
+      "form": "صِعِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make feel sorry"
+          }
+        }
+      ],
+      "ipa": "sˤiʕib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِعِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْعَبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَعْبَانْ"
+        }
+      }
+    },
+    {
+      "form": "صُعُبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be difficult; to become difficult"
+          }
+        }
+      ],
+      "ipa": "sˤuʕub",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صُعُبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْعَبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَعْبَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sacb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

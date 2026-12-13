@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tlb",
+  "rasm": "طلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "request",
+            "arb": "طَلَب"
+          },
+          "examples": [
+            {
+              "text": "بدي منك طَلَب بلا مؤاخذة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَلَب",
+      "pos": "verb",
+      "root": "ط ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "request; ask for",
+            "arb": "يَطْلُب"
+          },
+          "examples": [
+            {
+              "text": "هو طَلَب مني إِني ما أحكيش لحدا لحديت ما يتأكد من الموضوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْلُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْلُب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

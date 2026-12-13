@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-thrysha",
+  "rasm": "تحريشة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تحريشة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : مسخرة , ميمز .\nمن التَحْرَاشْ =التعامل بشكل ساخر , هزلي .\nيْحَرَّشْ بِيكْ = يسخر منك, يهزء بك ."
+          },
+          "examples": [
+            {
+              "text": "حَبْ يْطِيحْ خْشِينْ وْلَّى تَحْرِيشَة = أراد أن يظهر كمتعالِِ فأصبح مسخرة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تحريشة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

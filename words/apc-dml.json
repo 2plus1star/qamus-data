@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "slug": "apc-dml",
+  "rasm": "دمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِمَّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "abscess",
+            "arb": "دُمَّل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دُمَّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "abscess",
+            "arb": "دُمَّل"
+          },
+          "examples": [
+            {
+              "text": "طيب والدَمامِل اللي طالعة عوجهه شو علاجها؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دَمَامِل"
+      }
+    },
+    {
+      "form": "دَمَّل",
+      "pos": "verb",
+      "root": "د م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "have abscess"
+          },
+          "examples": [
+            {
+              "text": "المسكينة عمتك قبل ماموت جسمها كله دَمَّل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَمِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَمَل",
+      "pos": "verb",
+      "root": "د م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "bend; lower",
+            "arb": "يَنْحَنِي؛ يَخْفِض"
+          },
+          "examples": [
+            {
+              "text": "اِدْمِل راسك بلاش ما يُدقُم بالقوس"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "burry sth or sb",
+            "arb": "يَدْفِن"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَمَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْمِل، يِدْمُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْمِل، اِدْمُل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

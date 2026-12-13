@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-edhb",
+  "rasm": "عذب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَذِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to torture; to make suffer",
+            "deu": "foltern; quälen",
+            "fra": "torturer; faire souffrir"
+          }
+        }
+      ],
+      "ipa": "ʕaððib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ذ ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَذِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَذِّبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cadhdhib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

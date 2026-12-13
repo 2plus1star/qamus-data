@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "aeb-hsha",
+  "rasm": "حشا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْشَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Unterleib mit seinen Einngeweiden"
+          }
+        }
+      ],
+      "ipa": "ħʃaː",
+      "root": "ح ش و"
+    },
+    {
+      "form": "حْشَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stuff; to fill (e.g. chicken); to stick into; to stuff (vulg.); to screw; to cheat (fig.)",
+            "deu": "(aus)stopfen; füllen (z.B. Geflügel); hineinstecken; vögeln; bumsen; täuschen; reinlegen (fig.)",
+            "fra": "fourrer; remplir; bourrer; farcir (p. ex. poulet); enfoncer; baiser; tricher; flouer (fig.)"
+          }
+        }
+      ],
+      "ipa": "ħʃaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ش و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْشَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْشِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 443, p. 502 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hsha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

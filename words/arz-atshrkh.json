@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-atshrkh",
+  "rasm": "اتشرخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْشَرَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be cracked"
+          },
+          "examples": [
+            {
+              "text": "الإِزَازَة وِئْعِءَ وِتْشَرَخِتْ.",
+              "tr": {
+                "eng": "The bottle dropped and cracked."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʃarax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْشَرَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشِرِخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsharax_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

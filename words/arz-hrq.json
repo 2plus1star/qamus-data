@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-hrq",
+  "rasm": "حرق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to burn"
+          },
+          "examples": [
+            {
+              "text": "حَرَاؤُو كُلّ حَاجَة لِّي فِي الحَوشْ.",
+              "tr": {
+                "eng": "They burnt everything in the yard."
+              }
+            },
+            {
+              "text": "الشَّمْعَاتْ مَحْرُوؤَة.",
+              "tr": {
+                "eng": "The candles have burned out."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħaraʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haraq_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hvar",
+  "rasm": "حڤار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حڤار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حَڤَّارْ بالجزائرية تعني : ظالم و حقير, مستبد .\nمن الحَڤْرَة و تعني : الظلم .\nحرف ال (ڤ) يُنطَق G كالكاف الفارسية(گ)"
+          },
+          "examples": [
+            {
+              "text": "الرَاجَلْ اللّي يَضْرُبْ النْسَا حَڤَّارْ = الرجل الذي يضرب النساء ظالم حقير ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حڤار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

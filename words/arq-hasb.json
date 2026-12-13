@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hasb",
+  "rasm": "حاسب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حاسب",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حاسب - حسابتلك - حسابتلو = تعتقد - تظن - يظن\nكلمة جزائرية يقصد بها : الظن أو الإعتقاد\n( عدم التأكد من صحة الشيء)"
+          },
+          "examples": [
+            {
+              "text": "واش راك حاسب روحك ؟ = ماذا تظن نفسك\nشفتك من بعيد حسبتك راجل = لقد رأيتك من بعيد و ظننتك رجلا\nحسابتلو ميزيريا ساهلة = يظن أن الفقر و المعانات سهلة\nواش حسابتلك = ماذا ظننت"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حاسب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

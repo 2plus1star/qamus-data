@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "arz-qlb",
+  "rasm": "قلب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn over"
+          }
+        }
+      ],
+      "ipa": "ʔalab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلِبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn over",
+            "deu": "umdrehen; wenden"
+          }
+        }
+      ],
+      "ipa": "ʔalab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْلِبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَلْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heart",
+            "deu": "Herz"
+          },
+          "examples": [
+            {
+              "text": "أَصَبَّرْ أَلْبِي عَلَة بَالْ مَا تِجِينِي.",
+              "tr": {
+                "eng": "I will be patient until you come to me."
+              }
+            },
+            {
+              "text": "زِمِيلِي أَلْبُو أَبْيَضْ.",
+              "tr": {
+                "eng": "My colleague has a good heart."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "inside; core",
+            "deu": "das Innere"
+          }
+        }
+      ],
+      "ipa": "ʔalb",
+      "root": "ق ل ب",
+      "noun": {
+        "plural": "قُلُوبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qalab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

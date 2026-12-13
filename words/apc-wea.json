@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wea",
+  "rasm": "وعى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَعَّى",
+      "pos": "verb",
+      "root": "و ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb aware",
+            "arb": "يُوَعِّى"
+          },
+          "examples": [
+            {
+              "text": "يا أخي وَعِّىها ما كان عندها مين يوَعِّىها بالدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَعَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَعِّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَعِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وعى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

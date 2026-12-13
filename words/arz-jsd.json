@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arz-jsd",
+  "rasm": "جسد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَسَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "body"
+          }
+        }
+      ],
+      "ipa": "gasad",
+      "noun": {
+        "plural": "اَجْسَادْ"
+      }
+    },
+    {
+      "form": "جَسِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to embody; to incarnate"
+          },
+          "examples": [
+            {
+              "text": "اِتْمَيِّزْ بِئُدْرِتُو عَلَة تَجْسِيدْ الأَدْوَارْ الصَّعِدِيَّة وِالرِّفِيَّة وِالتَّرِخِيَّة بِنَفْسْ المَهَارَة اِلِّي يِجَسِّدْ بِيهَة الأَدْوَارْ العَصْرِيَّة وِبِالخُصُوصْ أَدْوَارْ رَاجِلْ البُلِيسْ وِوَكِيلْ النِّيَابَة.",
+              "tr": {
+                "eng": "He was distinguished by his ability to embody Upper Egyptian, rural, and historical roles with the same skill with which he embodied modern roles, especially the roles of the policeman and the public prosecutor."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gassid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَسِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَسِّدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِجَسِّدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gasad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

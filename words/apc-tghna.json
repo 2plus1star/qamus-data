@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tghna",
+  "rasm": "تغنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْغَنَّى",
+      "pos": "verb",
+      "root": "غ ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise; compliment",
+            "arb": "يَمْدَح"
+          },
+          "examples": [
+            {
+              "text": "صار يِتْغَنَّى بالقدس وجمالها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْغَنَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَنَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْغَنَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تغنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

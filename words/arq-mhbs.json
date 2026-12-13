@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mhbs",
+  "rasm": "محبس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "محبس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "إصيص لزرع الورد . الجمع : مْحَابْسْ .\nمرادف : \"پُو تَاعْ نْوَارْ \" من الفرنسية : Pot de fleur"
+          },
+          "examples": [
+            {
+              "text": "زْرَعْ العَطَّرْشَة فالمَحْبَسْ = زرع نبات اللقلقي في اصيص."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:محبس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

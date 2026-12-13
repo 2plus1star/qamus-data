@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghnjaya",
+  "rasm": "غنجاية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غنجاية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الغنجاية هي الملعقة قد تكون من مصدرغمج أو ذات أصلٍ أمازيغي.\nوفي لسان بعض القبائل الأمازيغية :\n- أغنجا/أغمجا : للمغرف أو الملعقة الكبيرة\n- تاغنجاوت/تاغمجاوت - تاغنجايت/تاغمجاوت - تيجغولت/تيجغوالت - تاجغالت : للملعقة الصغيرة.\nوالتأنيث هنا للتصغير.\nأنظر جغم."
+          },
+          "examples": [
+            {
+              "text": "أكلت بالمعلقة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غنجاية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

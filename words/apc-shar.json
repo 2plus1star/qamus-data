@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shar",
+  "rasm": "شار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَار",
+      "pos": "verb",
+      "root": "ش و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "seek advice",
+            "arb": "يبحث عن نصيحة"
+          },
+          "examples": [
+            {
+              "text": "شوروا علي يا إِخوان شو أعمل معها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشُور",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شُور"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

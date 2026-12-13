@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-mll",
+  "rasm": "ملل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "boredom",
+            "arb": "مَلَل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَلَّل",
+      "pos": "verb",
+      "root": "م ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb feel bored"
+          },
+          "examples": [
+            {
+              "text": "إِذا بتضلك هيك هبلة بتملِّليه لجوزك أبو عين زايغة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَلِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَلِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

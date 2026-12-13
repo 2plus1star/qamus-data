@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kskas",
+  "rasm": "كسكاس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كسكاس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الجزء العلوي من ماعون إعداد الكسكس , و هو قدر على شكل مصفاة حديدية قاعدتها مليئة بالثقوب توضع فوق المقفول او البرمة (قدر فوهتها مطابقة لقاعدة الكسكاس) و تستعمل لطهي الأكل بالبخار .\nكَسْكَاسْ مشتقة من كُسْكُسْ (كَسَكْسُو بالأمازيغية) وهي أكلة جزائرية مشهورة تحضّر أساسا بالقمح و تطهى على البخار تعود جذورها الى مملكة نوميديا (الشمال الجزائري) أين وجد علماء الآثار أقدم أدوات لتحضير الكسكس في منطقة تيارت .\nالكُسْكُسْ بالدارجة الجزائرية يسمّى \"الطّْعَامْ\" ."
+          },
+          "examples": [
+            {
+              "text": "الكسكاس توسخ"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كسكاس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

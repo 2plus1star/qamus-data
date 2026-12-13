@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "aeb-enb",
+  "rasm": "عنب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْنِبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grapes",
+            "deu": "Weintrauben; Weinbeeren",
+            "fra": "raisins"
+          }
+        }
+      ],
+      "ipa": "ʕnib",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ع ن ب"
+    },
+    {
+      "form": "عْنِبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grapevines",
+            "deu": "Weinstöcke",
+            "fra": "vignes"
+          }
+        }
+      ],
+      "ipa": "ʕnib",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ع ن ب",
+      "noun": {
+        "plural": "عِمْبَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 113, p. 146, p. 162, p. 448, p. 507 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 447 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cnib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

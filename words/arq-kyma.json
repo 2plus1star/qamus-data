@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kyma",
+  "rasm": "كيما",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كيما",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- أداة تشبيه : مثل - كاف التشبيه - كما .\nاصلها تحريف لكلمة \"كما\" بالعربية. و يتم اختصارها في اغلب الاحيان ب \"كِي\".\n2- اسم مبهم فيه معنى الشرط : على أيَّةِ - على كُلِّ - مثلما .\nاصلها تحريف لكلمة كيفما بالعربية."
+          },
+          "examples": [
+            {
+              "text": "يَقْرَى فاللِيسِي كِيمَا أَنَا = يدرس في الثانوية مثلي.\nلَازْمْ تَاكْسِيبْتِي المَكْتُوبْ كِيمَا كَانْ الحَالْ = يجب ان تتقبل قدرك كيفما كان الامر."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كيما",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

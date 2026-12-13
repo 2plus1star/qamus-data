@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-klm",
+  "rasm": "كلم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak",
+            "deu": "sprechen"
+          },
+          "examples": [
+            {
+              "text": "النَّاسْ دَولْ الوَاحِدْ مُشْ عَارِفْ يِكَلِّمْهُمْ خَالِصْ.",
+              "tr": {
+                "eng": "These people, you can't talk with them."
+              }
+            },
+            {
+              "text": "كُنْتْ مِكَلِّمُو عَلَة عُضْوِيِّءَ الحِزْبْ.",
+              "tr": {
+                "eng": "I was talking to him about membership in the party."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكَلِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kallim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

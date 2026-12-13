@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tefn",
+  "rasm": "تعفن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَفَّن",
+      "pos": "verb",
+      "root": "ع ف ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "rot",
+            "arb": "يَتَعَفَّن"
+          },
+          "examples": [
+            {
+              "text": "شكلي كنت ناسية البندورة مع البصل وتْعَفَّنت وطلعت ريحتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَفَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَفَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَفَّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعفن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

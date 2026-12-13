@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-blt",
+  "rasm": "بلط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَّط",
+      "pos": "verb",
+      "root": "ب ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "tile",
+            "arb": "يرُكِّب البلاط"
+          },
+          "examples": [
+            {
+              "text": "بلَّط البيت كله رخام إِيطالي أحسن نوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَلِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

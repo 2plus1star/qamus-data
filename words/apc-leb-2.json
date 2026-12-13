@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-leb-2",
+  "rasm": "لعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِعِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to play",
+            "deu": "spielen",
+            "spa": "jugar"
+          }
+        }
+      ],
+      "ipa": "ləʕeb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لِعِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْعَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لِعْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "playing",
+            "deu": "Spielen",
+            "spa": "juego"
+          }
+        }
+      ],
+      "ipa": "ləʕb",
+      "root": "ل ع ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.leceb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

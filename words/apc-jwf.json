@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-jwf",
+  "rasm": "جوف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَوف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "cavities; insides"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَوَّف",
+      "pos": "verb",
+      "root": "ج و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "hollow out",
+            "arb": "يُحدِث تَجْوِيف"
+          },
+          "examples": [
+            {
+              "text": "جَوِّف العجينة باصباعك الصغير وبعدين حط اللوزة مكانها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَوَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَوِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَوِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جوف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

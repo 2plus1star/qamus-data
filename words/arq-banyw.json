@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-banyw",
+  "rasm": "بانيو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بانيو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من الإسبانية: baño. بمعنى الحمام .\nتستعمل في الغرب الجزائري و بعض مناطق الوسط .\nمرادف : صَالْدُوبَان : من الفرنسية :salle de bain ."
+          },
+          "examples": [
+            {
+              "text": "فلان: جفت شلون نزل المطر اليوم، سيارتي اختربت بسبته المطر\nفلان ٢: انا بعد سيارتي ترس الماي المطر فيه جنه بانيو\nفلان: بااااال"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بانيو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

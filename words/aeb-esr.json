@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-esr",
+  "rasm": "عصر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَصْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "time; age; epoch; era",
+            "deu": "Zeit; Zeitalter; Epoche; Ära",
+            "fra": "temps; âge; époque; ère"
+          }
+        }
+      ],
+      "ipa": "ʕasˤrˤ",
+      "root": "ع ص ر",
+      "noun": {
+        "plural": "عْصُورْ"
+      }
+    },
+    {
+      "form": "عْصَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to press out; to squeeze; to wring",
+            "deu": "auspressen; ausdrücken",
+            "fra": "presser; essorer"
+          }
+        }
+      ],
+      "ipa": "ʕsˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْصَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْصَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.casr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

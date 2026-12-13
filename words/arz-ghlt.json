@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "arz-ghlt",
+  "rasm": "غلط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلَطْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "wrong; incorrect",
+            "deu": "falsch"
+          },
+          "examples": [
+            {
+              "text": "دِي نِمْرَة غَلَطْ.",
+              "tr": {
+                "eng": "That’s a wrong number.",
+                "deu": "Das ist eine falsche Nummer."
+              }
+            },
+            {
+              "text": "مِشْ هَهْرَبْ! مَعَمَلْتْشْ حَاجَة غَلَطْ عَشَانْ أَهْرَبْ.",
+              "tr": {
+                "eng": "I will not run away! I did not do anything wrong that I should run away."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣalatˤ",
+      "root": "غ ل ط"
+    },
+    {
+      "form": "غَلَطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "error; mistake",
+            "deu": "Fehler"
+          },
+          "examples": [
+            {
+              "text": "اِسْتِعْمَالْ الخَلّ فِالتَّخْسِيسْ غَلَطْ لِئَنّ شُرْبُو بِسْتِمْرَارْ خَطَرْ عَشَانْ الحَامِضْ مُمْكِنْ يِبَوَّاظْ المِعْدَة وِالأَسْنَانْ.",
+              "tr": {
+                "eng": "Using vinegar for weight loss is wrong, because drinking it constantly is wrong because the acid can damage the stomach and the teeth."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣalatˤ",
+      "root": "غ ل ط",
+      "noun": {
+        "plural": "غَلَطَاتْ"
+      }
+    },
+    {
+      "form": "غِلِطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be mistaken; to make a mistake",
+            "deu": "sich irren; einen Fehler machen"
+          },
+          "examples": [
+            {
+              "text": "عَالأَأَلّ مَبَآشْ يِغْلَطْ كِتِيرْ زَيّ الأَوِّلْ.",
+              "tr": {
+                "eng": "At least, he does not make as many errors as in the beginning."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣilitˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلِطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلَطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.galat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

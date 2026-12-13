@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-njz",
+  "rasm": "نجز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَجِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to complete; to finish",
+            "deu": "beenden; vollbringen"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِنَجِّزُو الشُّغْلْ دَى بُكْرَة.",
+              "tr": {
+                "eng": "You have to finish this job tomorrow."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "naggiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ج ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَجِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَجِّزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.naggiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-trh",
+  "rasm": "ترح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَرَح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadness; sad event",
+            "arb": "حُزْن؛ حَدَث حَزِين"
+          },
+          "examples": [
+            {
+              "text": "طول عمري واقفة معها بأفراحها قيل أَتْراحها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَتْرَاح"
+      }
+    },
+    {
+      "form": "تَرَّح",
+      "pos": "verb",
+      "root": "ت ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "speak a lot without stopping",
+            "arb": "يتَحَدَّث كثيراً بدون توقُّف"
+          },
+          "examples": [
+            {
+              "text": "أحلى شي لما أبوه يلطه انه من شان الله اخرس وهو يتَرِّح عادي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَرِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَرِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ترح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

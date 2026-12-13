@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mls-2",
+  "rasm": "ملص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَص",
+      "pos": "verb",
+      "root": "م ل ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away; disappear; hide",
+            "arb": "يهْرب؛ يختفي؛ يختبِئ"
+          },
+          "examples": [
+            {
+              "text": "اُمْلُص بسرعة محدِّش رح ينتبه عليك هلا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْلُص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْلُص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

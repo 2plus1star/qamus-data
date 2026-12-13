@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-bkhl",
+  "rasm": "بخل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُخْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "laziness",
+            "deu": "Faulheit; Faulsein",
+            "fra": "paresse"
+          }
+        }
+      ],
+      "ipa": "buxl",
+      "root": "ب خ ل"
+    },
+    {
+      "form": "بْخِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be lazy",
+            "deu": "faul sein",
+            "fra": "être paresseux"
+          }
+        }
+      ],
+      "ipa": "bxil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْخِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْخِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.buxl_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "slug": "arz-sdr",
+  "rasm": "صدر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَدَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be published; to be issued; to appear",
+            "deu": "herausgegeben werden; publiziert werden"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ سَاعِءَ مَى صَدَرِءَ مِنْ أَبْرَزْ الصُّحُفْ المَصْرِيَّة.",
+              "tr": {
+                "eng": "It was one of the most prominent Egyptian newspapers from the time it was published."
+              }
+            },
+            {
+              "text": "الأَلْبُمْ هُوَّة مَجْمُوعَة مِنْ التَّسْجِلَاتْ الصُّتِيَّة الصَّادِرَة عَلَة وَسَائِطْ زَيّ الأُرْصْ المَضْغُوطْ أَوْ الاِسْطِوَانَة أَوْ الشِّرِيطْ الصَّوتِي.",
+              "tr": {
+                "eng": "An album is a collection of audio recordings released on media such as a CD, record or audio tape."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤadar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْدُرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَادِرْ"
+        }
+      }
+    },
+    {
+      "form": "صَدَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to export"
+          }
+        }
+      ],
+      "ipa": "sˤaddarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَدَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صِدْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "breast; chest"
+          }
+        }
+      ],
+      "ipa": "sˤidr",
+      "noun": {
+        "plural": "صُدُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sadar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

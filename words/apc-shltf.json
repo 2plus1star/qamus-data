@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shltf",
+  "rasm": "شلطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَلْطَف",
+      "pos": "verb",
+      "root": "ش ل ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "purse sb's lips",
+            "arb": "يَضُم شفتيه"
+          },
+          "examples": [
+            {
+              "text": "ولك تشَلْطِفش هيك بصير شكلك مش حلو وأنت مْشَلْطِف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَلْطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَلْطِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَلْطِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شلطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

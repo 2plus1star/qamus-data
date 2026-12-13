@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "arz-mydan",
+  "rasm": "ميدان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِيدَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "square",
+            "deu": "Platz"
+          },
+          "examples": [
+            {
+              "text": "اِحْنَة رَيْحِينْ عَالمِدَانْ الرَّئِيسِي.",
+              "tr": {
+                "eng": "We are going to the main square.",
+                "deu": "Er geht zum Hauptplatz."
+              }
+            },
+            {
+              "text": "اِنْزِلْ فِي مِدَانْ التَّحْرِيرْ!",
+              "tr": {
+                "eng": "Get off at the Tahrir Square!",
+                "deu": "Steig am Tahrir-Platz aus!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "midaːn",
+      "root": "م ي د",
+      "noun": {
+        "plural": "مَيَدِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.midan_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

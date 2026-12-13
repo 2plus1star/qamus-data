@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-sqf",
+  "rasm": "سقف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَقِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ق ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "roof",
+            "arb": "سَقْف"
+          },
+          "examples": [
+            {
+              "text": "سَقِف الدار عندي بيهُر مي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سْقُوف"
+      }
+    },
+    {
+      "form": "سَقَف",
+      "pos": "verb",
+      "root": "س ق ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "roof",
+            "arb": "يبني سَقْف"
+          },
+          "examples": [
+            {
+              "text": "اِسْقُف الدّار الفوقانيِّة وأجِّرها والله غير تجيبلك ذهب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَقَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْقُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْقُف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَقَّف",
+      "pos": "verb",
+      "root": "س ق ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "roof",
+            "arb": "يبني سَقْف"
+          },
+          "examples": [
+            {
+              "text": "أبوي بدوش يسَقِّف الغرفِة عشان بده نضل ننشر فيها الغسيلات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَقَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَقِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَقِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سقف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

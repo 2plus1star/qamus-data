@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-qyd",
+  "rasm": "قيد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fetter; pastern; shackle; chain; bond",
+            "deu": "Fessel; Kette; Band",
+            "fra": "entrave; paturon; chaîne; lien"
+          }
+        }
+      ],
+      "ipa": "qajd",
+      "root": "ق ي د",
+      "noun": {
+        "plural": "قْيُودْ"
+      }
+    },
+    {
+      "form": "قَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to write down; to mark down; to inscribe; to record; to note; to put down; to register",
+            "deu": "aufschreiben; notieren; vermerken; schriftlich festhalten; registrieren",
+            "fra": "écrire; noter; inscrire; enregistrer"
+          }
+        }
+      ],
+      "ipa": "qajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَيِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qayd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

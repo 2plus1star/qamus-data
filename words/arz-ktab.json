@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-ktab",
+  "rasm": "كتاب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِتَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "book",
+            "deu": "Buch"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ كَتَبْ كِتَابْ مُهِمّ أَوِي.",
+              "tr": {
+                "eng": "Ahmed wrote a very important book",
+                "deu": "Ahmad hat ein sehr wichtiges Buch geschrieben."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kitaːb",
+      "root": "ك ت ب",
+      "noun": {
+        "plural": "كُتُبْ"
+      }
+    },
+    {
+      "form": "كُتَّابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Koran school; madrasa"
+          },
+          "examples": [
+            {
+              "text": "الكَتَتِيبْ هِيَّة مَدَارِسْ صُغَيَّرَة لِتَعْلِيمْ الأَطْفَالْ مَبَادِئْ الإِرَايَة وِالكِتَابَة وِالحِسَابْ وِالدِّينْ أَبْلْ مَا يِدْخُلُو المَدْرَسَة.",
+              "tr": {
+                "eng": "Qur'an schools are small schools that teach children the basics of reading, writing, arithmetic and religion before they enter school."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kuttaːb",
+      "noun": {
+        "plural": "كَتَاتِيبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kitaab_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-brd-2",
+  "rasm": "برد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hail",
+            "deu": "Hagel",
+            "spa": "granizo"
+          }
+        }
+      ],
+      "ipa": "barad",
+      "root": "ب ر د"
+    },
+    {
+      "form": "بَرَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cool down",
+            "deu": "kühl werden; kalt werden; abkühlen (intr.)",
+            "spa": "enfriarse"
+          }
+        }
+      ],
+      "ipa": "barad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَرْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cold",
+            "deu": "Kälte",
+            "spa": "frío"
+          }
+        }
+      ],
+      "ipa": "bard",
+      "root": "ب ر د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.barad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

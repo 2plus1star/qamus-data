@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-hd-4",
+  "rasm": "حد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "border; frontier",
+            "deu": "Grenze"
+          }
+        }
+      ],
+      "ipa": "ħadd",
+      "root": "ح د د",
+      "noun": {
+        "plural": "حُدُودْ"
+      }
+    },
+    {
+      "form": "حَدَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sharpen (s.th.); to hone (s.th.)",
+            "deu": "schärfen (etw.); wetzen (etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to delineate (s.th.); to limit (s.th.); to restrict (s.th.)",
+            "deu": "einschränken (etw.); begrenzen (etw.)"
+          }
+        }
+      ],
+      "ipa": "ħadda",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحُدُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

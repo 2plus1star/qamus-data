@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-khsh",
+  "rasm": "خش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَشّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enter; to go in; to get in",
+            "deu": "hineingehen; eintreten"
+          },
+          "examples": [
+            {
+              "text": "خُشّ شْمَالْ!",
+              "tr": {
+                "eng": "Drive in on the left side!",
+                "deu": "Fahr links hinein!"
+              }
+            },
+            {
+              "text": "تِئْدَرْ تِخُشّ مَتْرَحْ السِّتّ دِي.",
+              "tr": {
+                "eng": "You can get in instead of the lady."
+              }
+            },
+            {
+              "text": "هِيَّة عَيْزَة تْخُشّ كُلِّيِّءَ الأَدَابْ.",
+              "tr": {
+                "eng": "She wants to get into the faculty of arts."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to marry"
+          },
+          "examples": [
+            {
+              "text": "مِشْ هَنْخُشّ غَيرْ مَى يِكْمَلْ اِجِّهَازْ.",
+              "tr": {
+                "eng": "We shall not get married before the trousseau is complete."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xaʃʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ش ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَشّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخُشّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "خَاشِشْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xashsh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

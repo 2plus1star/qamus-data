@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arz-khtab",
+  "rasm": "خطاب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خِطَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "speech"
+          },
+          "examples": [
+            {
+              "text": "رَئِيسْ الجُمْهُرِيَّة أَلْقَة خِطَابْ مُهِمّ فِمَجْلِسْ الشَّعْبْ.",
+              "tr": {
+                "eng": "The president of the republic delivered an important speech in parliament."
+              }
+            },
+            {
+              "text": "خِطَابْ المُدِيرْ كَانْ مُهِمّ أَوِي.",
+              "tr": {
+                "eng": "The director's speech was very important."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "letter"
+          }
+        }
+      ],
+      "ipa": "xitˤaːb",
+      "noun": {
+        "plural": "خِطَابَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xitaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

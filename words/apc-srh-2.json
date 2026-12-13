@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-srh-2",
+  "rasm": "صرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرَّح",
+      "pos": "verb",
+      "root": "ص ر ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "state; declare",
+            "arb": "يُصَرِّح"
+          },
+          "examples": [
+            {
+              "text": "مكتب الاعلام بالوكالة ما صَرَّح بهالشي بشكل رسمي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَرِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَرِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صرح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

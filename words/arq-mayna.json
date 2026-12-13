@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mayna",
+  "rasm": "ماينة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ماينة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تُستعمل للإعتراف بتفوق الآخر .\nمن اللغة التركية : mayna .\nو هي عبارة عامية من أصل إيطالي ammaina كان يستعملها بحَّارة الجزائر العثمانية للأمر بطيّْ شِراع السفينة ."
+          },
+          "examples": [
+            {
+              "text": "مَايْنَة عْلِيكْ رَاكْ غِيرْ تَرْبَحْ = أعترف بتفوقك في اللعب ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ماينة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

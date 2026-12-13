@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-asl",
+  "rasm": "أصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَصِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ص ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "origin; principle",
+            "arb": "أَصْل"
+          },
+          "examples": [
+            {
+              "text": "كل واحد بعمل بأصْلُه"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أُصُول"
+      }
+    },
+    {
+      "form": "أَصَّل",
+      "pos": "verb",
+      "root": "ء ص ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth original",
+            "arb": "يُؤصِّل"
+          },
+          "examples": [
+            {
+              "text": "همي اللي كانوا بعملوه هو انهم بأصلوا الملابس والأدوات عشان تعكس التراث الفلسطيني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَصَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤصِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَصِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أصل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

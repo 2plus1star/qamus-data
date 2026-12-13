@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arb-ttwyl",
+  "rasm": "تطويل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَطْوِيل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tatweel, kashida: the phenomenon of elongating a horizontal string-like stroke between two Arabic script letters; and its computational representation"
+          },
+          "examples": [
+            {
+              "text": "الكشيدة (التطويل)\nيجب عدم استخدام الكشيدة في أسماء المواقع لأن الغرض منها هو غرض جمالي للطباعة فقط.",
+              "tr": {
+                "eng": "One shall not use the kešide in names of sites, for its purpose is an aesthetical one, for printing."
+              }
+            },
+            {
+              "text": "انتلارك تدعم طباعة هذين العلامتين: علامة الف المد ٰ ، وعلامة التطويل ـ […] وأخيرا، تخصص الضغطة الثانية للمفتاح e لإنتاج حرف التطويل (أي extending character) عند الحاجة إليه.",
+              "tr": {
+                "eng": "Intellark supports the printing of the following two characters: the thousands separator ٬, and the taṭwīl ـ. […] Lastly, the second level of the key e is assigned for the production of the taṭwīl character (or extending character), if it is needed."
+              }
+            },
+            {
+              "text": "ولسهولة بناء الأنماط العربية يمكنك الاستعانة بالمجموعات التالية: […] * مجموعة علامات التشكيل (الحركات) بالإضافة إلى رمز التطويل: [\\x{0640}\\x{064B}-\\x{0652}]",
+              "tr": {
+                "eng": "To have it easy to build Arabic patterns you can use the following sets: […] Diacritic sets, also comprising the taṭwīl-sign. [\\x{0640}\\x{064B}-\\x{0652}]"
+              }
+            }
+          ],
+          "synonyms": [
+            {
+              "form": "كَشِيدَة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "English Wiktionary (Arabic), via kaikki.org/wiktextract, CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%B7%D9%88%D9%8A%D9%84#Arabic"
+    }
+  ],
+  "credits": [
+    "Wiktionary (imported)"
+  ],
+  "imported": {
+    "source": "wiktionary-arb",
+    "id": "arb:تطويل",
+    "url": "https://en.wiktionary.org/wiki/%D8%AA%D8%B7%D9%88%D9%8A%D9%84#Arabic"
+  }
+}

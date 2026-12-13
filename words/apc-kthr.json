@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-kthr",
+  "rasm": "كثر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كُثُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "a lot",
+            "arb": "كثير"
+          },
+          "examples": [
+            {
+              "text": "كان مبخوع من كثر المعازيم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَثَّر",
+      "pos": "verb",
+      "root": "ك ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "overdo; increase; add",
+            "arb": "يُكْثِر"
+          },
+          "examples": [
+            {
+              "text": "ماتخليهوش يكَثِّر شطَّة عشان معدتي محززة مش ناقصها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَثَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَثِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَثِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كِثِر",
+      "pos": "verb",
+      "root": "ك ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "increase",
+            "arb": "يَكْثُر؛ يزيد"
+          },
+          "examples": [
+            {
+              "text": "كِثِر عدد الأسرى عشان هيك اضطروا ينقلوا نصهم لسجن أوسع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِثِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْثَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْثَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كثر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

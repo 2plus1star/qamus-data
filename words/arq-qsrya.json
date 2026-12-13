@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qsrya",
+  "rasm": "قصرية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قصرية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حسب اللهجة التونسية القصرية هي كرسي المرحاض او مرحاض القرفصاء"
+          },
+          "examples": [
+            {
+              "text": "طاطا سهام عملت مفتول كرشها دارت قامت تجري للميحاض و قعمزت فوق القصرية باش تبص و تننح\nهاجر مرت صاحبي وليد قعدت فوق القصرية و عملت كاكا طويلة اطول من بشولتي و انا نطل على ترمتها من تالي و نوضي فيها\nصاحبتي وفاء قعدت فوق القصرية و عملت نناحة و ترمتها تفشفش فششش فششش فششش و انا بحذاها نشم و نقول اففف اففف اففف\nسعيدة العص تقعمز فوق القصرية و تبص\nسيرين الزبور تقعمز فوق القصرية و تعمل دلدول"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قصرية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

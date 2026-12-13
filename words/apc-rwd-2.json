@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rwd-2",
+  "rasm": "روض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوَّض",
+      "pos": "verb",
+      "root": "ر و ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "tame; bring sb to heel",
+            "arb": "يُرَوِّض؛ يُحَجِّم"
+          },
+          "examples": [
+            {
+              "text": "نفش ريشه فهمي رَوَّضوه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوِّض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

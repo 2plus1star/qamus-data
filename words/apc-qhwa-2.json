@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-qhwa-2",
+  "rasm": "قهوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَهْوَى",
+      "pos": "verb",
+      "root": "ق ه و",
+      "senses": [
+        {
+          "def": {
+            "eng": "serve coffee to a guest"
+          },
+          "examples": [
+            {
+              "text": "بده اياني أقَهْويه عحسابي طول السنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَهْوَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَهْوي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَهْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قهوى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

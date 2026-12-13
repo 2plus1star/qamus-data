@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ghrbl",
+  "rasm": "غربل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرْبَل",
+      "pos": "verb",
+      "root": "غ ر ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sift; select",
+            "arb": "يُغَرْبِل؛ يختار بعناية"
+          },
+          "examples": [
+            {
+              "text": "خلِّيته يغَرْبِلهم غَرْبَلِة ويخليلي منهم بس 10"
+            },
+            {
+              "text": "خذ غَرْبِلّلي هالطحينات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَرْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَرْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غربل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

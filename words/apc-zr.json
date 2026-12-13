@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-zr",
+  "rasm": "زر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِرّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "piece; button; sactoliitis",
+            "arb": "حبَة أو قطعة؛ زر القميص؛ مفصل الحوض"
+          },
+          "examples": [
+            {
+              "text": "تناولتلي زِر بندورة و فغَمتها"
+            },
+            {
+              "text": "تفتَّقت أزْرار القميص من النصاحة"
+            },
+            {
+              "text": "زْرار بضربن علي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَزْرَار، زْرَار"
+      }
+    },
+    {
+      "form": "زَرّ",
+      "pos": "verb",
+      "root": "ز ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "rain strongly and fast",
+            "arb": "يُمطِر مطراً قوياً سريعاً"
+          },
+          "examples": [
+            {
+              "text": "والله امبارح زرّت كثير خفنا نطلع نمشي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزِرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زِرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "apc-wjb",
+  "rasm": "وجب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِجِب",
+      "pos": "verb",
+      "root": "و ج ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "become obligatory"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِجِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوجِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوجِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَجَّب",
+      "pos": "verb",
+      "root": "و ج ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "show respect for sb; be hospitable and welcoming",
+            "arb": "يكرم الضيف"
+          },
+          "examples": [
+            {
+              "text": "وجَّبِت مع أهلك ومع أقاربك فلشو العنجهية؟"
+            },
+            {
+              "text": "وجِّب فيه بيضله حماك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَجِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَجِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وجب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

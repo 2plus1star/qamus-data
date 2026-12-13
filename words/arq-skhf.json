@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-skhf",
+  "rasm": "سخف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سخف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سْخَفْ يَسْخَفْ مَسْخُوفْ.\nمعناها:\nاِشتَهَى، رَغِبَ في، إِبْتَغَى، نَهِمَ، أكل شيئا اشتهاه بشدة.\nأصلها:\nفصيحة: من سخُفَ يَسخُف سُخْفًا. يقال: السَّخْفُ أي ضَعْف العقل؛ سَخْفة الجوعِ أي رِقَّتُه وهُزالُه؛ السخف [..] بالضم رقة العقل، هي الخفَّة التي تعتري الإنسان إذا جاع من السخف (لسان العرب). سخفه الجوع أو نحوه أي أضعفه (معجم الرائد)."
+          },
+          "examples": [
+            {
+              "text": "سْخَفْتْ عْلَى حَبَّةْ زْلَابِيَّة.\nاشتهيت قطعة زلابية.\nيَسْخَفْ بَزَّافْ عْلَى طْيَابَكْ.\nيشتهي طبخك كثيراً."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سخف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

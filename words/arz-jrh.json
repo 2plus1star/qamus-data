@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-jrh",
+  "rasm": "جرح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to injure",
+            "deu": "verletzen"
+          }
+        }
+      ],
+      "ipa": "garaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "wound",
+            "deu": "Wunde"
+          },
+          "examples": [
+            {
+              "text": "اِجَّرْحْ لَحَمْ.",
+              "tr": {
+                "eng": "The wound healed up.",
+                "deu": "Die Wunde vernarbte."
+              }
+            },
+            {
+              "text": "الجَرْحْ عُرْضَة لِالاِلْتِهَابْ.",
+              "tr": {
+                "eng": "The wound is susceptible to inflamation."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garħ",
+      "root": "ج ر ح",
+      "noun": {
+        "plural": "جُرُوحْ"
+      }
+    },
+    {
+      "form": "جَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scratch"
+          }
+        },
+        {
+          "def": {
+            "eng": "to injure"
+          }
+        }
+      ],
+      "ipa": "garraħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَرَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.garah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

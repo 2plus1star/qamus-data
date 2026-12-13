@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "arz-qs",
+  "rasm": "قص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut",
+            "deu": "schneiden; abschneiden"
+          },
+          "examples": [
+            {
+              "text": "قَصِّتْلِي الأُصَّة.",
+              "tr": {
+                "eng": "She cut my fringes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔasˤsˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ص ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقُصّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْصُوصْ",
+          "اسم الفاعل": "قاصِصْ"
+        }
+      }
+    },
+    {
+      "form": "قَصّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to relate; to narrate; to tell"
+          }
+        }
+      ],
+      "ipa": "ʔasˤsˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقِصّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "قاصِصْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qass_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

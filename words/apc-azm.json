@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-azm",
+  "rasm": "أزم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَزّم",
+      "pos": "verb",
+      "root": "ء ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be difficult; need to go to the bathroom",
+            "arb": "يُصبح صعب؛ يحتاج للذهاب إِلى الحمام"
+          },
+          "examples": [
+            {
+              "text": "وقتيها اللي أَزّم الخلاف بيننا كان موضوع الغناني وفقرات العرس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَزّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤزِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَزِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أزم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

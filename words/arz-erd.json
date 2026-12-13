@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "arz-erd",
+  "rasm": "عرض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show; to present; to demonstrate; to display; to exhibit; to submit"
+          }
+        }
+      ],
+      "ipa": "ʕarˤadˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْرِضْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَعْرُوضْ",
+          "اسم الفاعل": "عَارِضْ"
+        }
+      }
+    },
+    {
+      "form": "عَرَضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "symptom"
+          },
+          "examples": [
+            {
+              "text": "الحُمَّة الشَّوْكِيَّة أَعْرَضْهَة صُدَاعْ وِحُمَّة وْتَصَلُّبْ الرَّأَبَة.",
+              "tr": {
+                "eng": "The symptoms of meningitis are headache, fever and stiff neck."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕarˤadˤ",
+      "noun": {
+        "plural": "اَعْرَاضْ"
+      }
+    },
+    {
+      "form": "عَرْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "show; display; presentation"
+          }
+        }
+      ],
+      "ipa": "ʕarˤdˤ",
+      "noun": {
+        "plural": "عُرُوضْ"
+      }
+    },
+    {
+      "form": "عُرْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "width"
+          }
+        }
+      ],
+      "ipa": "ʕurdˤ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.carad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

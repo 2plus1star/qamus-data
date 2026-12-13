@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rze",
+  "rasm": "رزع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَزَع",
+      "pos": "verb",
+      "root": "ر ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "slam; bang sth",
+            "arb": "يضْرِب شيء بعنف"
+          },
+          "examples": [
+            {
+              "text": "اِرْزَعها كف حطها بالأرض إِذا بتفتح ثمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَزَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْزَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْزَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رزع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

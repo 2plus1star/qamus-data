@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "aeb-trh",
+  "rasm": "طرح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pose a question; to ask",
+            "deu": "eine Frage stellen; fragen",
+            "fra": "poser une question; demander"
+          }
+        },
+        {
+          "def": {
+            "eng": "to subtract",
+            "deu": "subtrahieren; abziehen",
+            "fra": "soustraire; retrancher"
+          }
+        }
+      ],
+      "ipa": "tˤrˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَطْرَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طُرْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "game (of)",
+            "deu": "Spielrunde; Partie",
+            "fra": "partie de jeu"
+          }
+        }
+      ],
+      "ipa": "tˤurˤħ",
+      "root": "ط ر ح",
+      "noun": {
+        "plural": "طْرَاحْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.trah_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

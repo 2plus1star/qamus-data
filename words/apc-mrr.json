@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-mrr",
+  "rasm": "مرر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَّر",
+      "pos": "verb",
+      "root": "م ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "pass to",
+            "arb": "يُمَرِّر"
+          },
+          "examples": [
+            {
+              "text": "مَرِّر الملفات لعيسى"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "taste bitter",
+            "arb": "يعطي طعم مُر"
+          },
+          "examples": [
+            {
+              "text": "خليه عليه مدالية الشاي أخرى شوي بس دير بالك يمَرِّر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَرِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

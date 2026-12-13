@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-sawa",
+  "rasm": "ساوى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to equal",
+            "deu": "gleichen; gleichkommen",
+            "fra": "équivaloir; égaler"
+          }
+        }
+      ],
+      "ipa": "saːwa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَاوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.saawa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

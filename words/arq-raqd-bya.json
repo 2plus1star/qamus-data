@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-raqd-bya",
+  "rasm": "راقد بيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راقد بيا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "يعني انه يلعب بأعصابك ولا يقول لك الحقيقة ويستهزء بك"
+          },
+          "examples": [
+            {
+              "text": "راقد بيا نتا ولا كفاش\nراك راقد بيا تتمسخر راك من نيتك"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راقد بيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

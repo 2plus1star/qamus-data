@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-shns",
+  "rasm": "شنص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَنْص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "luck",
+            "arb": "حظ"
+          },
+          "note": {
+            "eng": "English loanword"
+          },
+          "examples": [
+            {
+              "text": "والله فوزه كله شنص فاشل مهو"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَنَّص",
+      "pos": "verb",
+      "root": "ش ن ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "solve the question on an ad hoc basis"
+          },
+          "examples": [
+            {
+              "text": "بالامتحان آخر 3 أسئلة شَنَّصتهم مكانش معي وقت أراجع شي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَنَّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَنِّص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَنَّص",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "solve the question on an ad hoc basis"
+          },
+          "note": {
+            "eng": "English loanword"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَنِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شنص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tzhzh",
+  "rasm": "تزحزح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْزَحْزَح",
+      "pos": "verb",
+      "root": "ز ح ز ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "move",
+            "arb": "يتَحَرَّك"
+          },
+          "examples": [
+            {
+              "text": "يا الله ما أنيطه ولا بده يتْزَحْزَح من مكانه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْزَحْزَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْزَحْزَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْزَحْزَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تزحزح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

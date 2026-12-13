@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-wed",
+  "rasm": "وعد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to promise (something)"
+          },
+          "examples": [
+            {
+              "text": "الشَّرْحْ هَيْكُونْ أَبْسَطْ بِكِتِيرْ السَّنَادِي وِدَة لِّي أَنَى بَوْعِدْكُمْ بِيهْ.",
+              "tr": {
+                "eng": "The explanation will be much simpler this year, and that's what I promise you."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waʕad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْعِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَعْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "promise"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة دَيْمَنْ عَنْدْ وَعْدُو.",
+              "tr": {
+                "eng": "He always keeps his word."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waʕd",
+      "noun": {
+        "plural": "وُعُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wacad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

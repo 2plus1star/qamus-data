@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anhaz",
+  "rasm": "انحاز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْحَاز",
+      "pos": "verb",
+      "root": "ح و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "be biased against sb"
+          },
+          "examples": [
+            {
+              "text": "مش قصدي والله أنْحاز لأي حدا من الأطراف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْحَاز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْحَاز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْحَاز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انحاز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shy",
+  "rasm": "شي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الجزائرية تأتي بمعنى :\n1- بعض, جزء من . مثلا : شِي صْوَالَحْ = بعض الأمور .\n2- شيئ . مثلا : الشّي اللِّي كَايَنْ = الشيئ الموجود ."
+          },
+          "examples": [
+            {
+              "text": "شِي غَاشِي مَاشِي نْتَاعْ عَشْرَة = بعض الناس لا يمكن التعايش معهم .\nالشّي كَايَنْ, مَاكَانْلَاهْ اللَهفَة = الشيء متوفر, لاداعي للجشع .\nشِي وَاشْمَا قَالُولْهَا عْلَابِيهَا رَاهِي تَبْكِي = لقد قالو لها شيئا ما لهذا هي تبكي ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

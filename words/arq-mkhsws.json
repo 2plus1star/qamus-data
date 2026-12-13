@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mkhsws",
+  "rasm": "مخصوص",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مخصوص",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تأتي بمعنى :\n1- منقوص, يَنقصهُ.\n2- في حاجة إلى, يحتاج.\nمن الفعل : يْخُصْ = ينقص .\nأصلها من الخصاصة و تعني لغةً : الفَقْر والحاجة . مثل قوله تعالى في كتابه العزيز, بعد بسم الله الرحمان الرحيم : \"وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ \" صدق الله العظيم, سورة الحشر آية 9."
+          },
+          "examples": [
+            {
+              "text": "1- مَاكْلَة مَخْصُوصَة مَلْحْ = أكل ينقصه ملح.\n2- رَانِي مَخْصُوصْ خَدْمَة = أحتاج الى عمل."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مخصوص",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

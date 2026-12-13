@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-shyd",
+  "rasm": "شيد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to erect; to build",
+            "deu": "errichten; bauen"
+          },
+          "examples": [
+            {
+              "text": "البُويَة تْكَبِّءَ عَالأَرْضْ.",
+              "tr": {
+                "eng": "The paint was spilled on the ground.",
+                "deu": "Die Farbe wurde auf den Boden geschüttet."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَيِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shayyid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

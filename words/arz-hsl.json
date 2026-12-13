@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "arz-hsl",
+  "rasm": "حصل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَصَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to happen; to occur; to take place",
+            "deu": "passieren; sich ereignen"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ أَعْرَفْ إَيهْ اِلِّي حَصَلْ لُهُمْ.",
+              "tr": {
+                "eng": "I have to know what has happened to them."
+              }
+            },
+            {
+              "text": "دَلِّي حَصَلْ مَعَايَة مْبَارِحْ.",
+              "tr": {
+                "eng": "This is what happened to me yesterday."
+              }
+            },
+            {
+              "text": "حَصَلْ قِتَالْ جَامِدْ فِالأَمَاكِنْ اِلِّي المُتَمَرِّدِينْ مَسْكِنْهَا.",
+              "tr": {
+                "eng": "Fierce fighting took place in the areas held by the rebels."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get; to obtain; to receive"
+          },
+          "examples": [
+            {
+              "text": "مَشَكِلْهَة فِالحُصُولْ عَلَة تَأْشِرْتْ الدُّخُولْ أَخَّرِءَ المَشْرُوعْ الجِدِيدْ.",
+              "tr": {
+                "eng": "Her problems getting an entry visa delayed the new project."
+              }
+            },
+            {
+              "text": "حَصَلُو عَلَة الاِسْتِئْلَالْ عَنْ المَمْلَكَة المُتَّحِدَة عَنْ طَرِيئْ تَصْوِيتْ فِالجَمْعِيَّة العَامَّة لِالأُمَمْ المُتَّحِدَة.",
+              "tr": {
+                "eng": "They gained independence from the United Kingdom through a vote in the United Nations General Assembly."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħasˤal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَصَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْصَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to obtain; to get"
+          },
+          "examples": [
+            {
+              "text": "الكُمْسَرِي هُوَّة المُوَظَّفْ المُخْتَصّ بِتَحْصِيلْ تَزَاكِرْ الرُّكَّابْ وِالمَسْؤُولْ عَنْ سَلَمْتْ الرُّكَّابْ فِالسِّكَكْ الحَدِدِيَّة والمِتْرُو وِالتُّرُمَّايْ.",
+              "tr": {
+                "eng": "The conductor is the employee responsible for collecting passenger tickets and is responsible for the safety of passengers on railways, metro and tramways."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to reach"
+          }
+        }
+      ],
+      "ipa": "ħasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَصَّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hasal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

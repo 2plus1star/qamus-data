@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-sea",
+  "rasm": "سعى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَعَى",
+      "pos": "verb",
+      "root": "س ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "strive; make an effort"
+          },
+          "examples": [
+            {
+              "text": "ياخي اِسْعَى للموضوع بضبطش تحط الحزن بالجرن وتقعد تستنى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَعَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْعَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْعَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سعى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

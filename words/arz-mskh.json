@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "arz-mskh",
+  "rasm": "مسخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spoil; to damage"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become tateless"
+          }
+        }
+      ],
+      "ipa": "massax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م س خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَسَّخْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِسِخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get tasteless"
+          }
+        }
+      ],
+      "ipa": "misix",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م س خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِسِخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسَخْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مَاسِخْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.massax_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "arz-qdr",
+  "rasm": "قدر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِدِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be able",
+            "deu": "können"
+          },
+          "examples": [
+            {
+              "text": "مَئِدِرْشْ يِيجِي وَيَّانَة.",
+              "tr": {
+                "eng": "He could not come with us.",
+                "deu": "Er konnte nicht mit uns kommen."
+              }
+            },
+            {
+              "text": "أَنَى مُشْ آدِرْ آكُلْ.",
+              "tr": {
+                "eng": "I can’t eat.",
+                "deu": "Ich kann nicht essen."
+              }
+            },
+            {
+              "text": "مَكَنْشْ آدِرْ يِيجِي لِئِنُّو كَانْ لَازِمْ يِشْتَغَلْ.",
+              "tr": {
+                "eng": "He could not come because he had to work."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to master (s.o./s.th.); to be in command (of s.o./s.th.)",
+            "deu": "beherrschen (j-n/etw.); fertig werden (mit j-m)"
+          },
+          "examples": [
+            {
+              "text": "الرَّاجِلْ مِشْ آدِرْ عَلَة الوَلَدْ.",
+              "tr": {
+                "eng": "The man is not able to manage his son.",
+                "deu": "Der Mann wird nicht mit seinem Sohn fertig."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔidir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِدِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "قادِرْ"
+        }
+      }
+    },
+    {
+      "form": "قَدَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fate; destiny"
+          }
+        }
+      ],
+      "ipa": "ʔadar"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.idar_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

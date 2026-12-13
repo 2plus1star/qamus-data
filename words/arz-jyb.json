@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-jyb",
+  "rasm": "جيب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَيبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "pocket",
+            "deu": "Hosentasche"
+          },
+          "examples": [
+            {
+              "text": "دَفَعْتْ مِنْ جَيبِي.",
+              "tr": {
+                "eng": "I paid out of my pocket.",
+                "deu": "Ich habe das aus eigener Tasche bezahlt."
+              }
+            },
+            {
+              "text": "اِلِّي فْجَيبِي فْجَيبَكْ.",
+              "tr": {
+                "eng": "All I have belongs to you."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "geːb",
+      "root": "ج ي ب",
+      "noun": {
+        "plural": "جِيُوبْ"
+      }
+    },
+    {
+      "form": "جِيبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "jeep"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرَة عَرَبِيَة جِبْ.",
+              "tr": {
+                "eng": "He bought a jeep."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʒiːb",
+      "noun": {
+        "plural": "جِيبَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.geeb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

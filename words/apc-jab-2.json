@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-jab-2",
+  "rasm": "جاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring; to give birth; to bear a child",
+            "deu": "bringen; zur Welt bringen",
+            "spa": "traer"
+          }
+        }
+      ],
+      "ipa": "ʒaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجِيبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.zhaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

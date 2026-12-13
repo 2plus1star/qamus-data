@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-jbd",
+  "rasm": "جبد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَبَد",
+      "pos": "verb",
+      "root": "ج ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit",
+            "arb": "يَضْرُب"
+          },
+          "examples": [
+            {
+              "text": "اجيت بدي أجبده ماشفته إِلا وهو مزط بسرعة"
+            },
+            {
+              "text": "إِجبد هالولد قتلة خليه يتعلم ما يمد ايده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَبَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْبِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "إِجْبِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جبد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-shfa",
+  "rasm": "شفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to heal; to cure",
+            "deu": "heilen"
+          }
+        }
+      ],
+      "ipa": "ʃafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْفِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِفِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to recover (from an illness); to recuperate; to heal",
+            "deu": "genesen"
+          }
+        }
+      ],
+      "ipa": "ʃifi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِفِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْفَي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

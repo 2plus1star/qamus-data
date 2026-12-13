@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-sytr",
+  "rasm": "سيطر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَيْطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to control; to rule",
+            "deu": "beherrschen"
+          },
+          "examples": [
+            {
+              "text": "عَانُو بَحِسِينْ كِتِيرْ مِنْ الاِضْطِهَادْ وِالتَّعَسُّفْ فِالمَنَاطِئْ اِلِّي سَيْطَرْ عَلَيهَة الاِرْهَبِيِّينْ.",
+              "tr": {
+                "eng": "Many researchers suffered persecution and oppression in the areas controlled by the terrorists."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sajtˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَيْطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَيْطَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِسَيْطَرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saytar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

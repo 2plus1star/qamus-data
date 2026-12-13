@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-eml-2",
+  "rasm": "عمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "doing; acting; work; act",
+            "deu": "Tun; Machen; Arbeit; Tat",
+            "spa": "la acción; el trabajo; el hecho de hacer o de trabajar"
+          }
+        }
+      ],
+      "ipa": "ʕamal",
+      "root": "ع م ل"
+    },
+    {
+      "form": "عِمِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make",
+            "deu": "machen",
+            "spa": "hacer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pretend",
+            "deu": "so tun als ob; sich ausgeben als",
+            "spa": "pretender; hacerse pasar por"
+          }
+        }
+      ],
+      "ipa": "ʕəmel",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِمِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.camal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-nsf-2",
+  "rasm": "نصف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِصِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "half",
+            "arb": "نِصْف"
+          },
+          "examples": [
+            {
+              "text": "قانون الجامعة بيقول انه الأنْصاف بتنجبر وبتصير علامة كاملة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْصَاف"
+      }
+    },
+    {
+      "form": "نَصَّف",
+      "pos": "verb",
+      "root": "ن ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "halve; cut sth into halves"
+          },
+          "examples": [
+            {
+              "text": "بضبطش أنَصِّف حياتي لنُصِّين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَصِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَصِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نصف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

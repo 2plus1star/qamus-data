@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-mashy",
+  "rasm": "ماشي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَاشِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "walking; going",
+            "deu": "gehend"
+          },
+          "examples": [
+            {
+              "text": "فِضِلْ مَاشِي فِالشَّارِعْ.",
+              "tr": {
+                "eng": "He kept walking in the street."
+              }
+            },
+            {
+              "text": "جُمْ مَشْيِينْ.",
+              "tr": {
+                "eng": "They came on foot."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "ok; fine"
+          },
+          "examples": [
+            {
+              "text": "اِزَّيَّكْ؟ هُو مَاشِي.",
+              "tr": {
+                "eng": "How are you? - Not too bad.",
+                "deu": "Wie geht es Ihnen? - Es geht so."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maːʃi",
+      "root": "م ش ي"
+    },
+    {
+      "form": "مَاشِي",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "o.k.; alright",
+            "deu": "es geht (schon); in Ordnung"
+          }
+        }
+      ],
+      "ipa": "maːʃi",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "م ش ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maashi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

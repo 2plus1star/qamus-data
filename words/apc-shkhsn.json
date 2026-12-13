@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shkhsn",
+  "rasm": "شخصن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَخْصَن",
+      "pos": "verb",
+      "root": "ش خ ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "take things personally",
+            "arb": "يُشَخْصِن الأمور"
+          },
+          "examples": [
+            {
+              "text": "زي ما أنت شايف هو شَخْصَن الموضوع عالأخير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَخْصَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَخْصِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَخْصِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شخصن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

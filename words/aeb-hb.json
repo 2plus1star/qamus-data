@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "aeb-hb",
+  "rasm": "حب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to love; to like; to want",
+            "deu": "lieben; mögen; gern haben; wollen",
+            "fra": "aimer; vouloir"
+          }
+        }
+      ],
+      "ipa": "ħabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحِبّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "corn; grains; grass seed; seed of certain fruits; pips",
+            "deu": "Körner; Getreidekörner; Grassamen; Samen von bestimmten Früchten; Kerne",
+            "fra": "grain des céréales; grain des graminées; grains de certains fruits; pépins"
+          }
+        },
+        {
+          "def": {
+            "eng": "pimples; pustules",
+            "deu": "Pickel; Pusteln",
+            "fra": "boutons; pustules"
+          }
+        }
+      ],
+      "ipa": "ħabb",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ح ب ب",
+      "noun": {
+        "plural": "حْبُوبْ"
+      }
+    },
+    {
+      "form": "حُبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "love",
+            "deu": "Liebe",
+            "fra": "amour"
+          }
+        }
+      ],
+      "ipa": "ħubb",
+      "root": "ح ب ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 24, p. 60, p. 352 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 58, p. 447, p. 500, p. 504 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.habb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-athth",
+  "rasm": "أثث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَثَّث",
+      "pos": "verb",
+      "root": "ء ث ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "furnish (a place)",
+            "arb": "يفرُش المكان بالأثاث المنزلي"
+          },
+          "examples": [
+            {
+              "text": "أبوي مش ناوي يؤثِّث الدّار الّا لمّا أخوي يخلص توجيهي."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَثَّث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤثِّث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَثِّث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أثث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

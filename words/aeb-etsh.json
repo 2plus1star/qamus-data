@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-etsh",
+  "rasm": "عطش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْطَشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thirst",
+            "deu": "Durst",
+            "fra": "soif"
+          }
+        }
+      ],
+      "ipa": "ʕtˤaʃ",
+      "root": "ع ط ش"
+    },
+    {
+      "form": "عْطُشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be thirsty; to become thirsty",
+            "deu": "durstig sein; durstig werden",
+            "fra": "avoir soif"
+          }
+        }
+      ],
+      "ipa": "ʕtˤuʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ط ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْطُشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْطُشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ctash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

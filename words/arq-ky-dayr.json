@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ky-dayr",
+  "rasm": "كي داير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كي داير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كيف حالك ؟"
+          },
+          "examples": [
+            {
+              "text": "الأول: أهلا أهلا، كيداير بخير؟\nالثاني: الحمد لله"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كي داير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

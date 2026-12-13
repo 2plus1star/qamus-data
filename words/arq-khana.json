@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khana",
+  "rasm": "خانة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خانة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "( خانة ) تعني النقطة السوداء الصغيرة التي تظهر في الوجه..او في أي موضع من الجسم"
+          },
+          "examples": [
+            {
+              "text": "١-كلمة السر من ست خانات\n٢- الخانة الرابعة في الاستبيان الزامية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خانة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

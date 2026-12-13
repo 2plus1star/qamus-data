@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dlq",
+  "rasm": "دلق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دلق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nتَوَدَّدَ إلى، تَزَلَّفَ، جَامَلَ، لَاطَفَ فَلاناً.\nأصلها:\nفصيحة: من تَمَلَّقَ يتملَّق تملُّقًا. يقال: تملّقَ الشّخصَ: ودّد إليه وليَّن كلامَه وتذلّل وأبدى له من الودّ ما ليس في قلبه، تضرّع له فوق ما ينبغي (معجم اللغة العربية المعاصر)."
+          },
+          "examples": [
+            {
+              "text": "رَاهْ يْدَلَّقْ لَهْ\nإنه يتملّقه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دلق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

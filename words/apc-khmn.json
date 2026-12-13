@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khmn",
+  "rasm": "خمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَمَّن",
+      "pos": "verb",
+      "root": "خ م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "guess; think; assume",
+            "arb": "يُخَمِّن؛ يُفَكِّر؛ يفترِض"
+          },
+          "examples": [
+            {
+              "text": "أنا خَمَّنِت انه يمكن تكون حامل أو هيك شي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَمِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَمِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

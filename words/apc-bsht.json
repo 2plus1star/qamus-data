@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-bsht",
+  "rasm": "بشت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُشْت",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ش ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "bastard; decadent"
+          },
+          "examples": [
+            {
+              "text": "تعال يا بُشْت! مسويلي حالك فيها زلمة؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَشْت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ش ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "a cloak, but shorter and with many types.",
+            "arb": "عباءة ولكن تكون أقصر ولها عدة أنواع."
+          },
+          "examples": [
+            {
+              "text": "البشت رح يطلع عليك مرتب فوق السروال"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بِشِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ش ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "a traditional men’s cloak"
+          },
+          "examples": [
+            {
+              "text": "وضيتها عبْشَوتِة من السعودية عشان ولادي يلبسوهن بالمسرحية تبعت المدرسة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "بْشُوتِة"
+      }
+    },
+    {
+      "form": "بَشَت",
+      "pos": "verb",
+      "root": "ب ش ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "abuse; beat; be harsh on sb",
+            "arb": "يُعَنِّف"
+          },
+          "examples": [
+            {
+              "text": "الأستاذ بحب طلابه مستحيل يكون قصده يِبْشِتهم لا سمح الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَشَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْشِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْشِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بشت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

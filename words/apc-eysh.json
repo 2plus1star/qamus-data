@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-eysh",
+  "rasm": "عيش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيَّش",
+      "pos": "verb",
+      "root": "ع ي ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "provide subsistence to sb to live"
+          },
+          "examples": [
+            {
+              "text": "كل الزلام لو تسأليهم بيحكولك انهم عَيَّشوا نساوينهم أحلى عيشة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَيِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَيِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عيش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

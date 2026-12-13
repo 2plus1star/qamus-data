@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-khwf",
+  "rasm": "خوف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَوف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "fear",
+            "arb": "خَوْف"
+          },
+          "examples": [
+            {
+              "text": "الخُوف اللي عندي راح مجرد مابيت ألقي القصيدة قدام الجمهور"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَوَّف",
+      "pos": "verb",
+      "root": "خ و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "frighten; make sb worry; be worrisome",
+            "arb": "يُخِيف؛ يُقْلِق"
+          },
+          "examples": [
+            {
+              "text": "دير بالك تفوف بالمخاميش بخوفوا"
+            },
+            {
+              "text": "والله خَوَّفتني عليك الله يسامحك."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَوَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَوِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَوِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خوف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

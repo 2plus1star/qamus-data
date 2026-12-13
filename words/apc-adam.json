@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-adam",
+  "rasm": "أدام",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَدَام",
+      "pos": "verb",
+      "root": "د و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "perpetuate; make sth last",
+            "arb": "يُدِيم"
+          },
+          "examples": [
+            {
+              "text": "يارب يدِيم النعمة ومايحرمنا اياهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَدَام",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِيم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِيم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أدام",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

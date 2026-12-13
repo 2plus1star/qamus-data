@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yrah",
+  "rasm": "يراه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يراه",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يَرَّاه (هو)، أو يَرَّاكْ (أنت)، هي مقدمة لدعوة شر.\nو معناها \"أراني الله فيك يوما تكون فيه ...\" مع تحديد صفة الشر المرجوة."
+          },
+          "examples": [
+            {
+              "text": "(حاشا من يسمع أو يقرأ طبعا)\nيراه حزين رزين (ثقيل)\n\" حزين على سعدو\n\" ميت\n\" مقتول\n\" يرقد ما يقوم\n\" في قبيّر قدّو (قبر صغير لا يفوت مقاسه)\n\" في جهنم\n\" تحت كميونة (شاحنة)\n\" عيظة (عبرة لمن يعتبر)\n\" أعمى أصمى لا يرى لا يسمع"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يراه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

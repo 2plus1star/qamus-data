@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twda",
+  "rasm": "توضى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْوَضَّى",
+      "pos": "verb",
+      "root": "و ض ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "perform ablution (in Islam)",
+            "arb": "يَتَوَضَّى"
+          },
+          "examples": [
+            {
+              "text": "استنى علي أتْوَضَّى وأصلي وبعدين بلحقك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْوَضَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْوَضَّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْوَضَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:توضى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

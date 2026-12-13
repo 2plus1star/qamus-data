@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-fkk",
+  "rasm": "فكك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكِّكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dismantle; to disassemble; to take apart",
+            "deu": "auseinandernehmen; demontieren",
+            "fra": "déassembler; démonter; défaire"
+          }
+        }
+      ],
+      "ipa": "fakkik",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ك ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكِّكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَكِّكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fakkik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

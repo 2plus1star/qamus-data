@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ky-rak",
+  "rasm": "كي راك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كي راك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "وتعني هل انت بخير باللهجة الجزائرية ويستعملها سكان الجهة الغربية فقط من الجزائر وهي السؤال عن الصحة ونقول بالفصحة كيف حالك"
+          },
+          "examples": [
+            {
+              "text": "-سلام\n- صفا؟ كي راك"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كي راك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balkthra",
+  "rasm": "بالكثرة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالكثرة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح بالدارجة الجزائرية يعني : غالبا, في أغلب الأحيان, في أكثر الأوقات.\nصيغة أخرى : كُثْرَتْهَا (أي أكثرها)."
+          },
+          "examples": [
+            {
+              "text": "يَخْدَمْ كُلْ يُومْ و بَالكُثْرَة (كُثْرَتْهَا) فَاللِّيلْ = يعمل يوميا و غالبا ما يعمل في الليل."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالكثرة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

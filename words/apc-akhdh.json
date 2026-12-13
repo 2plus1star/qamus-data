@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "apc-akhdh",
+  "rasm": "أخذ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَخِذ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء خ ذ",
+      "senses": [
+        {
+          "def": {
+            "eng": "taking",
+            "arb": "أخْذ"
+          },
+          "examples": [
+            {
+              "text": "هو متعود عالأَخِذ دايماً"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَخَذ",
+      "pos": "verb",
+      "root": "ء خ ذ",
+      "senses": [
+        {
+          "def": {
+            "eng": "take",
+            "arb": "يَأخُذ"
+          },
+          "examples": [
+            {
+              "text": "خذ هالجمبية نام عليها"
+            },
+            {
+              "text": "مين أخذت بنت السريدي؟"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "take; get married to sb",
+            "arb": "يَأخُذ؛ يتزوَّج من شخص"
+          },
+          "examples": [
+            {
+              "text": "مش راضي ياخُذ مني أي مصاري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَخَذ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَوخِذ، يَاخُذ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خُذ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَخْذ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء خ ذ",
+      "senses": [
+        {
+          "def": {
+            "eng": "taking sth"
+          },
+          "examples": [
+            {
+              "text": "هاي المرة كرنيبة متعودة عالأخْذ بس. مستحيل تشوف منها لا عزومة ولا سخام!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أخذ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

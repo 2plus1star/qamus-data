@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "acm-khrbt",
+  "rasm": "خربط",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرْبَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to disarrange; to disorganize",
+            "deu": "durcheinander bringen",
+            "spa": "desordenar"
+          }
+        }
+      ],
+      "ipa": "xarbatˤ",
+      "root": "خ ر ب ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرْبَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَرْبُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.xarbat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

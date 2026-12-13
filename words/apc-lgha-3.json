@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-lgha-3",
+  "rasm": "لغى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَغَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cancel",
+            "deu": "absagen",
+            "spa": "cancelar; anular"
+          }
+        }
+      ],
+      "ipa": "laɣa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل غ ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَغَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْغِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.lagha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

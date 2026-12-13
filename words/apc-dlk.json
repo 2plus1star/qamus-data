@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dlk",
+  "rasm": "دلك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَلَّك",
+      "pos": "verb",
+      "root": "د ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "massage",
+            "arb": "يُدَلِِّك"
+          },
+          "examples": [
+            {
+              "text": "تعي دَلْكيلي رقبتي بتوجعني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَلَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَلِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَلِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دلك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

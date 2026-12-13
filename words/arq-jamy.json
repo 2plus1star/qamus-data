@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jamy",
+  "rasm": "جامي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جامي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "جَامِي: تعني أبَداً، قط.\nالكلمة من الفرنسية \"jamais\" هي كلمة فرنسية تعني \"أبدًا\". تُستخدم للتعبير عن عدم حدوث شيء في أي وقت مضى أو في المستقبل"
+          },
+          "examples": [
+            {
+              "text": "جامي هدرت مع امك.\nصح؟!\nلم حكيت مع أمك ابدا.\nفعلا؟!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جامي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

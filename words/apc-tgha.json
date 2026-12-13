@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tgha",
+  "rasm": "تغا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَغَا",
+      "pos": "verb",
+      "root": "ت غ ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "bleat; produce a humming sound"
+          },
+          "examples": [
+            {
+              "text": "هياته تَغا الجدي ارمح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَغَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْغَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تغا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

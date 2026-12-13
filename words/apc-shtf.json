@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "slug": "apc-shtf",
+  "rasm": "شطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَطِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "cleaning the floor with a squeegee"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَطَف",
+      "pos": "verb",
+      "root": "ش ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "clean the floor with a squeegee",
+            "arb": "يُنَظِّف الأرضيِّة بالقشاطة"
+          },
+          "examples": [
+            {
+              "text": "انت اشْطُف أرض الديار وأنا علي غرفة الضيوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْطُف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُشْطُف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَطَّف",
+      "pos": "verb",
+      "root": "ش ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "wash the lower part of the body with water after urinating or defecating",
+            "arb": "يُنَظِّف الجزء السفلي من الجسد بالماء بعد التبوُّل"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَطِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَطِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

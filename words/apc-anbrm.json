@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anbrm",
+  "rasm": "انبرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْبَرَم",
+      "pos": "verb",
+      "root": "ب ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be rotated"
+          },
+          "examples": [
+            {
+              "text": "البرغي مش راضي يِنْبَرِم معي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْبَرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبَرِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْبَرِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انبرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

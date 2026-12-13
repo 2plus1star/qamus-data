@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-lht-2",
+  "rasm": "لهط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَهِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ه ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "pigging sth out"
+          },
+          "examples": [
+            {
+              "text": "أي شي بجيبلهم اياه عطول لَهِط أول بأول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَهَط",
+      "pos": "verb",
+      "root": "ل ه ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "pig out"
+          },
+          "examples": [
+            {
+              "text": "الحيوان لَهَط الكيكة كلها وخلاليش ولا شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَهَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْهَط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْهَط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لهط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

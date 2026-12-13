@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-reb-2",
+  "rasm": "رعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَعَّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to frighten; to scare",
+            "deu": "j-n ängstigen; j-n in Furcht versetzen; j-n erschrecken",
+            "spa": "asustar"
+          }
+        }
+      ],
+      "ipa": "raʕʕab",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَعَّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَعِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِعْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "frightening",
+            "deu": "Erschrecken"
+          }
+        }
+      ],
+      "ipa": "rəʕb",
+      "root": "ر ع ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.raccab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

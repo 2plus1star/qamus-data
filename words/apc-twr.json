@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-twr",
+  "rasm": "طور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "stage",
+            "arb": "طَوْر"
+          },
+          "examples": [
+            {
+              "text": "بندرس بالمدرسة أطْوار الفراشة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَطْوَار"
+      }
+    },
+    {
+      "form": "طُور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cave",
+            "arb": "كَهْف"
+          },
+          "note": {
+            "eng": "Singular Only; Source: رماضين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَوَّر",
+      "pos": "verb",
+      "root": "ط و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "develop",
+            "arb": "يُطَوِّر"
+          },
+          "examples": [
+            {
+              "text": "لازم بس نتعلم برة نرجع عالبلد نطَوِّرها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَوِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَوِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

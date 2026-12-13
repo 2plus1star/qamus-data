@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "arz-bs",
+  "rasm": "بس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "but; yet",
+            "deu": "aber"
+          },
+          "examples": [
+            {
+              "text": "كَانْ عَاوِزْ يِرُوحْ هِنَاكْ بَسّ حَصَلِءَ مَشَاكِلْ.",
+              "tr": {
+                "eng": "He wanted to go there, but problems occurred.",
+                "deu": "Er wollte dorthin gehen, aber es ergaben sich Probleme."
+              }
+            },
+            {
+              "text": "حَوِلْتْ أَفُوفَكْ بَسّ مَكُنْتْ مَوْجُودْ.",
+              "tr": {
+                "eng": "I tried to see you, but you were not there."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bass",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ب س س"
+    },
+    {
+      "form": "بَسّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "only",
+            "deu": "nur"
+          },
+          "examples": [
+            {
+              "text": "بِتِتْكَلِّمْ عَرَبِي؟ شْوَيَّة بَسّ.",
+              "tr": {
+                "eng": "Do you speak Arabic? – Just a little."
+              }
+            },
+            {
+              "text": "رِجِعْ اِمْبَارِحْ بَسّ.",
+              "tr": {
+                "eng": "He only returned yesterday."
+              }
+            },
+            {
+              "text": "بِتِشْرَبْ مَيَّة مَعْدَنِيَّة بَسّ.",
+              "tr": {
+                "eng": "She only drinks mineral water.",
+                "deu": "Sie trinkt nur Mineralwasser."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "enough",
+            "deu": "genug"
+          },
+          "examples": [
+            {
+              "text": "بَسّ كِدَة.",
+              "tr": {
+                "eng": "That's enough."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bass",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب س س"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bass_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

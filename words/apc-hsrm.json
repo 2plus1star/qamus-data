@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-hsrm",
+  "rasm": "حصرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حُصْرُم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ص ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "very sour",
+            "arb": "حامِض جداً"
+          },
+          "examples": [
+            {
+              "text": "الأكل حُصْرُم بنذقش"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حُصْرُم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ص ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "unripe pickled grapes"
+          },
+          "note": {
+            "eng": "collective noun"
+          },
+          "examples": [
+            {
+              "text": "بحب أوكل اللبنة مع الحُصْرُم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَصْرَم",
+      "pos": "verb",
+      "root": "ح ص ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "get sour; did not ripen",
+            "arb": "يصبح حامض الطعم؛ لاينضج"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَصْرَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَصْرِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَصْرِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حصرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

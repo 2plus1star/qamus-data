@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-shyd",
+  "rasm": "شيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِيد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "gypsum",
+            "arb": "حَجَر مطعون لعمل الاسمنت"
+          },
+          "examples": [
+            {
+              "text": "عندك شِيد بتستخدموش؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَيَّد",
+      "pos": "verb",
+      "root": "ش ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "erect",
+            "arb": "يُشَيِّد"
+          },
+          "examples": [
+            {
+              "text": "حكوا بدهم يشَيدوا بناية كبيرة تكون مقر الهم برام الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَيِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَيِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

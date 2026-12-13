@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-brk",
+  "rasm": "برك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "برك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري يعني : فقط .\nيستعمل عادة في اخر الجملة و نادرا في اولها او وسطها ( في وسط او اول الجملة يستبدل ب غِيرْ = فقط). مثلا :\nعَيّْطْتْلْكْ بَرْكْ بَاشْ نْقُولْكْ مَا تْجِيشْ = عَيّْطْتْلْكْ غِيرْ بَاشْ نْقُولْكْ مَا تْجِيشْ = هاتفتك فقط لاخبرك بانه لا داعي لحضورك"
+          },
+          "examples": [
+            {
+              "text": "كْلِيتْ زُوجْ مُورْصُوَّاتْ بَرْكْ = أكلت قطعتين فقط ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:برك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

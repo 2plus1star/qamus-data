@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-khsm",
+  "rasm": "خصم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَصِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "discount",
+            "arb": "خَصِم"
+          },
+          "examples": [
+            {
+              "text": "أسواق المدينة عاملي خَصِم عأي مربى أو عسل انتاج شركة صالح"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "rival; competitor",
+            "arb": "خَصْم؛ مُنافِس"
+          },
+          "examples": [
+            {
+              "text": "لازم تفتح كويس وتعرف مين خصومك بالسوق عشان ماتروحش بشربة مي"
+            },
+            {
+              "text": "اعرف خُصُومَك منيح قبل ما تتجاحش معهم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خُصُومَات، خُصُوم"
+      }
+    },
+    {
+      "form": "خَصَم",
+      "pos": "verb",
+      "root": "خ ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "deduct",
+            "arb": "يَخْصِم"
+          },
+          "examples": [
+            {
+              "text": "اِخْصِم عليه من إِجازاته المرضية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَصَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْصِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْصِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خصم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

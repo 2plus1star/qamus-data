@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-ahan-2",
+  "rasm": "اهان",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَهَانَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to despise; to humiliate",
+            "deu": "verachten; demütigen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to abase; to disdain; to scorn; to contempt",
+            "deu": "erniedrigen; geringschätzen; verachten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to insult (s.o.)",
+            "deu": "beleidigen"
+          }
+        }
+      ],
+      "ipa": "ʔahaːna",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ه و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَهَانَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهِينُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qahaana_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "aeb-eaml",
+  "rasm": "عامل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "worker (m); laborer (m)",
+            "deu": "Arbeiter",
+            "fra": "ouvrier"
+          }
+        }
+      ],
+      "ipa": "ʕaːmil",
+      "root": "ع م ل",
+      "noun": {
+        "plural": "عُمَّالْ"
+      }
+    },
+    {
+      "form": "عَامِلْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "doing",
+            "deu": "machend",
+            "fra": "faisant"
+          }
+        }
+      ],
+      "ipa": "ʕaːmil",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ع م ل",
+      "noun": {
+        "plural": "عَامْلِينْ"
+      }
+    },
+    {
+      "form": "عَامِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deal with sb.; to treat sb.",
+            "deu": "j-n behandeln",
+            "fra": "traiter qn."
+          }
+        }
+      ],
+      "ipa": "ʕaːmil",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَامِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَامِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.caamil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

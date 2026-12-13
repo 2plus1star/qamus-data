@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-khms",
+  "rasm": "خمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَمَس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "خ م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "five; 5",
+            "arb": "خَمْسَة"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَمَّس",
+      "pos": "verb",
+      "root": "خ م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "drift"
+          },
+          "examples": [
+            {
+              "text": "علمته كيف يخَمِّس عالمضبوط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَمِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَمِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

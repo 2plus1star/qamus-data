@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khrda",
+  "rasm": "خردة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خردة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من التركية : hurda و تعني : حطام الحديد .\nتستعمل في الدارجة للإشارة الى الركام أو الحطام المعدني أو الأشياء التي لا قيمة لها وأيضا لوصف حالة اللّانظام و تراكم الأشياء فوق بعضها .\nالجمع : خْرُدْ.\nأنظر : خرداجي"
+          },
+          "examples": [
+            {
+              "text": "دْنْيْتُو خُرْدَة : بيته غير منظم .\nأْرْمِي لْخْرُدْ نَقِّي دَنْيْتَكْ : تخلص من الحطام ، نظف محيطك."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خردة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

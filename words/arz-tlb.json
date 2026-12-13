@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "slug": "arz-tlb",
+  "rasm": "طلب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلَبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "order; request",
+            "deu": "Bestellung; Anfrage"
+          },
+          "examples": [
+            {
+              "text": "اِدِّتْلُو بَيَنَاتْ الطَّلَبْ بِتَاعِي.",
+              "tr": {
+                "eng": "I gave him the details of my order."
+              }
+            },
+            {
+              "text": "اِنْتِي وَخْدَة عَلَيهَة وِهِيَّة بِتْنَفِّزْلِكْ كُلّ طَلَبَاتِكْ.",
+              "tr": {
+                "eng": "You're close to her and she fulfills all your requests."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "application",
+            "deu": "Ansuchen; Forderung"
+          },
+          "examples": [
+            {
+              "text": "صَحْبِي أَدِّمْ طَلَبْ فِيزَة.",
+              "tr": {
+                "eng": "My friend applied for a visa.",
+                "deu": "Mein Freund hat ein Visum beantragt."
+              }
+            },
+            {
+              "text": "أُلْتِلُو يِحُطّ طَلَبْ التَّرْشِيحْ بِتَاعَكْ فَوؤْ الطَّلَبَاتْ التَّنْيَة.",
+              "tr": {
+                "eng": "I told him to put your nomination on topo of the other applications."
+              }
+            },
+            {
+              "text": "أَدِّمُو طَلَبْ بِئِصْدَارْ أَنُونْ يِخَلِّي النُّبَلَة وِرِجَالْ الدِّينْ يِدْفَعُو ضَرَايِبْ زَيّ النَّاسْ التَّنْيَة.",
+              "tr": {
+                "eng": "They petitioned for a law to make the nobles and clergy pay taxes like other people."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤalab",
+      "root": "ط ل ب",
+      "noun": {
+        "plural": "طَلَبَاتْ"
+      }
+    },
+    {
+      "form": "طَلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to demand; to request",
+            "deu": "verlangen; ersuchen"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة طَالِبْ اِنَّهَرْدَة المَعَادْ وِمَجَاشْ.",
+              "tr": {
+                "eng": "He asked for an appointment but did not come."
+              }
+            },
+            {
+              "text": "طَلَبْ مِنُّو يِدِّيلُو فْلُوسْ أَكْتَرْ.",
+              "tr": {
+                "eng": "He asked him to give him more money."
+              }
+            },
+            {
+              "text": "كَانْ عَاوِزْ يِعْرَفْ المُسْتَنَدَاتْ المَطْلُوبَة فِي كَتْبْ الكِتَابْ وِعَأْدْ القُرْآنْ أَبْلْ مَى يْرُوحُو المَأْزُونْ الشَّرْعِي.",
+              "tr": {
+                "eng": "He wanted to know the required documents for the marriage contract and marriage ceremony before they go to the marriage officiant."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to order",
+            "deu": "bestellen"
+          },
+          "examples": [
+            {
+              "text": "طَلَبْ بَيضَة مَسْلُوؤَة.",
+              "tr": {
+                "eng": "He ordered a boiled egg."
+              }
+            },
+            {
+              "text": "طَلَبْتْ شَايْ مِنْ اِجَّرْسَونْ.",
+              "tr": {
+                "eng": "I ordered tea from the waiter."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤalab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْلُبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَطْلُوبْ",
+          "اسم الفاعل": "طَالِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.talab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

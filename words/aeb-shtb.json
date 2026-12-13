@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-shtb",
+  "rasm": "شطب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَطِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cross out; to strike off",
+            "deu": "etw. durchstreichen; etw. löschen",
+            "fra": "barrer qc.; rayer qc."
+          }
+        }
+      ],
+      "ipa": "ʃatˤtˤib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ط ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَطِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَطِّبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shattib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

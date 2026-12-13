@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-tyh",
+  "rasm": "طيح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَيَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to abate (price); to drop; to overthrow; to knock over; to throw to the ground",
+            "deu": "nachlassen (Preis); fallen lassen; umwerfen; stürzen; zu Boden werfen",
+            "fra": "faire une réduction de (prix); laisser tomber; faire tomber; renverser; jeter par terre"
+          }
+        }
+      ],
+      "ipa": "tˤajjaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ي ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَيَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طِيحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Einreißen; Einfallen"
+          }
+        }
+      ],
+      "ipa": "tˤiːħ",
+      "root": "ط ي ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tayyah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-shghl",
+  "rasm": "شغل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شُغُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش غ ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "work",
+            "arb": "عَمل"
+          },
+          "examples": [
+            {
+              "text": "جايني شُغُل جديد برام الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَغَل",
+      "pos": "verb",
+      "root": "ش غ ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "occupy; take up",
+            "arb": "يَشْغَل"
+          },
+          "examples": [
+            {
+              "text": "كاظم شَغَل منصب مدير الاعلام بالوكالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَغَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْغَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْغَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَغَّل",
+      "pos": "verb",
+      "root": "ش غ ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "hire; recruit",
+            "arb": "يوظِّف"
+          },
+          "examples": [
+            {
+              "text": "شَغِّلني عندك بالمحل بالراتب اللي بعجبك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَغَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَغِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَغِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شغل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

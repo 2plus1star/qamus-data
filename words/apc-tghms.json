@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tghms",
+  "rasm": "تغمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْغَمَّس",
+      "pos": "verb",
+      "root": "غ م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be dipped"
+          },
+          "examples": [
+            {
+              "text": "أزكى شي لما يِتْغَمَّس خبز الطابون بالزيت اللي يادوبه طاله من المعصرة. بيكون بيشهي!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْغَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْغَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْغَمَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تغمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

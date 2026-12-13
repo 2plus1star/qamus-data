@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ser",
+  "rasm": "سعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِعِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "price",
+            "arb": "سِعْر"
+          },
+          "examples": [
+            {
+              "text": "الأَسْعار بالعلالي مش عارفة عشو"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَسْعَار"
+      }
+    },
+    {
+      "form": "سَعَّر",
+      "pos": "verb",
+      "root": "س ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "price sth; give sth a price",
+            "arb": "يُقَدِّر سِعر شيء"
+          },
+          "examples": [
+            {
+              "text": "إِذا بيسَعِّر أبوك القِطع بريِّح حاله من المفاصلِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَعَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَعِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَعِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سعر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

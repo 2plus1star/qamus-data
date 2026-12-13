@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-lkm",
+  "rasm": "لكم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَكَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to punch; to hit; to box",
+            "deu": "boxen; schlagen"
+          }
+        }
+      ],
+      "ipa": "lakam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ك م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَكَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْكِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lakam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

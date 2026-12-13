@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "arz-dfe",
+  "rasm": "دفع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen; bezahlen"
+          },
+          "examples": [
+            {
+              "text": "دَفَعِءَ الأُجْرَة.",
+              "tr": {
+                "eng": "She payed the rent.",
+                "deu": "Sie hat die Miete bezahlt."
+              }
+            },
+            {
+              "text": "دَفَعْتْ مِنْ جَيبِي.",
+              "tr": {
+                "eng": "I paid out of my pocket.",
+                "deu": "Ich habe das aus eigener Tasche bezahlt."
+              }
+            },
+            {
+              "text": "النَّاسْ دَولْ مِسْتَعِدِّينْ يِدْفَعُو لِغَايِءَ. جِنَيهْ فِالشَّهْرْ.",
+              "tr": {
+                "eng": "These people are ready to pay up to 10.000 pound monthly."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dafaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَفَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make pay"
+          }
+        }
+      ],
+      "ipa": "daffaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَفَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dafac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

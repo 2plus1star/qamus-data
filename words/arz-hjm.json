@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-hjm",
+  "rasm": "هجم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَجَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to assault; to attack"
+          }
+        }
+      ],
+      "ipa": "hagam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَجَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْجِمْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "هَاجِمْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hagam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

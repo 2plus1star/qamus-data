@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-amhl",
+  "rasm": "أمهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمْهَل",
+      "pos": "verb",
+      "root": "م ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "give sb extra time; give sb a chance",
+            "arb": "يُمْهِل"
+          },
+          "examples": [
+            {
+              "text": "أنت اِمْهِله لحديت أسبوع وإِذا مابيَّن احكي مع أبوه يربِّيه من أول وجديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمْهَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْهِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْهِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أمهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

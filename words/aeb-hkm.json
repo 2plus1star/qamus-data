@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "aeb-hkm",
+  "rasm": "حكم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْكُمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to judge; to sentence",
+            "deu": "richten; (ver-)urteilen",
+            "fra": "juger; condamner"
+          }
+        },
+        {
+          "def": {
+            "eng": "to prescribe (medicine)",
+            "deu": "verschreiben (Arznei)",
+            "fra": "prescrire (médicament)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to govern; to reign; to rule",
+            "deu": "bestimmen; herrschen; regieren",
+            "fra": "régner; gouverner"
+          }
+        },
+        {
+          "def": {
+            "eng": "to decide",
+            "deu": "entscheiden",
+            "fra": "décider"
+          }
+        },
+        {
+          "def": {
+            "eng": "to control; to exert power over",
+            "deu": "kontrollieren; Macht ausüben auf",
+            "fra": "controller; exercer le pouvoir sur"
+          }
+        }
+      ],
+      "ipa": "ħkum",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ك م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْكُمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْكُمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حُكْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "judgement; sentence; verdict",
+            "deu": "Urteil",
+            "fra": "jugement; sentence"
+          }
+        },
+        {
+          "def": {
+            "eng": "the governmental power",
+            "deu": "die Regierungsgewalt",
+            "fra": "le pouvoir du governement"
+          }
+        }
+      ],
+      "ipa": "ħukm",
+      "root": "ح ك م",
+      "noun": {
+        "plural": "حْكَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 347 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 154, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hkum_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

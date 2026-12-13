@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-dfa-3",
+  "rasm": "دفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make warm; to heat"
+          }
+        }
+      ],
+      "ipa": "daffa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَفِّى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دِفِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get warm"
+          }
+        }
+      ],
+      "ipa": "difi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دِفِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daffa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

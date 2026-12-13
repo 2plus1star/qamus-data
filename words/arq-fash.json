@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-fash",
+  "rasm": "فاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "-كلمة \"فاش\" هو المقابل المغربي لكلمة \"عندما/لما/حين/حينما\".\nفبشكل بشكل عام، فاش =عندما/لما/حين في اللهجة المغربية.\n-كما أنها تعني أيضا \"في ماذا\" في سياقات أخرى و هذا هو معناه الاساسي في اللهجة الجزائرية و التونسية ، أي انه نسخة أخرى \"لفاياش أو فْآش \" في المغربي .\n- ايضا يمكنها ان تعني \"متى\" في الكلام السريع كإختصار ل \"فوقاش\".\nأصلها من: \"في-أي-شيئ-يكون\" أو اختصارا من \"ف +آش \"\nأي معانيها باختصار هي : 1:\"عندما/لما/حين\" ، 2: \"في مذا\" ، 3: \"متى\" (فوقاش)"
+          },
+          "examples": [
+            {
+              "text": "1- فاش كونت باقي صغير هاد الشِّجْرة كّْبيرة كانت باقا شتلة .صغيورة .= عندما كنت طفلا كانت هذه الشجرة ما زالت شتلة صغيرة .\n2: - فاش خبعتي ديك لورقة ؟= في ماذا خبأت تلك الورقة ؟\n- فاش كتفكر ؟= في مذا تفكر ؟\n3: فاش هاتجي ؟=متى ستأتي ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

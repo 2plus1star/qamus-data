@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-beda",
+  "rasm": "بعدا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بعدا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تأتي بمعنى :\n1- خصوصا , خاصة .\nأو :\n2- أداة إستنكار (ليس إالى هاذا الحد ! , هذه مبالغة !)"
+          },
+          "examples": [
+            {
+              "text": "لَازَمْ تْرُوحْ بَكْرِي بَعْدَا إِيلَا مَاكَانْشْ فَاشْ تْرُوحْ = يجب أن تذهب باكرا خصوصا إذا لم تكن لديك وسيلة نقل خاصة.\nبَعْدَا ! مَرَّقْتُوهَا بَلِّي خُرْطِي = ليس الى هاذا الحد !! لقد فضحتم الكذبة بمبالغتكم الشديدة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بعدا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

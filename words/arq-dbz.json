@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dbz",
+  "rasm": "دبز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دبز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دبز لعله لغة في دبس أو تحور حديث (لا أعلم إن كانت كل الاشتقاقات من أصل عربي، لكنه الظاهر)، نجد من هذا الجذر:\n- تدابز(eddabez)، تدابز دبزة بمعنى تعارك عراكا، والدبزة أيضا قبضة اليد والدبوز الهراوة (الدبوس).\n- دبّز(dabbez) بتشديد الباء أي ضرب الأرض أو داسها وخبطها بحيث أصدرصوتا (التدباز) يسمعه من دونه في الطابق. وتأتي أيضا بمعنى تنمل العضو."
+          },
+          "examples": [
+            {
+              "text": "- ضربو بدبزة = سدد له لكمة.\n- ماتدابزوش = كفاكم عراكا.\n- حبس ما ادبّز، الجيران راهم راقدين = كفاك ضربا للأرض (في طريقة مشيك أو قفزك ...) فالجيران نيام.\n- ادبزت رجلي = تنملت قدمي."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دبز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

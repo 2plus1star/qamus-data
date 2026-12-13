@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "aeb-slm",
+  "rasm": "سلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to greet",
+            "deu": "grüßen; begrüßen",
+            "fra": "saluer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to give sb.'s regards to sb.",
+            "deu": "j-n einen Gruß ausrichten",
+            "fra": "passer le bonjour à qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "May he (God) keep you healthy!; answer to ʕa-s-slāma",
+            "deu": "Er (Gott) möge dich gesund erhalten!; Antwort auf ʕa-s-slāma",
+            "fra": "Qu’il (Dieu) te maintient en bonne santé!; réponse à ʕa-s-slāma"
+          }
+        },
+        {
+          "def": {
+            "eng": "to surrender",
+            "deu": "aufgeben; kapitulieren",
+            "fra": "se rendre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to deliver; to hand over",
+            "deu": "übergeben",
+            "fra": "délivrer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to part with",
+            "deu": "sich trennen von",
+            "fra": "se séparer de"
+          }
+        },
+        {
+          "def": {
+            "eng": "to give sb./sth. up",
+            "deu": "j-n/etw. aufgeben",
+            "fra": "abandonner qn./qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to renounce sth.",
+            "deu": "etw. verleugnen",
+            "fra": "renier qc."
+          }
+        }
+      ],
+      "ipa": "sallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَلِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 23 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sallim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "aeb-zrb",
+  "rasm": "ظرب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَرْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "beating",
+            "deu": "Schlagen; Schläge",
+            "fra": "action de frapper; frappement"
+          }
+        }
+      ],
+      "ipa": "ðˤarˤb",
+      "root": "ض ر ب"
+    },
+    {
+      "form": "ظْرَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to beat; to hit",
+            "deu": "schlagen",
+            "fra": "frapper"
+          }
+        },
+        {
+          "def": {
+            "eng": "to shoot",
+            "deu": "schießen",
+            "fra": "tirer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become established",
+            "deu": "sich etablieren",
+            "fra": "s'établir"
+          }
+        }
+      ],
+      "ipa": "ðˤrˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْرَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَظْرَبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظَرْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Hecke; (Dickicht von) Jujuben"
+          }
+        }
+      ],
+      "ipa": "ðˤarˤb",
+      "root": "ز ر ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 23, p. 102, p. 149, p. 332 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 44, p. 50, p. 93, p. 499 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dharb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-hz-2",
+  "rasm": "هز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَزّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take; to take sb./sth. along/with one; to give sb. a ride; to carry; to transport",
+            "deu": "nehmen; mitnehmen; befördern; transportieren",
+            "fra": "prendre; emmener; porter; transporter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to lift; to lift up; to raise",
+            "deu": "heben; aufheben; hochheben",
+            "fra": "lever; soulever"
+          }
+        },
+        {
+          "def": {
+            "eng": "to lead [path; road]",
+            "deu": "führen [Weg; Straße]",
+            "fra": "mener [chemin; route]"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pick up (the phone)",
+            "deu": "abnehmen (den Telefonhörer)",
+            "fra": "décrocher (le téléphone)"
+          }
+        }
+      ],
+      "ipa": "hazz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ز ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَزّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْهِزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 50, p. 60, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hazz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jadwr",
+  "rasm": "جادور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جادور",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشخص المتهوّر أو الجلف الذي لا يحسن التعامل مع الناس، أيضا \"مجودر\""
+          },
+          "examples": [
+            {
+              "text": "المُدِيرْ جَادُورْ يَبْغِي يْمَشِّي رَايُو عْلَى الخَدَّامِينْ = المدير شخص متسلط يحب أن يفرض رأيه على العمّال ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جادور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

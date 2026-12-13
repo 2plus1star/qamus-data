@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "slug": "apc-mnh",
+  "rasm": "منح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنْح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ن ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "giving"
+          },
+          "examples": [
+            {
+              "text": "المَنْح أسهل بكثير من الأخذ عفكرة عشان هيك بتلاقي الناس المحترمة كريمة ومعطاءة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَنَح",
+      "pos": "verb",
+      "root": "م ن ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "grant; give",
+            "arb": "يَمْنَح"
+          },
+          "examples": [
+            {
+              "text": "الحكومة اللي تشكلت جديد مَنَحته الثقة عشان هيك هو بيسرح وبيمرح براحته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْنَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْنَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَنَّح",
+      "pos": "verb",
+      "root": "م ن ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb act in a good way towards others"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَنِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَنِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:منح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

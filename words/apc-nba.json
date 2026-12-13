@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-nba",
+  "rasm": "نبأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَأ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "news; a piece of news",
+            "arb": "خَبَر"
+          },
+          "examples": [
+            {
+              "text": "\"وصلتنا للتو أنْباء بخصوص أهل الشهيد نزار بنات\""
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْبَاء"
+      }
+    },
+    {
+      "form": "نَبَّأ",
+      "pos": "verb",
+      "root": "ن ب ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "tell news; let sb know"
+          },
+          "examples": [
+            {
+              "text": "لما وصل الشيخ لآية \"هو معهم أينما كانوا ثم ينبِّئهم بما عملوا\" صرنا أنا واخواتي نعيِّط حرقة وألم على أبونا الله يرحمه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَّأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَبِّئ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَبِّئ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shfe",
+  "rasm": "شفع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَفَع",
+      "pos": "verb",
+      "root": "ش ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "intercede",
+            "arb": "يَشْفَع"
+          },
+          "examples": [
+            {
+              "text": "اِشْفَعلي عنده من شان الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَفَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْفَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْفَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شفع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hqn",
+  "rasm": "حقن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَقَن",
+      "pos": "verb",
+      "root": "ح ق ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "inject",
+            "arb": "يَحْقِن"
+          },
+          "examples": [
+            {
+              "text": "سمعت من زياد الله يرحمه إِنهم بهالمزرعة بيِحْقِنوا الجاج بهرمونات عشان يكبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَقَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْقِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْقِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حقن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

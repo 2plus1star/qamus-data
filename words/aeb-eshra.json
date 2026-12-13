@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "aeb-eshra",
+  "rasm": "عشرة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَشْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ten",
+            "deu": "zehn",
+            "fra": "dix"
+          }
+        }
+      ],
+      "ipa": "ʕaʃrˤa",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ع ش ر"
+    },
+    {
+      "form": "عِشْرَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(marital) relationship; being together; companionship; company; acquaintance; intimacy; living together",
+            "deu": "(eheliche) Beziehung; Zusammensein; Gemeinschaft; Umgang (mit); Vertrautheit; Intimität; Zusammenleben",
+            "fra": "relation (conjugale); compagnie; fréquentation; intimité; vie ensemble"
+          }
+        }
+      ],
+      "ipa": "ʕiʃra",
+      "root": "ع ش ر"
+    },
+    {
+      "form": "عُشْرَة",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "pregnant; gravid",
+            "deu": "schwanger; trächtig (Vierfüßler; pejorativ auch von Frauen)",
+            "fra": "enceinte; en gestation; pleine"
+          }
+        }
+      ],
+      "ipa": "ʕuʃrˤa",
+      "root": "ع ش ر",
+      "noun": {
+        "plural": "عْشَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 610, p. 612 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 164, p. 512, p. 583 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cashra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mne",
+  "rasm": "منع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنَع",
+      "pos": "verb",
+      "root": "م ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "prevent; hold",
+            "arb": "يَمْنَع؛ يُمْسِك"
+          },
+          "examples": [
+            {
+              "text": "إِمنع الأكياس مش قادر أحملهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْنَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْنَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:منع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

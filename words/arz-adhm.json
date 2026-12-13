@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "arz-adhm",
+  "rasm": "ادهم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَدْهَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Adham",
+            "deu": "Adham"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ لِسَّة فِي المُسْتَشْفَة.",
+              "tr": {
+                "eng": "Ahmad is still in hospital.",
+                "deu": "Ahmad ist immer noch im Krankenhaus."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "adham",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "د ه م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.adham_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

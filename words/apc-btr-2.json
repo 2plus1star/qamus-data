@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-btr-2",
+  "rasm": "بطر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَطَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "arrogance; haughtiness; not appreciating God's blessings and taking them for granted",
+            "arb": "غرور؛ تغُطْرُس"
+          },
+          "examples": [
+            {
+              "text": "من كثر البَطَر اللي همي عايشين فيه صاروا يلبسوا اللبسة مرة وحدة وبعديها يكبوها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بِطِر",
+      "pos": "verb",
+      "root": "ب ط ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be arrogant; be haughty; not appreciating God's blessings and taking them for granted",
+            "arb": "يتكبّر على النعمة"
+          },
+          "examples": [
+            {
+              "text": "تعلم يِبْطَر عالنعمة مثل خواله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِطِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْطَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْطَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بطر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

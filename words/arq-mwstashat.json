@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mwstashat",
+  "rasm": "موسطاشات",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "موسطاشات",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و هي جمع كلمة موسطاشة ضهرت هذه الكلمة في الجزائر حيت نسبها شباب الجزائر الى بنات بلدهم لانهم مسطاشات يعني مشعرات في وجههم و كل مناطق جسمهم (الوجه +اليدين +الارجل + الابط ...) و هو شعر داكن ، حيت تكون شينة زائد موسطاشة (مشعرة ) بحيت كل شباب الجزائر يطالبون بالهجرة الى اوروبا لتحسين نسلهم و عدم رئية مثل هذه الاشكال بشوارع الجزائر ، و الهجرة الى لبنان و المغرب للزواج منهم هروبا من الموسطاشات الجزائريات"
+          },
+          "examples": [
+            {
+              "text": "لا للموسطاشات جزائريات و نعم للجمال الاوروبي الاشقر"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:موسطاشات",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

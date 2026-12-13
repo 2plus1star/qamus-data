@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-abn-mtea-kafr",
+  "rasm": "ابن متعة كافر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ابن متعة كافر",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "المستخدم hakdiheo492 رافضي كافر ابن متعة"
+          },
+          "examples": [
+            {
+              "text": "hakdiheo492: السلام عليكم\nمسلم: ما تروح تمص يا ابن المتعة؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ابن متعة كافر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

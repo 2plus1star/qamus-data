@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-shqshq",
+  "rasm": "شقشق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقْشَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jingle (keys; money)",
+            "deu": "klimpern (Schlüssel; Kleingeld)",
+            "fra": "faire du bruit avec des pièces en metal (clés; monnaie)"
+          }
+        }
+      ],
+      "ipa": "ʃaqʃaq",
+      "root": "ش ق ش ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقْشَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَقْشَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaqshaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-swmw-ealy",
+  "rasm": "سومو عالي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سومو عالي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالجزائرية تعني : قدره رفيع .\nالسُومْ من السُومَة و هي السعر أو الثمن بالجزائرية ."
+          },
+          "examples": [
+            {
+              "text": "سُومَكْ عَالِي خُويَا, خْيَارْ النَّاسْ = قدرك عال أخي الكريم, تشرفت ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سومو عالي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "arz-slf",
+  "rasm": "سلف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "borrowing"
+          },
+          "examples": [
+            {
+              "text": "السَّلَفْ تَلَفْ وِالرَّدّ خُصَارَة.",
+              "tr": {
+                "eng": "Borrowing is a loss and paying back is a loss."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "salaf",
+      "root": "س ل ف"
+    },
+    {
+      "form": "سَلَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ancestors"
+          }
+        }
+      ],
+      "ipa": "salaf",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س ل ف"
+    },
+    {
+      "form": "سَلِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lend; to borrow; to loan"
+          },
+          "examples": [
+            {
+              "text": "سَلِّفِتْنِي كِتَابْ جَمِيلْ.",
+              "tr": {
+                "eng": "She lent me an interesting book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sallif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ل ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَلِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِلْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "husband’s brother"
+          }
+        }
+      ],
+      "ipa": "silf",
+      "root": "س ل ف",
+      "noun": {
+        "plural": "سَلَايِفْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.salaf_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

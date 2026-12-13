@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-tryq-erb",
+  "rasm": "طريق عرب",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طريق عرب",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "طريق عرب..\nمنسوب للعرب..أي غير معبد ومزفت.."
+          },
+          "examples": [
+            {
+              "text": "مشيت في طريق عرب..\nالمثل من مدينة سطيف الجزائرية"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طريق عرب",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

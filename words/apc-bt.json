@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-bt",
+  "rasm": "بت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَتّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "see phrase"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَتّ",
+      "pos": "verb",
+      "root": "ب ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "take a decision",
+            "arb": "يأخذ قرار"
+          },
+          "examples": [
+            {
+              "text": "ما بصير هيك لازم الليلة يْبِت بالموضوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبِتّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بِتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

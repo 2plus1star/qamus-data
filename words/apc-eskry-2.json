@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "apc-eskry-2",
+  "rasm": "عسكري",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَسْكَرِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "military",
+            "deu": "militärisch",
+            "spa": "militar"
+          }
+        }
+      ],
+      "ipa": "ʕaskari",
+      "root": "ع س ك ر",
+      "noun": {
+        "plural": "عَسَاكِرْ"
+      }
+    },
+    {
+      "form": "عَسْكَرِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "army; soldiers",
+            "deu": "Heer; Soldaten",
+            "spa": "ejército; tropas"
+          }
+        }
+      ],
+      "ipa": "ʕaskari",
+      "pos_note": {
+        "eng": "unit noun"
+      },
+      "root": "ع س ك ر",
+      "noun": {
+        "plural": "عَسَاكِرْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.caskari_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

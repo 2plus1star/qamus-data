@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-qlm",
+  "rasm": "قلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "pen; pencil",
+            "arb": "قَلَم"
+          },
+          "note": {
+            "eng": "Source: بيت فجار"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَقْلَام، اِقْلَام"
+      }
+    },
+    {
+      "form": "قَلَّم",
+      "pos": "verb",
+      "root": "ق ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "prune; trim"
+          },
+          "examples": [
+            {
+              "text": "والله قَلَّملي الجوافة ومارضي يوخذ مصاري على تقليمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَلِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

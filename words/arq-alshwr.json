@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alshwr",
+  "rasm": "السحور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "السحور",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السْحور = السحر (سحر المشعوذين)\nاما السُحور (سُحور رمضان) =الصْحور بالمغربي"
+          },
+          "examples": [
+            {
+              "text": "فْ ليلة مْ لّيالي دْ رمضان، دْجْمَعنا عْلى طَّيْفور دْ صحور ،كنتذكرو كيفاش هْزْمْ موسى السْحور دْ السْحّارة دْ فرعون بواحْد للّفعى لّي بْلْعْت و كْلات السْحور دْيالوم كامْل .\n=في ليلة من ليالي رمضان ، اجتمعنا على مائدة السحور ،نتذكر كيف هزم موسى سحر سحرة فرعون بأفعى تبتلع و تأكل كل سحرهم ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:السحور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

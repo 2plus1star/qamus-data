@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-ktshf",
+  "rasm": "كتشف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْتَشَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to discover",
+            "deu": "entdecken",
+            "fra": "découvrir"
+          }
+        }
+      ],
+      "ipa": "ktaʃaf",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ك ش ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْتَشَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْتَشَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ktashaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

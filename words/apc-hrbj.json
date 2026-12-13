@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hrbj",
+  "rasm": "هربج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرْبَج",
+      "pos": "verb",
+      "root": "ه ر ب ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "burn; break out; be suffocatingly hot",
+            "arb": "يَشْتَعِل"
+          },
+          "note": {
+            "eng": "Metathesis"
+          },
+          "examples": [
+            {
+              "text": "هَرْبَجَت النّار وهَرْبَج الغاز والله سترنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرْبَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَرْبِج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَرْبِج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هربج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

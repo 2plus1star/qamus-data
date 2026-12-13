@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ntwma",
+  "rasm": "نتوما",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نتوما",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ضمير المخاطب للجمع المذكر و المؤنث و المثنى المذكر و المؤنث .\nنْتُومَا = أنتم / أنتن /أنتما ."
+          },
+          "examples": [
+            {
+              "text": "نْتُومَا صْحَابِي = أنتم أصدقائي.\nنْتُومَا صْحَابَاتِي = أنتن صديقاتي.\nنْتُومَا الزُّوجْ خَاوْتِي = أنتما الإثنان أَخَوَايَ.\nنْتُومَا الزُّوجْ خْوَاتَاتِي(خِيَّاتِي) = أنتما الإثنتان أُخْتَايَ ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نتوما",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

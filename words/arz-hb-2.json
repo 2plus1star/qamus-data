@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "arz-hb-2",
+  "rasm": "حب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to like; to love",
+            "deu": "mögen; lieben; gerne tun"
+          },
+          "examples": [
+            {
+              "text": "اِزَى عُزْتْ حَاجَة، أَحِبّ أَعْرَفْ!",
+              "tr": {
+                "eng": "If you needed something, I would like to know."
+              }
+            },
+            {
+              "text": "بِيْحِبّ يِشْرَبْ فِنْجَانْ أَهْوَة الصُّبْحْ.",
+              "tr": {
+                "eng": "He likes to drink a cup of coffee in the morning.",
+                "deu": "Er trinkt gerne eine Tasse Kaffee am Morgen."
+              }
+            },
+            {
+              "text": "حَبَّيتْ أَرَيَّحَكْ مِنْ المِشْوَارْ.",
+              "tr": {
+                "eng": "I wanted to save you the errand."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحِبّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grains",
+            "deu": "seeds"
+          }
+        }
+      ],
+      "ipa": "ħabb",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ح ب ب"
+    },
+    {
+      "form": "حَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to like; to love",
+            "deu": "mögen; lieben; gerne tun"
+          },
+          "examples": [
+            {
+              "text": "بِيْحِبّ الحَاجَة دِي مَوتْ.",
+              "tr": {
+                "eng": "He loves this thing very much.",
+                "deu": "Er liebt diese Sache über alle Maßen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.habb_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anth",
+  "rasm": "أنث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنَّث",
+      "pos": "verb",
+      "root": "ء ن ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "change sth (like a word) into feminine"
+          },
+          "examples": [
+            {
+              "text": "تضلكاش تأنِّث بالكلمات قدامه والله بينجن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنَّث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤنِّث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَنِّث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

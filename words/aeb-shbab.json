@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "aeb-shbab",
+  "rasm": "شباب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَبَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "youth; adolescents; young (men)",
+            "deu": "Jugend; Jugendliche; junge Männer",
+            "fra": "jeunesse; jeunes (hommes)"
+          }
+        }
+      ],
+      "ipa": "ʃabaːb",
+      "root": "ش ب ب"
+    },
+    {
+      "form": "شْبَابْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "pretty; nice",
+            "deu": "schön; hübsch",
+            "fra": "beau; joli"
+          }
+        }
+      ],
+      "ipa": "ʃbaːb",
+      "root": "ش ب ب",
+      "noun": {
+        "plural": "شِبَّانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shabaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-sbsb",
+  "rasm": "سبسب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبْسَب",
+      "pos": "verb",
+      "root": "س ب س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "curse at; swear at (repeatedly for a long time)"
+          },
+          "examples": [
+            {
+              "text": "ضله يسَبْسِب علي طول الطريق عاد والله ماعملتلوش شي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبْسَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَبْسِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَبْسِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سبسب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-ktab",
+  "rasm": "كتاب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتَّابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Vielschreiber; Kalligraph"
+          }
+        }
+      ],
+      "ipa": "kattaːb",
+      "root": "ك ت ب"
+    },
+    {
+      "form": "كْتَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "book; volume",
+            "deu": "Buch; Band",
+            "fra": "livre; tome"
+          }
+        }
+      ],
+      "ipa": "ktaːb",
+      "root": "ك ت ب",
+      "noun": {
+        "plural": "كْتُبْ"
+      }
+    },
+    {
+      "form": "كُتَّابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Koranic school",
+            "deu": "Koranschule",
+            "fra": "école coranique"
+          }
+        }
+      ],
+      "ipa": "kuttaːb",
+      "root": "ك ت ب",
+      "noun": {
+        "plural": "كْتَاتِبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 66 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 83, p. 85, p. 98, p. 141, p. 154, p. 157, p. 226, p. 229, p. 232, p. 251, p. 455, p. 465, p. 579sqq., p. 594 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 541 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kattaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

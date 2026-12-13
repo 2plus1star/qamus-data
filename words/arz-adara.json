@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-adara",
+  "rasm": "ادارة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِدَارَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "administration; office; management",
+            "deu": "Amt; Verwaltung"
+          },
+          "examples": [
+            {
+              "text": "بِيِشْتَغَلْ فِدَرْتْ اِجَّوَزَاتْ.",
+              "tr": {
+                "eng": "He works in the passport office.",
+                "deu": "Er arbeitet im Passamt."
+              }
+            },
+            {
+              "text": "المُلُوكْ دَولْ كَانُو بِيِتَّصِفُو بِالعَبْقَرِيَّة فِالتَّنْظِيمْ وِالاِدَارَة.",
+              "tr": {
+                "eng": "These kings were characterized by ingenuity in organization and management."
+              }
+            },
+            {
+              "text": "نِظَامْ التَّشْغِيلْ مَسْؤُولْ عَنْ اِدَرْتْ كُلّ مِكَوِّنَاتْ الكُمْبْيُتَرْ.",
+              "tr": {
+                "eng": "The operating system is responsible for the managing of all the components of the computer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "idaːrˤa",
+      "root": "د و ر",
+      "noun": {
+        "plural": "اِدَارَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.idaara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-nqs",
+  "rasm": "نقص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِقِص",
+      "pos": "verb",
+      "root": "ن ق ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "lack; be missing",
+            "arb": "يَنْقُص"
+          },
+          "examples": [
+            {
+              "text": "أي مبلغ بيِنْقَص عليك بالبضاعة ان شاء الله أنا بسدُّه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِقِص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْقَص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْقَص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَقَّص",
+      "pos": "verb",
+      "root": "ن ق ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "reduce; minimize (causative); put aside some food or items for someone",
+            "arb": "يُنْقِص"
+          },
+          "examples": [
+            {
+              "text": "مابدي أنقِّص عليهم شي. بكرة جاي رمضان وبعده العيد!"
+            },
+            {
+              "text": "ربنا الله طول عمره كريم وعمره ما نَقَّص علي شي أنا وأهلي"
+            },
+            {
+              "text": "نَقَّصتلها شوية عكوب مع لبن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَقِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَقِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نقص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

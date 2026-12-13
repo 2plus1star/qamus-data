@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "arz-drasa",
+  "rasm": "دراسة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِرَاسَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "studies; studying",
+            "deu": "Studium"
+          }
+        },
+        {
+          "def": {
+            "eng": "study; survey; research",
+            "deu": "Studie; Untersuchung"
+          },
+          "examples": [
+            {
+              "text": "عَمَلُو دْرَاسَة تَفْصِيلِي فِي المَرَضْ دَا.",
+              "tr": {
+                "eng": "They made a detailed study in this disease."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "diraːsa",
+      "root": "د ر س",
+      "noun": {
+        "plural": "دِرَسَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.diraasa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hntsh",
+  "rasm": "حنتش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَنْتَش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ح ن ت ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "gum",
+            "arb": "علكة"
+          },
+          "examples": [
+            {
+              "text": "معك حنتش ؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَنْتَش",
+      "pos": "verb",
+      "root": "ح ن ت ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep nagging; be too fussy and keep nagging; exploit sb asking for stuff that sb does not really need",
+            "arb": "يتذمَّر"
+          },
+          "examples": [
+            {
+              "text": "عشو بيحَنْتِش نفسي أفهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنْتَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَنْتِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَنْتِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حنتش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "arz-ghar",
+  "rasm": "غار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be jealous (of)"
+          },
+          "examples": [
+            {
+              "text": "بِتْغِيرْ مِنْ أُخْتَهَة.",
+              "tr": {
+                "eng": "She is jealous of her sister."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be jealous (about)"
+          },
+          "examples": [
+            {
+              "text": "بِيْغِيرْ عَلَة أُخْتُو.",
+              "tr": {
+                "eng": "She is jealous about his sister."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be ticklish"
+          }
+        }
+      ],
+      "ipa": "ɣaːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغِيرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go away; to disapear"
+          },
+          "examples": [
+            {
+              "text": "غُورْ مِنْ وِشِّي!",
+              "tr": {
+                "eng": "Get lost!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to go in deep"
+          }
+        }
+      ],
+      "ipa": "ɣaːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغُورْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

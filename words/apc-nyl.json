@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-nyl",
+  "rasm": "نيل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ن ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "Nile river",
+            "arb": "نيل"
+          },
+          "examples": [
+            {
+              "text": "المصريين عندهم النِّيل واحنا عندنا النِّيلة ههههه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَيْل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "defeat",
+            "arb": "هَزيمَة"
+          },
+          "examples": [
+            {
+              "text": "مين هذول اللي بيحاولوا النَّيل منكم؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَيَّل",
+      "pos": "verb",
+      "root": "ن ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "mess sth up",
+            "arb": "يُفْسِد الوضع"
+          },
+          "examples": [
+            {
+              "text": "ليش هيك أبوك معصِّب منك؟ شو نَيَّلت فهِّمني؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَيِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَيِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نيل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-ndm",
+  "rasm": "ندم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "regret",
+            "arb": "نَدَم"
+          },
+          "examples": [
+            {
+              "text": "شو بينفع النَّدم بعد كل هالسنين؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نِدِم",
+      "pos": "verb",
+      "root": "ن د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "regret",
+            "arb": "يَنْدَم"
+          },
+          "examples": [
+            {
+              "text": "اِنْدَم براحتك أهم شي يوم الاثنين تكون مرزوع قدامي عشان نخلص ونسلم الشغل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِدِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدَم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَدَّم",
+      "pos": "verb",
+      "root": "ن د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb regret (causative)"
+          },
+          "examples": [
+            {
+              "text": "لا تخليني أندمك عالساعة اللي فكرت تحكي معي فيها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَدِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَدِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ندم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

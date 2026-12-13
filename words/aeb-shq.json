@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "aeb-shq",
+  "rasm": "شق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to split",
+            "deu": "spalten; auftrennen",
+            "fra": "fendre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cross",
+            "deu": "überqueren",
+            "fra": "traverser"
+          }
+        }
+      ],
+      "ipa": "ʃaqq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشُقّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَقّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "crack",
+            "deu": "Riss; Ritze; Spalte",
+            "fra": "fente"
+          }
+        }
+      ],
+      "ipa": "ʃaqq",
+      "root": "ش ق ق",
+      "noun": {
+        "plural": "شْقُوقْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

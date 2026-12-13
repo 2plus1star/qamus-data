@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-thzr",
+  "rasm": "تحزر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَزَّر",
+      "pos": "verb",
+      "root": "ح ز ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "try to guess; suggest answers",
+            "arb": "يحاول أن يُخَمِّن؛ يقترح إِجابات"
+          },
+          "examples": [
+            {
+              "text": "أول ما سألته عن الموضوع صار يِتْحَزَّر وكأنه معهوش خبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَزَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَزَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَزَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحزر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

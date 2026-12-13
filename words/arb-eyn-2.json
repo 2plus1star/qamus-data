@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arb-eyn-2",
+  "rasm": "عين",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "eye",
+            "deu": "Auge"
+          }
+        }
+      ],
+      "ipa": "ʕajn",
+      "root": "ع ي ن",
+      "noun": {
+        "plural": "عُيُونْ"
+      }
+    },
+    {
+      "form": "عَيَّنَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to appoint (sb. to s.th.)",
+            "deu": "ernennen (j.n. zu)"
+          }
+        }
+      ],
+      "ipa": "ʕajjana",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيَّنَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَيِّنُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.cayn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

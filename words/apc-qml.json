@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-qml",
+  "rasm": "قمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَمِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "lice"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَمَّل",
+      "pos": "verb",
+      "root": "ق م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "have head lice"
+          },
+          "examples": [
+            {
+              "text": "اذا بتوكل بيض وبتغسلش ايديك شعرك بيقَمِّل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَمِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

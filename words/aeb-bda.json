@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "aeb-bda",
+  "rasm": "بدا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْدَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to start; to begin",
+            "deu": "anfangen; beginnen",
+            "fra": "commencer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be; to exist",
+            "deu": "sein; existieren; sich befinden",
+            "fra": "être; exister; se trouver"
+          }
+        }
+      ],
+      "ipa": "bdaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب د ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْدَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْدَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 69, p. 360sqq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bdaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

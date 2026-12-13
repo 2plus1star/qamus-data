@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "arz-sb",
+  "rasm": "صب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hit"
+          }
+        },
+        {
+          "def": {
+            "eng": "to affect"
+          },
+          "examples": [
+            {
+              "text": "سَرَطَانْ السَّدْيْ أَكْتَرْ السَّرْطَنَاتْ اِلِّي بِتْصِيبْ السِّتَّاتْ.",
+              "tr": {
+                "eng": "Breast cancer is the most common cancer affecting women."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصِيبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَايِبْ"
+        }
+      }
+    },
+    {
+      "form": "صَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pour",
+            "deu": "gießen"
+          },
+          "examples": [
+            {
+              "text": "يِسَهِّلْ اِسْتِخْدَامْ الأُمْعْ عَمَلِيِّءَ صَبّ السَّوَائِلْ فِالأَوَانِي.",
+              "tr": {
+                "eng": "Using a funnel makes it easy to pour liquids into containers."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to flow"
+          },
+          "examples": [
+            {
+              "text": "النِّيلْ بِيْصُبّ فِالبَحْرْ الأَبْيَضْ المُتَوَّسِطْ.",
+              "tr": {
+                "eng": "The Nile flows into the Mediterranean Sea."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصُبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

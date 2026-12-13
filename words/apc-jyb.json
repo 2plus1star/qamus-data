@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "apc-jyb",
+  "rasm": "جيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَيب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "bringing",
+            "arb": "إِحْضار"
+          },
+          "examples": [
+            {
+              "text": "تعبت من الجِيب الكثير والدفع"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "pocket",
+            "arb": "جَيْب"
+          },
+          "examples": [
+            {
+              "text": "إِذا عنك جِيوب خبي الملبسات فيهم"
+            },
+            {
+              "text": "ليش جْيابك ممزوعات هيك؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْيُوب، جْيَاب"
+      }
+    },
+    {
+      "form": "جَيَّب",
+      "pos": "verb",
+      "root": "ج ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb bring sth; make sb pick sb up from a place"
+          },
+          "examples": [
+            {
+              "text": "شو بيجَيِّبني عمك من آخر الدنيا هلا!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَيِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَيِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

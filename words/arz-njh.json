@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-njh",
+  "rasm": "نجح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِجِحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to succeed"
+          },
+          "examples": [
+            {
+              "text": "نِجِحْ بِوَصْطَة بَسّ.",
+              "tr": {
+                "eng": "He only succeeded by pulling strings."
+              }
+            },
+            {
+              "text": "اِزَى حَوِلْتْ تَانِي، مُمْكِنْ تِنْجَحْ.",
+              "tr": {
+                "eng": "If you try again, you may succeed."
+              }
+            },
+            {
+              "text": "نَجَحْ فِتَقْدِيمْ اِخْتِرَاعُو بَعْدْ سِنِينْ مِنْ اليَأْسْ وِالاِحْبَاطْ.",
+              "tr": {
+                "eng": "He managed to present his invention after many years of hopelessness and frustration."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nigiħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِجِحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْجَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nigih_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

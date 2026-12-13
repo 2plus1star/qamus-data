@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-qwsh",
+  "rasm": "قوش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَوَّش",
+      "pos": "verb",
+      "root": "ق و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "monopolize; take everything and not share it with others"
+          },
+          "examples": [
+            {
+              "text": "شو بدك تْقَوِّش عفلوس العيلة كلها؟"
+            },
+            {
+              "text": "قَوِّشلك على مصاريها كلها قبل ما تنتبه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَوَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَوِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَوِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قوش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

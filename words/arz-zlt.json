@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "arz-zlt",
+  "rasm": "زلط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَلَطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "gravel; pebbles"
+          },
+          "examples": [
+            {
+              "text": "حَتَّة لَوْ مَطَّرِءَ زَلَطْ لَازِمْ نُخْرُجْ.",
+              "tr": {
+                "eng": "Even if it rains cats and dogs, we have to go out."
+              }
+            },
+            {
+              "text": "حَبِيبَكْ يِبْلَعْلَكْ الزَّلَطْ وِعَدِّيوَكْ يِتْمَنَّالَكْ الغَلَطْ.",
+              "tr": {
+                "eng": "Your friend accepts your faults while your enemy wishes them for you."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zalatˤ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ز ل ط"
+    },
+    {
+      "form": "زَلَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to swallow; to gulp down"
+          }
+        }
+      ],
+      "ipa": "zalatˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَلَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُزْلُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zalat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-sn-2",
+  "rasm": "سن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِنّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "age",
+            "deu": "Alter"
+          },
+          "examples": [
+            {
+              "text": "دَخَلْ اِجَّمْعَة فْسِنّ مُبَكِّرَة.",
+              "tr": {
+                "eng": "He entered university at an early age."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sinn",
+      "root": "س ن ن"
+    },
+    {
+      "form": "سِنّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "tooth",
+            "deu": "Zahn"
+          },
+          "examples": [
+            {
+              "text": "الشِّكُلَاتَة بِتْسَوِّسْ السِّنَانْ.",
+              "tr": {
+                "eng": "Chocolate rots the teeth.",
+                "deu": "Schokolade lässt die Zähne verfaulen."
+              }
+            },
+            {
+              "text": "اِسْتِعْمَالْ الخَلّ فِالتَّخْسِيسْ غَلَطْ لِئَنّ شُرْبُو بِسْتِمْرَارْ خَطَرْ عَشَانْ الحَامِضْ مُمْكِنْ يِبَوَّاظْ المِعْدَة وِالأَسْنَانْ.",
+              "tr": {
+                "eng": "Using vinegar for weight loss is wrong, because drinking it constantly is wrong because the acid can damage the stomach and the teeth."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sinn",
+      "root": "س ن ن",
+      "noun": {
+        "plural": "سِنَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sinn_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

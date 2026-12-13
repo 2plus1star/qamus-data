@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-frth",
+  "rasm": "فرطح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْطَح",
+      "pos": "verb",
+      "root": "ف ر ط ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "flatten",
+            "arb": "يُسَطِّح"
+          },
+          "examples": [
+            {
+              "text": "حاول فَرْطِح الأرض بإِيدك لما تغرس البذرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرْطَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرْطِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرْطِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرطح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

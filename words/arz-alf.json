@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-alf",
+  "rasm": "الف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَلْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thousand",
+            "deu": "tausend"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَلَفْ أَلْفْ جْنَيهْ مِنْ البَنْكْ.",
+              "tr": {
+                "eng": "He borrowed a thousand pounds from the bank."
+              }
+            },
+            {
+              "text": "شَمَلِءَ ضَحَايَة العُنْفْ أَلَافْ مِنْ النُّشَطَة اليَسَرِيِّينْ.",
+              "tr": {
+                "eng": "The victims of the violence included thousands of left-wing activists."
+              }
+            },
+            {
+              "text": "حَجَرْ الصَّوَّانْ مِتْوَفَّرْ فِالطَّبِيعَة وِبْتُسْتَخْدَمْ مِنْ أَلَافْ السِّنِينْ الاِشْعَالْ النَّارْ.",
+              "tr": {
+                "eng": "Flint is a naturally occurring stone and has been used for thousands of years to kindle fire."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "alf",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ء ل ف",
+      "noun": {
+        "plural": "آَلَافْ"
+      }
+    },
+    {
+      "form": "اَلِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put together; to form"
+          }
+        },
+        {
+          "def": {
+            "eng": "to write"
+          },
+          "examples": [
+            {
+              "text": "أَتْزَكَّرْ مَوْئِفْ حَدَسْلِي مَعَة كُمِدْيَانْ مَعْرُوفْ اِخْتَارُو مُخْرِجْ لِدَورْ البُطُولَة فِمُسَلْسَلْ مِنْ تَأْلِيفِي.",
+              "tr": {
+                "eng": "I remember an incident that happened to me with a famous comedian whom a director had chosen for the lead role in a series I wrote."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "allif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَلِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِئَلِّفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِئَلِّفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.alf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

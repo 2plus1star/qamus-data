@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-mls",
+  "rasm": "ملس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِلِس",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "straight",
+            "arb": "ناعِم"
+          },
+          "examples": [
+            {
+              "text": "شعره مِلِس ما شاء الله"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "sweet-talk",
+            "arb": "يجامل ويتكلم كلام لين ومحبب لاذن المستمع"
+          },
+          "examples": [
+            {
+              "text": "هالزلمة لسانه مِلِس وقلبه نجس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَلَّس",
+      "pos": "verb",
+      "root": "م ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "straighten",
+            "arb": "نَعَّم"
+          },
+          "note": {
+            "eng": "for hair only"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَلِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَلِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

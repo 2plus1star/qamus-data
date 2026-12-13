@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aqtte",
+  "rasm": "اقتطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِقْتَطَع",
+      "pos": "verb",
+      "root": "ق ط ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "deduct; allocate; dedicate",
+            "arb": "يَقْتَطِع"
+          },
+          "examples": [
+            {
+              "text": "كل شهر بيِقْتِطعوا من راتبي 100 ليرة عشان الضمان الاجتماعي اللي الله يلعن أبوه للضمان اللي ماشفنا منه شي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِقْتَطَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْتِطِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْتِطِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اقتطع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

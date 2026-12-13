@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-zle",
+  "rasm": "زلع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَلَع",
+      "pos": "verb",
+      "root": "ز ل ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "vomit; get water from the well",
+            "arb": "يتقيأ؛ يحضر ماء من البئر"
+          },
+          "examples": [
+            {
+              "text": "حس بوجع في بطنه وبالليل صار يزلع"
+            },
+            {
+              "text": "روح اِزْلَعلنا شوية مي بدنا نبل ريقنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَلَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْلَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْلَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زلع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

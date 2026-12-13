@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghar",
+  "rasm": "غار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be jealous",
+            "deu": "eifersüchtig sein",
+            "fra": "être jaloux"
+          }
+        },
+        {
+          "def": {
+            "deu": "über j-s Ehre wachen"
+          }
+        }
+      ],
+      "ipa": "ɣaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغِيرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hole; pit; cave; tunnel (for animals)",
+            "deu": "Höhle; Grotte; Loch; Tunnel; Bau (von Tieren)",
+            "fra": "grotte; trou (d’un animal)"
+          }
+        }
+      ],
+      "ipa": "ɣaːrˤ",
+      "root": "غ و ر",
+      "noun": {
+        "plural": "غِيرَانْ"
+      }
+    },
+    {
+      "form": "غَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plunder; to loot; to despoil; to attack",
+            "deu": "plündern; berauben; attackieren",
+            "fra": "piller; spolier; attaquer"
+          }
+        }
+      ],
+      "ipa": "ɣaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغُورْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 47, p. 87, p. 358 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 47, p. 56, p. 87, p. 92, p. 127, p. 172, p. 501, p. 591, p. 593 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 357 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

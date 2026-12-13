@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-sthlk",
+  "rasm": "ستهلك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَهْلِكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to consume",
+            "deu": "konsumieren; verbrauchen",
+            "fra": "consommer"
+          }
+        }
+      ],
+      "ipa": "stahlik",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "ه ل ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَهْلِكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَهْلِكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.stahlik_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

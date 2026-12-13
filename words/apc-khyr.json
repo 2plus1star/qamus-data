@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "apc-khyr",
+  "rasm": "خير",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَيِّر",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "kind; good"
+          },
+          "examples": [
+            {
+              "text": "أبوك زلمة خَيِّروكل الناس بتحلف بحياته"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَير",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "خ ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "What!"
+          },
+          "examples": [
+            {
+              "text": "خِير! في شي؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَير",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "the good"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَيَّر",
+      "pos": "verb",
+      "root": "خ ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb choose; make sb select",
+            "arb": "يُخَيِّر"
+          },
+          "examples": [
+            {
+              "text": "صار بده يخَيِّرني بينه وبين أهلي وحرِد بس قلتله إِمي ماببيعها عشان أي حدا حتى لو أنت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَيَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَيِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَيِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خير",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-sab",
+  "rasm": "ساب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاب",
+      "pos": "verb",
+      "root": "س ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "leave; let; break up with sb"
+          },
+          "examples": [
+            {
+              "text": "خطيبته سابَتُه عالعيد عشان هيك هو متدَمِّر"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "leave; let; allow; take; break up with sb",
+            "arb": "يدع؛ يترُك؛ ينفصِل عن شخص"
+          },
+          "examples": [
+            {
+              "text": "خليته يسيب الجمعة عشان يلحق يجيب كنافة قبل مايسكروا لأنهم بسكروا يم بعد الأذان مباشرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسِيب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِيب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ساب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

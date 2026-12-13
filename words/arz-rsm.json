@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-rsm",
+  "rasm": "رسم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَسَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to draw; to sketch; to paint",
+            "deu": "zeichnen"
+          },
+          "examples": [
+            {
+              "text": "حَصَلْ بِنْهُمْ نَوعْ مِنْ الاِسْتِلْطَافْ وِالوِدّ وِالصَّدَاءَة وِرَسَمْهَة فِلُحَاتْ عَدِيدَة.",
+              "tr": {
+                "eng": "There developped some kind of sympathy, affection and friendship between them and he drew her in many pictures."
+              }
+            },
+            {
+              "text": "اِسْتَكْشِفْ الأُسْطُولْ الأَنْهَارْ وِالخُلْجَانْ وَأْتْ مَى رَسَمُو خَرِيطِءَ سَاحِلْ أَمْرِيكَة الجَنُبِيَّة.",
+              "tr": {
+                "eng": "The fleet explored rivers and bays when they were drawing the map of the coast of South America."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rasam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر س م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَسَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْسِمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَسْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "drawing; picture"
+          },
+          "examples": [
+            {
+              "text": "بِيِعْمِلْ المَرْكَزْ رُسُمَاتْ هَنْدَسِيَّة بِتْوَضَّحْ كُلّ التَّفَصِيلْ المِعْمَرِيَّة لِكُلّ الأَسَارْ.",
+              "tr": {
+                "eng": "The centre makes technical drawings showing all the architectural details of all monuments."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "graph"
+          },
+          "examples": [
+            {
+              "text": "دَا رَسْمْ بَيَانِي لِالسُّرْعَاتْ المَدَرِيَّة لِالنُّجُومْ المَرْئِيَّة.",
+              "tr": {
+                "eng": "This is a graph of the orbital velocities of the visible stars."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rasm",
+      "noun": {
+        "plural": "رُسُومَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rasam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

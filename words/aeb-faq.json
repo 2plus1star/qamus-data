@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "aeb-faq",
+  "rasm": "فاق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wake up; to awake",
+            "deu": "aufwachen; erwachen; sich vom Schlaf erheben",
+            "fra": "se réveiller; s'éveiller"
+          }
+        },
+        {
+          "def": {
+            "eng": "to realize sth.; to notice sth.",
+            "deu": "etw. erkennen/realsieren; auf etw. kommen; etw. bemerken",
+            "fra": "se rendre compte de qc.; s'apercevoir de qc."
+          }
+        }
+      ],
+      "ipa": "faːq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ي ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفِيقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.faaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

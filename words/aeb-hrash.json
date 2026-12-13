@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-hrash",
+  "rasm": "حراش",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْرَاشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become rough",
+            "deu": "uneben werden (Erde; Terrain); rau werden (Stoff; Rede; nicht von der Haut)",
+            "fra": "devenir raboteux; devenir rugueux; devenir rêche"
+          }
+        }
+      ],
+      "ipa": "ħrˤaːʃ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ح ر ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْرَاشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرَاشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hraash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

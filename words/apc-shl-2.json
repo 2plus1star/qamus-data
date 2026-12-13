@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-shl-2",
+  "rasm": "سهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَهِل",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "easy",
+            "arb": "سَهْل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سَهِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "plain",
+            "arb": "سَهْل"
+          },
+          "examples": [
+            {
+              "text": "مهوِّد عالسَّهِل شوي تيجي معي؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سْهُول"
+      }
+    },
+    {
+      "form": "سَهَّل",
+      "pos": "verb",
+      "root": "س ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "facilitate; make things easier",
+            "arb": "يُسَهِّل"
+          },
+          "examples": [
+            {
+              "text": "اطلع عحوّارة باجي باخدك. هيك بتسهِّل علي كتير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَهِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَهِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

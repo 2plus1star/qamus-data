@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-atshrh",
+  "rasm": "اتشرح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْشَرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be explained"
+          },
+          "examples": [
+            {
+              "text": "المُشْكِلَة دِي تْشَرَرَحِءَ فِكِتَابُو.",
+              "tr": {
+                "eng": "The problem was described in his book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʃarˤaħ",
+      "root": "ش ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْشَرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشِرِحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "اِتْشَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be sliced; to be cut into slices"
+          }
+        }
+      ],
+      "ipa": "itʃarˤrˤaħ",
+      "root": "ش ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْشَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَرَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsharah_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

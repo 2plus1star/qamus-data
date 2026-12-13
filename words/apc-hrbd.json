@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hrbd",
+  "rasm": "هربد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرْبَد",
+      "pos": "verb",
+      "root": "ه ر ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "kill sb and hide the body; burn"
+          },
+          "examples": [
+            {
+              "text": "هَرْبَدت الدنيا الله يجيرنا من عذاب جهنم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرْبَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَرْبِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَرْبِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هربد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

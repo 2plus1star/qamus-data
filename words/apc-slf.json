@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "apc-slf",
+  "rasm": "سلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلَف",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "س ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "in advance",
+            "arb": "مُقَدَّماً"
+          },
+          "examples": [
+            {
+              "text": "شكراً سَلَف"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَلَف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "borrowed money",
+            "arb": "المال المُقْتَرَض"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سِلِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "brother in-law"
+          },
+          "examples": [
+            {
+              "text": "سِلْفي الصغير محترم كثير"
+            },
+            {
+              "text": "سْلافي ولا حدا فيهم متعلم. كل واحد فيهم فاتح مصلحة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سَلَايِف، سْلَاف"
+      }
+    },
+    {
+      "form": "سَلَّف",
+      "pos": "verb",
+      "root": "س ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "lend; loan",
+            "arb": "يُقْرِض؛ يُسَلِّف"
+          },
+          "examples": [
+            {
+              "text": "ياخي سَلِّفني 20 شيكل بردِّلك اياهن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

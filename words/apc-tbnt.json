@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tbnt",
+  "rasm": "تبنت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَنَّت",
+      "pos": "verb",
+      "root": "ب ن ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "be celibate; refrain from marriage; act like girls",
+            "arb": "تمتنع عن الزَواج؛ يتصرف كالبنات"
+          },
+          "note": {
+            "eng": "females only"
+          },
+          "examples": [
+            {
+              "text": "أنا بعرف انها تبَنَّتَت وماتجوزت هذاك اليوم شفتها قاعدة عند دار اهلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَنَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَنَّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَنَّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبنت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

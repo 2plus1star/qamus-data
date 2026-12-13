@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qmaqm",
+  "rasm": "قماقم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قماقم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تستعمل لوصف الأثرياء و أصحاب النفوذ .\nعلى الأغلب من التركية (العثمانية) : kaymakam . (الرسم العثماني : قائم مقام) و هي رتبة عسكرية رفيعة .\nالمفرد : قَمْقُومْ أو قَمْقَامْ ."
+          },
+          "examples": [
+            {
+              "text": "يَقْرَا فْلِيكُولْ تَاعْ القْمَاقَمْ = يدرس في مدرسة الأثرياء ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قماقم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

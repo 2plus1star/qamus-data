@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anmet",
+  "rasm": "انمعط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْمَعَط",
+      "pos": "verb",
+      "root": "م ع ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be plucked out (the feather of the chicken); be removed (facial/body hair)"
+          },
+          "examples": [
+            {
+              "text": "لسه ضايل جاجتين ما اِنْمَعَطنش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْمَعَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْمِعِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْمِعِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انمعط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

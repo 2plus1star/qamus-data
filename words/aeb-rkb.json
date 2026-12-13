@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "aeb-rkb",
+  "rasm": "ركب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to assemble sth.; to mount sth.",
+            "deu": "etw. zusammenbauen; etw. montieren",
+            "fra": "assembler qc.; monter qc."
+          }
+        },
+        {
+          "def": {
+            "eng": "to let sb. get in/on (e.g. a car; a bus)",
+            "deu": "j-n einsteigen/aufsteigen lassen",
+            "fra": "faire monter qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to pin (sth.) on sb.",
+            "deu": "j-m (etw.) anhängen",
+            "fra": "mettre (qc.) sur le dos de qn."
+          }
+        }
+      ],
+      "ipa": "rakkib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَكِّبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رْكِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to mount; to get in; to get on; to ascend",
+            "deu": "aufsteigen; einsteigen; besteigen",
+            "fra": "monter; enfourcher"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be put on (e.g. handcuffs)",
+            "deu": "angelegt werden (z.B. Handschellen)",
+            "fra": "être mis (par ex. menottes)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to profit from",
+            "deu": "profitieren von",
+            "fra": "profiter de"
+          }
+        }
+      ],
+      "ipa": "rkib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْكِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rakkib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

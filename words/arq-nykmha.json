@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nykmha",
+  "rasm": "نيكمها",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نيكمها",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يقولها الجزائريون كثيرا فكما ترى نحن نعيش فالنيك منذ الازل لذا نيكمها"
+          },
+          "examples": [
+            {
+              "text": "دومر : نيكمها\nترجمة : تعبت من الحياة في هذه البلاد لا ماء لا اوكسيجين الغابات تحترق الناس تموت نيكمها"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نيكمها",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

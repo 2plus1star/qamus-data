@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-athkm",
+  "rasm": "اتحكم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْحَكَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be convicted"
+          },
+          "examples": [
+            {
+              "text": "اِتْحَكَمْ عَلَيهْ بِالسِّجْنْ المُؤَبَّدْ.",
+              "tr": {
+                "eng": "He was sentenced to life imprisonment.."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itħakam",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْحَكَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَكَمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ithakam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

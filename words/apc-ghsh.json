@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-ghsh",
+  "rasm": "غش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غُشّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "cheating"
+          },
+          "examples": [
+            {
+              "text": "هاد اسمه غُش وكذب حرام تضحك عالعالم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَشّ",
+      "pos": "verb",
+      "root": "غ ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "cheat; deceive",
+            "arb": "يَغُش؛ يَخْدَع"
+          },
+          "examples": [
+            {
+              "text": "قطوه بيغُش بالامتحان"
+            },
+            {
+              "text": "أنت هيك غَشِّيتنا لما تبيعلنا شي والبضاعة اللي توصلنا شي ثاني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغُشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غُشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

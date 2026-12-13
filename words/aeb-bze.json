@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-bze",
+  "rasm": "بظع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَظَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spill",
+            "deu": "ein Gefäß aus-/umkippen; sodass der Inhalt sich ausbreitet (Flüssigkeiten; Brei; Körner); verschütten; vergießen",
+            "fra": "renverser; répandre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to ejaculate",
+            "deu": "ejakulieren",
+            "fra": "éjaculer"
+          }
+        }
+      ],
+      "ipa": "baðˤðˤaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ز ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَظَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَظَّعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bazzac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

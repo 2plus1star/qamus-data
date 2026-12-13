@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mqar",
+  "rasm": "مقار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مقار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية من جذر أمازيغي تعني : على الأقل ."
+          },
+          "examples": [
+            {
+              "text": "مَرَة عْلَى مَرَة عَيَّطْ, مَقَّارْ نَسَمْعُو صُوتَكْ = هاتفنا أحيانا, على الأقل لنسمع صوتك ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مقار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

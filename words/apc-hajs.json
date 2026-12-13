@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-hajs",
+  "rasm": "هاجس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاجِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ج س",
+      "senses": [
+        {
+          "def": {
+            "eng": "troubling idea; unsettling thought"
+          },
+          "examples": [
+            {
+              "text": "هاي الهَواجِس كلها براسك فش شي حقيقي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "هَوَاجِس"
+      }
+    },
+    {
+      "form": "هَاجَس",
+      "pos": "verb",
+      "root": "ه ج س",
+      "senses": [
+        {
+          "def": {
+            "eng": "panic; be scared"
+          },
+          "examples": [
+            {
+              "text": "كل ما أطلب منه صورته بيصير بيهاجِس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاجَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَاجِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَاجِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هاجس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-ghsl",
+  "rasm": "غسل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غُسُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "Ghusl (full body Islamic purification)",
+            "arb": "الاغتسال من الحدث الأكبر"
+          },
+          "examples": [
+            {
+              "text": "اليوم الواعظة علَّمتنا كيف نعمل الغُسُل بالطريقة الصحيحة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَسَل",
+      "pos": "verb",
+      "root": "غ س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wash",
+            "arb": "يَغْسِل"
+          },
+          "examples": [
+            {
+              "text": "اِغْسِل المناشف والمماسح ونشفهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَسَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْسِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْسِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَسَّل",
+      "pos": "verb",
+      "root": "غ س ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "wash",
+            "arb": "يَغْسِل"
+          },
+          "examples": [
+            {
+              "text": "غَسِّل ايديك مليح من الشحبار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَسَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَسِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَسِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غسل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

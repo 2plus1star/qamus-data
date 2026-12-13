@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-rkh-2",
+  "rasm": "ركح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْكَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get calm",
+            "deu": "ruhig werden; sich beruhigen",
+            "fra": "se calmer; devenir calme"
+          }
+        },
+        {
+          "def": {
+            "eng": "to beat",
+            "deu": "schlagen",
+            "fra": "frapper; battre"
+          }
+        }
+      ],
+      "ipa": "rkaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْكَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rkah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

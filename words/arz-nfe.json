@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-nfe",
+  "rasm": "نفع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be useful (for); to be good (for)",
+            "deu": "nützen; jem. nützen; taugen"
+          },
+          "examples": [
+            {
+              "text": "دِي كِمِّيَّة جَمِيلَة تِنْفَعْ طَبْخَة طِعْمَة.",
+              "tr": {
+                "eng": "This is a nice quantity just right for a tasty meal."
+              }
+            },
+            {
+              "text": "البِدِنْجَانْ دَى مَيِنْفَعْشْ تِتْأَوَّرْ",
+              "tr": {
+                "eng": "This egg-plant can not be hollowed out."
+              }
+            },
+            {
+              "text": "مَيِنْفَعْشْ يِتْعِمِلْ مَهْرَجَانْ لِالطَّمَاطِمْ فِبَلَدْ مِشْ بِتِنْتِجْ طَمَاطِمْ.",
+              "tr": {
+                "eng": "It does not make sense that a tomato festival is made in a country which doies not produce tomatoes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nafaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "نَافِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nafac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alnkah",
+  "rasm": "النكاح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "النكاح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "النكاح في اللغة العربية وتحديداً في لهجة السعودية هي تعني الزواج بصفه رسميه\nاما في المغرب العربي هي تعني (الممارسة الجنسية) فقط"
+          },
+          "examples": [
+            {
+              "text": "مثال على اللهجة السعودية : هل كتبتم عقد النكاح !؟ = يعني هل كتبتم عقد زواجكم ؟\nمثال اخر على طريقه السعودية , الحمدلله اليوم تم عقد نكاحي , الحمدلله اليوم تم زواجي رسمي\nمثال على الطريقه المغاربيه : سوف انكحك , يعني سوف امارس الممارسة الجنسية معك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:النكاح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

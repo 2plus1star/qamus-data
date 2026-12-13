@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-ealj-2",
+  "rasm": "عالج",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَالَجَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to treat",
+            "deu": "heilen; behandeln"
+          }
+        }
+      ],
+      "ipa": "ʕaːladʒa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع ل ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَالَجَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَالِجُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.caaladja_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

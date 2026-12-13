@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-mala",
+  "rasm": "مالا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَالَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "(now) then; so; therefore; even; certainly; what else; well (then)?",
+            "deu": "(nun) also; folglich; doch; denn; (nun) erst gar; natürlich; was denn sonst; also dann?",
+            "fra": "(et) alors; (et) donc; ainsi; eh alors; eh/mais bien sûr; et/mais évidemment; et comment donc; mais ça ne fait pas question; alors?"
+          }
+        }
+      ],
+      "ipa": "maːla",
+      "root": "م ء ل"
+    },
+    {
+      "form": "مَّالَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "well; What else?",
+            "deu": "na gut; also gut; (dann)...also; Was (denn) sonst?",
+            "fra": "bon; alors; Quoi d’autre?"
+          }
+        }
+      ],
+      "ipa": "mmaːla",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ء م ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 680sq. (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

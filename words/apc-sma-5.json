@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-sma-5",
+  "rasm": "سمى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to call sb.; to name sb.",
+            "deu": "j-n nennen; j-n- bezeichnen als",
+            "spa": "llamar; nombrar (algo o a alguien con el nombre de)"
+          }
+        }
+      ],
+      "ipa": "samma",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س م ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَمِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000847",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

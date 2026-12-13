@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tswf",
+  "rasm": "تصوف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْصَوَّف",
+      "pos": "verb",
+      "root": "ص و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "become Sufi",
+            "arb": "يعتنق الفكر الصوفي"
+          },
+          "examples": [
+            {
+              "text": "لاتكون ناوي تِتْصَوَّف يا هامل؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْصَوَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَوَّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْصَوَّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تصوف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

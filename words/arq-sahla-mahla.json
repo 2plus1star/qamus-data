@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-sahla-mahla",
+  "rasm": "ساهلة ماهلة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ساهلة ماهلة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تستعمل للتهوين من صعوبة الشيء و التأكيد على أن الأمور أسهل مما يُتوقّع ."
+          },
+          "examples": [
+            {
+              "text": "A : رَانِي مَزْرُوبْ مِي مَاكَانْشْ الطُونُوبِيلْ بَاشْ نُوصَلْ فَالوَقْتْ .\nB : سَاهلَة مَاهْلَة ! أَنَا نْوَصّْلَكْ\nA : إنني مستعجل لكن السيارة غير متوفرة حتى أصل في الموعد .\nB : بسيطة , أنا سأقلّك بسيارتي ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ساهلة ماهلة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

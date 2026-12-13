@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-kbra",
+  "rasm": "كبرى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبْرَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lift up the front tire (of a bicycle); to pop a wheelie",
+            "deu": "vorne hochziehen (ein Fahrrad)",
+            "fra": "cabrer (un vélo)"
+          }
+        }
+      ],
+      "ipa": "kabrˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبْرَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَبْرِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kabra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

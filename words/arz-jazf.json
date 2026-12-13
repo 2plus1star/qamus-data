@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-jazf",
+  "rasm": "جازف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَازِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take chances; to act blindly"
+          }
+        }
+      ],
+      "ipa": "gaːzif",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ج ز ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَازِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَازِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gaazif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

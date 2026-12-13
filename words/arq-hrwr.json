@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hrwr",
+  "rasm": "حرور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حرور",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني : التوابل و البهارات خصوصا الحريفة كالفلفل الاسود و الفلف الاحمر اللاذع .\nمرادف اخر شائع في الدارجة الجزائرية : عْقَاقَرْ ."
+          },
+          "examples": [
+            {
+              "text": "المَاكْلَة بْلَا حْرُورْ سَامْطَة = الأكل بدون توابل عديم النكهة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حرور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

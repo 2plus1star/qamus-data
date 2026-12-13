@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-qwl",
+  "rasm": "قول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَول",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "saying; opinion",
+            "arb": "قَوْل؛ رأي"
+          },
+          "examples": [
+            {
+              "text": "شو قُوْلك أنت؟"
+            },
+            {
+              "text": "كثرت الأَقاوِيل إِنهم ناوين يتملكوا بجنين أرض كبيرة جنب الأحراش"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَقْوَال، أَقَاوِيل"
+      }
+    },
+    {
+      "form": "قَوَّل",
+      "pos": "verb",
+      "root": "ق و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb say; make sb confess (causative)",
+            "arb": "يجعل شخص يقول شيئا؛ يجبر شخص على الإِعتراق"
+          },
+          "examples": [
+            {
+              "text": "لا تقوِّلني كلام أنا ما قلته رجاء"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقُوِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَوِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

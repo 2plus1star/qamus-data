@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-shwq",
+  "rasm": "شوق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَوق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "longing for; the feeling of missing sb",
+            "arb": "شَوْق"
+          },
+          "examples": [
+            {
+              "text": "الشُّوق ذابحني عشان هيك اجيت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَوَّق",
+      "pos": "verb",
+      "root": "ش و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "ignite the feeling of longing in the person",
+            "arb": "يُشَوِّق"
+          },
+          "examples": [
+            {
+              "text": "شَوِّقنا أكثر كثير متحمسين نشوفه بس يخلص"
+            },
+            {
+              "text": "شَوَّقتني أشوفه لعمران بعد كل هالسنين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَوَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَوِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَوِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شوق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

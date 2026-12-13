@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bly",
+  "rasm": "بلي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِلِي",
+      "pos": "verb",
+      "root": "ب ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "get old; age",
+            "arb": "يَقْدَم"
+          },
+          "examples": [
+            {
+              "text": "شو تتوقع لما تترك ثوب ل 10 سنين بدكاش اياه يِبْلَى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِلِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْلَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

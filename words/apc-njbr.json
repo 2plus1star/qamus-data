@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-njbr",
+  "rasm": "نجبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْجَبَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be forced",
+            "deu": "gezwungen werden",
+            "spa": "ser obligado a; verse obligado a"
+          }
+        }
+      ],
+      "ipa": "nʒabar",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "ج ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْجَبَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْجِبِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nzhabar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

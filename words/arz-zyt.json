@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-zyt",
+  "rasm": "زيت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَيِّتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to oil"
+          }
+        }
+      ],
+      "ipa": "zajjit",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَيِّتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزَيِّتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَيتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "oil",
+            "deu": "Öl"
+          },
+          "examples": [
+            {
+              "text": "العَسْكَرْ الرُّمَانْ مَبَؤُوشْ يَخْدُو أُجُورْ نَقْدِيَّة لَاكِنْ أُجُورْ عِنِيَّة عَلَة شَكْلْ أَمْحْ وِزَيتْ وِنِبِيتْ وِمَلْحْ.",
+              "tr": {
+                "eng": "The Roman soldiers did no longer get cash wages, but were paid in-kind in form of wheat, oil, sorghum and salt."
+              }
+            },
+            {
+              "text": "العُصْفُرْ هُوَّة نَبَاتْ بِيِشْبَهْ الشَّوكْ وِبِيِتْزِرِعْ لِالزِّيُوتْ النَّبَتِيَّة.",
+              "tr": {
+                "eng": "Safflower is a thorn-like plant that is cultivated for vegetable oils."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zeːt",
+      "root": "ز ي ت",
+      "noun": {
+        "plural": "زِيُوتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zayyit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

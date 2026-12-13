@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "arb-saq-2",
+  "rasm": "ساق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drive",
+            "deu": "fahren; chauffieren"
+          }
+        }
+      ],
+      "ipa": "saːq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س و ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسُوقُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَاقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shank; thigh; leg",
+            "deu": "Schenkel; Bein"
+          }
+        },
+        {
+          "def": {
+            "eng": "trunk; stem; stalk",
+            "deu": "Stamm; Stiel; Stengel"
+          }
+        }
+      ],
+      "ipa": "saːq",
+      "root": "س ي ق",
+      "noun": {
+        "plural": "سِيقَانْ"
+      }
+    },
+    {
+      "form": "سَاقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to f."
+          }
+        },
+        {
+          "def": {
+            "eng": "to shank; to thigh; to leg (also geom.); to side ( geom.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "trunk (of a tree)"
+          }
+        },
+        {
+          "def": {
+            "eng": "stem; stalk (of plants)"
+          }
+        }
+      ],
+      "ipa": "saːqa",
+      "root": "س و ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

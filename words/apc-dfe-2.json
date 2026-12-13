@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "apc-dfe-2",
+  "rasm": "دفع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen; bezahlen",
+            "spa": "pagar"
+          }
+        }
+      ],
+      "ipa": "dafaʕ",
+      "root": "د ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.dafac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

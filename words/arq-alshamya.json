@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alshamya",
+  "rasm": "الشامية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الشامية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشامية أو الشامية أو قلب اللوز هي حلوى جزائرية، وهي واحدة من أكثر الحلويات شعبية في البلاد. يستهلك على نطاق واسع في سهرات شهر رمضان المبارك مع الشاي بالنعناع أو الشاي الأسود بالقرنفل أو القهوة."
+          },
+          "examples": [
+            {
+              "text": "يأكل الجزائرين في رمضان الشامية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الشامية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

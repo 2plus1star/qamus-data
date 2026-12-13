@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-jawb",
+  "rasm": "جاوب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاوِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to answer",
+            "deu": "antworten",
+            "fra": "répondre"
+          }
+        }
+      ],
+      "ipa": "ʒaːwib",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ج و ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاوِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجَاوِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 380 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhaawib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

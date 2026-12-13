@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "slug": "apc-hdhr",
+  "rasm": "حذر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَذَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "caution"
+          }
+        }
+      ]
+    },
+    {
+      "form": "حَذِر",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cautious; careful"
+          },
+          "examples": [
+            {
+              "text": "خليك حَذِر معها وأوعك تعطيها سرك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَذَّر",
+      "pos": "verb",
+      "root": "ح ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "warn"
+          },
+          "examples": [
+            {
+              "text": "ياما حَذَّرته منهم ومن خبثنتهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَذَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَذِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَذِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حِذِر",
+      "pos": "verb",
+      "root": "ح ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "beware; watch out"
+          },
+          "examples": [
+            {
+              "text": "تخليهوش يأمنلهم مثل الأهبل. لازم يِحْذَر وهو بيتعامل معهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِذِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْذَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْذَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حذر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-kne",
+  "rasm": "كنع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَنَّع",
+      "pos": "verb",
+      "root": "ك ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "heap; stack sth"
+          },
+          "examples": [
+            {
+              "text": "كَنِّع كل أواعيك مع بعض عشان أحطهم بالغسالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَنَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَنِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَنِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كنع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

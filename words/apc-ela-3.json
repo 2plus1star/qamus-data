@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ela-3",
+  "rasm": "على",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَّى",
+      "pos": "verb",
+      "root": "ع ل و",
+      "senses": [
+        {
+          "def": {
+            "eng": "elevate; raise",
+            "arb": "يَرْفَع"
+          },
+          "examples": [
+            {
+              "text": "الله يعَلِّي شانك ومقدارك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَلِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَلِّي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَلَى",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ع ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "on",
+            "arb": "على"
+          },
+          "examples": [
+            {
+              "text": "هات لك هالسبق من على التخت"
+            },
+            {
+              "text": "خَطْرة دخلت علينا بسة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:على",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

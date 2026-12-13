@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-skt",
+  "rasm": "سكت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِكِتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be silent",
+            "deu": "schweigen"
+          },
+          "examples": [
+            {
+              "text": "مِشْ حَسْكُتْ عَلَة كِدَة أَبَدَنْ، كُلّ شَيئْ لُوهْ حُدُودْ.",
+              "tr": {
+                "eng": "I will not stay quiet to this, everything has its limits."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sikit",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ك ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِكِتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْكُتْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "سَاكِتْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sikit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

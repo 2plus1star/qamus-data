@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-asthq",
+  "rasm": "استحق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَحَقّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be entitled (to)",
+            "deu": "Recht haben auf"
+          },
+          "examples": [
+            {
+              "text": "اِنْتَة تِسْتَحَأّ كُلّ خَيرْ.",
+              "tr": {
+                "eng": "You deserve all the best."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaħaʔʔ",
+      "root": "ح ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَحَقّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَحَقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istahaqq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

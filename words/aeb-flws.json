@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "aeb-flws",
+  "rasm": "فلوس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَلُّوسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "chick",
+            "deu": "Küken (1. Stadium)",
+            "fra": "poussin"
+          }
+        }
+      ],
+      "ipa": "falluːs",
+      "root": "ف ل س",
+      "noun": {
+        "plural": "فْلَالِسْ"
+      }
+    },
+    {
+      "form": "فْلُوسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "money",
+            "deu": "Geld",
+            "fra": "monnaie; argent"
+          }
+        }
+      ],
+      "ipa": "fluːs",
+      "pos_note": {
+        "eng": "plural noun"
+      },
+      "root": "ف ل س"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 543, p. 596 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 461, p. 490 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.falluus_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

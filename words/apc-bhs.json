@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bhs",
+  "rasm": "بحص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحَص",
+      "pos": "verb",
+      "root": "ب ح ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "writhe in pain",
+            "arb": "يتلوَّى من الألم"
+          },
+          "examples": [
+            {
+              "text": "والله ومابزل عليك يبقى يِبْحَص مْباحَصِة من الوجع ومايعرفش ينام ولا ينيمنا بالأشهر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْحَص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْحَص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بحص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

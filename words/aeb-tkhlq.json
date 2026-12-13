@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-tkhlq",
+  "rasm": "تخلق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَخْلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be created; to be born",
+            "deu": "erschaffen werden; geboren werden",
+            "fra": "être créé; être né"
+          }
+        }
+      ],
+      "ipa": "taxlaq",
+      "root": "خ ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَخْلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْخْلَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 365 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taxlaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

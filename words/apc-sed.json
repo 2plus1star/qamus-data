@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "apc-sed",
+  "rasm": "سعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَعَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "س ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "Saad",
+            "arb": "سَعَد"
+          },
+          "examples": [
+            {
+              "text": "سَعَد ما انعمى! سَعَد شاف داركم العفشة وارتمى!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَعَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "good luck; felicity; happines"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سِعِد",
+      "pos": "verb",
+      "root": "س ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "be happy; be glad"
+          },
+          "examples": [
+            {
+              "text": "إذا الأخت الكبيرة بتِسْعَد بجيزتها. الأخوات الباقيات بيسعدن."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِعِد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْعَد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْعَد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

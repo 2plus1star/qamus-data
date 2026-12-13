@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "slug": "arz-abn",
+  "rasm": "ابن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "son",
+            "deu": "Sohn"
+          },
+          "examples": [
+            {
+              "text": "أَتَلُو اِبْنُو الكِبِرْ وِخَمَسْ خَدَّمِينْ كَانُو بِيْخْدِمُو.",
+              "tr": {
+                "eng": "They killed his eldest son and five servants who served him."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ibn",
+      "root": "ب ن ي",
+      "noun": {
+        "plural": "اَبْنَاءْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ibn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

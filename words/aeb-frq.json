@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "aeb-frq",
+  "rasm": "فرق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "difference",
+            "deu": "Unterschied",
+            "fra": "différence"
+          }
+        }
+      ],
+      "ipa": "farq",
+      "root": "ف ر ق"
+    },
+    {
+      "form": "فَرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "visit paid to the family of a deceased on the 3rd; 6th and 9th day after his/her death (obsolete custom)",
+            "deu": "Besuch; den man am 3.; 6.; und 9. Tag nach einem Todesfall der leidtragenden Familie abstattete (obsoleter Brauch)",
+            "fra": "visite faite à la famille d'un mort au troisième; au sixième; puis au neuvième jour après le décès (coutume obsolète)"
+          }
+        }
+      ],
+      "ipa": "farq",
+      "root": "ف ر ق",
+      "noun": {
+        "plural": "فْرُوقَاتْ"
+      }
+    },
+    {
+      "form": "فَرِّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to distribute; to give out; to hand out; to share out",
+            "deu": "verteilen; austeilen",
+            "fra": "distribuer; partager"
+          }
+        },
+        {
+          "def": {
+            "eng": "to distinguish between; to differentiate between; to tell the difference between",
+            "deu": "unterscheiden zwischen",
+            "fra": "distinguer entre"
+          }
+        }
+      ],
+      "ipa": "farriq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرِّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرِّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to distinguish between",
+            "deu": "unterscheiden zwischen",
+            "fra": "distinguer entre"
+          }
+        }
+      ],
+      "ipa": "frˤaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْرَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 451 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

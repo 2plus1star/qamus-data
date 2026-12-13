@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-qsa-2",
+  "rasm": "قسى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِسِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be harsh (to); to be cruel (to)"
+          }
+        }
+      ],
+      "ipa": "ʔisi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِسِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْسَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "قاسِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qisi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

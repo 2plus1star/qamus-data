@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-wze-2",
+  "rasm": "وزع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَزَّعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to distribute",
+            "deu": "verteilen"
+          }
+        }
+      ],
+      "ipa": "wazzaʕa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ز ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَزَّعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوَزِّعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.wazzaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

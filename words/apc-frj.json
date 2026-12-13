@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-frj",
+  "rasm": "فرج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "alleviation"
+          },
+          "examples": [
+            {
+              "text": "بستنى بفَرَج ربنا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَرَّج",
+      "pos": "verb",
+      "root": "ف ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "alleviate; dispel; release; show; make sb see",
+            "arb": "يُخَفِّف؛ يُري"
+          },
+          "examples": [
+            {
+              "text": "الله يفَرِّجها عليك يارب"
+            },
+            {
+              "text": "يخرب بيتك فَرَّجت الناس علينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرِّج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرِّج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

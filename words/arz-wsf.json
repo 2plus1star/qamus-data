@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-wsf",
+  "rasm": "وصف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to describe",
+            "deu": "beschreiben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to prescribe",
+            "deu": "verschreiben"
+          }
+        }
+      ],
+      "ipa": "wasˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْصِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَصْفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "description",
+            "deu": "Beschreibung"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة مِحْتَجِينْ لِوَصْفْ مِفَصَّلْ.",
+              "tr": {
+                "eng": "They need a detailed description."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "characteristics; qualities",
+            "deu": "Eigenschaften"
+          }
+        }
+      ],
+      "ipa": "wasˤf",
+      "root": "و ص ف",
+      "noun": {
+        "plural": "اَوْصَافْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wasaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

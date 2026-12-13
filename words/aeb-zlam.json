@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-zlam",
+  "rasm": "ظلام",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْلَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get dark; to become dark",
+            "deu": "dunkel werden; finster werden",
+            "fra": "devenir sombre"
+          }
+        }
+      ],
+      "ipa": "ðˤlaːm",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ظ ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْلَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِظْلَامْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظْلَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "darkness",
+            "deu": "Dunkelheit; Finsternis",
+            "fra": "obscurité; ténèbres"
+          }
+        }
+      ],
+      "ipa": "ðˤlaːm",
+      "root": "ظ ل م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 396 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 522 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhlaam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

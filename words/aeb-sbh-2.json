@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-sbh-2",
+  "rasm": "صبح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَبِّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stay up late",
+            "deu": "bis spät aufbleiben; die Nacht durchmachen",
+            "fra": "veiller tard"
+          }
+        }
+      ],
+      "ipa": "sˤabbiħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ب ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبِّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَبِّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صْبَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "plötzlich; unerwartet; über Nacht geschehen/eintreten; sich auf einmal; unversehens etc. am Anfang einer Sache befinden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to wake up; to find oneself in the morning (in a particular state or doing something particular)",
+            "deu": "aufwachen; sich am Morgen (in einem bestimmten Zustand oder eine bestimmte Sache tuend) vorfinden",
+            "fra": "se réveiller; se trouver au matin (étant de telle ou telle façon ou faisant telle ou telle chose)"
+          }
+        }
+      ],
+      "ipa": "sˤbaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ب ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صْبَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْبَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sabbih_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-tnkr",
+  "rasm": "تنكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنَكُّر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "masquerade",
+            "arb": "تَنَكُّر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْنَكَّر",
+      "pos": "verb",
+      "root": "ن ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "masquerade",
+            "arb": "يَتَنَكَّر"
+          },
+          "examples": [
+            {
+              "text": "اتْنَكَّر عشكل بقرة لأنه ألبقلك"
+            },
+            {
+              "text": "اذا بدك تْنَكَّر عشكل مهرج بالحفلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَكَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-shwk",
+  "rasm": "شوك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَوك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش و ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "thorn; a splinter; a spine; a fish bone; fork"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "دير بالك وأنت تلقطه ينغزك الشُّوك اللي عليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَوَّك",
+      "pos": "verb",
+      "root": "ش و ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "sth stings the person; prickle"
+          },
+          "examples": [
+            {
+              "text": "وأنا بعكِّب بالعكُّوب يا الله شو شَوَّكني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَوَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَوِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَوِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شوك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

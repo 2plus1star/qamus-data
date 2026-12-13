@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-tbe-2",
+  "rasm": "طبع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طْبَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to print; to seal; to stamp",
+            "deu": "drucken; versiegeln; stempeln",
+            "fra": "imprimer; cacheter; tamponner"
+          }
+        }
+      ],
+      "ipa": "tˤbaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ب ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طْبَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْبَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 335 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tbac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

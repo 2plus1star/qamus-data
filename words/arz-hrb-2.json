@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-hrb-2",
+  "rasm": "هرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هِرِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to escape; to run away; to flee",
+            "deu": "flüchten; weglaufen"
+          },
+          "examples": [
+            {
+              "text": "هِرْبُو مِنْ الخِدْمَة.",
+              "tr": {
+                "eng": "They fled from being drafted in the army."
+              }
+            },
+            {
+              "text": "مِشْ هَهْرَبْ! مَعَمَلْتْشْ حَاجَة غَلَطْ عَشَانْ أَهْرَبْ.",
+              "tr": {
+                "eng": "I will not run away! I did not do anything wrong that I should run away."
+              }
+            },
+            {
+              "text": "رَاحْ طَوَّالِي عَالمَنْصُورَة وِتَمِّءَ مُحَصْرِءَ الجَيشْ الصَّلِيبِي لِّي ضْطَرّ يِهْرَبْ فَطِلِعْ.",
+              "tr": {
+                "eng": "He went straight to Mansoura and the Crusader army was surrounded which forced to flee."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hirib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هِرِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hirib_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

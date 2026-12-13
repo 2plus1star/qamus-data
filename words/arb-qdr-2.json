@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arb-qdr-2",
+  "rasm": "قدر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to calculate; to assess; to evaluate",
+            "deu": "rechnen; ausrechnen; abschätzen; evaluieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to anticipate; to foresee",
+            "deu": "annehmen; vorhersehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to guess; to suppose; to believe",
+            "deu": "raten; annehmen; vermuten; einschätzen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to treasure; to appreciate (sb/sth); to regard highly",
+            "deu": "schätzen"
+          }
+        }
+      ],
+      "ipa": "qaddara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقَدِّرُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَدْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Menge; Summe; Ausmaß"
+          }
+        }
+      ],
+      "ipa": "qadr",
+      "root": "ق د ر",
+      "noun": {
+        "plural": "أَقْدَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qaddara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

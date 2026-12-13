@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-eyd",
+  "rasm": "عيد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to celebrate the Feast of the Breaking of the Fast; to offer one’s congratulations on this occasion",
+            "deu": "das Fest des Fastenbrechens oder das Opferfest feiern; dazu Glückwünsche aussprechen",
+            "fra": "célébrer la fête de l'Aïd; présenter ses voeux à cette occasion"
+          }
+        }
+      ],
+      "ipa": "ʕajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَيِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِيدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "religious celebration; feast; holiday",
+            "deu": "religiöses Fest; Feiertag; Festtag",
+            "fra": "fête religieuse; jour de fête"
+          }
+        }
+      ],
+      "ipa": "ʕiːd",
+      "root": "ع ي د",
+      "noun": {
+        "plural": "عْيَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 59 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 49, p. 69sq., p. 174, p. 438, p. 500, p. 506, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cayyid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

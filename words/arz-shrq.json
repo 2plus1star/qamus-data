@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "slug": "arz-shrq",
+  "rasm": "شرق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rise"
+          }
+        }
+      ],
+      "ipa": "ʃaraʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "east",
+            "deu": "Osten"
+          },
+          "examples": [
+            {
+              "text": "الشَّرْقْ الأَوْصَطْ مَنْطِئَة مَلْيَانَة بِءَزَمَاتْ.",
+              "tr": {
+                "eng": "The Middle East is a region full of crises."
+              }
+            },
+            {
+              "text": "دَا كَانْ السَّبَبْ لِالاِنْشِقَاقْ الدِّينِي بَينْ الشَّرْقْ وِالغَرْبْ وِالاِنْفِصَامْ التَّامّ بِنْهُمْ.",
+              "tr": {
+                "eng": "This was the cause of the religious schism between East and West and the complete separation between them."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃarʔ",
+      "root": "ش ر ق"
+    },
+    {
+      "form": "شَرَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to choke"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become parched; to get dry"
+          }
+        }
+      ],
+      "ipa": "ʃarraʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَرَّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِرِقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to choke"
+          }
+        }
+      ],
+      "ipa": "ʃiriʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِرِقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْرَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sharaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hrm-2",
+  "rasm": "هرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَرَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "pyramid; the state of being too old",
+            "arb": "هَرَم؛ الكبر بالسَّن"
+          },
+          "examples": [
+            {
+              "text": "شوف كيف مبين عليه الهَرَم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هِرِم",
+      "pos": "verb",
+      "root": "ه ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "get very old",
+            "arb": "يكبر بالسن كثيراً"
+          },
+          "examples": [
+            {
+              "text": "البيض بيِهْرَموا بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هِرِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْرَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْرَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

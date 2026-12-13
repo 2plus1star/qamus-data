@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-jrd",
+  "rasm": "جرد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُرُد",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "plural"
+      },
+      "root": "ج ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "hairless (body)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَرَد",
+      "pos": "verb",
+      "root": "ج ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "use a dustpan",
+            "arb": "يستخْدِم المَجْرُود"
+          },
+          "examples": [
+            {
+              "text": "اجْرُدي الوسخ اللي هون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجْرُد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْرُد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرَّد",
+      "pos": "verb",
+      "root": "ج ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "strip sth of; clean the floor with a squeegee",
+            "arb": "يُجَرِّد؛ يَشْطُف"
+          },
+          "examples": [
+            {
+              "text": "جَرِّد المي اللي هون"
+            },
+            {
+              "text": "جَرَّد الموضوع من سياقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَرِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَرِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جرد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

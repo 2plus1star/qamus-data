@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dysh",
+  "rasm": "ديش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ديش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "إنها كملة جيجلية الاصل معناها : ماذا وهي اختصار لكلمة \" ده إيش\" ويقول البعض أن سكان المنطقة اكتسبو الـ \"د\" في نطق كلماتهم من الاحتلال الايطالي"
+          },
+          "examples": [
+            {
+              "text": "ديش دي بيك : ماذا بك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ديش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

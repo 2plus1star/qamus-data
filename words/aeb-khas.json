@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "slug": "aeb-khas",
+  "rasm": "خاص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاصّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "special",
+            "deu": "speziell",
+            "fra": "spécial"
+          }
+        },
+        {
+          "def": {
+            "eng": "private; personal",
+            "deu": "privat; persönlich",
+            "fra": "privé; personnel"
+          }
+        }
+      ],
+      "ipa": "xaːsˤsˤ",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "خ ص ص",
+      "noun": {
+        "plural": "خَاصِّينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaass_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

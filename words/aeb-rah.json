@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-rah",
+  "rasm": "راح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go away; to leave; to clear out; to disappear; to go astray",
+            "deu": "weggehen; losgehen; sich davonmachen; verschwinden; irregehen",
+            "fra": "s’en aller; disparaître; s’égarer"
+          }
+        }
+      ],
+      "ipa": "rˤaːħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرُوحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 59 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

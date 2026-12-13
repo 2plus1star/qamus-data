@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anewr",
+  "rasm": "انعور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْعَوَر",
+      "pos": "verb",
+      "root": "ع و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "becme one-eyed; lose an eye; lose the sight of one eye"
+          },
+          "examples": [
+            {
+              "text": "الحزلوط راح ما يِنْعِوِر!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْعَوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعِوِر، يِنِعْوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعِوِر، اِنِعْوِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انعور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

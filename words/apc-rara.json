@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "apc-rara",
+  "rasm": "رارى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَارَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "say \"rrrrrrrr\" to the flock of sheep in order to keep it intact, protect it from predators and guide it where to go"
+          },
+          "note": {
+            "eng": "Source: رماضين"
+          },
+          "examples": [
+            {
+              "text": "عمرك سمعت الراعي يرارِي للحلال؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَارَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَارِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَارِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رارى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

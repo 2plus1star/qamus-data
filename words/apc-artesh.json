@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-artesh",
+  "rasm": "ارتعش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَعَش",
+      "pos": "verb",
+      "root": "ر ع ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "tremble; shake; be scared",
+            "arb": "يَرْتَعِش؛ يَخاف"
+          },
+          "examples": [
+            {
+              "text": "بس يسمع سيرة الحبس بيرْتَعَش"
+            },
+            {
+              "text": "لما شفت حبيب القلب اِرْتَعَشِت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَعَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتَعِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْتَعِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ارتعش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

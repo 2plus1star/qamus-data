@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-atwld",
+  "rasm": "اتولد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْوَلَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be born",
+            "deu": "geboren werden"
+          },
+          "examples": [
+            {
+              "text": "لَعَنْ السَّاعَة لِّي تْوَلَدْ فِيهَة.",
+              "tr": {
+                "eng": "He cursed the hour he was born."
+              }
+            },
+            {
+              "text": "المُمَسِّلَة الأَمْرِكِيَّة تْوَلَدِءَ فِبُلْغَرْيَة.",
+              "tr": {
+                "eng": "The American actress was born in Bulgaria."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itwalad",
+      "root": "و ل د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْوَلَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْوِلِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itwalad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

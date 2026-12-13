@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khwyt",
+  "rasm": "خويت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خويت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تعني جعت، اريد أن آكل\nواصلها بطني خاوي يعني فارغ\nتستعمل في منطقة الجلفة وسط الجزائر"
+          },
+          "examples": [
+            {
+              "text": "يا تل خويت كاش فرمة خبز"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خويت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

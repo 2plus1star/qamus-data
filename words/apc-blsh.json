@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-blsh",
+  "rasm": "بلش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَش",
+      "pos": "verb",
+      "root": "ب ل ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "be busy with sth",
+            "arb": "يَنْشَغِل"
+          },
+          "examples": [
+            {
+              "text": "بدل ما تعلق عخلق الله ابْلَش بنفسك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْلَش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْلَش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَلَّش",
+      "pos": "verb",
+      "root": "ب ل ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "start",
+            "arb": "يَبْدَأ"
+          },
+          "examples": [
+            {
+              "text": "ما عجبه الحكي وبلش يعنفص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَلِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

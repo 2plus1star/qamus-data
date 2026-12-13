@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-drka",
+  "rasm": "ضركا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضركا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الأن ، حالا .\nتنطق : ضُكَّا او دُوكَا بحذف الراء و قلب الضاد دال في بعض المناطق (كالجزائر العاصمة وضواحيها)\nمرادفات أخرى : ضْرْوَكْ /ضُرْكْ (دْرْوَكْ /دُرْكْ)"
+          },
+          "examples": [
+            {
+              "text": "ضُرْكَا وِينْ لْحَقْتْ: الأن وصلت .\nكَانْ صَاحْبِي وْ ضُرْكَا تْبْدْلْ مَاوْلَّاشْ يَهْدْرْ مْعَايَا : كان صديقي و الان تغير و اصبح لا يكلمني."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ضركا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

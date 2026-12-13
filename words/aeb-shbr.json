@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "aeb-shbr",
+  "rasm": "شبر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَبِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make one's way to; to move towards; to be heading for",
+            "deu": "in Richtung... gehen; auf etw. zusteuern",
+            "fra": "prendre le chemin de; aller à"
+          }
+        }
+      ],
+      "ipa": "ʃabbir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَبِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَبِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْبُرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Handspannweite; Spanne zwischen gespreiztem Daumen und kleinem Finger"
+          }
+        }
+      ],
+      "ipa": "ʃbur",
+      "root": "ش ب ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 152, p. 450, p. 507 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shabbir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

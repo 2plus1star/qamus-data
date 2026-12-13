@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "apc-albyt",
+  "rasm": "البيت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "البيت",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "the house"
+          },
+          "note": {
+            "eng": "Standard home\nSame as Lebanese"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "الدار"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "المنزل"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:البيت",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

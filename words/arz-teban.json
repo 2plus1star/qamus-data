@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-teban",
+  "rasm": "تعبان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعْبَانْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "tired; sick",
+            "deu": "müde; krank"
+          },
+          "examples": [
+            {
+              "text": "مَالَكْ تَعْبَانْ كِدَة؟",
+              "tr": {
+                "eng": "What is the matter that you are so tired?",
+                "deu": "Was ist los mit dir, dass du so müde bist?"
+              }
+            },
+            {
+              "text": "بَايِنْ عَلَيهْ تَعْبَانْ.",
+              "tr": {
+                "eng": "He seems to be tired.",
+                "deu": "Er scheint müde zu sein."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "not so good",
+            "deu": "nicht so gut"
+          },
+          "examples": [
+            {
+              "text": "صِحِّتُو تَعْبَانَة شْوَيَّة.",
+              "tr": {
+                "eng": "He is not so well.",
+                "deu": "Es geht ihm nicht so gut."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taʕbaːn",
+      "root": "ت ع ب",
+      "noun": {
+        "plural": "تَعْبَانِينْ"
+      }
+    },
+    {
+      "form": "تِعْبَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "snake",
+            "deu": "Schlange"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي أَرَصُو التِّعْبَانْ يِخَافْ مِالحَبْلْ.",
+              "tr": {
+                "eng": "The burnt child dreads the fire.",
+                "deu": "Gebranntes Kind scheut das Feuer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tiʕbaːn",
+      "noun": {
+        "plural": "تَعَابِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tacbaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-qbh",
+  "rasm": "قبح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قُبِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "ugliness",
+            "arb": "قُبْح"
+          },
+          "examples": [
+            {
+              "text": "ربنا بيكره القُبِح بالقول أو الفعل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَبَّح",
+      "pos": "verb",
+      "root": "ق ب ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "mistreat; abuse"
+          },
+          "examples": [
+            {
+              "text": "سمية قَبَّحت معهم لحد ما كرهوها لدرجة كانوا بدهم يكسروا جرَّة وراها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَبَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَبِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَبِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قبح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "slug": "arz-bhr",
+  "rasm": "بحر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sea",
+            "deu": "Meer"
+          },
+          "examples": [
+            {
+              "text": "عَدُّو البَحْرْ اِمْبَارِحْ.",
+              "tr": {
+                "eng": "They crossed the Nil yesterday."
+              }
+            },
+            {
+              "text": "خَرَجُو مِنْ المَيَّة عَشَانْ البَحْرْ حَاجْ.",
+              "tr": {
+                "eng": "They left the water because the sea was wild."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baħr",
+      "root": "ب ح ر",
+      "noun": {
+        "plural": "بُحُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bahr_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-wash-thws-endy",
+  "rasm": "واش تحوس عندي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "واش تحوس عندي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "ماذا تريد منّي؟\nالترجمة الحرفية :\nوَاشْ = ماذا\nتْحَوَّسْ = تبحث\nعَنْدِي = عندي\nوَاشْ تْحَوَّسْ؟ = ماذا تريد؟ ( ترجمة حرفية : ماذا تبحث؟) ---> صيغة فرنسية : que cherches tu ؟"
+          },
+          "examples": [
+            {
+              "text": "وَاشْ تْحَوّْسْ عَنْدِي؟ آيَّا رُوحْ أَخْطِينِي = ماذا تريد منّي ؟ أتركني و شأني ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:واش تحوس عندي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

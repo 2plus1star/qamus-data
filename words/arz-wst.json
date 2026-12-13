@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "arz-wst",
+  "rasm": "وسط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِسْطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "waist",
+            "deu": "Taille"
+          }
+        },
+        {
+          "def": {
+            "eng": "middle"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة سَكْنِينْ فْوُسْطْ البَلَدْ.",
+              "tr": {
+                "eng": "They live in the city centre.",
+                "deu": "Sie wohnen im Zentrum der Stadt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wistˤ",
+      "root": "و س ط"
+    },
+    {
+      "form": "وِسْطْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "among"
+          },
+          "examples": [
+            {
+              "text": "كَانْ تَمَلِّي أَصْغَرْ وَاحِدْ وِسْطْ زَمَيْلُو.",
+              "tr": {
+                "eng": "He was always the youngest among his colleagues."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wistˤ",
+      "pos_note": {
+        "eng": "preposition"
+      }
+    },
+    {
+      "form": "وُسْطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "middle; centre"
+          },
+          "examples": [
+            {
+              "text": "بَيتْ الطَّلَبَة فِي وُصْطْ البَلَدْ.",
+              "tr": {
+                "eng": "The students’ hostel is in the city centre.",
+                "deu": "Das Studentenheim ist im Stadtzentrum."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wusˤtˤ",
+      "root": "و س ط",
+      "noun": {
+        "plural": "اَوْسَاطْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wist_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

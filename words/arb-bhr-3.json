@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arb-bhr-3",
+  "rasm": "بحر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to travel by sea; to make a voyage by sea"
+          }
+        }
+      ],
+      "ipa": "baħħara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ح ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُبَحِّرُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَحْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sea; ocean",
+            "deu": "Meer"
+          }
+        },
+        {
+          "def": {
+            "eng": "large river",
+            "deu": "großer Fluß"
+          }
+        }
+      ],
+      "ipa": "baħr",
+      "root": "ب ح ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.bahhara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

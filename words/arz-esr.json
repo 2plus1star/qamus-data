@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-esr",
+  "rasm": "عصر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَصَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to press; to squeeze",
+            "deu": "auspressen"
+          },
+          "examples": [
+            {
+              "text": "الغَسَّالَة مَتِصْرِفْشْ المَيَّة وَلَة تُعْصُرْ.",
+              "tr": {
+                "eng": "The washing machine is not draining water and is not spinning."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕasˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَصَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْصُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَصْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "era"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ مُهْتَمّ بْعَصْرْ الفَرَعْنَة.",
+              "tr": {
+                "eng": "Ahmad is interested in the era of the pharaos."
+              }
+            },
+            {
+              "text": "تَرِيخْ مُحَفْظِءَ دُمْيَاطْ بِيِرْجَاعْ لِالعَصْرْ الفِرْعَونِي.",
+              "tr": {
+                "eng": "The history of Damietta Governorate dates back to the Pharaonic era."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕasˤr",
+      "root": "ع ص ر",
+      "noun": {
+        "plural": "عُصُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.casar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

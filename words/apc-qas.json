@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-qas",
+  "rasm": "قاس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاس",
+      "pos": "verb",
+      "root": "ق ي س",
+      "senses": [
+        {
+          "def": {
+            "eng": "try up sth for size; measure",
+            "arb": "يَقِيس الثياب؛ يأخذ المقاسات لشيء"
+          },
+          "examples": [
+            {
+              "text": "قِيسي الثوب وشوفي اذا بيجي عليك ولا لا"
+            },
+            {
+              "text": "إِجى النجار وقاس الباب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقِيس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قِيس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

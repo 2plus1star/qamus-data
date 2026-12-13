@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-dkhm",
+  "rasm": "ضخم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَخِم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض خ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "huge; large",
+            "arb": "ضَخْم"
+          },
+          "examples": [
+            {
+              "text": "في زلمة ضَخِم جدا واقف عالباب بيفتش الهويات واللي ما معه هوية بيرجعه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ضَخَّم",
+      "pos": "verb",
+      "root": "ض خ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth huge; enlarge"
+          },
+          "examples": [
+            {
+              "text": "حاول يضَخِّم بالعائدات واستعان بخبرات أتراك لمشروعه بس محاولاته كلها فشلت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَخَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَخِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَخِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضخم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

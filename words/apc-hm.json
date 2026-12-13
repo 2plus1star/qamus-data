@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-hm",
+  "rasm": "حم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمّ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "very hot",
+            "arb": "حار جداً"
+          },
+          "examples": [
+            {
+              "text": "الدنيا حَم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَمّ",
+      "pos": "verb",
+      "root": "ح م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "heat",
+            "arb": "يُسَخِّن"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

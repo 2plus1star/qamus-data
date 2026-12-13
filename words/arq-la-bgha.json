@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-la-bgha",
+  "rasm": "لا بغى",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لا بغى",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تعني : حتى و إن, على الرغم من , حتى ولو ..\nأصلها : إِيلَا بْغَى . أي : إن أراد .\nمرادف آخر : لَا شْتَى أو مَالْقْرِي (القاف تنطق كالجيم المصرية) و أصلها من الفرنسية malgré ."
+          },
+          "examples": [
+            {
+              "text": "نْسَيِّي لَا بْغَى مَا رْبَحْتشْ = سأحاول حتى و إن لم أنجح ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لا بغى",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

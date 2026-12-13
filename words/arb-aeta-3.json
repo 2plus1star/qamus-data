@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-aeta-3",
+  "rasm": "أعطى",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَعْطَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give (sth. to sb.)",
+            "deu": "geben (j-m etw.)"
+          }
+        }
+      ],
+      "ipa": "ʔaʕtˤaː",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ع ط و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَعْطَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْطِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qactaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

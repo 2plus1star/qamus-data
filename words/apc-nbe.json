@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-nbe",
+  "rasm": "نبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَع",
+      "pos": "verb",
+      "root": "ن ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "stem from",
+            "arb": "يَنْبُع"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْبُع، يُنْبُع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْبُع، اُنْبُع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَبِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "spring",
+            "arb": "نَبْع"
+          },
+          "examples": [
+            {
+              "text": "يما يا نَبِع الحنان بطلي تطسي فيني قدام إِخوتي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

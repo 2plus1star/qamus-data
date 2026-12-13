@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zryea",
+  "rasm": "زريعة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زريعة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناها:\nبذور؛ بذور اليقطين، بذور دوّار الشمس؛ النسل، الأولاد.\nأصلها:\n1. فصيحة: من زَريعَةٌ. بَذْر، حَبّ يُلقى في الأرض للإنبات. يقال: طرح الفلاح زَرِيعة الشعير في أرضه. (معجم اللغة العربية المعاصر)\n2. فينيقية: من ('zr) (زرع): بذور، ذرية، نسل (Phoenician-Punic Dictionary)."
+          },
+          "examples": [
+            {
+              "text": "بَاغِي نَزْرَعْ المَعَدْنُوسْ، بَصَّحْ مَا لْقِيتْ شِيْ زَرٍّيعْتَهْ.\nأريد زراعة البقدوس، لكن لم أجد بذوره.\nرَاهْ يَاكُلْ فِي الزَّرَّيْعَة.\nإنه يتناول بذور دوار الشمس.\nزَرِّيعْتَهْ خَامْجَة.\nنسله فاسد."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زريعة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

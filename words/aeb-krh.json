@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "aeb-krh",
+  "rasm": "كره",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرَّهْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make (sb.) hate/detest/loathe (sb./sth.); to make (sb.) disgusted (with sth.); to disgust",
+            "deu": "(jem. etw.) verleiden; verabscheuen machen; Ekel erregen",
+            "fra": "dégoûter; donner du dégoût/de l'aversion"
+          }
+        }
+      ],
+      "ipa": "karrah",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ر ه",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّهْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَرَّهْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كْرَهْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hate",
+            "deu": "hassen; verabscheuen; nicht leiden/ausstehen können",
+            "fra": "détester"
+          }
+        }
+      ],
+      "ipa": "krˤah",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ر ه",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْرَهْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَكْرَهْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كُرْهْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hatred",
+            "deu": "Abscheu; Verabscheuen; Satthaben",
+            "fra": "haine"
+          }
+        }
+      ],
+      "ipa": "kurˤh",
+      "root": "ك ر ه"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 336 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 419 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.karrah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

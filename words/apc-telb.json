@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-telb",
+  "rasm": "تعلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَلَّب",
+      "pos": "verb",
+      "root": "ع ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be canned",
+            "arb": "يُعَلَّب"
+          },
+          "examples": [
+            {
+              "text": "كل شي بيِتْعَلَّب هالأيام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَلَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَلَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَلَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-ata",
+  "rasm": "أتا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَتَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give (God)",
+            "deu": "geben (von Gott)",
+            "fra": "donner (Dieu)"
+          }
+        }
+      ],
+      "ipa": "ataː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء ت ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَتَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاتِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 363 (cited by VICAV)"
+    },
+    {
+      "text": "Takrouna, Gloss. 1925, p.16 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ataa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

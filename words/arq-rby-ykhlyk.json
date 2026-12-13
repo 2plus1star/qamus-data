@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rby-ykhlyk",
+  "rasm": "ربي يخليك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ربي يخليك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تقال عندما تسأل شخص ما تريد\nيعني : من فضلك، رجاءً، لو سمحت\nتستطيع أن تقول أيضاً : الله يحفظك، الله يخليك، الله يرحم يماك ...."
+          },
+          "examples": [
+            {
+              "text": "صحبي أعطيني شي فكرة على برنامج دراسي لهاد سنة، ربي يخليك\nصديقي، رجاءً أخبرني ما هو رأيك في البرنامج المدرسي هذا العام."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ربي يخليك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-drs-2",
+  "rasm": "درس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to learn; to study",
+            "deu": "lernen; studieren",
+            "spa": "estudiar"
+          }
+        }
+      ],
+      "ipa": "daras",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْرُسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "lesson",
+            "deu": "Lektion; Unterricht",
+            "spa": "lección"
+          }
+        }
+      ],
+      "ipa": "dars",
+      "root": "د ر س",
+      "noun": {
+        "plural": "دْرُوسْ"
+      }
+    },
+    {
+      "form": "دَرَّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to teach",
+            "deu": "lehren",
+            "spa": "enseñar"
+          }
+        }
+      ],
+      "ipa": "darras",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَرِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دِرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "back tooth; molar",
+            "deu": "Backenzahn",
+            "spa": "muela"
+          }
+        }
+      ],
+      "ipa": "dərs",
+      "root": "ض ر س",
+      "noun": {
+        "plural": "دْرَاسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.daras_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

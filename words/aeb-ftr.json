@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "aeb-ftr",
+  "rasm": "فطر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِطْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fasting",
+            "deu": "Fasten"
+          }
+        }
+      ],
+      "ipa": "fitˤrˤ",
+      "root": "ف ط ر"
+    },
+    {
+      "form": "فْطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to have breakfast; to have lunch",
+            "deu": "frühstücken; zu Mittag essen",
+            "fra": "prendre son petit déjeuner; déjeuner"
+          }
+        }
+      ],
+      "ipa": "ftˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفْطُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 506 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fitr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

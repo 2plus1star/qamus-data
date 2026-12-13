@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-hdm",
+  "rasm": "هدم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break down; to destroy"
+          },
+          "examples": [
+            {
+              "text": "هَدَمُو البَيتْ الأَدِيمْ.",
+              "tr": {
+                "eng": "They tore down the old house."
+              }
+            },
+            {
+              "text": "هَدْمْ البَيتْ زَعَّلْهَا أَوِي.",
+              "tr": {
+                "eng": "The destruction of the house grieved her a lot."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hadam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hadam_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

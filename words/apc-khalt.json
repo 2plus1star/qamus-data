@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-khalt",
+  "rasm": "خالط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَالَط",
+      "pos": "verb",
+      "root": "خ ل ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "mix with people",
+            "arb": "يُخالِط"
+          },
+          "examples": [
+            {
+              "text": "نصيحة خذها مني خالِط الصغار والكبار وتعلم منهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَالَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَالِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَالِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خالط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

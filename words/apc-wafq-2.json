@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-wafq-2",
+  "rasm": "وافق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَافَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to agree (with)",
+            "deu": "(mit etw.) einverstanden sein; einwilligen",
+            "spa": "estar de acuerdo (con)"
+          }
+        }
+      ],
+      "ipa": "waːfaʔ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "و ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَافَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَافِقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.waafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

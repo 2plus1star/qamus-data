@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-tabe-2",
+  "rasm": "تابع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَابِعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "follower; supporter",
+            "deu": "Anhänger"
+          },
+          "examples": [
+            {
+              "text": "الأَمَرْ هُوَّة التَّابِعْ الطَّبِيعِي الوَحِيدْ اِلِّي بْيِلِفّ حَوَلَينْ كَوْكَبْ الأَرْضْ."
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "citizen; subject",
+            "deu": "Staatsbürger"
+          }
+        }
+      ],
+      "ipa": "taːbiʕ",
+      "noun": {
+        "plural": "اَتْبَاعْ"
+      }
+    },
+    {
+      "form": "تَابِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to follow"
+          },
+          "examples": [
+            {
+              "text": "كُلّ اِلِّي نْتَى لَازِمْ تِعْمِلُو اِنَّكْ تِتَابِعْ مَعَايَة خَطَوَاتْ الفِدْيُو خَطْوَة بِخَطْوَة.",
+              "tr": {
+                "eng": "All you have to do is that you follow me the steps in the video step by step."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taːbiʕ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَابِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَابِعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِتَابِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taabic_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

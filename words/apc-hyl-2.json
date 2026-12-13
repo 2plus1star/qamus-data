@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-hyl-2",
+  "rasm": "هيل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هِيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "cardamom",
+            "arb": "هِيل"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "هَيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "cardamom",
+            "arb": "هِيل"
+          },
+          "examples": [
+            {
+              "text": "بحب أحط هِيل هالشاي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَيَّل",
+      "pos": "verb",
+      "root": "ه ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "trickle down",
+            "arb": "ينقِّط أو يسرب نقاط خفيفة"
+          },
+          "examples": [
+            {
+              "text": "خفت يهَيِّل علينا مرة ثانية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَيِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَيِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هيل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

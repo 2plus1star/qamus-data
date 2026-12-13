@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-thmak",
+  "rasm": "ثماك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثماك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ثَمَّاك بمعنى ثَمّ وهناك، اسم إشارة دخلت عليه كاف المخاطب يراد به المكان المتوسط.\nأنظر ثَمَّتيك، هُوثَم."
+          },
+          "examples": [
+            {
+              "text": "شوف ثَمَّاك = أُنظر ثَمَّ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ثماك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

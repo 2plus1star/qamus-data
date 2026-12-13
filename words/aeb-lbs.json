@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-lbs",
+  "rasm": "لبس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dress sb.",
+            "deu": "j-n anziehen",
+            "fra": "habiller qn."
+          }
+        }
+      ],
+      "ipa": "labbis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَبِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لْبِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dress (in); to get dressed; to put on; to wear",
+            "deu": "sich ankleiden; sich (etw.) anziehen; sich kleiden; tragen",
+            "fra": "s'habiller; mettre; revêtir; porter"
+          }
+        }
+      ],
+      "ipa": "lbis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْبِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْبِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 342 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.labbis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

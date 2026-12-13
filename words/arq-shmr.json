@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shmr",
+  "rasm": "شمر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شمر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معنى مختلف عن قبيلة شمر العريقه، وهو سفط او تطبيق كُم القميص او الثوب عن اليد ."
+          },
+          "examples": [
+            {
+              "text": "شَمِّر يدك عندنا شغل واجد\nشَمَّر يدك ياتركي وانت تاكل"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شمر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-trtq",
+  "rasm": "ترتق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ترتق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ترتق (ترطق، طرطق) أي أحدث صوت طرطق أو فجّر شيءا."
+          },
+          "examples": [
+            {
+              "text": "- سمعت طرطيڨ = أي سمعت دوي انفجار.\n- ترتقت لي اللومبا = أي انفجر مصبحي الكهربائي.\n- طرطڨت قرعة ڨاز = أي انفجرت قرورة غاز.\n- راه يترتق فالفشاك = أي أنه يفجر في الألعاب النارية.\n- حاجة طرطيڨة أي شيء رائع. (حديثة)\n- أترتقلي السروال = أي تمزق."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ترتق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

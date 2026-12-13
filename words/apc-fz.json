@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-fz",
+  "rasm": "فز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَزّ",
+      "pos": "verb",
+      "root": "ف ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "get up",
+            "arb": "يَنْهَض"
+          },
+          "examples": [
+            {
+              "text": "ولك فِز بشرعة خالتو بديعة جاي عنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِزّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qza",
+  "rasm": "قزى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَزَّى",
+      "pos": "verb",
+      "root": "ق ز ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "send",
+            "arb": "يُرْسِل"
+          },
+          "examples": [
+            {
+              "text": "قَزِّيله رساله مع عمر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَزَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَزِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَزِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قزى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-tmsh",
+  "rasm": "تمسح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَمْسَح",
+      "pos": "verb",
+      "root": "ت م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "be thick-skinned",
+            "arb": "يكون عديم الإِحساس"
+          },
+          "examples": [
+            {
+              "text": "صدقني هو رح يتَمْسِح بعد هالتجربه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَمْسَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَمْسِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَمْسِح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْمَسَّح",
+      "pos": "verb",
+      "root": "م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "be wipe repeatedly (with force)"
+          },
+          "examples": [
+            {
+              "text": "مش شكل دار انشطفت وتْمَسَّحت يختي!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَسَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَسَّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَسَّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تمسح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-jha",
+  "rasm": "جهة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِهَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "direction",
+            "deu": "Richtung"
+          },
+          "examples": [
+            {
+              "text": "رَيْحِينْ أَنْهِي جِهَة؟",
+              "tr": {
+                "eng": "Which direction are they going?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "side; point of view"
+          },
+          "examples": [
+            {
+              "text": "مِنْ جِهِتِي مِشْ مُمْكِنْ.",
+              "tr": {
+                "eng": "As far as I am concerned, this is not possible."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "giha",
+      "noun": {
+        "plural": "جِهَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.giha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

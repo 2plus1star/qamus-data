@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "slug": "apc-nhr",
+  "rasm": "نحر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَحِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ح ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "slaghter; slay"
+          },
+          "note": {
+            "eng": "Non-count"
+          },
+          "examples": [
+            {
+              "text": "المفروض نَحْره يوخذش أكثر من شوية دقايق"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "throat",
+            "arb": "حَلْق"
+          },
+          "examples": [
+            {
+              "text": "بنات هالأيام حجابهن أي كلام. بتتحب الوحدة وبتكشف رقبتها المفروض النْحور تتغطَّى"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "نْحُور"
+      }
+    },
+    {
+      "form": "نَحَر",
+      "pos": "verb",
+      "root": "ن ح ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "slaughter; slit",
+            "arb": "يَذْبَح"
+          },
+          "examples": [
+            {
+              "text": "بس دري انه اخته عايبة الله يستر عليها مسك سكينة ونَحَرها قدام العالم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَحَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْحَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْحَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نحر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

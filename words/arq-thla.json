@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-thla",
+  "rasm": "تهلا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تهلا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "-\"تهلا\" فعل مغاربي أمازيغي الأصل، يعني \"اعتنَى/اعتنِي\" و \"اهتمَّ/اهتمْ\" و احيانا \"دَلَّل/دَلِّل\" و \"رفَّه/رَفِّه\" ،\n-و ايضا تتستخدم كعبارة وداع خصوصا بين الرجال و الشباب و الأصدقاء ."
+          },
+          "examples": [
+            {
+              "text": "-تهلا =إلى اللقاء/ وداعا ، (اختصار ل: تهلا فراسك أي اعتني بنفسك).\n-تهلا فواليديك = بِرّ والديك و اهتم بهما .\n-فلان مهلي فراسو = فلان يهتم بنفسه و يدللها. \"مرادف برّع \""
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تهلا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

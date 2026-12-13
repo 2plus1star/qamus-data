@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tlz",
+  "rasm": "تلز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْلَزّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be forced; to be driven; to be pushed",
+            "deu": "gezwungen sein/werden; getrieben werden; gedrängt werden",
+            "fra": "être poussé"
+          }
+        }
+      ],
+      "ipa": "tlazz",
+      "root": "ل ز ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْلَزّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tlazz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

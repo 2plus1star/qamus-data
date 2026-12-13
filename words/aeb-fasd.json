@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-fasd",
+  "rasm": "فاسد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاسِدْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "rotten; bad; nasty; corrupt",
+            "deu": "verdorben; schlecht; böse; korrupt",
+            "fra": "pourri; abîmé; mechant; corrompu"
+          }
+        }
+      ],
+      "ipa": "faːsid",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ف س د",
+      "noun": {
+        "plural": "فَاسْدِينْ"
+      }
+    },
+    {
+      "form": "فَاسِدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "nasty person (m); bad person (m); corrupt person (m)",
+            "deu": "böse Person (m); korrupte Person (m)",
+            "fra": "personne méchante (m); personne corrompue (m)"
+          }
+        }
+      ],
+      "ipa": "faːsid",
+      "root": "ف س د",
+      "noun": {
+        "plural": "فِسَّادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 63 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.faasid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

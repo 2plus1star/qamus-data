@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-nsa",
+  "rasm": "نسى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِسِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to forget",
+            "deu": "vergessen"
+          },
+          "examples": [
+            {
+              "text": "نِسِي الفَتْحَة.",
+              "tr": {
+                "eng": "He forget the vowel sign for the short a."
+              }
+            },
+            {
+              "text": "كُنْتْ لِسَّة صْغَيَّرْ وِنْسَيتْ كُلّ اِلِّي شُفْتُو.",
+              "tr": {
+                "eng": "I was still small and forgot everything I had seen."
+              }
+            },
+            {
+              "text": "اِنْتِي نَسْيَة إِنِّي حَسَافِرْ بُكْرَة.",
+              "tr": {
+                "eng": "You have forgotten that I am going to travel tomorrow."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nisi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن س ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِسِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "نَاسِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nisi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

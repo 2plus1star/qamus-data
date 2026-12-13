@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ytgha",
+  "rasm": "يطغى",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يطغى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يهيمن, يسيطر على الساحة.\nو يستعمل مجازا بمعنى : انتشر بشكل رهيب إلى درجة أن غطّى على الجميع (to go viral).\nالطُغْيَانْ = السيطرة, الهيمنة.\nهناك إحتمالان لأصل هاذا الفعل في الدارجة الجزائرية :\n1- من الفعل \"يطغى\" في اللغة العربية بمعنى يستبّد و يتجبّّر.\nأو\n2-من الفعل \"يغطّي\" أين تم قلب حرفي الغين و الطاء على شاكلة le verlan في الفرنسية."
+          },
+          "examples": [
+            {
+              "text": "هَاذاكْ اللّي حَقْرُوهْ بَ العَيْنْ طْغَى عْلِيهُمْ = ذلك الذي إستهزأوا به هيمن على الجميع.\nهَاذْ الغُنْيَة طْغَاتْ = هته الأغنية انتشرت بشكل فيروسي."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يطغى",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

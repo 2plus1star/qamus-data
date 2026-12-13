@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "slug": "arz-mjla",
+  "rasm": "مجلة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَجَلَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "journal; magazine",
+            "deu": "Zeitschrift"
+          },
+          "examples": [
+            {
+              "text": "أُمَّالْ فَينْ المَجَلَّاتْ، يَحِلْمِي؟",
+              "tr": {
+                "eng": "Where are the journals then, Hilmi?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "magalla",
+      "root": "ج ل ل",
+      "noun": {
+        "plural": "مَجَلَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.magalla_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-bkra",
+  "rasm": "بكرة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بُكْرَة",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "tomorrow",
+            "deu": "morgen"
+          },
+          "examples": [
+            {
+              "text": "بُكْرَة جُّمْعَة.",
+              "tr": {
+                "eng": "Tomorrow is Friday."
+              }
+            },
+            {
+              "text": "بُكْرَة تِبْأَة أَحْسَنْ اِنْشَلَّاهْ.",
+              "tr": {
+                "eng": "Tomorrow you will better hopefully.",
+                "deu": "Morgen geht es dir hoffentlich besser."
+              }
+            },
+            {
+              "text": "يَوْلَادْ، بُكْرَة لَازِمْ تِدْرِسُو.",
+              "tr": {
+                "eng": "Hey kids, tomorrow you have to study."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bukrˤa",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب ك ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bukra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

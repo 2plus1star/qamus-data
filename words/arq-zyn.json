@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zyn",
+  "rasm": "زين",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زين",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "زين تعني الشيء الجميل والحلو أو أما تكون فرحان من شيء وتبى تكمل كلامك تقولها واهو إسم إنسان"
+          },
+          "examples": [
+            {
+              "text": "واحد يكلم زوجته يقولها : راح نروح جدة اليوم\nوهي ترد عليه تقوله : زين راح أتجهز الحين"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زين",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

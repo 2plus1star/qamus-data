@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-khml",
+  "rasm": "خمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خُمُل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "thickness",
+            "arb": "خُمْل"
+          },
+          "examples": [
+            {
+              "text": "قتلنا حية خُمُلها قد الباب بتصدِّق؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "خَمَّل",
+      "pos": "verb",
+      "root": "خ م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "thicken (causative)",
+            "arb": "يجعل شيء خميلاً"
+          },
+          "examples": [
+            {
+              "text": "خَمِّل العجينة شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَمِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِمِل",
+      "pos": "verb",
+      "root": "خ م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "thicken",
+            "arb": "يُصْبِح خميلاً"
+          },
+          "examples": [
+            {
+              "text": "اسم الله شعرها طِوِل وخِمِل كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِمِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْمَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْمَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

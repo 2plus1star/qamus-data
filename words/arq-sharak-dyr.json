@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-sharak-dyr",
+  "rasm": "شاراك دير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شاراك دير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "شاراك دير ؟ = ماذا تفعل ؟"
+          },
+          "examples": [
+            {
+              "text": "شاراك دير يا ولدي ؟\nماذا تفعل يا بني ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شاراك دير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

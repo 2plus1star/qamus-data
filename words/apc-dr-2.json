@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dr-2",
+  "rasm": "ضر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَرّ",
+      "pos": "verb",
+      "root": "ض ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "harm; hurt",
+            "arb": "يَضُر"
+          },
+          "examples": [
+            {
+              "text": "بديش أضره وأنا معيش خبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضُرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

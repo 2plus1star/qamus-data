@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-shb",
+  "rasm": "شب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "alum",
+            "deu": "Alaun",
+            "fra": "pierre d’alun"
+          }
+        }
+      ],
+      "ipa": "ʃabb",
+      "root": "ش ب ب"
+    },
+    {
+      "form": "شَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to head for; to set out for; to be heading for; to turn ones's steps towards",
+            "deu": "sich wenden zu; sich aufmachen nach",
+            "fra": "prendre une direction; se diriger vers; diriger ses pas vers"
+          }
+        }
+      ],
+      "ipa": "ʃabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 51, p. 65, p. 500 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shabb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

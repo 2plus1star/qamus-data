@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-anhd",
+  "rasm": "انحد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْحَدّ",
+      "pos": "verb",
+      "root": "ح د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "be sharpened; be limited; be mourned at (death)"
+          },
+          "examples": [
+            {
+              "text": "عمها بيستاهلش يِنْحَدّ عليه"
+            },
+            {
+              "text": "اِنْحَدّت السكينة مليح دير بالك ما تجرحك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْحَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْحَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْحَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انحد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

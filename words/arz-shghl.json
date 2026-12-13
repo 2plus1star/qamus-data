@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "arz-shghl",
+  "rasm": "شغل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَغَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to occupy"
+          },
+          "examples": [
+            {
+              "text": "شَغَلُو كُلّ المَنَاصِبْ المُهِمَّة فِالحُكُومَة.",
+              "tr": {
+                "eng": "They occupied all the important positions in the government."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaɣal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَغَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْغَلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَشْغُولْ",
+          "اسم الفاعل": "شَاغِلْ"
+        }
+      }
+    },
+    {
+      "form": "شَغَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to employ"
+          },
+          "examples": [
+            {
+              "text": "نِظَامْ التَّشْغِيلْ مَسْؤُولْ عَنْ اِدَرْتْ كُلّ مِكَوِّنَاتْ الكُمْبْيُتَرْ.",
+              "tr": {
+                "eng": "The operating system is responsible for the managing of all the components of the computer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃaɣɣal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَغَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَغَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شُغْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "work; job",
+            "deu": "Arbeit"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِنَجِّزُو الشُّغْلْ دَا بُكْرَة.",
+              "tr": {
+                "eng": "You have to finish this job tomorrow."
+              }
+            },
+            {
+              "text": "هِمِدْ مِنْ كُتْرْ الشُّغْلْ.",
+              "tr": {
+                "eng": "He grew tired from all the work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃuɣl",
+      "root": "ش غ ل",
+      "noun": {
+        "plural": "اَشْغَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.shagal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

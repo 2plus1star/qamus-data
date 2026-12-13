@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-dyr-dyrha",
+  "rasm": "دير ديرها",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دير ديرها",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "دير فعل امر باللهجة الجزائرية معناه قم بالفعل او انجزه ويكون في الماضي دار والامر دير والغائب تدير\nدير ايضا بنفس اللهجة تستعمل للتعبير عن القيمة"
+          },
+          "examples": [
+            {
+              "text": "مثل قول دير حاجة(افعل اي شيء) او دار حفلة(اقام حفل).\nتستعمل للتعبير عن القيمة مثل قول شحال دارت او شحال ادير اي بكم قيمتها(في السؤال عن ثمن السلعة مثلا)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دير ديرها",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

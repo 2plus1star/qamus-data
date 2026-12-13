@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-lhsh",
+  "rasm": "لحش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَحَش",
+      "pos": "verb",
+      "root": "ل ح ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb stay somewhere; make sb bed-ridden"
+          },
+          "examples": [
+            {
+              "text": "هذا الفايروس الملعون لَحَشه بالسرير شهر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْحَش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْحَش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لحش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

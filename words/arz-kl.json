@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "arz-kl",
+  "rasm": "كل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كُلّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "all; every",
+            "deu": "alle; jede(r, -s); ganz"
+          },
+          "examples": [
+            {
+              "text": "كُلُّو تَمَامْ!",
+              "tr": {
+                "eng": "Everything is all right.",
+                "deu": "Alles ist ok."
+              }
+            },
+            {
+              "text": "جَابْ كُلّ حَاجَة.",
+              "tr": {
+                "eng": "He brought everything.",
+                "deu": "Er brachte alles."
+              }
+            },
+            {
+              "text": "لَازِمْ نِسْئِي الزُّهُورْ كُلّ يَومْ.",
+              "tr": {
+                "eng": "We need to water the flowers every day."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kull",
+      "pos_note": {
+        "eng": "quantifier"
+      }
+    },
+    {
+      "form": "كَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to eat",
+            "deu": "essen"
+          },
+          "examples": [
+            {
+              "text": "كَلْ فِرَاخْ رُسْتُو.",
+              "tr": {
+                "eng": "He ate roast chicken.",
+                "deu": "Er aß gebratenes Huhn."
+              }
+            },
+            {
+              "text": "مَجْدِي كَلْ وَلَّة لِسَّة؟",
+              "tr": {
+                "eng": "Did Magdi eat, or not yet?"
+              }
+            },
+            {
+              "text": "كَلُو لَمَّة شْبِعُو.",
+              "tr": {
+                "eng": "They ate until they were full."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاكُلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاكِلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kull_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

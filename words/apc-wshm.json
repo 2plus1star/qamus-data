@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-wshm",
+  "rasm": "وشم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَشِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "tattoo",
+            "arb": "وَشْم"
+          },
+          "examples": [
+            {
+              "text": "الله يخزيه كيف جسمه كله معبَّى أوْشام"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْشَام، وُشُوم"
+      }
+    },
+    {
+      "form": "وَشَم",
+      "pos": "verb",
+      "root": "و ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "tattoo",
+            "arb": "يوشِم"
+          },
+          "examples": [
+            {
+              "text": "تخيل إِنها راحت وَشَمت عصدرها قلب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَشَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوشِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوشِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وشم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

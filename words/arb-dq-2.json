@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-dq-2",
+  "rasm": "دق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَقَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to strike; to hit; to hammer; to knock",
+            "deu": "schlagen; klopfen; hämmern"
+          }
+        },
+        {
+          "def": {
+            "eng": "to strike",
+            "deu": "schlagen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to beat; to throb",
+            "deu": "pochen; schlagen"
+          }
+        }
+      ],
+      "ipa": "daqqa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ق ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَقَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَدُقُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.daqqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-astfsr",
+  "rasm": "استفسر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَفْسَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to inquire; to consult"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَفْسَرْتُو عَنْ الوَضْعْ فِي مَصْرْ.",
+              "tr": {
+                "eng": "I consulted him about the situation in Egypt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istafsarˤ",
+      "root": "ف س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَفْسَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَفْسَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istafsar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

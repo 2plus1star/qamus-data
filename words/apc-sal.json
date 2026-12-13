@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sal",
+  "rasm": "سأل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَأَل",
+      "pos": "verb",
+      "root": "س ء ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "ask; inquire",
+            "arb": "يَسْأَل"
+          },
+          "examples": [
+            {
+              "text": "إِذا ماعرفت شي اِسْأَل عادي تستحيش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَأَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْأَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْأَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سأل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

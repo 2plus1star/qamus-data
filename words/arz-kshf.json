@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-kshf",
+  "rasm": "كشف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَشَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to examine (s.th./s.o.); investigate (s.th./s.o.)",
+            "deu": "untersuchen (etw./j-m)"
+          },
+          "examples": [
+            {
+              "text": "الدُّكْتُورْ كَشَفْ عَلَيَّة.",
+              "tr": {
+                "eng": "The doctor examined me.",
+                "deu": "Der Arzt untersuchte mich."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "uncover",
+            "deu": "enthüllen; aufdecken"
+          }
+        }
+      ],
+      "ipa": "kaʃaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ش ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَشَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْشِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kashaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

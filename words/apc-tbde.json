@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tbde",
+  "rasm": "تبضع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَضَّع",
+      "pos": "verb",
+      "root": "ب ض ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "do shopping; buy goods",
+            "arb": "يتسوَّق؛ يشتري بضائِع"
+          },
+          "examples": [
+            {
+              "text": "رايح أتبَضَّع من البقالة عشان التسكيرات الأسبوع الجاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَضَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَضَّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تْبَضَّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبضع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

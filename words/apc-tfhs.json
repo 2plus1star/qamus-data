@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tfhs",
+  "rasm": "تفحص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْفَحَّص",
+      "pos": "verb",
+      "root": "ف ح ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "scrutinize; examine sth closely",
+            "arb": "يَتَفَحَّص"
+          },
+          "examples": [
+            {
+              "text": "خلي الموظف يِتْفَحَّص الأوراق ويخبرك بالنتيجة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْفَحَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْفَحَّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْفَحَّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفحص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

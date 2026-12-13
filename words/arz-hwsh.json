@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "arz-hwsh",
+  "rasm": "حوش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوِّشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to save; to put aside"
+          },
+          "examples": [
+            {
+              "text": "حَوِّشِءَ فِلُوسْ مِنْ وَرَى جُزْهَة وِبَعَتِتْهَة لِئُمَّهَة تِشْتِرِي بِيهَة دَهَبْ.",
+              "tr": {
+                "eng": "She put money aside behind her husband's back and sent it to her mother to buy gold."
+              }
+            },
+            {
+              "text": "صَرَفْتْ كُلّ اِلِّي كُنْتْ مْحَوِّشُو",
+              "tr": {
+                "eng": "I spent everything I had saved."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħawwiʃ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوِّشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَوِّشْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحَوِّشْ"
+        }
+      }
+    },
+    {
+      "form": "حَوشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "yard"
+          },
+          "examples": [
+            {
+              "text": "حَرَاؤُو كُلّ حَاجَة لِّي فِي الحَوشْ.",
+              "tr": {
+                "eng": "They burnt everything in the yard."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħoːʃ",
+      "root": "ح و ش",
+      "noun": {
+        "plural": "اَحْوَاشْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hawwish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

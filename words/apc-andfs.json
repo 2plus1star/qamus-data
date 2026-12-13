@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-andfs",
+  "rasm": "اندفس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَفَس",
+      "pos": "verb",
+      "root": "د ف س",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleep"
+          },
+          "note": {
+            "eng": "Disapproving/impolite"
+          },
+          "examples": [
+            {
+              "text": "بدي أروح أنْدِفِس بديش أشوف خلقة حدا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَفَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدِفِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدِفِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اندفس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

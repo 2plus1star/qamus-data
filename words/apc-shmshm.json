@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shmshm",
+  "rasm": "شمشم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمْشَم",
+      "pos": "verb",
+      "root": "ش م ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "sniff around",
+            "arb": "يَشُم"
+          },
+          "examples": [
+            {
+              "text": "ضَيَّفتها صحن المعمول مسكته هيك بقرف وصارت تشَمْشِم فيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمْشَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَمْشِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَمْشِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمشم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

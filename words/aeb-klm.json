@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-klm",
+  "rasm": "كلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speak; to talk",
+            "deu": "sprechen; reden",
+            "fra": "parler"
+          }
+        },
+        {
+          "def": {
+            "eng": "to speak to sb.; to talk to sb.; to speak with sb.",
+            "deu": "ansprechen; anreden; mit j-m sprechen",
+            "fra": "s’adresser à qn.; parler à qn.; parler avec qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to call",
+            "deu": "anrufen",
+            "fra": "appeler"
+          }
+        }
+      ],
+      "ipa": "kallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَلِّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 370 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kallim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

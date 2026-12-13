@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-ayd",
+  "rasm": "أيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَيَّد",
+      "pos": "verb",
+      "root": "ء ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "support; assist",
+            "arb": "يؤيِّد؛ يَدْعَم"
+          },
+          "examples": [
+            {
+              "text": "لما قلتله عن فكرة المشروع هو أيَّدني جدا وعرض علي يجيبلي شريك من الداخل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤيِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَيِّد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَيد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ي د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "hand",
+            "arb": "يد"
+          },
+          "note": {
+            "eng": "Source: قَطنَّة (قرى القدس)"
+          },
+          "examples": [
+            {
+              "text": "هات إِيدَك تشوف وين الحرق"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

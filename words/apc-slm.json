@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "apc-slm",
+  "rasm": "سلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سُلَّم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "ladder",
+            "arb": "سُلَّم"
+          },
+          "examples": [
+            {
+              "text": "ناولني السُّلَّم بدي ألقطلي الحبات اللي عالطُّنطُشِّة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "سَلَالِم"
+      }
+    },
+    {
+      "form": "سِلِم",
+      "pos": "verb",
+      "root": "س ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "convert to Islam; embrace Islam"
+          }
+        },
+        {
+          "def": {
+            "eng": "be safe from sth; be protected from sth",
+            "arb": "يَسْلَم"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِلِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْلَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْلَم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَلَّم",
+      "pos": "verb",
+      "root": "س ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "greet; say hi; hand in; submit; pass away",
+            "arb": "يحَيِّي؛ يُسلِّم؛ يتوفَّى"
+          },
+          "examples": [
+            {
+              "text": "خلاص أبوها بده يسَلِّم الله يصبرهم"
+            },
+            {
+              "text": "سَلِّم عأبوك وقوله يميِّل علينا"
+            },
+            {
+              "text": "أنا سَلَّمِت الواجب امبارح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَلِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

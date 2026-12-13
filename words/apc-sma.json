@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-sma",
+  "rasm": "سما",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمَا",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "س م و",
+      "senses": [
+        {
+          "def": {
+            "eng": "sky",
+            "arb": "سَماء"
+          },
+          "examples": [
+            {
+              "text": "شوف ما أصفى السَّما ما شاء الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَمَا",
+      "pos": "verb",
+      "root": "س م و",
+      "senses": [
+        {
+          "def": {
+            "eng": "be elevated",
+            "arb": "يَسْمو"
+          },
+          "examples": [
+            {
+              "text": "الانسان يَسْمُو بالعلم والدين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسْمُو",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْمُو"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سما",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

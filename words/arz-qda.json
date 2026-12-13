@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "slug": "arz-qda",
+  "rasm": "قضى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَضَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to carry out; to settle",
+            "deu": "durchführen"
+          },
+          "examples": [
+            {
+              "text": "رُحْتْ المَدِينَة عَشَانْ أَأْضِي مَصْلَحَة مُهِمَّة.",
+              "tr": {
+                "eng": "I went to the town to settle an important matter."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to spend time",
+            "deu": "verbringen Zeit"
+          },
+          "examples": [
+            {
+              "text": "أَضَيتْ سَنَة بِطُلْهَة فْمَصْرْ.",
+              "tr": {
+                "eng": "I spent a whole year in Cairo."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔadˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ض ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَضَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْضِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَضَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spend; to pass",
+            "deu": "verbringen"
+          },
+          "examples": [
+            {
+              "text": "أَضَّة وَأْتْ كْتِيرْ فِي لُبْنَانْ.",
+              "tr": {
+                "eng": "He spent much time in Libanon."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔadˤdˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ض ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَضَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقَضِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

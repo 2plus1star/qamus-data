@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shje",
+  "rasm": "شجع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَجَّع",
+      "pos": "verb",
+      "root": "ش ج ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "encourage",
+            "arb": "يُشَجِّع"
+          },
+          "examples": [
+            {
+              "text": "أهلي ما شَجَّعوني عهالجيزة بالمرَّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَجَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَجِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَجِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شجع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

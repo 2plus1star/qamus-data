@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "arz-jrd",
+  "rasm": "جرد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scrape off; to beard off"
+          }
+        }
+      ],
+      "ipa": "garˤad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجْرُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "inventory; stocktaking",
+            "deu": "Inventur"
+          },
+          "examples": [
+            {
+              "text": "بِيِعْمِلْ جَرْدْ.",
+              "tr": {
+                "eng": "He is taking stock.",
+                "deu": "Er macht Inventur."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gard",
+      "root": "ج ر د"
+    },
+    {
+      "form": "جَرَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scrape away"
+          }
+        },
+        {
+          "def": {
+            "eng": "to strip; to divest"
+          }
+        }
+      ],
+      "ipa": "garˤrˤad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَرَّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.garad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

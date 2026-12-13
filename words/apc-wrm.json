@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "apc-wrm",
+  "rasm": "ورم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِرِم",
+      "pos": "verb",
+      "root": "و ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "swell",
+            "arb": "يَنْتَفِخ"
+          },
+          "examples": [
+            {
+              "text": "خفت إِيدي تورَم بعد هالضربة اللي أكلتها"
+            },
+            {
+              "text": "ورمَت عيني بعد الطلعة مباشرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِرِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُورَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُورَم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَرَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "tumour",
+            "arb": "وَرَم"
+          },
+          "examples": [
+            {
+              "text": "خالتكطلع ماعندها وَرَم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْرَام"
+      }
+    },
+    {
+      "form": "وَرَّم",
+      "pos": "verb",
+      "root": "و ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth swell (causative); beat violently",
+            "arb": "يجعل شيء يَنْتَفِخ؛ يضرب بعنف"
+          },
+          "examples": [
+            {
+              "text": "بدك أورمك مرة ثانية زي ما عملت المرة الماضية؟"
+            },
+            {
+              "text": "ورَّملي عيني الله لا يوفقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَرَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَرِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَرِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ورم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

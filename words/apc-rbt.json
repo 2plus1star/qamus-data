@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-rbt",
+  "rasm": "ربط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَبَط",
+      "pos": "verb",
+      "root": "ر ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "tie; take an appointment from sb and be very late",
+            "arb": "يَرْبُطْ؛ يأخذ موعد من شخص ويتأخر عليه"
+          },
+          "examples": [
+            {
+              "text": "اذا ماعندك خيطان اربطيها بزيق"
+            },
+            {
+              "text": "يعني رَبَطْني معه بمشوار رام الله وهياته لسة ما إِجى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَبَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْبُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُرْبُط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَبِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "tying; connecting"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ربط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

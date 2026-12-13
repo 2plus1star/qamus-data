@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balmra",
+  "rasm": "بالمرة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالمرة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني :\nفي نفس الوقت, بالتزامن مع , في نفس الآن .."
+          },
+          "examples": [
+            {
+              "text": "رَانِي رَايَحْ حَوَّاسْ للقَصْبَة وْ بَالمَرَّة نْجُوزْ نْصَلِّي في كَتْشَاوَة = انا ذاهب سياحة الى قصبة الجزائر و في نفس الوقت سأصلي في مسجد كتشاوة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالمرة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

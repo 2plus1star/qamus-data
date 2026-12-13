@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-qsr",
+  "rasm": "قصر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shorten",
+            "deu": "kurz machen; verkürzen",
+            "fra": "raccourcir"
+          }
+        }
+      ],
+      "ipa": "qasˤsˤarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ص ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَصَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْصَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "palace; castle",
+            "deu": "Palast; Schloss; Burg; Prachtbau; pompöses Haus",
+            "fra": "palais; château"
+          }
+        }
+      ],
+      "ipa": "qsˤarˤ",
+      "root": "ق ص ر",
+      "noun": {
+        "plural": "قْصُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 463, p. 502, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qassar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

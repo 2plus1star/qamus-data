@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-charak",
+  "rasm": "چاراك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "چاراك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حلوى تقليدية جزائرية على شكل هلال . فيها نوعان :\nالچَارَاكْ المْسَكَّرْ = هلال من العجين محشو باللوز المرحي و مرمّد في السكّر الناعم .\nالچَارَاكْ العُرْيَانْ = هلال من العجين محشو باللوز المرحي و مزيّن بالمكسرات .\nمن اللغة التركية : çörek (كعك)"
+          },
+          "examples": [
+            {
+              "text": "نْمُوتْ عْلَى الچَارَاكْ العُرْيَانْ = أحب كعك الچَارَاكْ المزين بالمكسرات ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:چاراك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

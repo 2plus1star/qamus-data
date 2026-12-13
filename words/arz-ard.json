@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-ard",
+  "rasm": "ارض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَرْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "earth",
+            "deu": "Erde"
+          },
+          "examples": [
+            {
+              "text": "السَّمَة أَحْسَنْ مِنْ الأَرْضْ.",
+              "tr": {
+                "eng": "The sky is better than the earth."
+              }
+            },
+            {
+              "text": "الأَمَرْ هُوَّة التَّابِعْ الطَّبِيعِي الوَحِيدْ اِلِّي بْيِلِفّ حَوَلَينْ كَوْكَبْ الأَرْضْ."
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "land; property; soil",
+            "deu": "Land; Boden"
+          },
+          "examples": [
+            {
+              "text": "زَعَمِءَ اِنّ الأَرْضْ مِلْكَهَة.",
+              "tr": {
+                "eng": "She claimed that the plot was her property."
+              }
+            },
+            {
+              "text": "بَنُو طُرُقْ وِكَبَارِي وِجَفِّفُو أَرَاضِي وِشَيِّدُو مُنْشَآتْ لِالرَّيّ.",
+              "tr": {
+                "eng": "They built roads and bridges, drained lands and constructed irrigation facilities."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "floor"
+          },
+          "examples": [
+            {
+              "text": "البُويَة تْكَبِّءَ عَالأَرْضْ.",
+              "tr": {
+                "eng": "The paint was spilled on the ground.",
+                "deu": "Die Farbe wurde auf den Boden geschüttet."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "arˤdˤ",
+      "root": "ء ر ض",
+      "noun": {
+        "plural": "اَرَاضِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ard_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

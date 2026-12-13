@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-str",
+  "rasm": "ستر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَتَر",
+      "pos": "verb",
+      "root": "س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cover; veil; get married",
+            "arb": "يُغَطِّي؛ يتَزوَّج"
+          },
+          "examples": [
+            {
+              "text": "اُسْتُر على عصبانك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَتَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْتُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُسْتُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَتَّر",
+      "pos": "verb",
+      "root": "س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cover; cover up; veil; get married",
+            "arb": "يُغَطِّي؛ يتَزوَّج"
+          },
+          "examples": [
+            {
+              "text": "سَتِّر عأخوك مش ضروري تفضحه عند أمة الله"
+            },
+            {
+              "text": "سَتَّرت على راسها وكل جسمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَتَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَتِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَتِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِتِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "protection; shield; cover"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ستر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

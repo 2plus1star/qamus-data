@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-fk",
+  "rasm": "فك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to undo; to open",
+            "deu": "lösen; lockern; demontieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to take apart"
+          }
+        },
+        {
+          "def": {
+            "eng": "to change money",
+            "deu": "(Geld) wechseln"
+          }
+        }
+      ],
+      "ipa": "fakk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ك ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفُكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sid_0307",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

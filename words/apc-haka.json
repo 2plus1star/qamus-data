@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-haka",
+  "rasm": "حاكى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاكَى",
+      "pos": "verb",
+      "root": "ح ك ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "simulate",
+            "arb": "يُحاكِي"
+          },
+          "examples": [
+            {
+              "text": "بدنا عرض مسرحي يحاكِي الواقع مش شي مالوش علاقة فيه بالمرَّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاكَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاكِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاكِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاكى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

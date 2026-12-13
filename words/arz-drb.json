@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "slug": "arz-drb",
+  "rasm": "ضرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَرَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to beat; to hit; strike",
+            "deu": "schlagen"
+          },
+          "examples": [
+            {
+              "text": "دَلَكْ وِشُّو بَعْدْ مَى هِيَة ضَرَبِتُو ضَرْبَة جَمْدَة.",
+              "tr": {
+                "eng": "He rubbed his face after she had hit him hard."
+              }
+            },
+            {
+              "text": "اِضْرَبْ رَأْسْ المُسْمَارْ بِالشَّكُوشْ بِحَرَكَاتْ سَبْتَة.",
+              "tr": {
+                "eng": "Strike the head of the nail with a hammer using steady movements."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to blow; to burst",
+            "deu": "durchbrennen"
+          },
+          "examples": [
+            {
+              "text": "الفِيُزَاتْ ضَرْبَة.",
+              "tr": {
+                "eng": "The fuses have blown.",
+                "deu": "Die Sicherungen sind durchgebrannt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to make; to do"
+          },
+          "examples": [
+            {
+              "text": "الظَّابِطْ ضَرَبْ تَعْظِيمْ سَلَامْ لِالرَّئِيسْ.",
+              "tr": {
+                "eng": "The officer saluted the president."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dˤarˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ر ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَرَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضْرَبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.darab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

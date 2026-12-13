@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bta",
+  "rasm": "بطا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بطا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..بطا ..في مدينة سطيف الجزائرية..مأخوذة من الفعل..أبطأ..فحذفوا منها الهمزات..\nومعناها تأخر.."
+          },
+          "examples": [
+            {
+              "text": "نقول في المثال..\nمحمد راح للسوق وبطا..\nيعني تأخر في عودته.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بطا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

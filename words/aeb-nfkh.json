@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "aeb-nfkh",
+  "rasm": "نفخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَّخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to soak",
+            "deu": "einweichen",
+            "fra": "faire tremper"
+          }
+        }
+      ],
+      "ipa": "naffax",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ف خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَّخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَفَّخْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نْفَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to inflate; to cause to swell; to blow into",
+            "deu": "aufblasen; zum Schwellen bringen; in etwas blasen",
+            "fra": "gonfler; tuméfier; souffler dans"
+          }
+        }
+      ],
+      "ipa": "nfax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ف خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْفَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْفُخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 338 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naffax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

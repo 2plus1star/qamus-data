@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-nfl",
+  "rasm": "نفل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "the fruits that fall down before they ripen"
+          },
+          "examples": [
+            {
+              "text": "لم النَّفل اللي عالأرض بلكي بنطعمه للدواب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَفَل",
+      "pos": "verb",
+      "root": "ن ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "rummage through sth; put sth into disarray"
+          },
+          "examples": [
+            {
+              "text": "اِنْفِل المطبخ مليح الا ماتلاقيها هون ولا هون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفِل، يُنْفُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْفِل، اُنْفُل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَفَّل",
+      "pos": "verb",
+      "root": "ن ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "rummage through sth repeatedly; put sth into disarray repeatedly"
+          },
+          "examples": [
+            {
+              "text": "أخوي الزفت نَفَّل جراراتي وهو يدور عجرباته المعفنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَفِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَفِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نفل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

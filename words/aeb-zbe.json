@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-zbe",
+  "rasm": "ظبع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَبَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lose one's mind; to go insane",
+            "deu": "den Verstand verlieren; verrückt werden",
+            "fra": "perdre la raison; devenir fou"
+          }
+        }
+      ],
+      "ipa": "ðˤabbaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ب ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَبَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظَبَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظْبَعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hyena",
+            "deu": "Hyäne",
+            "fra": "hyène"
+          }
+        }
+      ],
+      "ipa": "ðˤbaʕ",
+      "root": "ض ب ع",
+      "noun": {
+        "plural": "ظْبُوعَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 502, p. 586 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhabbac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

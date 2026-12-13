@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arb-tbq-2",
+  "rasm": "طبق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "dish",
+            "deu": "Gericht; Speise"
+          }
+        }
+      ],
+      "ipa": "tˤabaq",
+      "root": "ط ب ق",
+      "noun": {
+        "plural": "أَطْبَاقْ"
+      }
+    },
+    {
+      "form": "طَبَّقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to realise; to implement",
+            "deu": "realisieren; umsetzen"
+          }
+        }
+      ],
+      "ipa": "tˤabbaqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ب ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَّقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطَبِّقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tabaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "slug": "arz-tem",
+  "rasm": "طعم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَعَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to vaccinate; to inocculate"
+          },
+          "examples": [
+            {
+              "text": "رُوحِي عِيَادِءَ الدُّكْتَورْ أَمِينْ اِلِّي بِيِطَعَّمْ مِنْ غَيرْ فِلُوسْ.",
+              "tr": {
+                "eng": "Go to Dr. Amin's clinic who vaccinates free of charge."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤaʕʕam",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَعَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَعَّمْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِطَعَّمْ",
+          "اسم الفاعل": "مِطَعَّمْ"
+        }
+      }
+    },
+    {
+      "form": "طَعْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "taste"
+          },
+          "examples": [
+            {
+              "text": "طَعْمْ الشُّرْبَة دِي مَاسِخْ.",
+              "tr": {
+                "eng": "This soup is tasteless."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤaʕm",
+      "root": "ط ع م"
+    },
+    {
+      "form": "طِعِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "tasty",
+            "deu": "schmackhaft"
+          },
+          "examples": [
+            {
+              "text": "دِي كِمِّيَّة جَمِيلَة تِنْفَعْ طَبْخَة طِعْمَة.",
+              "tr": {
+                "eng": "This is a nice quantity just right for a tasty meal."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤiʕim"
+    },
+    {
+      "form": "طُعْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bait"
+          }
+        }
+      ],
+      "ipa": "tˤuʕm",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ط ع م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taccam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arz-syf",
+  "rasm": "صيف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَيِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spend the summer",
+            "deu": "den Sommer verbringen"
+          },
+          "examples": [
+            {
+              "text": "نَاسْ كِتِيرْ بِتْصَيِّفْ فِسْكِنْدِرِيَّة.",
+              "tr": {
+                "eng": "Many people spend the summer in Alexandria."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤajjif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ي ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَيِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَيِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَيفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "summer",
+            "deu": "Sommer"
+          },
+          "examples": [
+            {
+              "text": "الدِّنْيَة صَيفْ.",
+              "tr": {
+                "eng": "It is summer.",
+                "deu": "Es ist Sommer."
+              }
+            },
+            {
+              "text": "اِسْكِنْدِرِيَّة فِي الصَّيفْ وِحْشَة أَوِي أَوِي.",
+              "tr": {
+                "eng": "In summer, Alexandria is very, very bad."
+              }
+            },
+            {
+              "text": "غَيرْ اِسْكِنْدِرِيَّة، الوَاحِدْ مُمْكِنْ يِسَافِرْ فَينْ فِالصَّيفْ؟",
+              "tr": {
+                "eng": "Except for Alexandria, where can one travel in summer?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤeːf",
+      "root": "ص ي ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sayyif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

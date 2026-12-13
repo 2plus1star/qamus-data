@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-kns",
+  "rasm": "كنس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْنِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "mit einem Besen kehren; fegen"
+          }
+        }
+      ],
+      "ipa": "knis",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ن س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْنِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْنِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 342, p. 344 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.knis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

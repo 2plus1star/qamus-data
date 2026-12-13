@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-qswl",
+  "rasm": "قصول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصْوَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "barley stalk",
+            "arb": "ساق الشعير"
+          },
+          "examples": [
+            {
+              "text": "بتجيب القَصْوَل بعد الدراس وبتخلطه مع تراب الحِوَّر وهيك بتبني بيت الطابون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَصْوَل",
+      "pos": "verb",
+      "root": "ق ص و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "cheat on sb and rob money"
+          },
+          "examples": [
+            {
+              "text": "هذا جوز عريب قَصْوَل بلاوي من تبع مجمه أبو حسيب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصْوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَصْوِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَصْوِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

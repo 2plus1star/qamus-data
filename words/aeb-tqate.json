@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-tqate",
+  "rasm": "تقاطع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَاطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut a connection with sb.; to break off contact with sb.",
+            "deu": "die Verbindung/den Kontakt zu j-m abbrechen",
+            "fra": "rompre le contact avec qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to intersect; to cross",
+            "deu": "sich kreuzen; sich schneiden; eine gemeinsame Schnittstelle haben",
+            "fra": "se croiser; s'entrecouper"
+          }
+        }
+      ],
+      "ipa": "tqaːtˤaʕ",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَاطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَاطَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tqaatac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

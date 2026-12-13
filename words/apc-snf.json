@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-snf",
+  "rasm": "صنف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَنْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ن ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "type; kind",
+            "arb": "صِنْف"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صِنْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ن ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "type; kind",
+            "arb": "صِنْف"
+          },
+          "examples": [
+            {
+              "text": "كانت مرته عاملة أَصْناف كثيرة عشان العزومة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَصْنَاف"
+      }
+    },
+    {
+      "form": "صَنَّف",
+      "pos": "verb",
+      "root": "ص ن ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "classify",
+            "arb": "يُصَنِّف"
+          },
+          "examples": [
+            {
+              "text": "مش عارفة شو أصَنِّفها هاي بس أتوقع انها برمائيات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَنَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَنِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَنِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صنف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

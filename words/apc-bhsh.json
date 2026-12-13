@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-bhsh",
+  "rasm": "بحش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ح ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "digging"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَحَش",
+      "pos": "verb",
+      "root": "ب ح ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "dig",
+            "arb": "يَحْفر"
+          },
+          "examples": [
+            {
+              "text": "اِبْحَش هون بركدن بتلاقيلك كنز"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْحَش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْحَش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بحش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

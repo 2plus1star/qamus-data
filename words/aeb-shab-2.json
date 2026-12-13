@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "aeb-shab-2",
+  "rasm": "شاب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "(to start) to have white hair; to grow hoary; to go grey (hair)",
+            "deu": "(anfangen) weißes Haar (zu) bekommen; grauhaarig werden; weiß werden (Haare)",
+            "fra": "(commencer à) avoir des cheveux blancs; devenir chenu; devenir blanc (poil)"
+          }
+        }
+      ],
+      "ipa": "ʃaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشِيبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَابّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "young man; adolescent",
+            "deu": "junger Mann; Jugendlicher; Jüngling",
+            "fra": "jeune homme; adolescent"
+          }
+        }
+      ],
+      "ipa": "ʃaːbb",
+      "root": "ش ب ب",
+      "noun": {
+        "plural": "شُبَّانْ"
+      }
+    },
+    {
+      "form": "شَابّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "sich wendend/aufmachend (zu/nach)"
+          }
+        }
+      ],
+      "ipa": "ʃaːbb",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ش ب ب",
+      "noun": {
+        "plural": "شَابَّة"
+      }
+    },
+    {
+      "form": "شَابّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "deu": "von hübschem Äußeren oder Angesicht"
+          }
+        }
+      ],
+      "ipa": "ʃaːbb",
+      "root": "ش ب ب",
+      "noun": {
+        "plural": "شَابِّينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 522 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 456 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 519sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaab_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

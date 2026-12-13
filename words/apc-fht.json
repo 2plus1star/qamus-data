@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-fht",
+  "rasm": "فحت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَحَت",
+      "pos": "verb",
+      "root": "ف ح ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "dig; dig up; excavate",
+            "arb": "يَحْفِر"
+          },
+          "examples": [
+            {
+              "text": "اِفْحَت هون بلكي بنلاقيلنا كنز وبنصير أغنياء هههه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَحَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْحَت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْحَت"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَحَّت",
+      "pos": "verb",
+      "root": "ف ح ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "dig; dig up; excavate (with force and repeatedly)",
+            "arb": "يَحْفِر بقوة وبشكل متكرر"
+          },
+          "examples": [
+            {
+              "text": "ضلينا نفَحِّت من الصبح للمغربيات آخر شي فزرنا ماسورة تحت الأرض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَحَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَحِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَحِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فحت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "slug": "arz-slm",
+  "rasm": "سلم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hand over",
+            "deu": "übergeben"
+          }
+        },
+        {
+          "def": {
+            "eng": "to protect; to keep safe",
+            "deu": "beschützen; bewahren"
+          },
+          "examples": [
+            {
+              "text": "مَعَة السَّلَامَة. أَلَّاهْ يْسَلِّمَكْ.",
+              "tr": {
+                "eng": "Good bye. - Good bye.",
+                "deu": "Auf Wiedersehen. - Auf Wiedersehen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to greet (sb for)",
+            "deu": "grüßen (j-n von j-m)"
+          },
+          "examples": [
+            {
+              "text": "اِزَى كُنْتْ حَتْشُوفُو، سَلِّمْلِي عَلَيهْ!",
+              "tr": {
+                "eng": "If you see him, give him my regards!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sallim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَلِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِلِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be safe; to be sound",
+            "deu": "heil sein; heil bleiben"
+          },
+          "examples": [
+            {
+              "text": "تِسْلَمْ اِدَيكِي! أَلَّاهْ يِسَلِّمَكْ.",
+              "tr": {
+                "eng": "Thank you! - Not at all."
+              }
+            },
+            {
+              "text": "مِنْ خَافْ سِلِمْ.",
+              "tr": {
+                "eng": "Better safe than sorry."
+              }
+            },
+            {
+              "text": "مِشْ كُلّ مَرَّى تِسْلَمْ الجَرَّة.",
+              "tr": {
+                "eng": "You will not always get away. | Don’t push your luck!",
+                "deu": "Jedesmal kommst du nicht ungeschoren davon."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "silim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِلِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْلَمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِلِّمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "stairs; staircase",
+            "deu": "Stiege; Treppe"
+          },
+          "examples": [
+            {
+              "text": "اِتْزَحْلَأْ عَالسِّلِّمْ وِكَسَرْ رِجْلُو.",
+              "tr": {
+                "eng": "He slipped on the staircase and broke his leg."
+              }
+            },
+            {
+              "text": "مَكَانِءَ الجَرْيَة كَانِءَ فِءَسْفَلْ السِّلِّمْ الاِجْتِمَاعِي فِالعَهْدْ العُسْمَانِي.",
+              "tr": {
+                "eng": "The status of the slave girl was at the bottom of the social ladder in the Ottoman era."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sillim",
+      "root": "س ل م",
+      "noun": {
+        "plural": "سَلَالِمْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sallim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fra",
+  "rasm": "فرى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَى",
+      "pos": "verb",
+      "root": "ف ر ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pick (rabbits) up by their ears or necks"
+          },
+          "examples": [
+            {
+              "text": "واحنا صغار كان في عند عمي أبو خالد أرانب. بقينا نحب نفريهن وعمي يضل يسبسب ويكفِّر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْرِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

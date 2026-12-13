@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-sfl",
+  "rasm": "سفل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفَّل",
+      "pos": "verb",
+      "root": "س ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "speak rudely and curse at people in a very impolite way"
+          },
+          "examples": [
+            {
+              "text": "أقسم بالله ما دقرته أول ما جبنا سيرة طليقته وأهلها هو لحاله صار يسَفِّل بالحكي عليهم وعليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَفِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَفِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سفل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

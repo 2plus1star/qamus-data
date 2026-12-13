@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-tebd-2",
+  "rasm": "تعبد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعَبَّدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to devote o.s. to the service of God",
+            "deu": "sich dem Dienst an Gott hingeben"
+          }
+        }
+      ],
+      "ipa": "taʕabbada",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ع ب د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعَبَّدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَعَبَّدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tacabbada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

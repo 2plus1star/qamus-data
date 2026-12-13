@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-krr-2",
+  "rasm": "كرر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to repeat (sth.); to do again (s.th.)",
+            "deu": "wiederholen (etw.); wieder tun (etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to filter (s.th.); to refine (s.th.)",
+            "deu": "filtern (etw.); raffinieren (etw.)"
+          }
+        }
+      ],
+      "ipa": "karrara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكَرِّرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.karrara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

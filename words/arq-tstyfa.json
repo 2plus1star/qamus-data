@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tstyfa",
+  "rasm": "تستيفة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تستيفة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : صفّ, نسق أو ترتيب, تشكيلة منظمّة.\nأصلها من اللغة العثمانية التركية : istif و تعني نظام أو تنسيق. (الرسم العثماني : استف).\nو منها الفعل يْسَتَّفْ يالجزائرية, أي : يرتّب, يرْصُف, ينظّم و ينسّق.\nتَسْتَافْ, تَسْتِيفْ : عملية الرصف و الترتيب.\nمْسَتَّفْ : منظّم, مرتّب, مرصوف."
+          },
+          "examples": [
+            {
+              "text": "تَسْتِيفَة تَاعْ حْوَانَتْ = صف من الدكاكين المتجاورة.\nتَسْتِيفَة تَاعْ قَاطُّو = تشكيلة منسّقة من الحلويات.\nسَرْوَالْ التَسْتِيفَة = نوع من السراويل التقليدية الجزائرية يتميّز بطيّاته المنسّقة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تستيفة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

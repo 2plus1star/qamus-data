@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-shghl-2",
+  "rasm": "شغل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَغَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to activate; to set in motion",
+            "deu": "in Gang setzen; einschalten",
+            "spa": "encender; activar"
+          }
+        }
+      ],
+      "ipa": "ʃaɣɣal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش غ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَغَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَغِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شِغْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "work",
+            "deu": "Arbeit",
+            "spa": "trabajo"
+          }
+        }
+      ],
+      "ipa": "ʃəɣl",
+      "root": "ش غ ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.shaghghal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

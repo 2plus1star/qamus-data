@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-hmd-2",
+  "rasm": "حمد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to praise"
+          }
+        }
+      ],
+      "ipa": "ħamad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَمْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise",
+            "deu": "Lobpreis"
+          },
+          "examples": [
+            {
+              "text": "اِزَّايَكْ؟ أَنَا بْخَيرْ والحَمْدُو لِلَّاهْ!",
+              "tr": {
+                "eng": "How are you? - I am in good health, praise be to God!",
+                "deu": "Wie geht es Ihnen? - Mit geht es gut, Gott sei Dank!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħamd",
+      "root": "ح م د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hamad_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

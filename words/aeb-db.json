@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-db",
+  "rasm": "دب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to walk",
+            "deu": "gehen",
+            "fra": "marcher"
+          }
+        }
+      ],
+      "ipa": "dabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ب ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدِبّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دِبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bear",
+            "deu": "Bär",
+            "fra": "ours"
+          }
+        }
+      ],
+      "ipa": "dibb",
+      "root": "د ب ب",
+      "noun": {
+        "plural": "دْبُوبَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 586 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dabb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

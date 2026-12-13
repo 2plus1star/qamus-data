@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-slamt-rask",
+  "rasm": "سلامت راسك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سلامت راسك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني حسب الظرف إمّا : الحمد لله على سلامتك , أو : أرجو أنك بخير .\nتستعمل إما لتهنئة شخص بنجاته من حادث أو تمني (رجاء) الشفاء لشخص أصيب بحادث ."
+          },
+          "examples": [
+            {
+              "text": "A : سْمَعْتْ؟ أَمِينْ دَارْ أَكْسِيدُونْ\nB : يَاخَاهْ ! سْلَامَتْ رَاسُو ..\nA : هل سمعت بالخبر ؟ أمين تعرض لحادث سيارة\nB : يا للهول ! أرجو أنه بخير .."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سلامت راسك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

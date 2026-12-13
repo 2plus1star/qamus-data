@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "aeb-tqa",
+  "rasm": "تقى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَّقَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fear God",
+            "deu": "Gott fürchten"
+          }
+        }
+      ],
+      "ipa": "ttaqqa",
+      "root": "و ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَّقَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَّقَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 368 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ttaqqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

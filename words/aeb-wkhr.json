@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "aeb-wkhr",
+  "rasm": "وخر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَخَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be late; to come late",
+            "deu": "sich verspäten; zu spät kommen",
+            "fra": "se mettre en retard; être en retard"
+          }
+        },
+        {
+          "def": {
+            "eng": "to go back; to step back; to drive back; to move backwards",
+            "deu": "zurückgehen; -treten; -fahren; nach hinten rücken",
+            "fra": "reculer; se déplacer en arrière"
+          }
+        }
+      ],
+      "ipa": "waxxarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء خ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَخَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَخَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Takrouna, Gloss. 1925, p. 38 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.waxxar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

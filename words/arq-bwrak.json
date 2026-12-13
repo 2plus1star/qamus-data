@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bwrak",
+  "rasm": "بوراك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بوراك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أكلة تقليدية جزائرية اصلها تركي، تحضر بواسطة ورق الديول محشي باللحم المفروم و تلوى على شكل سيجار و تقلى في الزيت .\nالتسمية من اللغة العثمانية : بُرَاكْ بمعنى فطيرة ، و لا تزال الكلمة مستعملة في اللغة التركية الحديثة : börek"
+          },
+          "examples": [
+            {
+              "text": "فْرَمْضَانْ البُورَاكْ دَايْمْنْ حَاضْرْ فُوقْ الطَابْلَة = في رمضان البوراك دائما موجود على طاولة الافطار"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بوراك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

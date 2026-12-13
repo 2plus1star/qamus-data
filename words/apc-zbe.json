@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-zbe",
+  "rasm": "زبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَبِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "stealing sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "زَبَع",
+      "pos": "verb",
+      "root": "ز ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "steal",
+            "arb": "يَسْرِق"
+          },
+          "examples": [
+            {
+              "text": "زَبَعوله المشّاية وهو بالمسجد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْبَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

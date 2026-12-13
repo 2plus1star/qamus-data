@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "slug": "apc-mrq",
+  "rasm": "مرق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "rolling pin",
+            "arb": "عصا خشبية اسطوانية غليظة تستخدم لترقيق العجين"
+          },
+          "examples": [
+            {
+              "text": "امي ماعندهاش مَرَقّ. شو تعمل؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مِرْق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "not thick",
+            "arb": "ليس متماسك أو جامد"
+          },
+          "note": {
+            "eng": "liquids only"
+          },
+          "examples": [
+            {
+              "text": "الملوخية حسيتها كثير مِرْقَة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَرْق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "broth",
+            "arb": "مَرْقَة"
+          },
+          "examples": [
+            {
+              "text": "زاد معي شوية مَرْقْ. شو أساوي فيه؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَرَق",
+      "pos": "verb",
+      "root": "م ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "pass",
+            "arb": "يمُر"
+          },
+          "examples": [
+            {
+              "text": "خليه يُمْرُق بسرعة فش سيارات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْرُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْرُق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَرَّق",
+      "pos": "verb",
+      "root": "م ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "let sb pass (causative); help sb pass; not to respond to a bad comment or action; not to take an action towards an unacceptable behaviour; skip a situation and not argue about it",
+            "arb": "يساعد شخص أن يمُر؛ يتجاهل موقف بمزاجه"
+          },
+          "examples": [
+            {
+              "text": "مَرِّقني يا خالتي عالجهة الثانية من الشارع بدي أروح عدار ابني"
+            },
+            {
+              "text": "أنا مَرَّقت قلة ذوقك وحيونتك بمزاجي هالمرة. المرة الجاي إِن شاء الله رح تشوف شي مارح يعجبك."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

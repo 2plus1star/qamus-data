@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-qra-2",
+  "rasm": "قرا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْرَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to read; to learn; to have a lesson; to go to school; to study",
+            "deu": "lesen; lernen; Unterricht haben; in die Schule gehen; studieren",
+            "fra": "lire; apprendre; avoir cours; aller à l’école; faire des études; étudier"
+          }
+        }
+      ],
+      "ipa": "qrˤaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْرَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْرَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 360sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qraa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

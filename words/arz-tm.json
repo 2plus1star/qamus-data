@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-tm",
+  "rasm": "تم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become complete; to accomplish; to finish; to be done"
+          },
+          "examples": [
+            {
+              "text": "يِتِمّ التَّشْخِيصْ عَنْ طَرِيئْ اِخْتِبَرَاتْ الدَّمّ.",
+              "tr": {
+                "eng": "Diagnosis is made by blood tests."
+              }
+            },
+            {
+              "text": "تَمّ تَرْمِيمْ العِمَارَة دِي آخِرْ مَرَّى سَنَءَ أَلْفْ تُسْعُمِيَّة وِتَمَنِينْ.",
+              "tr": {
+                "eng": "The building was renovated for the last time in 1980."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tamm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tamm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

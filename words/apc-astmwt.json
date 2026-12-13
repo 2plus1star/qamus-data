@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-astmwt",
+  "rasm": "استموت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَمْوَت",
+      "pos": "verb",
+      "root": "م و ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "fake death; pretend that sb is very sick or suffering",
+            "arb": "يتظاهر بالموت"
+          },
+          "examples": [
+            {
+              "text": "كل ما حدا يجيبله سيرة المصاري بصير يِسْتَمْوِت وبده حدا يعمله تبخيرة"
+            },
+            {
+              "text": "بش يطلب منك اعزِّل معهم اِسْتَمْوِت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَمْوَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَمْوِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَمْوِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استموت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-eshm",
+  "rasm": "عشم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَشَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "hope; expectation"
+          },
+          "examples": [
+            {
+              "text": "ما كان العَشَم يارامز هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَشَّم",
+      "pos": "verb",
+      "root": "ع ش م",
+      "senses": [
+        {
+          "def": {
+            "eng": "promise sb the moon/earth",
+            "arb": "يعد شخص أو يعطيه أمل قد لا يتحقق"
+          },
+          "examples": [
+            {
+              "text": "الله يخزيه عَشَّم البنت بالجيزة وبعدها شلَّف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَشَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَشِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَشِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عشم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

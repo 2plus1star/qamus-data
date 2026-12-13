@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "slug": "arz-tle",
+  "rasm": "طلع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring out; to take out",
+            "deu": "herausholen; herausbringen; herausnehmen"
+          },
+          "examples": [
+            {
+              "text": "العَسَاكِرْ شَالُو الأَنْقَاضْ وِطَلَّعُو أَهْلُو مِنْ تَحْتَهَة.",
+              "tr": {
+                "eng": "The soldiers removed the rubble and pulled his family out from under it."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to release; o set free"
+          },
+          "examples": [
+            {
+              "text": "طَلَّعُوهْ مِنْ السِّجْنْ بِشَرْطْ اِنُّو يِمْشِي، مِشْ مِنْ بَرِيسْ بَسّ لَاكِنْ مِنْ فَرَنْسَة بِحَلْهَة.",
+              "tr": {
+                "eng": "They released hium from prison on the condition that he leaves, not just Paris but France as a whole."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤallaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَلَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طِلِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come out; to go out",
+            "deu": "herauskommen; hinausgehen"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ نِطْلَعْ مَشْيْ عَلَشَانْ الأَصَنْصَيرْ عَطْلَانْ.",
+              "tr": {
+                "eng": "We have to go up on foot because the lift has broken down.",
+                "deu": "Wir müssen zu Fuß hinaufgehen; weil der Lift kaputt ist."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to go up; to ascend",
+            "deu": "hinaufgehen; hinaufsteigen"
+          },
+          "examples": [
+            {
+              "text": "الطَّيَّارَة طِلْعِءَ السَّاعَة تْنَاشَرْ.",
+              "tr": {
+                "eng": "The plane took off at twelve o’clock.",
+                "deu": "Das Flugzeug hob um 12 Uhr ab."
+              }
+            },
+            {
+              "text": "طِلِعْتْ لِالدَّورْ التَّلَطَّاشَرْ.",
+              "tr": {
+                "eng": "I went up to the thrteenth floor."
+              }
+            },
+            {
+              "text": "وَاحِدْ مُعْجَبْ طِلِعْ المَسْرَاحْ عَشَانْ يَاخُدْ سِلْفِي مَعَة الفَنَّانْ.",
+              "tr": {
+                "eng": "A fan climbed the stage to take a selfie with the artist."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to turn out"
+          },
+          "examples": [
+            {
+              "text": "كُنْتْ فَكِرْهَة حَاجَة جَمِيلَة، بَسّ طِلْعِءَ حَاجَة مَتِسْتَهِلْشْ الإِرْشْ.",
+              "tr": {
+                "eng": "I remembered it as something beautiful, but it turned out to be something not worth a penny."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤiliʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِلِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْلَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَطْلُوعْ",
+          "اسم الفاعل": "طَالِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tallac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

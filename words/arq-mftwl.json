@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mftwl",
+  "rasm": "مفتول",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مفتول",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يوضع في الترمة لكي تنزل الكاكا عند الامساك او القبض"
+          },
+          "examples": [
+            {
+              "text": "ريتو القحبة عملت مفتول باش تننح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مفتول",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

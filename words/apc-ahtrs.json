@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ahtrs",
+  "rasm": "احترس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَرَس",
+      "pos": "verb",
+      "root": "ح ر س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be careful; beware",
+            "arb": "يَحْتَرِس"
+          },
+          "examples": [
+            {
+              "text": "احْتَرِس حدا يكون متخبيلك هون ولا هون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَرَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتَرِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْتَرِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:احترس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

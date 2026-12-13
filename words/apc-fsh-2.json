@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-fsh-2",
+  "rasm": "فش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَشّ",
+      "pos": "verb",
+      "root": "ف ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "release (negative feelings e.g. anger or sadness)"
+          },
+          "examples": [
+            {
+              "text": "يا حبيبتي مش مشكلة فِشِّي كل اللي بقلبك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِشّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِش",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ف ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "there is no; nothing"
+          },
+          "examples": [
+            {
+              "text": "مية مرة حكيتلك فِش معي ولا تعريفِة"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

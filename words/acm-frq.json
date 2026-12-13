@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "acm-frq",
+  "rasm": "فرق",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرِقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "difference",
+            "deu": "Unterschied",
+            "spa": "diferencia"
+          }
+        }
+      ],
+      "ipa": "fariq",
+      "root": "ف ر ق",
+      "noun": {
+        "plural": "فُرُوقَاتْ"
+      }
+    },
+    {
+      "form": "فِرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to differ; to make a distinction",
+            "deu": "sich unterscheiden; einen Unterschied machen",
+            "spa": "diferenciar; hacer distinción"
+          }
+        }
+      ],
+      "ipa": "firaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفْرُقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.fariq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

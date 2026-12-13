@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-athbt",
+  "rasm": "أثبت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَثْبَت",
+      "pos": "verb",
+      "root": "ث ب ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "prove",
+            "arb": "يُثْبِت"
+          },
+          "examples": [
+            {
+              "text": "طول الوقت بيحاول يِثْبِتلي إِنه حدا منيح بس هو العكس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَثْبَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِثْبِت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِثْبِت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أثبت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

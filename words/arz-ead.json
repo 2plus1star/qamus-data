@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "arz-ead",
+  "rasm": "عاد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to repeat; to do again",
+            "deu": "wiederholen; noch einmal tun"
+          },
+          "examples": [
+            {
+              "text": "عِيدُو الجُمَلْ دِي!",
+              "tr": {
+                "eng": "Repeat these sentences!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعِيدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to return; to come back",
+            "deu": "zurückkehren"
+          }
+        }
+      ],
+      "ipa": "ʕaːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعُودْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

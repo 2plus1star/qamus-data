@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-ndd",
+  "rasm": "ندد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدَّد",
+      "pos": "verb",
+      "root": "ن د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "decry; denounce; condemn"
+          },
+          "examples": [
+            {
+              "text": "الحكومة الاسرائيلية نَدَّدت بالهجوم الأخير عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَدِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَدِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ندد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

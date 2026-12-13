@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tl",
+  "rasm": "تل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَلّ",
+      "pos": "verb",
+      "root": "ت ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "grab sb's arm and drag him/her somewhere",
+            "arb": "يمسك بيد شخص ويأخذه لمكان"
+          },
+          "examples": [
+            {
+              "text": "ياعمي تِلُّه من إِيده وخذه عرام الله التحتا وورجيه البيوت العتيقة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتِلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

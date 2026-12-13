@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-qal",
+  "rasm": "قال",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to say (to)",
+            "deu": "sagen"
+          },
+          "examples": [
+            {
+              "text": "أُولْ وَرَايَة!",
+              "tr": {
+                "eng": "Repeat!",
+                "deu": "Sprich mir nach!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔaːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

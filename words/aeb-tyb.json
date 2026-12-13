@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-tyb",
+  "rasm": "طيب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَيِّبْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "good; decent; honest (e.g. people)",
+            "deu": "gut; ordentlich; ehrlich (z.B. Leute)",
+            "fra": "bon; respectable; honnête (p.ex. gens)"
+          }
+        }
+      ],
+      "ipa": "tˤajjib",
+      "root": "ط ي ب",
+      "noun": {
+        "plural": "طَيّبِينْ"
+      }
+    },
+    {
+      "form": "طَيِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cook",
+            "deu": "kochen",
+            "fra": "faire la cuisine"
+          }
+        }
+      ],
+      "ipa": "tˤajjib",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ط ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَيِّبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 458, p. 468, p. 514 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taiyib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

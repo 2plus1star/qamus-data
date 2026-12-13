@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-khnq",
+  "rasm": "خنق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَنَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suffocate; to strangle",
+            "deu": "ersticken"
+          },
+          "examples": [
+            {
+              "text": "الجَوّ خَانِئْ أَوِي.",
+              "tr": {
+                "eng": "The weather is very sultry."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xanaʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ن ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَنَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْنُقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَخْنُوقْ",
+          "اسم الفاعل": "خَانِقْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xanaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

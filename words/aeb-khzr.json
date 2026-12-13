@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-khzr",
+  "rasm": "خزر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْزَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to look at; to examine; to stare at",
+            "deu": "ansehen; schauen; scharf anschauen; fixieren",
+            "fra": "regarder; inspecter; regarder fixement"
+          }
+        }
+      ],
+      "ipa": "xzarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ز ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْزَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْزُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 24, p. 49, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xzar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

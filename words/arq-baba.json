@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-baba",
+  "rasm": "بابا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بابا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الأب ، الوالد . و أيضا لقب للتقدير . أصل الكلمة تركي : baba = أب / والد .\nتنطق الباء الممدودة مخففة مثل الكلمة الانكليزية : bed .\nألقاب تقديرية :\nبَابَا سِيدِي = الجد (والد الأم عادة) .\nبَابَا الشّيخْ = الجد (والد الأب عادة) .\nألقاب تقديرية من فترة الجزائر العثمانية :\nبَابَا عَرُّوجْ : عرّوج بربروس (أخ خير الدين بربروس أول بيلرباي لإيالة الجزائر العثمانية) .\nبَابَا حْسَنْ : داي الجزائر (1682 - 1683)\nبَابَا عْلِي : داي الجزائر (1754 - 1766)"
+          },
+          "examples": [
+            {
+              "text": "تْشَبَّه لْبَابَاكْ بْزَّافْ = أنت تشبه والدك بشكل كبير .\nسَلْمِي عْلَى بَابَاكْ وْ يْمَّاكْ = بلّغي سلامي لوالدك و لأمك ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بابا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

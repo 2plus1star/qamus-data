@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-bla",
+  "rasm": "بلا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْلَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "without",
+            "deu": "ohne",
+            "fra": "sans"
+          }
+        }
+      ],
+      "ipa": "blaː",
+      "pos_note": {
+        "eng": "preposition"
+      }
+    },
+    {
+      "form": "بْلَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bad omen; mischief",
+            "deu": "böses Omen; Unheil",
+            "fra": "mauvaise augure; malheur"
+          }
+        }
+      ],
+      "ipa": "blaː",
+      "root": "ب ل و"
+    },
+    {
+      "form": "بْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to afflict sb. with",
+            "deu": "j-n mit etw. plagen",
+            "fra": "affliger qn. de qc."
+          }
+        }
+      ],
+      "ipa": "blaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 686 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 513 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.b_laa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

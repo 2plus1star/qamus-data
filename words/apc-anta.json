@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-anta",
+  "rasm": "أنطى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْطَى",
+      "pos": "verb",
+      "root": "ن ط ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "give",
+            "arb": "يُعْطِي"
+          },
+          "examples": [
+            {
+              "text": "اِنْطِي أربع نيرات وعشرين قرش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْطَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْطِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْطِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنطى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

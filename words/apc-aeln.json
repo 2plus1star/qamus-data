@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-aeln",
+  "rasm": "أعلن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَعْلَن",
+      "pos": "verb",
+      "root": "ع ل ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "announce; advertise"
+          },
+          "examples": [
+            {
+              "text": "أَعْلَنوا على موقع الجامعة عن منح جزئية وكلية لتخصص الانتاج الحيواني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَعْلَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْلِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أعلن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

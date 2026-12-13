@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-qsh",
+  "rasm": "قش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَشّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sweep up; to collect; to gather up"
+          }
+        }
+      ],
+      "ipa": "ʔaʃʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَشّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقُشّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْشُوشْ",
+          "اسم الفاعل": "قاشِشْ"
+        }
+      }
+    },
+    {
+      "form": "قَشّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "straw"
+          }
+        }
+      ],
+      "ipa": "ʔaʃʃ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ق ش ش"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qashsh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

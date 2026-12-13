@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ltn",
+  "rasm": "لتن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَتَّن",
+      "pos": "verb",
+      "root": "ل ت ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "taste bitter",
+            "arb": "يعطي طعم مُر"
+          },
+          "examples": [
+            {
+              "text": "لما غليت الزعتر بلاط حسيته لَتَّن بثمي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَتَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَتِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَتِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لتن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

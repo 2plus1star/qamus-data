@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-tdy-alsher",
+  "rasm": "تدي الشعر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تدي الشعر",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة تقال للتعبير عن عدم جدوى ما يفعله المخاطب .يعني انت لن تحصل على شيء سوى الشعر"
+          },
+          "examples": [
+            {
+              "text": "يقول لك صديقك : انا سوف احصل غدا على عمل :غدوة راني رايح نلقى خدمة\nفيخاطبك صديقك والذي يكون متأكدا انك لن تحصل على عمل\nتدي الشعر"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تدي الشعر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "slug": "aeb-erz",
+  "rasm": "عرظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "exhibition",
+            "deu": "Ausstellung",
+            "fra": "exposition"
+          }
+        }
+      ],
+      "ipa": "ʕarˤðˤ",
+      "root": "ع ر ض",
+      "noun": {
+        "plural": "عْرُوظْ"
+      }
+    },
+    {
+      "form": "عَرْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "honor; good reputation",
+            "deu": "Ehre; ehrenwerter Ruf",
+            "fra": "honneur; réputation honorable"
+          }
+        }
+      ],
+      "ipa": "ʕarˤðˤ",
+      "root": "ع ر ض",
+      "noun": {
+        "plural": "عْرُوظْ"
+      }
+    },
+    {
+      "form": "عْرَظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exhibit; to display",
+            "deu": "ausstellen; zur Schau stellen",
+            "fra": "exposer; exhiber"
+          }
+        }
+      ],
+      "ipa": "ʕrˤaðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْرَظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْرِظْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عْرُظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "treffen; zufällig begegnen"
+          }
+        }
+      ],
+      "ipa": "ʕrˤuðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْرُظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْرُظْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُرْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "width",
+            "deu": "Breite",
+            "fra": "largeur"
+          }
+        }
+      ],
+      "ipa": "ʕurˤðˤ",
+      "root": "ع ر ض"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 59 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 146, p. 164, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cardh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

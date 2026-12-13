@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "arz-eml",
+  "rasm": "عمل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "work; job",
+            "deu": "Arbeit"
+          },
+          "examples": [
+            {
+              "text": "تِفْتِكِرْ اِنّ العَمَلْ دَا سَهْلْ؟",
+              "tr": {
+                "eng": "Do you think this work is easy?"
+              }
+            },
+            {
+              "text": "الدَّيرْ هُوَّة بُنَة تِضُمّ أَمَاكِنْ مَنْزِلِيَّة وِئَمَاكِنْ عَمَلْ الرُّهْبَانْ أَوْ الرَّهْبَاتْ.",
+              "tr": {
+                "eng": "A monastery is a building containing the household and working quarters of the monks or nuns."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "act; action",
+            "deu": "Tat; Aktion"
+          }
+        }
+      ],
+      "ipa": "ʕamal",
+      "root": "ع م ل",
+      "noun": {
+        "plural": "اَعْمَالْ"
+      }
+    },
+    {
+      "form": "عَمَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to do",
+            "deu": "machen; tun"
+          },
+          "examples": [
+            {
+              "text": "مِينْ اِلِّي عَمَلْ كِدَة؟",
+              "tr": {
+                "eng": "Who did this?",
+                "deu": "Wer hat das getan?"
+              }
+            },
+            {
+              "text": "عَمَلْ دَى بِنَفْسُو.",
+              "tr": {
+                "eng": "He did it himself."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to do (with)"
+          },
+          "examples": [
+            {
+              "text": "عَامِلْ إَيهْ فِالعَرَبِي؟",
+              "tr": {
+                "eng": "How are you doing with Arabic?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to pretend",
+            "deu": "vorgeben"
+          },
+          "examples": [
+            {
+              "text": "عَمَلِءَ نَفْسَهَة مَشْغُولَة.",
+              "tr": {
+                "eng": "She pretended to be busy."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕamal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْمِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.camal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-frhd",
+  "rasm": "فرهد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْهَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be worn out; to be extremely tired"
+          },
+          "examples": [
+            {
+              "text": "فَرْهَدْ مِنْ كُتْرْ الشُّغْلْ",
+              "tr": {
+                "eng": "He was extremely tired from all the work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "farhad",
+      "root": "ف ر ه د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرْهَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَرْهَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.farhad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

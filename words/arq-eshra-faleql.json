@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-eshra-faleql",
+  "rasm": "عشرة فالعقل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عشرة فالعقل",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة تقال للشخص الغبي\nكان يقولها الملك الاسباني للحسن 2\n\"10 عقول مغاربة تساوي عقل اسباني\""
+          },
+          "examples": [
+            {
+              "text": "هذا الشخص عشرة فالعقل"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عشرة فالعقل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

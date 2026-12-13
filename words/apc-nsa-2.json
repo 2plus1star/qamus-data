@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-nsa-2",
+  "rasm": "نسى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسَّى",
+      "pos": "verb",
+      "root": "ن س ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb forget"
+          },
+          "examples": [
+            {
+              "text": "حاولي نَسِّيه الماضي بالهدايا والطلعات"
+            },
+            {
+              "text": "نَسِّيتني شو كنت بدي أحكي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَسِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَسِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

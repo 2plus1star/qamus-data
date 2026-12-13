@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-rb",
+  "rasm": "رب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(the) Lord; God; idol",
+            "deu": "(der) Herr; Gott; Götze; Idol",
+            "fra": "(Le) Seigneur; Dieu; idole"
+          }
+        }
+      ],
+      "ipa": "rˤabb",
+      "root": "ر ب ب",
+      "noun": {
+        "plural": "رْبُوبْ"
+      }
+    },
+    {
+      "form": "رُبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "eingekochter Fruchtsaft"
+          }
+        }
+      ],
+      "ipa": "rˤubˤbˤ",
+      "root": "ر ب ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 500, p. 584, p. 586 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rabb_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

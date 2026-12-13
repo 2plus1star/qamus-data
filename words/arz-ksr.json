@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "arz-ksr",
+  "rasm": "كسر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break",
+            "deu": "brechen"
+          },
+          "examples": [
+            {
+              "text": "كَسَرِءَ الشِّبَّاكْ بِالأَصْضْ.",
+              "tr": {
+                "eng": "She broke the window on purpose."
+              }
+            },
+            {
+              "text": "اِتْزَحْلَأْ عَالسِّلِّمْ وِكَسَرْ رِجْلُو.",
+              "tr": {
+                "eng": "He slipped on the staircase and broke his leg."
+              }
+            },
+            {
+              "text": "العَرَبِيَّة عَنْدْ السَّمْكَرِي عَشَانْ زُجَاجْ البَرْبَرَيزْ الأَمَامِي مَكْسُورْ.",
+              "tr": {
+                "eng": "The car is at the mechanic's because the front windshield is broken."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to turn",
+            "deu": "einschlagen"
+          },
+          "examples": [
+            {
+              "text": "اِكْسَرِي يْمِينْ!",
+              "tr": {
+                "eng": "Turn right!",
+                "deu": "Rechts einschlagen!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kasarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَكْسُورْ"
+        }
+      }
+    },
+    {
+      "form": "كَسَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to smash; to break into pieces",
+            "deu": "zerschlagen; zerbrechen"
+          }
+        }
+      ],
+      "ipa": "kassarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكَسَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kasar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

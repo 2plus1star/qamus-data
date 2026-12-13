@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-fres",
+  "rasm": "فرعص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْعَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make a mess; to cause chaos",
+            "deu": "durch Wühlen durcheinanderbringen; verwirren; nervös; verrückt machen; j-n aufregen",
+            "fra": "semer le désordre"
+          }
+        }
+      ],
+      "ipa": "farˤʕasˤ",
+      "root": "ف ر ع س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرْعَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَرْعَصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.farcas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

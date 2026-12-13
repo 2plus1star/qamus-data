@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-swd",
+  "rasm": "سود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَوَّد",
+      "pos": "verb",
+      "root": "س و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth black (blacken)"
+          },
+          "examples": [
+            {
+              "text": "والله غير أسوِّد عيشتك يا أحمد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَوَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَوِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَوِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سود",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

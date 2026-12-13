@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tdark",
+  "rasm": "تدارك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْدَارَك",
+      "pos": "verb",
+      "root": "د ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "redress; rectify",
+            "arb": "يَتَدارَك؛ يُصلِح"
+          },
+          "note": {
+            "eng": "Voicing"
+          },
+          "examples": [
+            {
+              "text": "حاول يِتْدارَك الخطأ بس للأسف كلنا أنبناه عاللي قاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْدَارَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْدَارَك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْدَارَك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تدارك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "aeb-tmrj",
+  "rasm": "تمرج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمْرِجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be bruised",
+            "deu": "zerquetscht werden",
+            "fra": "être meurtri"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be annoyed; to be stressed; to be tormented",
+            "deu": "genervt werden; strapaziert werden; gequält werden",
+            "fra": "être agacé; être tourmenté"
+          }
+        }
+      ],
+      "ipa": "tmriʒ",
+      "root": "م ر ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمْرِجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمْرِجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.temrizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

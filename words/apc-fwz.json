@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-fwz",
+  "rasm": "فوز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَوز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "victory",
+            "arb": "فَوْز"
+          },
+          "examples": [
+            {
+              "text": "ألف مبروك فُوزكم على فريق مخيم بلاطة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَوَّز",
+      "pos": "verb",
+      "root": "ف و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb win (causative)"
+          },
+          "examples": [
+            {
+              "text": "من شان الله خليه يفَوِّزني بالمسابقة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَوَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَوِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَوِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فوز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

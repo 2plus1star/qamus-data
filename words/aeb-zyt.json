@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-zyt",
+  "rasm": "زيت",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَيِّتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to oil; to become oily/greasy (e.g. skin)",
+            "deu": "einölen; ölig/fettig werden (z.B. Haut)",
+            "fra": "huiler; devenir huileux/gras (p. ex. peau)"
+          }
+        }
+      ],
+      "ipa": "zajjit",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ز ي ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَيِّتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزَيِّتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زِيتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "oil; olive oil; machine oil",
+            "deu": "Öl; Olivenöl; Maschinenöl",
+            "fra": "huile; huile d’olive; huile de graissage"
+          }
+        }
+      ],
+      "ipa": "ziːt",
+      "root": "ز ي ت",
+      "noun": {
+        "plural": "زْيُوتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 45, p. 174, p. 439 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zayyit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

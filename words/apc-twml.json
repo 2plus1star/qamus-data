@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twml",
+  "rasm": "طومل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَومَل",
+      "pos": "verb",
+      "root": "ط م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "bend; bend over",
+            "arb": "يَنحني"
+          },
+          "examples": [
+            {
+              "text": "طُومِل جيبلي الكاسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَومَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَومِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَومِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طومل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-mrwh",
+  "rasm": "مروح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرْوَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fan; to fan oneself",
+            "deu": "fächeln; sich Luft zufächeln",
+            "fra": "éventer; s’éventer"
+          }
+        }
+      ],
+      "ipa": "marˤwaħ",
+      "root": "م ر و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرْوَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَرْوَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِرْوَحْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "fresh; airy (room; place)",
+            "deu": "frisch; luftig (Raum; Ort)"
+          }
+        }
+      ],
+      "ipa": "mirwaħ",
+      "root": "ر و ح",
+      "noun": {
+        "plural": "مِرْوْحِينْ"
+      }
+    },
+    {
+      "form": "مْرَوَّحْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "coming back",
+            "deu": "zurückkehrend"
+          }
+        }
+      ],
+      "ipa": "mrˤawwaħ",
+      "pos_note": {
+        "eng": "participle"
+      },
+      "root": "ر و ح",
+      "noun": {
+        "plural": "مْرَوّحِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 567 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 411 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.marwah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

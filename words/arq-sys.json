@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sys",
+  "rasm": "سيس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سيس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ظهرت كلمة \"سوس\" ف نهاية التسعينات وتشير إلى أطفال الشوارع، ومفردها \"سيس\"\nتطور إستخدم الكلمة لتدل على الانسان الذي بلا مبادئ أو الانسان المنافق بجميع صفته : خلف الوعد ، الكذب ، الخيانة ، عدم صيانة الأمانة\nف بعض الأحيان تستخدم لوصف الشخص ضعيف الشخصية"
+          },
+          "examples": [
+            {
+              "text": "# إبن عمك ده سيس، كلمته امبارح عشان يجبلي الحاجة إلي اتفقنا عليها ونفضلي\n# جوز أختي طلع سيس نيك !! تخيل إنه مش مهندس زي ما فهمنا\n# أمي عرفت ازاي اني كنت مزوغ من الدرس امبارح ؟\n- شريف إتصل بيك فالبيت لما اتأخرت\n- يبقى أكيد هو اللي قالها، الواد ده سيس فشخ\n_\n# ليه ما قلتش للمدرس اني جاي فالطريق ؟! إنت سيس ياد؟!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سيس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

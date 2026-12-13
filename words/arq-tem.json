@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tem",
+  "rasm": "طعم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طعم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "طعّم (te33em) هو فعل يعني ان تجعل الشيء طعما، كوضع طعام مفضل لسمكة في صنارة، فاذن انت تطعم هذا الطعام."
+          },
+          "examples": [
+            {
+              "text": "طعم الربيع باش تحبذ الدرعي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طعم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

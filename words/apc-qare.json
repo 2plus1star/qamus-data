@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qare",
+  "rasm": "قارع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَارَع",
+      "pos": "verb",
+      "root": "ق ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "be engaged in protracted heated arguments",
+            "arb": "ينخرط بسجال لفترة طويلة"
+          },
+          "examples": [
+            {
+              "text": "أنا يابكون بقارَِع بالولاد الصغار بالمدرسة أو بقارَِع بجوزي وولادي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَارَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَارِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَارِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قارع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

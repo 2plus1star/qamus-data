@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "aeb-fda-2",
+  "rasm": "فدا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فْدَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sacrifice sth. for sb./sth.",
+            "deu": "etw. für j-n/etw. opfern",
+            "fra": "sacrifier qc. pour/à qc./qn."
+          }
+        }
+      ],
+      "ipa": "fdaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف د ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْدَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْدِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْدَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sacrifice",
+            "deu": "Opfer(gabe)",
+            "fra": "sacrifice"
+          }
+        }
+      ],
+      "ipa": "fdaː",
+      "root": "ف د ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fdaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

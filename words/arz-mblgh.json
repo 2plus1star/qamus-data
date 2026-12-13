@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-mblgh",
+  "rasm": "مبلغ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَبْلَغْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sum; amount"
+          },
+          "examples": [
+            {
+              "text": "هُوَة مِحْتَاجْ مَبْلَغْ بَصِيطْ بَسّ.",
+              "tr": {
+                "eng": "He just needs a small amount of money."
+              }
+            },
+            {
+              "text": "يَاخُدْ نُصّ المَبْلَغْ كَاشْ عَنْدْ تَوْقِيعْ العَأْدْ وِالبَائِي دُفَعَاتْ فِئَوِّلْ كُلّ شَهْرْ.",
+              "tr": {
+                "eng": "He takes half of the sum in cash upon conclusion of the contract and the rest in installments at the beginning of every month."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "mablaɣ",
+      "noun": {
+        "plural": "مَبَالِغْ"
+      }
+    },
+    {
+      "form": "مُبَلِّغْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "informant"
+          }
+        }
+      ],
+      "ipa": "muballiɣ",
+      "root": "ب ل غ",
+      "noun": {
+        "plural": "مُبَلِّغِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mablag_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

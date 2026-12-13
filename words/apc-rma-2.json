@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-rma-2",
+  "rasm": "رمى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَمَى",
+      "pos": "verb",
+      "root": "ر م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "throw",
+            "arb": "يَرْمِي"
+          },
+          "examples": [
+            {
+              "text": "اِرْمِي الكرة بعيد عنّا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْمِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْمِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَمَّى",
+      "pos": "verb",
+      "root": "ر م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "throw things in a disorganized way"
+          },
+          "examples": [
+            {
+              "text": "فات عالبيت مالقاهاش صار يرَمِّي الأشياء هون وهون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَمِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَمِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

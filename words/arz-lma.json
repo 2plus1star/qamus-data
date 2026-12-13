@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-lma",
+  "rasm": "لما",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمَّا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "when",
+            "deu": "als; wenn"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَغْرَبْتْ أَوِي لَمَّة شُفْتُو أُدَّامِي.",
+              "tr": {
+                "eng": "I was quite startled when I saw him in front of me."
+              }
+            },
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            },
+            {
+              "text": "فَلَمَّة سِمِعْ الخَوَجَاتْ الكَلَامْ دَا اِتْخَضُّو خَضَّة كْبِيرَة.",
+              "tr": {
+                "eng": "And when the foreigners heard this, they were very shocked."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "until",
+            "deu": "bis"
+          },
+          "examples": [
+            {
+              "text": "صِنّ لَمَّة يْخُشّ اللَيلْ.",
+              "tr": {
+                "eng": "Wait until it gets evening."
+              }
+            },
+            {
+              "text": "كَلُو لَمَّة شْبِعُو.",
+              "tr": {
+                "eng": "They ate until they were full."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "lamma",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ل م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lamma_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

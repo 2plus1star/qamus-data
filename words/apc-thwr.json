@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-thwr",
+  "rasm": "ثور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثَور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ث و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "ox",
+            "arb": "ثَوْر"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "ثِيرَان"
+      }
+    },
+    {
+      "form": "ثَوَّر",
+      "pos": "verb",
+      "root": "ث و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "drive sb crazy",
+            "arb": "يثير غضب شخص"
+          },
+          "examples": [
+            {
+              "text": "اللي ثَوَّره بزيادة هو موضوع الدين والمصاري اللي ما رجعها أخوك يا غادة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ثَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يثَوِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ثَوِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ثور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

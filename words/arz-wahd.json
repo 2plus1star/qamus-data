@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "arz-wahd",
+  "rasm": "واحد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَاحِدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "one",
+            "deu": "eine(r); ein; einer; eines"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرَة كِتَابْ وَاحِدْ بَسّ.",
+              "tr": {
+                "eng": "He only bought one book."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waːħid",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "و ح د"
+    },
+    {
+      "form": "وَاحِدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "one",
+            "deu": "eine(r); ein; einer; eines"
+          },
+          "examples": [
+            {
+              "text": "شَافُو وَاحِدْ صَحْبُو فِالسِّكَّة.",
+              "tr": {
+                "eng": "A friend of his saw him in the street."
+              }
+            },
+            {
+              "text": "دِي كَانِءَ أَوِّلْ مَرَّا وَاحِدْ مَصْرِي يِمْسِكْ مَرْكَزْ زَيّ دَا.",
+              "tr": {
+                "eng": "This was the first time that an Egyptian held such a position.",
+                "deu": "Das war das erste Mal, dass ein Ägypter so eine Position erhielt."
+              }
+            },
+            {
+              "text": "عَايِزْ وَاحِدْ تَانِي.",
+              "tr": {
+                "eng": "He wants another one."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "waːħid",
+      "pos_note": {
+        "eng": "pronoun"
+      },
+      "root": "و ح د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.waahid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

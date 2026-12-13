@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-rqs",
+  "rasm": "رقص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَقِص",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ق ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "dancing",
+            "arb": "رَقْص"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَقَص",
+      "pos": "verb",
+      "root": "ر ق ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "dance",
+            "arb": "يَرْقُص"
+          },
+          "examples": [
+            {
+              "text": "تعا اُرْقُص معي يللا!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْقُص، يُرْقُص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْقُص، اُرْقُص"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَقَّص",
+      "pos": "verb",
+      "root": "ر ق ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb dance"
+          },
+          "examples": [
+            {
+              "text": "رَقِّص عروستك يا خالتي تستحيش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَقَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَقِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَقِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رقص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

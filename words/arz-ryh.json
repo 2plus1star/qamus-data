@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-ryh",
+  "rasm": "ريح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَيَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to ease; to make comfortable; to save; to spare"
+          },
+          "examples": [
+            {
+              "text": "مِشْ أَحْسَنْ تِرَيَّحْ نَفْسَكْ تْحُطّ الحَاجَة دِي عَالأَرْضْ.",
+              "tr": {
+                "eng": "Would it not be better if you ease yourself and put this thing on the ground?"
+              }
+            },
+            {
+              "text": "حَبَّيتْ أَرَيَّحَكْ مِنْ المِشْوَارْ.",
+              "tr": {
+                "eng": "I wanted to save you the errand."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rajjaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَيَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَيَّحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِرَيَّحْ",
+          "اسم الفاعل": "مِرَيَّحْ"
+        }
+      }
+    },
+    {
+      "form": "رِيحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "wind"
+          }
+        }
+      ],
+      "ipa": "riːħ",
+      "noun": {
+        "plural": "اَرْيَاحْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rayyah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

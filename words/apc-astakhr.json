@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astakhr",
+  "rasm": "استأخر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَأْخَر",
+      "pos": "verb",
+      "root": "ء خ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "wait sth for a long time but it did not occur",
+            "arb": "ينتظر شيء لوقت طويل"
+          },
+          "examples": [
+            {
+              "text": "لما اِسْتأخَرته رنيت عليه عشان مش معقول لهلا وهو مش جاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَأْخَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَأْخِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَأْخِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استأخر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

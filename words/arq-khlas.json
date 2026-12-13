@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khlas",
+  "rasm": "خلاص",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خلاص",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- حسنا .\n2- توقف، كفاية.\n3- ينتهى."
+          },
+          "examples": [
+            {
+              "text": "1- خْلَاصْ، كِيمَا تَبْغِي : حسنا كما تريد .\n2- خْلَاصْ، بَدَّلْ الْهَدْرَا : توقف ، غيّر الحديث .\n3- خْلَاصَتْ عْلِيهْ عَالْحْدِيدَة : انتهي به الامر بدون مال ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خلاص",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

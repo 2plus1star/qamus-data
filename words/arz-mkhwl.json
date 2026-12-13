@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-mkhwl",
+  "rasm": "مخول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَخْوِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to confuse; to puzzle",
+            "deu": "verwirren"
+          }
+        }
+      ],
+      "ipa": "maxwil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م خ و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَخْوِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَخْوِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maxwil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

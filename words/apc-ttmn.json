@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ttmn",
+  "rasm": "تطمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْطَمَّن",
+      "pos": "verb",
+      "root": "ط م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be assured; make sure",
+            "arb": "يطمئن"
+          },
+          "examples": [
+            {
+              "text": "انا طايح على البراكية اتْطَمَّن على الخرفان"
+            },
+            {
+              "text": "اِتْطَمَّن كلنا بخير الحمدلله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْطَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْطَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْطَمَّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تطمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

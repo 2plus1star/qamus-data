@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "apc-skr-2",
+  "rasm": "سكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سكّر",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "close"
+          },
+          "note": {
+            "eng": "Closing command\nSame as Lebanese"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "سد"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "أغلق"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:سكر",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

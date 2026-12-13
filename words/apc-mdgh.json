@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-mdgh",
+  "rasm": "مضغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَضِغ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ض غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "chewing",
+            "arb": "مَضْغ"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَضَغ",
+      "pos": "verb",
+      "root": "م ض غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "chew",
+            "arb": "يَمْضُغ"
+          },
+          "examples": [
+            {
+              "text": "أنت ليش بتبلع الأكل بلع زي الأهبل؟ ياخي اُمْضُغه منيح عشان معدتك والقولون العصبي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَضَغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُمْضُغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُمْضُغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مضغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

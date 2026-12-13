@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-aghna",
+  "rasm": "أغنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَغْنَى",
+      "pos": "verb",
+      "root": "غ ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "grant sb wealth; make sb rich; suffice",
+            "arb": "يُغْنِي؛ يجعل شخ يشعل بالاكتفاء"
+          },
+          "examples": [
+            {
+              "text": "الله يِغْنِيك عنهم"
+            },
+            {
+              "text": "حبني واهتم فيني واِغْنِيني عن كل الناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَغْنَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْنِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْنِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أغنى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

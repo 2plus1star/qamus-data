@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ahtas",
+  "rasm": "احتاس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَاس",
+      "pos": "verb",
+      "root": "ح و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "become perplexed",
+            "arb": "يَحْتار"
+          },
+          "examples": [
+            {
+              "text": "كل ما حدا يحطلة واجب جديد بيِحْتاس"
+            },
+            {
+              "text": "حْوسْلك شوي بالبيت قبل ما يجوا الضيوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَاس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتَاس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْتَاس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:احتاس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-asthlf",
+  "rasm": "استحلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَحْلَف",
+      "pos": "verb",
+      "root": "ح ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "ask sb to do sth by swearing to God that he has to do it; ask sb not to say or do sth by swearing to God"
+          },
+          "examples": [
+            {
+              "text": "والله شفقت عليه لما صار يِسْتَحْلِفني بالله ما أجيب سيرته لمخلوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَحْلَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَحْلِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَحْلِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استحلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

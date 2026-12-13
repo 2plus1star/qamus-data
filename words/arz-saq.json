@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-saq",
+  "rasm": "ساق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "stem; stalk of a plant",
+            "deu": "Stamm; Stengel einer Pflanze"
+          }
+        }
+      ],
+      "ipa": "saːʔ",
+      "root": "س و ق",
+      "noun": {
+        "plural": "سِيقَانْ"
+      }
+    },
+    {
+      "form": "سَاقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drive",
+            "deu": "lenken; fahren"
+          }
+        }
+      ],
+      "ipa": "saːʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س و ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسُوقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saaq_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

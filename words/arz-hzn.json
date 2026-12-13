@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "arz-hzn",
+  "rasm": "حزن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَزِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make sad",
+            "deu": "traurig machen; betrüben"
+          }
+        }
+      ],
+      "ipa": "ħazzin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ز ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَزِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حِزِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become sad",
+            "deu": "traurig werden"
+          }
+        }
+      ],
+      "ipa": "ħizin",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ز ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِزِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزَنْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "حَزْنَانْ"
+        }
+      }
+    },
+    {
+      "form": "حِزْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sorrow; sadness; grief",
+            "deu": "Trauer; Traurigkeit; Kummer"
+          }
+        }
+      ],
+      "ipa": "ħizn",
+      "root": "ح ز ن",
+      "noun": {
+        "plural": "اَحْزَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hazzin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

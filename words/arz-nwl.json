@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "arz-nwl",
+  "rasm": "نول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hand to"
+          }
+        }
+      ],
+      "ipa": "nawwil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَوِّلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِنَاوِلْ",
+          "اسم الفاعل": "مِنَاوِلْ"
+        }
+      }
+    },
+    {
+      "form": "نَولْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "loom"
+          },
+          "examples": [
+            {
+              "text": "فَنّ نَسِيجْ النَّولْ مِنْ أَأْدَمْ الصِّنَعَاتْ.",
+              "tr": {
+                "eng": "The art of weaving on a loom is one of the oldest industries."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "noːl",
+      "noun": {
+        "plural": "اَنْوَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nawwil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

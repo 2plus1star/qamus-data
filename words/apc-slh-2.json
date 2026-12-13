@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "slug": "apc-slh-2",
+  "rasm": "صلح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صُلُح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of making up with sb; reconcilation",
+            "arb": "صُلْح"
+          },
+          "examples": [
+            {
+              "text": "والله هاي أيام فضيلة والصُّلُح فيها مهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صِلِح",
+      "pos": "verb",
+      "root": "ص ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "be suitable; be reformed"
+          },
+          "examples": [
+            {
+              "text": "أول ما صِلِح حاله راحه خطبوله بنت أبو الغياب سارة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِلِح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْلَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْلَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَلَّح",
+      "pos": "verb",
+      "root": "ص ل ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "mend; fix; reform",
+            "arb": "يُصْلِح"
+          },
+          "examples": [
+            {
+              "text": "صَلِّح مواسير المطبخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَلِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَلِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صلح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

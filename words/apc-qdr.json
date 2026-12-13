@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "slug": "apc-qdr",
+  "rasm": "قدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِدِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "cooking pot",
+            "arb": "قِدر للطهو"
+          },
+          "examples": [
+            {
+              "text": "والله ما كان قصدي أشحبر القِدِرْ"
+            },
+            {
+              "text": "دير بالك ما يشحبِر القِدِر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "قْدُور"
+      }
+    },
+    {
+      "form": "قَدَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "fate; destiny",
+            "arb": "قَدَر"
+          },
+          "examples": [
+            {
+              "text": "أقْدار الله تسري واحنا لازم نؤمن بهالشي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَقْدَار"
+      }
+    },
+    {
+      "form": "قَدَّر",
+      "pos": "verb",
+      "root": "ق د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "appreciate; destine; enable or make sb capable of doing sth"
+          },
+          "examples": [
+            {
+              "text": "جوزها أناني ولئيم ما بيقَدِّر مرته أبداً"
+            },
+            {
+              "text": "يارب قَدِّرني أقوم بأمي لا يحوجنا لحدا"
+            },
+            {
+              "text": "الله قَدَّر ولطف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَدِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِدِر",
+      "pos": "verb",
+      "root": "ق د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "can; manage",
+            "arb": "يَقْدِر"
+          },
+          "examples": [
+            {
+              "text": "مش رح أقْدَر أمشي للصف ورجلي مفكوسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِدِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْدَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

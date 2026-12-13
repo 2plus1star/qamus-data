@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "apc-haf",
+  "rasm": "حاف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاف",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "breadless",
+            "arb": "من دون خبز"
+          },
+          "examples": [
+            {
+              "text": "ضايل آخر لقمة كلها حاف حرام نعمة الله تنكب بالزبالة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "without using titles like Dr./Eng./Mr. Mrs., etc.",
+            "arb": "من دون ألقاب"
+          },
+          "examples": [
+            {
+              "text": "ليش بتناديني مصطفى حافْ؟ باقيين نلعب أنا واياك بالشارع بالزمانات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَاف",
+      "pos": "verb",
+      "root": "ح و ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "get; attain; obtain",
+            "arb": "يَحْصُل على شيء"
+          },
+          "examples": [
+            {
+              "text": "عمره مارح يحٌوفها إِذا بضل بهالرّاس اليابِس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحُوف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حُوف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "aeb-mthl",
+  "rasm": "مثل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَثَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "proverb",
+            "deu": "Sprichwort",
+            "fra": "proverbe"
+          }
+        }
+      ],
+      "ipa": "maθal",
+      "root": "م ث ل",
+      "noun": {
+        "plural": "مْثَالْ"
+      }
+    },
+    {
+      "form": "مَثِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to act; to perform",
+            "deu": "schauspielern; spielen; aufführen",
+            "fra": "jouer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to represent",
+            "deu": "repräsentieren",
+            "fra": "représenter"
+          }
+        }
+      ],
+      "ipa": "maθθil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ث ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَثِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَتْثِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.matal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

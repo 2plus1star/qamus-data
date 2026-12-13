@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "apc-shan-2",
+  "rasm": "شان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَان",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ء ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "matter; affair; issue; status"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَان",
+      "pos": "verb",
+      "root": "ش ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "become ugly"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَان",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشِين",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شِين"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

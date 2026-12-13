@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-frksh",
+  "rasm": "فركش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْكَش",
+      "pos": "verb",
+      "root": "ف ر ك ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "did not work; fail; make sth unsuccessful"
+          },
+          "examples": [
+            {
+              "text": "والله حاول يفَرْكِش الموضوع بس ماطلع بايده"
+            },
+            {
+              "text": "فَرْكَشت الخطبة بسبب شغل أبوها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرْكَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرْكِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرْكِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فركش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "apc-mjls",
+  "rasm": "مجلس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مْجَلِّس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "being calm"
+          },
+          "examples": [
+            {
+              "text": "دخلت عليه الغرفة قبل شوي بقى مْجَلِّس ووضعه أحسن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَجْلِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ل س",
+      "senses": [
+        {
+          "def": {
+            "eng": "council",
+            "arb": "مَجْلِس"
+          },
+          "examples": [
+            {
+              "text": "رحت عمَجْلِس البلدية"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مَجَالِس"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مجلس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tha",
+  "rasm": "طحى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَحَى",
+      "pos": "verb",
+      "root": "ط ح ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "kick sb out",
+            "arb": "يَطْرُد"
+          },
+          "examples": [
+            {
+              "text": "معاوية طَحاه من معهد قلنديا أيام ما بقى مسوول التعليم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَحَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْحِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْحِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طحى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

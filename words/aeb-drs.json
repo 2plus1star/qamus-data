@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "slug": "aeb-drs",
+  "rasm": "درس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "course; lesson; unit; exercise; homework",
+            "deu": "Kurs; Lektion; Lehre; Schulstunde; Übung; Hausaufgabe",
+            "fra": "cours; leçon; heure de cours; exercise; devoir"
+          }
+        }
+      ],
+      "ipa": "dars",
+      "root": "د ر س",
+      "noun": {
+        "plural": "دْرُوسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 499, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dars_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

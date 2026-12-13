@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tnaze",
+  "rasm": "تنازع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْنَازَع",
+      "pos": "verb",
+      "root": "ن ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get into a dispute",
+            "arb": "يَتَنازَع"
+          },
+          "examples": [
+            {
+              "text": "الدول كلهم بيِتْنازَعوا عهالنتوفة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَازَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَازَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَازَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنازع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

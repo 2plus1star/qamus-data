@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-khbr",
+  "rasm": "خبر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "news",
+            "arb": "أخْبار"
+          },
+          "examples": [
+            {
+              "text": "شو هالأخْبار الحلوة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَخْبَار"
+      }
+    },
+    {
+      "form": "خَبَّر",
+      "pos": "verb",
+      "root": "خ ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "tell",
+            "arb": "يُخْبِر"
+          },
+          "examples": [
+            {
+              "text": "مين خَبَّرك انه عمِّي بالمستشفى؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَبِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَبِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خبر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

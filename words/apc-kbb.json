@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-kbb",
+  "rasm": "كبب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "throwing sth into the trash"
+          },
+          "examples": [
+            {
+              "text": "حرام كل الأكل رايح للكَبَب هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَبَّب",
+      "pos": "verb",
+      "root": "ك ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "form sth into a ball (similar to Kibbe)"
+          },
+          "examples": [
+            {
+              "text": "شو رأيك تيجي تكَبِّبي معي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَبِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَبِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كبب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

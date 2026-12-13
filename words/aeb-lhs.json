@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-lhs",
+  "rasm": "لحس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَحِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be hypocritical",
+            "deu": "schleimen; heucheln",
+            "fra": "faire l'hypocrite"
+          }
+        }
+      ],
+      "ipa": "laħħis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ح س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَحِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لْحَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lick",
+            "deu": "schlecken; (ab-)lecken",
+            "fra": "lécher"
+          }
+        }
+      ],
+      "ipa": "lħas",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ح س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْحَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلْحَسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lahhis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

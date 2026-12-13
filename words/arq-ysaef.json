@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ysaef",
+  "rasm": "يساعف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يساعف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يقدّر الظروف, يتفهّم, يتسامح و يتعامى عن الأخطاء.\nالمسَاعْفَة = التسامح و القدرة على تحمّل الآخرين و التعامل معهم بمرونة."
+          },
+          "examples": [
+            {
+              "text": "هِيَّ تَغْلَطْ مْعَاهْ بَزَّافْ وْ هُوَّ غِيرْ يْسَاعَفْ = هي تخطئ في حقه كثيرا و هو يغمض عينه عن ذلك.\nمَاليُومْ مَا نْزِيدْ نْسَاعَفْ حَتَى وَاحَدْ = من الآن فصاعدا لن أتسامح مع أحد.\nالنَّاسْ كَامَلْ رَاهِي تْسُوفْرِي, الوَاحَدْ يْسَاعَفْ وْ خْلَاصْ = الناس كلها تعاني, علينا أن نقدّر ظروفهم."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يساعف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

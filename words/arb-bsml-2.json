@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arb-bsml-2",
+  "rasm": "بسمل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَسْمَلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to say the Basmala",
+            "deu": "die Basmala sprechen"
+          }
+        }
+      ],
+      "ipa": "basmala",
+      "root": "ب س م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَسْمَلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "بِسْمِ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.basmala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

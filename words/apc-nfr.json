@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-nfr",
+  "rasm": "نفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "person; soldier",
+            "arb": "شَخْص؛ جُنْدِي"
+          },
+          "examples": [
+            {
+              "text": "رح تعشوا كم نَفَر؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْفَار"
+      }
+    },
+    {
+      "form": "نَفَر",
+      "pos": "verb",
+      "root": "ن ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "stay away; scold; tell sb off",
+            "arb": "يبتعِد؛ يوبِّخ"
+          },
+          "examples": [
+            {
+              "text": "بعد ما مرته خلَّفت صار يِنْفُر منها"
+            },
+            {
+              "text": "لما جوزها نَفَر فيها هي نطزت يا حرام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْفُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَفَّر",
+      "pos": "verb",
+      "root": "ن ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "repel",
+            "arb": "يُنَفِّر"
+          },
+          "examples": [
+            {
+              "text": "الريحة المقززة هاي بتنَفِّر الناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

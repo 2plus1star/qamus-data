@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ber",
+  "rasm": "بعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "excrement; shit"
+          },
+          "examples": [
+            {
+              "text": "تعال نظف البَعِر يا حيوان"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَعَّر",
+      "pos": "verb",
+      "root": "ب ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "excrete; get rid of waste material from bowels"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَعِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَعِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بعر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

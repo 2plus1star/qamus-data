@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-ajl",
+  "rasm": "أجل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَجِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to adjourn; to delay; to postpone",
+            "deu": "verschieben; vertagen",
+            "fra": "ajourner; retarder; postponer"
+          }
+        }
+      ],
+      "ipa": "aʒʒil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ج ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَجِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.azhzhil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

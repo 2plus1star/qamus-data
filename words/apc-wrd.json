@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-wrd",
+  "rasm": "ورد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِرْد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "morning and evening Adhkar that are recited to protect the person",
+            "arb": "وِرْد"
+          },
+          "examples": [
+            {
+              "text": "اقرأ وِرْدك اليومي واستودع نفسك وان شاء الله ربنا بحميك"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْرَاد"
+      }
+    },
+    {
+      "form": "وَرِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "roses",
+            "arb": "وَرْد"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "الوَرِد للوَرِد يا ماما"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَرَّد",
+      "pos": "verb",
+      "root": "و ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "import; bring; make sth pink",
+            "arb": "يَسْتورِد"
+          },
+          "examples": [
+            {
+              "text": "صاروا يوردولنا بضاعة صيني كلها زي العمى"
+            },
+            {
+              "text": "وَرَّدت خدودها بشوية حومرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَرَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَرِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَرِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ورد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

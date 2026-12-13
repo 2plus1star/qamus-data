@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-tem",
+  "rasm": "طعم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَعِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "taste",
+            "arb": "طَعْم"
+          },
+          "examples": [
+            {
+              "text": "بخصوص الشكل مش ولابد بس الطعم خرافي بيجنن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طُعُم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bait",
+            "arb": "طُع"
+          },
+          "examples": [
+            {
+              "text": "اكتشفت انه استخدمني كطُعُم عشان يوصل لهدفه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَعَّم",
+      "pos": "verb",
+      "root": "ط ع م",
+      "senses": [
+        {
+          "def": {
+            "eng": "vaccinate; speak ill of sb",
+            "arb": "يُعطي لقاح؛ يتحدَّث بسوء عن شخص"
+          },
+          "examples": [
+            {
+              "text": "حط رجل عرجل وبلَّش يطَعَّم عجماعة بشّار"
+            },
+            {
+              "text": "أهلي ما طَعَّموني وأنا صغير ضد السِّل غريب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَعَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَعِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَعِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طعم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

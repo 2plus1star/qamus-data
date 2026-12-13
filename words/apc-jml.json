@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "apc-jml",
+  "rasm": "جمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَمَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "camel",
+            "arb": "جَمَل"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "جْمَال"
+      }
+    },
+    {
+      "form": "جَمَّل",
+      "pos": "verb",
+      "root": "ج م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "beautify",
+            "arb": "يُجَمِّل"
+          },
+          "examples": [
+            {
+              "text": "جَمِّل من روحك قبل ماتفكر نضبط شعرك وبشرتك"
+            },
+            {
+              "text": "جَمَّلت حالها لما حنَّت شعرها وتغندرت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَمِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

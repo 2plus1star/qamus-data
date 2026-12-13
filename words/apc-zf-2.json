@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-zf-2",
+  "rasm": "زف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَفّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to escort (the bride to her husband’s house)",
+            "deu": "geleiten (die Braut zum Haus ihres Ehemanns)",
+            "spa": "escoltar (a la novia a casa de su marido)"
+          }
+        }
+      ],
+      "ipa": "zaff",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَفّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.zaff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

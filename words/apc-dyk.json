@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-dyk",
+  "rasm": "ديك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دِيك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ي ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "cock",
+            "arb": "دِيك"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "دْيُوك، ديوُكِة"
+      }
+    },
+    {
+      "form": "دَيَّك",
+      "pos": "verb",
+      "root": "د ي ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "bully; subject sb to authority",
+            "arb": "يَتَنمَّر؛ يُخْضِع شخص لسلطتُه"
+          },
+          "examples": [
+            {
+              "text": "أخوه عبد العبد بقى يدَيِّك عالأولاد بالمخيَّم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَيَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَيِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَيِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ديك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mstghanm",
+  "rasm": "مستغانم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مستغانم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مستغانم أو مستغانيم أو مستغاليم في الغرب الجزائري هي إحدى الولايات الساحلية في غرب الجزائري رمزها الإداري 27 ، تمتاز بجمال و كثرة الشواطئ ، تحدّها في الشرق ولايتي الشلف و غليزان وفي الجنوب ولايتي غليزان و معسكر وفي الغرب ولايتي معسكر و وهران و في الشمال البحر الأبيض المتوسط."
+          },
+          "examples": [
+            {
+              "text": "أنا ذاهب لولاية مستغانم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مستغانم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

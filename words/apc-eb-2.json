@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "apc-eb-2",
+  "rasm": "عب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِبّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "the space between the clothes and the chest (for women)"
+          },
+          "examples": [
+            {
+              "text": "المفتاح مخبيته بعِبِّي. كنك رجال تعال شيله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عِب",
+      "pos": "noun",
+      "root": "ع ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "the space between the clothes and the chest (for women)"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "عْبَاب"
+      }
+    },
+    {
+      "form": "عَبّ",
+      "pos": "verb",
+      "root": "ع ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "gulp down; quaff",
+            "arb": "يشرب بكميات كبيرة"
+          },
+          "examples": [
+            {
+              "text": "لقيتلك اياه بيعُب بهالمي عالعِشا قلت بس! الدنيا رح تشقع الليلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعُبّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عُبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

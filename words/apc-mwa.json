@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-mwa",
+  "rasm": "موى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَوَّى",
+      "pos": "verb",
+      "root": "م و ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "mew; imitate the mew of the cat"
+          },
+          "examples": [
+            {
+              "text": "كنت قاعدة بطبخ بعدين سمعت البسبوس بيمَوِّي فعرفت عطول إِنُّه جعان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَوَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَوِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَوِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:موى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

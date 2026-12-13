@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-thmrn",
+  "rasm": "تحمرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَمْرَن",
+      "pos": "verb",
+      "root": "ح م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "act stupidly",
+            "arb": "يتصرف بغباء"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "هو ليش تْحَمْرَن وباعه اياها بهيك سعر رخيص؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَمْرَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَمْرَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تْحَمْرَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحمرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

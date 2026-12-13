@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-alm",
+  "rasm": "ألم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَلَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "pain",
+            "arb": "ألَم"
+          },
+          "examples": [
+            {
+              "text": "الله لايجبرهن صارن يخرفين عن آلام الولادة والرضاعة قدام الزلام"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "آلَام"
+      }
+    },
+    {
+      "form": "أَلَّم",
+      "pos": "verb",
+      "root": "ء ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurt",
+            "arb": "يؤلِم"
+          },
+          "examples": [
+            {
+              "text": "مابتعرقف قديش هالشي أَلَّمني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤلِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَلِّم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَلَمّ",
+      "pos": "verb",
+      "root": "ل م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "familiarize oneself"
+          },
+          "examples": [
+            {
+              "text": "لازم أستاذ الجامعة يْلِم بأكثر من موضوع بحثي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَلِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ألم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

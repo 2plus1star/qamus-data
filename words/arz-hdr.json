@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "arz-hdr",
+  "rasm": "حضر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَضَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be present; to attend"
+          },
+          "examples": [
+            {
+              "text": "حَضَرْنَة حَفْلَة عَمَلْ حُسْنِي.",
+              "tr": {
+                "eng": "We attend a feast organised by Husni."
+              }
+            },
+            {
+              "text": "الفِدْيُو لَازِمْ يِكُونْ مُمْتِعْ وِمْسَلِّي أَصْلْ اِحْنَة مِشْ عَيْزِينْ نِحْضَرْ مُحَضْرَة.",
+              "tr": {
+                "eng": "The video should be agreeable and entertaining as we don't want to attend a lecture."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħadˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْضَرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَضَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prepare; to make ready; to make; to produce",
+            "deu": "zubereiten; vorbereiten"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَنَّينَة الغَايِءَ لَمَّة سَمِيرَة حَضَّرِتْلِنَة العَشَة.",
+              "tr": {
+                "eng": "We waited until Samira prepared for us the dinner."
+              }
+            },
+            {
+              "text": "حَضَّرِءَ أَكْلَة أُرْدَيحِي، يَعْنِي بِدُونْ لَحْمْ وَلَة فِرَاخْ، حَضَّرِتُو فِخَمَسْ دَآيِئْ."
+            }
+          ]
+        }
+      ],
+      "ipa": "ħadˤdˤar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَضَّرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحَضَّرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hadar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

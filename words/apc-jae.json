@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jae",
+  "rasm": "جاع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاع",
+      "pos": "verb",
+      "root": "ج و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get hungry",
+            "arb": "يَجٌوع"
+          },
+          "examples": [
+            {
+              "text": "أنا جُعِت كثير وينتا رح تحطوا الغدا؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجُوع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جُوع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جاع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-dyf",
+  "rasm": "ضيف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَيف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ي ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "guest",
+            "arb": "ضَيْف"
+          },
+          "examples": [
+            {
+              "text": "مش رح أقدر أطلع عالسوق اليوم عنا ضْيوف"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "ضْيُوف"
+      }
+    },
+    {
+      "form": "ضِيف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ي ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "guest",
+            "arb": "ضَيْف"
+          },
+          "note": {
+            "eng": "Source: الخليل > الظاهرية > الرماضين"
+          }
+        }
+      ]
+    },
+    {
+      "form": "ضَيَّف",
+      "pos": "verb",
+      "root": "ض ي ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "serve food, drinks and desserts to the guests",
+            "arb": "يُقَدِّم الطعام والشراب للضيوف"
+          },
+          "examples": [
+            {
+              "text": "شو يختي بدك حدا يضَيفِك؟ قومي فزِّي أنت منا وفينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَيَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَيِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَيِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضيف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

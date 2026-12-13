@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khatm",
+  "rasm": "خاتم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خاتم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الخاتم كلمة في اللهجة المغاربية جمعها \"خواتم\" وقد تحتمل ثلاث معاني حسب السياق:\n1- خاتم الأصبع: الذي يُرتدى على الأصبع\n2- خاتم الرسائل: وهو الختم الذي يختم الشمع على الظرف\n3- دوامة الماء: وهي دوامة تكون في البحر خطيرة وقد تغرق الرجل"
+          },
+          "examples": [
+            {
+              "text": "معنى 1:\nضاع ليا خاتمي اللي شراه ليا راجلي\nمعنى 2:\nيلا ختم على الشمع بالخاتم ضغيا قبل ما ينشف\nمعنى 3:\nحداري من دوك الخواتم في البحر را غادي يغرقوك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خاتم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

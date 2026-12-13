@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-rtb-2",
+  "rasm": "رطب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِطِب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "wet; humid",
+            "arb": "رَطِب"
+          },
+          "examples": [
+            {
+              "text": "شوف البلوزة قديش رِطْبِة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رُطَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "dates (Rutab)",
+            "arb": "رُطَب"
+          },
+          "note": {
+            "eng": "collective noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَطَّب",
+      "pos": "verb",
+      "root": "ر ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "wet; moisturize",
+            "arb": "يَتَبَلَّل؛ يرَطِّب"
+          },
+          "examples": [
+            {
+              "text": "رَطِّب ايديك شوف كيف مقشبين"
+            },
+            {
+              "text": "القمحات رَطَّبِن وصار بدهم نشر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَطَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَطِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَطِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رطب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

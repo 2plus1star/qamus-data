@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "aeb-srh",
+  "rasm": "سرح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "freimachen; befreien (verstopften Gang/Kanal/Abfluss; Gefangenen)"
+          }
+        }
+      ],
+      "ipa": "sarraħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَرَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to leave",
+            "deu": "gehen; weggehen",
+            "fra": "partir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be sunk in thoughts; to be lost in thought",
+            "deu": "in Gedanken versunken sein; in Gedanken verloren sein",
+            "fra": "être plongé dans une contemplation intérieure; avoir l'esprit absent"
+          }
+        },
+        {
+          "def": {
+            "eng": "to graze",
+            "deu": "weiden",
+            "fra": "pâturer"
+          }
+        }
+      ],
+      "ipa": "sraħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَسْرَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 374 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sarrah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-wnwn",
+  "rasm": "ونون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَنْوَن",
+      "pos": "verb",
+      "root": "و ن و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be undecided; oscillate between decisions; wail"
+          },
+          "examples": [
+            {
+              "text": "احكيله مايضلوش يوَنْوِن هيك ولا بتروح عليه الأرض وبتنباع لغيره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَنْوَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَنْوِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَنْوِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ونون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

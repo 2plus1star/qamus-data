@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hll",
+  "rasm": "حلل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلَّل",
+      "pos": "verb",
+      "root": "ح ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "analyze; allow to oneself",
+            "arb": "يُحَلِّل"
+          },
+          "examples": [
+            {
+              "text": "بحبش يحَلِّل الأمور عكيفه"
+            },
+            {
+              "text": "الشيخ حَلَّل الإِفطار برمضان للعمال اللي بيشتغلوا غربا."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَلِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَلِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حلل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

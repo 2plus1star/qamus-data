@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-lwj",
+  "rasm": "لوج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَوِّجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to search for; to look for",
+            "deu": "suchen",
+            "fra": "chercher"
+          }
+        }
+      ],
+      "ipa": "lawwiʒ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل و ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَوِّجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَوِّجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lawwizh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

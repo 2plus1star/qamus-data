@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-hba",
+  "rasm": "حبة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grain",
+            "deu": "seed"
+          }
+        }
+      ],
+      "ipa": "ħabba",
+      "pos_note": {
+        "eng": "unit noun"
+      },
+      "root": "ح ب ب"
+    },
+    {
+      "form": "حَبَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "a grain; a seed; a little",
+            "deu": "Körnchen; ein wenig"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِسْتَنَّة حَبَّة.",
+              "tr": {
+                "eng": "She has to wait a bit."
+              }
+            },
+            {
+              "text": "اِتْكَلِّمْنَة حَبِّتَينْ مَعَاهْ.",
+              "tr": {
+                "eng": "We talked a while with him."
+              }
+            },
+            {
+              "text": "يِعْمِلْ مِنْ حَبَّة أُبَّة.",
+              "tr": {
+                "eng": "He makes a mountain out of a molehill."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "tablett",
+            "deu": "Tablette"
+          }
+        }
+      ],
+      "ipa": "ħabba",
+      "root": "ح ب ب"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.habba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

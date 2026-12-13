@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "aeb-dawa",
+  "rasm": "داوى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَاوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to nurse; to medicate",
+            "deu": "pflegen; j-n medizinisch behandeln",
+            "fra": "soigner; traiter médicalement"
+          }
+        },
+        {
+          "def": {
+            "deu": "sich behandeln lassen"
+          }
+        }
+      ],
+      "ipa": "daːwa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "د و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَاوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَاوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.daawa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

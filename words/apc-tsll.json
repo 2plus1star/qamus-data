@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tsll",
+  "rasm": "تسلل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَلَّل",
+      "pos": "verb",
+      "root": "س ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sneak into",
+            "arb": "يَتَسَلَّل"
+          },
+          "examples": [
+            {
+              "text": "حاول الحرامي بالليل يِتْسَلَّل لغرفة ستي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَلَّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَسَلُّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "infiltration"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسلل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

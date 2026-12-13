@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-far-3",
+  "rasm": "فار",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَارَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to boil; to bubble",
+            "deu": "kochen; aufkochen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to boil over; to well forth",
+            "deu": "überlaufen; überkochen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to flare up; to erupt",
+            "deu": "auflodern; ausbrechen"
+          }
+        }
+      ],
+      "ipa": "faːra",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَارَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفُورُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.faara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

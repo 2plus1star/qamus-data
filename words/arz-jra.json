@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "arz-jra",
+  "rasm": "جرى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَرَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to happen; to occur",
+            "deu": "passieren; sich zutragen"
+          },
+          "examples": [
+            {
+              "text": "جَرَى إَيهْ؟",
+              "tr": {
+                "eng": "What has happened?",
+                "deu": "Was ist passiert?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْرَة"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَرَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to run",
+            "deu": "laufen lassen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cause to flow",
+            "deu": "fließen lassen; zum Fließen bringen"
+          },
+          "examples": [
+            {
+              "text": "كَانِءَ حَاجَة تْجَرِّي الرِّيئْ.",
+              "tr": {
+                "eng": "This was something that made your mouth water.",
+                "deu": "Das ließ einem das Wasser im Munde zusammenlaufen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "garra",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَرَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَرِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gara_01",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-malh",
+  "rasm": "مالح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَالَحْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "salty",
+            "deu": "salzig",
+            "fra": "salé"
+          }
+        }
+      ],
+      "ipa": "maːlaħ",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "م ل ح",
+      "noun": {
+        "plural": "مَالْحِينْ"
+      }
+    },
+    {
+      "form": "مَّالَحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mixed pickles",
+            "deu": "Mixed Pickles; sauer eingelegtes Gemüse",
+            "fra": "légumes conservés dans la saumure; légumes confits"
+          }
+        }
+      ],
+      "ipa": "mmaːlaħ",
+      "pos_note": {
+        "eng": "plural noun"
+      },
+      "root": "م ل ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 599 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maalah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

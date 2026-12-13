@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-em",
+  "rasm": "عم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "paternal uncle",
+            "arb": "عَم"
+          },
+          "examples": [
+            {
+              "text": "عمامي كلهم ساكنين بالقدس ماعدا واحد ساكن بالخليل"
+            },
+            {
+              "text": "أولاد عمومي ما شاء الله عليهم بيرفعوا الراس"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "عْمَام، عْمُوم"
+      }
+    },
+    {
+      "form": "عَم",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "progressive particle"
+      },
+      "root": "ع م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "undertaking; doing sth (progressive particle)"
+          },
+          "examples": [
+            {
+              "text": "أنا عَم بسمعك منيح بس أنت مش عَم تعطيني فرصة أحكي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَمّ",
+      "pos": "verb",
+      "root": "ع م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "prevail; pervade"
+          },
+          "examples": [
+            {
+              "text": "ان شاء الله يعِم الأمن والسلام عالأمة العربية والاسلامية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

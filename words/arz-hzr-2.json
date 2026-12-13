@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "arz-hzr-2",
+  "rasm": "حزر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَزَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to warn"
+          },
+          "examples": [
+            {
+              "text": "حَزَّرْ الأَمِيرْ مِنْ مَهَالِكْ العَصَبِيَّة وِالقِبَلِيَّة وِالطَّائِفِيَّة وِوُؤُوعْ البِلَادْ فِالفَوْضَة.",
+              "tr": {
+                "eng": "The Emir warned of the dangers of fanaticism, tribalism, sectarianism and falling of the country into chaos."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħazzarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَزَّرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحَزَّرْ"
+        }
+      }
+    },
+    {
+      "form": "حِزِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be careful; to be on one’s guard",
+            "deu": "auf der Hut sein"
+          },
+          "examples": [
+            {
+              "text": "إِحْزَرْ!",
+              "tr": {
+                "eng": "Watch out!",
+                "deu": "Pass auf!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħizir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِزِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْزُورْ",
+          "اسم الفاعل": "حَازِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hazzar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

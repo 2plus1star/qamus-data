@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-shmt",
+  "rasm": "شمت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِمِت",
+      "pos": "verb",
+      "root": "ش م ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "gloat over sb's misery"
+          },
+          "examples": [
+            {
+              "text": "تمشتش بحدا أبداً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِمِت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْمَت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْمَت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

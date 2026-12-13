@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arz-eama",
+  "rasm": "عامى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامِّى",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "illiterate"
+          }
+        },
+        {
+          "def": {
+            "eng": "vernacular; colloquial"
+          },
+          "examples": [
+            {
+              "text": "مَبْيِعْرَفْشْ العَمِّيَّة.",
+              "tr": {
+                "eng": "He doesn't know the colloquial language."
+              }
+            },
+            {
+              "text": "التَّرْكِيزْ عَنْدُهُمْ عَاللُغَة العَمِّيَّة.",
+              "tr": {
+                "eng": "With tehm, the focus is on the colloquial language."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕammi",
+      "noun": {
+        "plural": "عَوَامّ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cammi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-bghl",
+  "rasm": "بغل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَغَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become stupid",
+            "deu": "dumm werden"
+          }
+        }
+      ],
+      "ipa": "baɣɣal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب غ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَغَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَغَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَغْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mule",
+            "deu": "Maultier"
+          }
+        }
+      ],
+      "ipa": "baɣl",
+      "root": "ب غ ل",
+      "noun": {
+        "plural": "بِغَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baghghal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "slug": "aeb-frn",
+  "rasm": "فرن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فُرْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bakehouse; oven",
+            "deu": "Backstube; Backofen (speziell Backraum)",
+            "fra": "fournil"
+          }
+        },
+        {
+          "def": {
+            "eng": "forge; blacksmith's fire",
+            "deu": "Schmiedefeuer",
+            "fra": "feu de forge"
+          }
+        }
+      ],
+      "ipa": "furˤn",
+      "root": "ف ر ن",
+      "noun": {
+        "plural": "فْرَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 164, p. 509, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.furn_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

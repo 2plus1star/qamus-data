@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-dwa-2",
+  "rasm": "دوا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دْوَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "medicament; medicine; remedy",
+            "deu": "Medikament; Medizin; Heilmittel; Arznei",
+            "fra": "médicament; médecine; remède"
+          }
+        }
+      ],
+      "ipa": "dwaː",
+      "root": "د و ي",
+      "noun": {
+        "plural": "دْوَايَاتْ"
+      }
+    },
+    {
+      "form": "دْوَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to babble; to twaddle",
+            "deu": "plappern; dummes Zeug schwätzen",
+            "fra": "parler; babiller; dire des inepties"
+          }
+        }
+      ],
+      "ipa": "dwaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دْوَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 478, p. 513, p. 593 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dwaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

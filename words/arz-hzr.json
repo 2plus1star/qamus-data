@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-hzr",
+  "rasm": "حظر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَظَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to forbit"
+          }
+        }
+      ],
+      "ipa": "ħazˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَظَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْظُرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْظُورْ",
+          "اسم الفاعل": "حَاظِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hazar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

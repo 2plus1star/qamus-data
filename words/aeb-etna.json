@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-etna",
+  "rasm": "عتنا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْتْنَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "sorgfältig gemacht werden; Sorgfalt angedeihen lassen; sich um etwas kümmern"
+          }
+        }
+      ],
+      "ipa": "ʕtnaː",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ع ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْتْنَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتْنِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 367 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cetnaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

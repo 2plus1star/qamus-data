@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balfwr",
+  "rasm": "بالفور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالفور",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تأتي بمعنى : بقوة, بعنف .\nمن الفرنسية fort و تعني قويّ .\nمرادف : بَالزُّورْ . العكس : بَالشّْوِيَة ."
+          },
+          "examples": [
+            {
+              "text": "يَخْبَطْ البَابْ بَالفُورْ = يدفع الباب بعنف .\nيَهْدَرْ بَالفُورْ = يتكلم بصوت عال ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالفور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

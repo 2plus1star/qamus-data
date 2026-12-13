@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sdy",
+  "rasm": "صدي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صِدِي",
+      "pos": "verb",
+      "root": "ص د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "rust; go rusty",
+            "arb": "يَصْدَأ"
+          },
+          "examples": [
+            {
+              "text": "جنزير البسكليت صِدِي بده تغيير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِدِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْدَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْدَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صدي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

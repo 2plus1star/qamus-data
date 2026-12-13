@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "arz-ejl",
+  "rasm": "عجل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَجَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "wheels",
+            "deu": "Räder"
+          }
+        }
+      ],
+      "ipa": "ʕagal",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ع ج ل"
+    },
+    {
+      "form": "عَجَلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "haste"
+          }
+        }
+      ],
+      "ipa": "ʕagal",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ع ج ل"
+    },
+    {
+      "form": "عَجِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to speed up; to accelerate; to expedite"
+          },
+          "examples": [
+            {
+              "text": "تَلَوُّسْ الهَوَة بِيْعَجِّلْ شَيْخُخْتْ المُخّ.",
+              "tr": {
+                "eng": "Air pollution accelerates brain aging."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaggil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَجِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَجِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِجْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "calf",
+            "deu": "Kalb"
+          }
+        }
+      ],
+      "ipa": "ʕigl",
+      "root": "ع ج ل",
+      "noun": {
+        "plural": "عِجُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cagal_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

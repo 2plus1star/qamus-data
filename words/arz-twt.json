@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-twt",
+  "rasm": "توت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَوِّتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn blue"
+          }
+        }
+      ],
+      "ipa": "tawwit",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ت و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَوِّتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتَوِّتْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تُوتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mulberries",
+            "deu": "Maulbeeren"
+          }
+        }
+      ],
+      "ipa": "tuːt",
+      "root": "ت و ت",
+      "noun": {
+        "plural": "تُوتَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.id_637",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-zbh",
+  "rasm": "ظبح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْبَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to linger; to echo(sound of a voice; sound of a bell)",
+            "deu": "fort-; nachtönen (Klang einer Stimme; Ton einer Glocke)",
+            "fra": "résonner (son d'une voix; son d'une cloche); émettre un son prolongé"
+          }
+        },
+        {
+          "def": {
+            "eng": "to suffer",
+            "deu": "leiden",
+            "fra": "souffrir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to throb (heart)",
+            "deu": "heftig schlagen; pochen (Herz; Schläfen); brennen (Wunde)",
+            "fra": "battre"
+          }
+        }
+      ],
+      "ipa": "ðˤbaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ض ب ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْبَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَظْبَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 43 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhbah_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

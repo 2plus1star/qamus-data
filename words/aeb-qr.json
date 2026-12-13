@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-qr",
+  "rasm": "قر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "zugeben; bekennen"
+          }
+        }
+      ],
+      "ipa": "qarr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقِرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 351 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

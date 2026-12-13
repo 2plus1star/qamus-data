@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arb-amr-3",
+  "rasm": "أمر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "command",
+            "deu": "Befehl"
+          }
+        }
+      ],
+      "ipa": "ʔamr",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "أَوَامِرْ"
+      }
+    },
+    {
+      "form": "أَمَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to command (sb. to do sth.)",
+            "deu": "befehlen (j-m etw.)"
+          }
+        }
+      ],
+      "ipa": "ʔamara",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء م ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَأْمُرُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَمْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "thing; affair; matter",
+            "deu": "Angelegenheit; Sache"
+          }
+        }
+      ],
+      "ipa": "ʔamr",
+      "root": "ء م ر",
+      "noun": {
+        "plural": "أُمُورْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.id_57",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

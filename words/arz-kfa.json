@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "slug": "arz-kfa",
+  "rasm": "كفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn around",
+            "deu": "umdrehen"
+          },
+          "examples": [
+            {
+              "text": "اِكْفِي الإِدْرَة عَلَة فُمَّهَة، تِطْلَعْ البِنْتْ الأُمَّهَة.",
+              "tr": {
+                "eng": "Wie die Mutter, so die Tochter."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْفِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be enough for"
+          }
+        }
+      ],
+      "ipa": "kafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْفِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَفَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suffice; to be enough (for)",
+            "deu": "ausreichen (für)"
+          },
+          "examples": [
+            {
+              "text": "كَانْ عَامِلْ رُزّ يْكَفِّي تَلَتِينْ شَخْصْ."
+            }
+          ]
+        }
+      ],
+      "ipa": "kaffa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكَفِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

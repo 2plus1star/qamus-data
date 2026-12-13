@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-aml",
+  "rasm": "أمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "hope",
+            "arb": "أمَل"
+          },
+          "examples": [
+            {
+              "text": "لساتني عندي أمَل إِنه نلتقي مرة ثانية"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "آمَال"
+      }
+    },
+    {
+      "form": "أَمَّل",
+      "pos": "verb",
+      "root": "ء م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "give sb hope",
+            "arb": "يعطي أمَل لشخص"
+          },
+          "examples": [
+            {
+              "text": "أنا ما أمَّلتُه بشي هو من راسه تخيل كل هالخيالات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْأَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَمِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

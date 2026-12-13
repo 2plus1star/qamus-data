@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "aeb-qbz",
+  "rasm": "قبظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَبْظْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "arrest",
+            "deu": "Verhaftung",
+            "fra": "arrestation"
+          }
+        }
+      ],
+      "ipa": "qabðˤ",
+      "root": "ق ب ض"
+    },
+    {
+      "form": "قْبَظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grab",
+            "deu": "packen; fassen",
+            "fra": "saisir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to collect; to withdraw (money)",
+            "deu": "kassieren; einkassieren; (Geld) abheben",
+            "fra": "encaisser; retirer (de l’argent)"
+          }
+        }
+      ],
+      "ipa": "qbaðˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ب ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْبَظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْبَظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 333 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qabdh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

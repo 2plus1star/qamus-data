@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-hz-3",
+  "rasm": "هز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَزّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "shaking; dancing"
+          }
+        }
+      ]
+    },
+    {
+      "form": "هَزّ",
+      "pos": "verb",
+      "root": "ه ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "shake; dance",
+            "arb": "يَهُزْ؛ يَرْقُص"
+          },
+          "examples": [
+            {
+              "text": "فتت عليهن عالغرفة بقت وحدة بتعلم فيهن كيف يهزِّين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهِزّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هِزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

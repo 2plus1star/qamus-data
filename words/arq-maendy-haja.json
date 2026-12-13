@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-maendy-haja",
+  "rasm": "ماعندي حاجة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ماعندي حاجة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الجزائرية تأتي بمعنى :\nلا أمانع , لا ارى حرجا .\nأو\nليس لدي رأي مع أو ضد الشيء .\nتتغير العبارة بتغير الضمير :\nمَا عَنْدِي حَاجَة\nمَا عَنْدْنَا حَاجَة\nمَا عَنَدَكْ حَاجَة\nمَا عَنْدْكُمْ حَاجَة\nمَا عَنْدُو حَاجَة\nمَا عَنْدْهَا حَاجَة\nمَا عَنْدْهُمْ حَاجَة"
+          },
+          "examples": [
+            {
+              "text": "تَبْغِي اليَاوُورْتْ ؟\nمَا عَنْدِي حَاجَة فِيهْ .\nهل تحبين الزبادي ؟\nلا أمانعه .\nمَا عَنْدُو حَاجَة يَهَدْرُو فِيهْ النَاسْ , مَادَامْ رَاهْ عَاجْبُو حَالُو\nلا يمانع ان يتكلم فيه ظهره الاخرون , مادام سعيدا بنفسه"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ماعندي حاجة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

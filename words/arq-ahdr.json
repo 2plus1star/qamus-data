@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ahdr",
+  "rasm": "أهدر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أهدر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..أهدر..باللهجة الجزائرية لمدينة سطيف .تعني ..تكلم..ومعناها في اللغة العربية كذلك ..ومن معانيها الثرثرة.."
+          },
+          "examples": [
+            {
+              "text": "نقول في المثال..\nأهدر نسمع لك.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:أهدر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hmbry",
+  "rasm": "همبري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "همبري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري يعني : الشخص الذي يشقى و يكد في العمل.\nالفعل = يْهَمْبَرْ, أي يشقى في العمل. و التْهَمْبِيرْ هو الشقاء و العمل بكد و جهد.\nأصل الكلمة من اللغة التركية العثمانية : هم-بار ham-bar و تعني ركيزة الحمولة الثقيلة."
+          },
+          "examples": [
+            {
+              "text": "وَلِّيتْ هَمْبْرِي, مَلِّي نُّوضْ و آنَا نَدْمَرْ = لقد أصبحت عبدا للشقاء, منذ أن افتح عيني و انا أعمل بكد."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:همبري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

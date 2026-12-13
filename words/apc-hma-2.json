@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-hma-2",
+  "rasm": "حمى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمَى",
+      "pos": "verb",
+      "root": "ح م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "protect; save",
+            "arb": "يَحْمِي"
+          },
+          "examples": [
+            {
+              "text": "عمكم بده يِحْمِيكم من بطش الناس وجبروتهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْمِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَمَّى",
+      "pos": "verb",
+      "root": "ح م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "heat",
+            "arb": "يُسَخِّن"
+          },
+          "examples": [
+            {
+              "text": "حَمِّيت الزيت قبل ما أسقِّط الكُبِّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَمِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَمِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

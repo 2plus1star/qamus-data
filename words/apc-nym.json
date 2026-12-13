@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nym",
+  "rasm": "نيم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَيَّم",
+      "pos": "verb",
+      "root": "ن و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb sleep"
+          },
+          "examples": [
+            {
+              "text": "خلاص كبر بصيرش ينَيموه عندهم بالغرفة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَيَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَيِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَيِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نيم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

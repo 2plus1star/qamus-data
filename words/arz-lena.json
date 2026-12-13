@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "slug": "arz-lena",
+  "rasm": "لعنة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَعْنَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "curse"
+          },
+          "examples": [
+            {
+              "text": "كَانُو خَيْفِينْ مِنْ لَعْنِءَ الفَرَعْنَة.",
+              "tr": {
+                "eng": "They were afraid of the curse of the pharaos."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "laʕna",
+      "root": "ل ع ن",
+      "noun": {
+        "plural": "لَعْنَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.lacna_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

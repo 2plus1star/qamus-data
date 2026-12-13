@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-brt",
+  "rasm": "برط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "see phrase"
+          }
+        }
+      ]
+    },
+    {
+      "form": "بَرَط",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "let out a stream of invectives; make the dough soft and flaccid; excrete large quantities of excrement"
+          },
+          "examples": [
+            {
+              "text": "اذا هو ناوي يعمللكم اياها خليه يِبْرُط العجين مليح"
+            },
+            {
+              "text": "روح اِبْرُط بالخلا أنو سائل عنك"
+            },
+            {
+              "text": "لما بَرَط بالكلام امه صارت توكبر عدنه حج"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْرُط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:برط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

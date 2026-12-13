@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-sd",
+  "rasm": "سد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to clog; to ram up",
+            "deu": "verstopfen (Loch); verrammeln",
+            "fra": "boucher; embouteiller"
+          }
+        }
+      ],
+      "ipa": "sadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 51, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

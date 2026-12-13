@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-natf",
+  "rasm": "ناطف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاطِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ن ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "craving sth"
+          },
+          "examples": [
+            {
+              "text": "يا الله شو ناطِف عشي ولد من ريحته"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَاطَف",
+      "pos": "verb",
+      "root": "ن ط ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "crave sth",
+            "arb": "يشتهي شيء"
+          },
+          "examples": [
+            {
+              "text": "بنتها بتناطِف عشغل التطريز بس أصابعها مابساعدوها. كثير مورمات وحالتهن حالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاطَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَاطِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاطِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناطف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bar",
+  "rasm": "بار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَار",
+      "pos": "verb",
+      "root": "ب و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "did not get married; end up a spinster",
+            "arb": "لم تتزوج؛ تصبح عناس"
+          },
+          "examples": [
+            {
+              "text": "بنتها بارَت عندها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبُور",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بُور"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

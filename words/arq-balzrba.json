@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balzrba",
+  "rasm": "بالزربة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالزربة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بسرعة , بعجالة . من اللغة التركية : zırp (فجأة) .\nالفعل : يَزْرَبْ = يسرع .\nالصفة : مَزْرُوبْ = مستعجل .\nالحال : زَرْبَانْ = يسير بسرعة .\nمستعملة بشكل كبير في الشرق الجزائري و مناطق الوسط (الجزائر العاصمة و ضواحيها) ."
+          },
+          "examples": [
+            {
+              "text": "يَهْدَرْ بَالزَرْبَة = يتكلم بسرعة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالزربة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

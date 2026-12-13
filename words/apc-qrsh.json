@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "apc-qrsh",
+  "rasm": "قرش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِرْش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "penny",
+            "arb": "قِرْش"
+          },
+          "examples": [
+            {
+              "text": "بلاقي حدا بيجمع قروش قديمة؟"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "shark",
+            "arb": "سَمكة القِرْش"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "قْرُوش"
+      }
+    },
+    {
+      "form": "قَرَش",
+      "pos": "verb",
+      "root": "ق ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "crunch",
+            "arb": "يُقَرْمِش"
+          },
+          "examples": [
+            {
+              "text": "بحب الجاج لما بكون بُقْرُش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْرُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّش",
+      "pos": "verb",
+      "root": "ق ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "become rich"
+          },
+          "examples": [
+            {
+              "text": "أنا بستنى جوزي يقَرِّش من ورا الورثة اللي رح يقوش عليها من أهله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

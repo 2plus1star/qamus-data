@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hasr",
+  "rasm": "حاصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاصَر",
+      "pos": "verb",
+      "root": "ح ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "besiege; blockade",
+            "arb": "يُحاصِر"
+          },
+          "examples": [
+            {
+              "text": "الجيش حاصَر المخيم لمدة أسبوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاصَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاصِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاصِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاصر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

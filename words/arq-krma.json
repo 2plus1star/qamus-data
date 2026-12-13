@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-krma",
+  "rasm": "كرمة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كرمة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "شجرة التين . مشتقة من اللغة الأمازيغية : كَرْمُوسْ (تين)\nكَرْمُوسْ أصلها καρπός (فاكهة) باليونانية ."
+          },
+          "examples": [
+            {
+              "text": "-فاش كونت صْغير كان كِيعجبني نْطْلع فْ شّْجر دْ كّْرم .\n=عندما كونت صغيرا كنت احب ان اتسلق في أشجار التين ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كرمة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

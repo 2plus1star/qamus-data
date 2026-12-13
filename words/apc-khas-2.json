@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-khas-2",
+  "rasm": "خاس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاس",
+      "pos": "verb",
+      "root": "خ ي س",
+      "senses": [
+        {
+          "def": {
+            "eng": "rot; become rotten"
+          },
+          "examples": [
+            {
+              "text": "خاست الجبنة وهي ماحدا قايلها بايش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَاس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخِيس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خِيس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خاس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

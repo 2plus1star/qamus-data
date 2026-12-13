@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hsla",
+  "rasm": "حصلة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حصلة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : ورطة, مشكلة.\nمن الفعل يَحْصَلْ أي يقع في ورطة.\nو منها نقول : رَانِي حَاصَلْ أي أنا في ورطة."
+          },
+          "examples": [
+            {
+              "text": "حْصَلْتْ وَحْدْ الحَصْلَة رَبِي عَالَمْ = وقعت في ورطة لا يعلمها إلّا الله ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حصلة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

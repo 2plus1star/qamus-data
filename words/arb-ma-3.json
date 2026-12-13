@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arb-ma-3",
+  "rasm": "ما",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "what?",
+            "deu": "was?"
+          }
+        }
+      ],
+      "ipa": "maː",
+      "pos_note": {
+        "eng": "interrogative"
+      },
+      "root": "م ء"
+    },
+    {
+      "form": "مَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "not",
+            "deu": "nicht"
+          }
+        }
+      ],
+      "ipa": "maː",
+      "root": "م ء"
+    },
+    {
+      "form": "مَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "what"
+          }
+        }
+      ],
+      "ipa": "maː"
+    },
+    {
+      "form": "مَا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "some"
+          }
+        }
+      ],
+      "ipa": "maː",
+      "root": "م ء"
+    },
+    {
+      "form": "مًا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "the one who; those who; whoever; everyone who"
+          }
+        }
+      ],
+      "ipa": "man",
+      "pos_note": {
+        "eng": "relative pronoun"
+      },
+      "root": "م ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.maa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khrayry",
+  "rasm": "خرائري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خرائري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الخرائريون: تنطق حتى باللغة الهولاندية ، هم اخلاط ناس من بقايا انكشاريين و اسبان و كراغلة و فرنسيين و لارض الخريا و هي الجزائر و الاراضي التي اقتطعها الاستعمار الفرنسي من الجمهورية التونسية و المملكة المغربية و يتميزون بإناث مذكرة بشارب غليض(موسطاشات) و رجال مؤنثين وليس لديهم شعر او جسد الرجال (الأنانيش)"
+          },
+          "examples": [
+            {
+              "text": "خرايري او خرائري"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خرائري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

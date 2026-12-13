@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-atksf",
+  "rasm": "اتكسف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْكَسَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be embarrassed; to be ashamed"
+          },
+          "examples": [
+            {
+              "text": "اِزَى مَكَنْشْ عَنْدَكْ فِلُوسْ، مَتِكِّسْفِيشْ!",
+              "tr": {
+                "eng": "If you don't have money, don't be ashamed!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itkasaf",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْكَسَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكِسِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itkasaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-srt",
+  "rasm": "سرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَط",
+      "pos": "verb",
+      "root": "س ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "pig sth out",
+            "arb": "يأكُل بسرعَة"
+          },
+          "examples": [
+            {
+              "text": "كلها لقمة وحدة اسْرُطْها بسرعة وتعا معي عبيت أبو نزار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْرُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُسْرُط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سرط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

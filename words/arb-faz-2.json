@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-faz-2",
+  "rasm": "فاز",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَازَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be successful; to beat (s-b); to win (against); to defeat (s-b)",
+            "deu": "besiegen (j-n); schlagen (j-n)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to obtain; to gain",
+            "deu": "erringen; gewinnen"
+          }
+        }
+      ],
+      "ipa": "faːza",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَازَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفُوزُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.faaza_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

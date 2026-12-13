@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "apc-khrt-3",
+  "rasm": "خرط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرَّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut into small pieces",
+            "deu": "klein schneiden",
+            "spa": "cortar en pedazos"
+          }
+        }
+      ],
+      "ipa": "xarratˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَرِّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَرَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to crumble; to crush; to cut into small pieces",
+            "deu": "zerbröseln; zerstoßen; klein hacken",
+            "spa": "picar; desmenuzar"
+          }
+        },
+        {
+          "def": {
+            "eng": "to lie big lies",
+            "deu": "sehr viel lügen"
+          }
+        }
+      ],
+      "ipa": "xaratˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ر ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْرُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000609",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

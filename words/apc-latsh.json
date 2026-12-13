@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-latsh",
+  "rasm": "لاطش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاطَش",
+      "pos": "verb",
+      "root": "ل ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "be undecided; oscillate; dither"
+          },
+          "examples": [
+            {
+              "text": "مالك بِتلاطِش مْلاطَشِة ماعمريش شفتك هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاطَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَاطِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَاطِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لاطش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-klam",
+  "rasm": "كلام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَلَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "what somebody says; words; speech",
+            "deu": "das, was jemand sagt; Rede; Worte"
+          },
+          "examples": [
+            {
+              "text": "خَلَفْ كَلَامُو.",
+              "tr": {
+                "eng": "He broke his word.",
+                "deu": "Er hat sein Wort nicht gehalten."
+              }
+            },
+            {
+              "text": "دَا كَلَامْ فَاضِي.",
+              "tr": {
+                "eng": "That is nonsense."
+              }
+            },
+            {
+              "text": "أَعْلَنُو اِنُّهُمْ مِشْ مِصَدَّئِينْ الكَلَامْ دَا.",
+              "tr": {
+                "eng": "They announced that they did not believe this."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kalaːm",
+      "root": "ك ل م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kalam_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

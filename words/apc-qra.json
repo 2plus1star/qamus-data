@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-qra",
+  "rasm": "قرا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَا",
+      "pos": "verb",
+      "root": "ق ر ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "read",
+            "arb": "يَقْرأ"
+          },
+          "examples": [
+            {
+              "text": "لما اجيت أوخذ الجواز ما قريت على اللوحة اسمي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْرَا"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرَّا",
+      "pos": "verb",
+      "root": "ق ر ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb read (causative); teach"
+          },
+          "examples": [
+            {
+              "text": "قَرِّيني شو كاتب عالدفتر"
+            },
+            {
+              "text": "أنو اللي قَرّاكم مادة الدين بالمدرسة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

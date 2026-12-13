@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-hnk",
+  "rasm": "حنك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَنَك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ن ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "jawline; lower jaw",
+            "arb": "فَك"
+          },
+          "examples": [
+            {
+              "text": "شكل حْنُوكهم غريب كأنها مربعة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حْنُوك"
+      }
+    },
+    {
+      "form": "حَنَّك",
+      "pos": "verb",
+      "root": "ح ن ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb shrewd; crave sth but cannot eat it because of the jaw pain",
+            "arb": "يحعل شخص فَطِن؛ يشتهي شيء ولكن لا يستطيع تناوله"
+          },
+          "examples": [
+            {
+              "text": "أوعى بلاش ما يحَنِّك مش ناقصه مسكين هو بالوضع الطبيعي أكله زي العمى كيف بس يحَنِّك"
+            },
+            {
+              "text": "هاي التجربة حَنَّكته وقوَّت من شخصيته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَنِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَنِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حنك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

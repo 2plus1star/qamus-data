@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "arz-zad",
+  "rasm": "زاد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to increase; to add"
+          },
+          "examples": [
+            {
+              "text": "كُلّ مَى تْزِيدْ كِمِّيِّءَ الفِرُوسْ فِلُعَابْ الحَيَوَانْ اِلِّي عَضَّكْ كُلّ مَى تِئْصَرْ فَتْرِءَ الحَضَانَة.",
+              "tr": {
+                "eng": "The more virus there is in the saliva of the animal that bit you, the shorter the incubation period."
+              }
+            },
+            {
+              "text": "كُلّ مَدَة بِتْزِيدْ المَشَاكِلْ.",
+              "tr": {
+                "eng": "The problems increase over time."
+              }
+            },
+            {
+              "text": "زَادْ فِي السُّرْعَة.",
+              "tr": {
+                "eng": "He increased speed."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be more than; to go beyond"
+          },
+          "examples": [
+            {
+              "text": "كُلّ المَرَاكِزْ السُّكَّنِيَّة فِالمَنْطِئَة عَلَة اِرْتِفَعَاتْ تِزِيدْ عَنْ مِتْرْ فَوؤْ سَطْحْ البَحْرْ.",
+              "tr": {
+                "eng": "All population centers in the region are at elevations exceeding 630 meters above sea level."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zaːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزِيدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zaad_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

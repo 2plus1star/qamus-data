@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-lz",
+  "rasm": "لز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أفسح لي قليلاً كي اجلس بجانبك"
+          },
+          "examples": [
+            {
+              "text": "نبيلة تسير نحو مقعد في الحديقة و تجد أخيها نبيل يجلس في وسط المقعد، فتقول له: لز يا نبيل.\nبمعنى أفسح قليلاً ، أو تحرك لناحية ما، حتى يكون هناك متسع لها بالجلوس جانبه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

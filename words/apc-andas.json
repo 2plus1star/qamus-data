@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-andas",
+  "rasm": "انداس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَاس",
+      "pos": "verb",
+      "root": "د و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be stepped on; be trodden",
+            "arb": "يُداس"
+          },
+          "examples": [
+            {
+              "text": "إِحنا اِنْداس علينا بشكل مهين جداً"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَاس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينْدَاس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدَاس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انداس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

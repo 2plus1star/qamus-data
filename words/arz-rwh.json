@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-rwh",
+  "rasm": "روح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take home; to send home",
+            "deu": "nach Hause bringen; nach Hause schicken; nach Hause gehen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to go home",
+            "deu": "nach Hause gehen"
+          },
+          "examples": [
+            {
+              "text": "رَوَّحْ البَيتْ عَشَانْ كَانْ تَعْبَانْ.",
+              "tr": {
+                "eng": "He returned home because he was tired."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rˤawwaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَوَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَوحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "soul"
+          }
+        }
+      ],
+      "ipa": "roːħ",
+      "noun": {
+        "plural": "اَرْوَاحْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rawwah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

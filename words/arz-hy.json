@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-hy",
+  "rasm": "حي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَيّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "district; quarter",
+            "deu": "Stadtviertel"
+          },
+          "examples": [
+            {
+              "text": "كَانْ الحَيّ فِمُنْتَهَة الرَّوْعَة.",
+              "tr": {
+                "eng": "The district was extremely magnificent."
+              }
+            },
+            {
+              "text": "أَهَالِي الحَيّ اِتَّصَلُو بِالشُّرْطَة.",
+              "tr": {
+                "eng": "People of the district called the police."
+              }
+            },
+            {
+              "text": "أَصْرْ النِّيلْ حَيّ مِنْ أَحْيَاءْ القَاهِرَة.",
+              "tr": {
+                "eng": "Qasr El-Nil is a district of Cairo."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħajj",
+      "root": "ح ي ي",
+      "noun": {
+        "plural": "اَحْيَاءْ"
+      }
+    },
+    {
+      "form": "حَيّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "alive; living"
+          },
+          "examples": [
+            {
+              "text": "أَبُو دْنَيبَة هُوَّة كَائِنْ حَيّ يِفْئِسْ مِنْ بَيضِءَ حَيَوَنَاتْ بَرْمَئِيَّة.",
+              "tr": {
+                "eng": "A tadpole is an organism that hatches from the egg of amphibious animals."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħajj"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hayy_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-bleat-bleata",
+  "rasm": "بلعاط بلعاطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلعاط بلعاطة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "البَلْعَاطْ في اللهجة العامية الجزائرية كلمة تعني: من يستعمل الكذب و التدليس للحصول على منفعة شخصية أو معلومة أو شيء من هذا القبيل، أو كذلك للتهرب من موقف ما، و كذلك إخفاء الحقيقة، و المؤنث: بَلْعَاطَة."
+          },
+          "examples": [
+            {
+              "text": "هاذا السيد بَلْعَاطْ\nمعناه: هذا الرجل كذاب أو مدلِّس، يخفي الحقائق."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلعاط بلعاطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "apc-jd",
+  "rasm": "جد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ج د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "seriously!"
+          },
+          "examples": [
+            {
+              "text": "جَد! واااال عهيك عيلة!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جِدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "grandfather; seriousness",
+            "arb": "جَد؛ جِدِّيَّة"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "جْدُود، جُدُود"
+      }
+    },
+    {
+      "form": "جَدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "grandfather; seriousness",
+            "arb": "جَد؛ جِدِّيَّة"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَجْدَاد"
+      }
+    },
+    {
+      "form": "جَدّ",
+      "pos": "verb",
+      "root": "ج د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "come up; be new",
+            "arb": "يَسْتَجِد"
+          },
+          "examples": [
+            {
+              "text": "شو جَدّ لحتى لصاير مش طايق تسمع صوتي"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "pick; collect (olives)",
+            "arb": "يَقْطِف الزيتون"
+          },
+          "note": {
+            "eng": "Agriculture"
+          },
+          "examples": [
+            {
+              "text": "بقينا نمسك الجدّادات ونجِد الزيتونات كلهن بيوم واحد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

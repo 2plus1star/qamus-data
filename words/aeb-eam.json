@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "aeb-eam",
+  "rasm": "عام",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to swim",
+            "deu": "schwimmen",
+            "fra": "nager"
+          }
+        }
+      ],
+      "ipa": "ʕaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعُومْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "year",
+            "deu": "Jahr",
+            "fra": "an; année"
+          }
+        }
+      ],
+      "ipa": "ʕaːm",
+      "root": "ع و م",
+      "noun": {
+        "plural": "عْوَامْ"
+      }
+    },
+    {
+      "form": "عَامّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "general",
+            "deu": "allgemein",
+            "fra": "général"
+          }
+        }
+      ],
+      "ipa": "ʕaːmm",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ع م م",
+      "noun": {
+        "plural": "عَامِّينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 39, p. 358 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 39sq., p. 133, p. 450 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 519sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.caam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

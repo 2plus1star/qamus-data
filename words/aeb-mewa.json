@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-mewa",
+  "rasm": "معوى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعْوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to meow; to mew",
+            "deu": "miauen",
+            "fra": "miauler"
+          }
+        }
+      ],
+      "ipa": "maʕwa",
+      "root": "م ع و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَعْوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَعْوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.macwa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

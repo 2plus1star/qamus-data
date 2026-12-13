@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hsan",
+  "rasm": "حسان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حسان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مراهق عراقي من مدينة واسط\nتُعرف محافظة واسط بكونها غامضة\nعُرِف حسان بكونه زوجة مارك\nحيث قام مارك بتطيير حسابة 30 مرة\nيضع صورة قط حزين لكنه بلواقع يخاف من القطط"
+          },
+          "examples": [
+            {
+              "text": "مرحبا انا حسان (active now)\nحسان يبعث رسائل (بعد مرور دقيقتين)\nحسان طار (بعد 5 دقائق)\nحسان يعمل حساب جديد(بعد مرور 10 دقائق)\nحسان يطير مرة اخرى(بعد مرور 15 دقيقة)\n..\n.\n.\n.\n.\n."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حسان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

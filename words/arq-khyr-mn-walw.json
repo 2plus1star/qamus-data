@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-khyr-mn-walw",
+  "rasm": "خير من والو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خير من والو",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "أفضل من لا شيء\nتستعمل عندما لا نحصل على ما نريده ، و نحصل على أقل مما نريده ، فنَقْتَنِع بما حصلنا عليه"
+          },
+          "examples": [
+            {
+              "text": "أ: شحال دخًّلت اليوما دراهم ؟ = كم كان مدخولك من المال اليوم ؟\nب: ماشي حاجة ، 500 ألف برك = ليس بشيء ، 500 ألف فقط\nأ: معليش ، خير من والو = لا بأس ، أفضل من لا شيء"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خير من والو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

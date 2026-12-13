@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "arb-rjl-2",
+  "rasm": "رجل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَجُلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "man",
+            "deu": "Mann"
+          }
+        }
+      ],
+      "ipa": "radʒul",
+      "root": "ر ج ل",
+      "noun": {
+        "plural": "رِجَالْ"
+      }
+    },
+    {
+      "form": "رِجْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "foot; leg"
+          }
+        }
+      ],
+      "ipa": "ridʒl",
+      "root": "ر ج ل",
+      "noun": {
+        "plural": "أَرْجُلْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ragul_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

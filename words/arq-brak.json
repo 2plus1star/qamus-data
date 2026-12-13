@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-brak",
+  "rasm": "براك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "براك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حيوان البط بالدارجة الجزائرية.\nمن اللغة الأمازيغية : آبْرَاكْ و جمعها اِيبْرَاكَنْ. الرسم الأمازيغي : ⴰⴱⵔⴰⴽ ."
+          },
+          "examples": [
+            {
+              "text": "١. مشيت براي ما معاي زول\n٢. كلمة برانا دي حقتنا نحن السودانيين برانا\n٣. شعار نادي الهلال في إحدى البطولات الإفريقية: (برانا برانا .... بنغلب غانا)\n٤. قال الشاعر:\nيعني كيفن ما بريدك * ما براك شايفاهو رديك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:براك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

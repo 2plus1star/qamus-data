@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-sae",
+  "rasm": "صاع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَاع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "A bowl made of wood, which is used as a scale for measuring grains, dates and fruits.",
+            "arb": "وعاء مصنوع من الخشب يستعمل كمقايس لكيل الحبوب والتمور والثمار"
+          },
+          "note": {
+            "eng": "Tools used in buying and selling"
+          },
+          "examples": [
+            {
+              "text": "جيب الصاع خليني أكيل التمر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "صِيعَان، صُوعَان"
+      }
+    },
+    {
+      "form": "صَاع",
+      "pos": "verb",
+      "root": "ص ي ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "be down-and-out; be good for nothing; loaf around the streets"
+          },
+          "examples": [
+            {
+              "text": "صِيع يا عم مين قدَّك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَاع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصِيع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صِيع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صاع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "aeb-swr",
+  "rasm": "صور",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَوِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to draw; to photograph; to take a picture/pictures; to film",
+            "deu": "zeichnen; fotografieren; filmen",
+            "fra": "dessiner; photographier; filmer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to earn (money)",
+            "deu": "verdienen (Geld)",
+            "fra": "gagner (de l'argent)"
+          }
+        }
+      ],
+      "ipa": "sˤawwir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَوِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَوِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صُورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fence; wall; city wall",
+            "deu": "Zaun; Mauer; Stadtmauer",
+            "fra": "clôture; mur; rempart"
+          }
+        }
+      ],
+      "ipa": "sˤuːrˤ",
+      "root": "س و ر",
+      "noun": {
+        "plural": "صْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sawwir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "arz-ktr",
+  "rasm": "كتر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to increase; to add (to)",
+            "deu": "vermehren"
+          },
+          "examples": [
+            {
+              "text": "كَتَّرْ خَيرَكْ! خَيرَكْ سَابِئْ.",
+              "tr": {
+                "eng": "Thank you! - Welcome!",
+                "deu": "Danke schön! - Bitte schön!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kattarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ث ر"
+    },
+    {
+      "form": "كِتِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get much"
+          }
+        }
+      ],
+      "ipa": "kitir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ث ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِتِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْتَرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كُتْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "large quantity"
+          },
+          "examples": [
+            {
+              "text": "كُتْرْ التَّكْرَارْ يِعَلِّمْ الحُمَارْ.",
+              "tr": {
+                "eng": "Practise makes perfect."
+              }
+            },
+            {
+              "text": "هِمِدْ مِنْ كُتْرْ الشُّغْلْ.",
+              "tr": {
+                "eng": "He grew tired from all the work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kutr",
+      "root": "ك ث ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kattar_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yeml",
+  "rasm": "يعمل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يعمل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يستعمل بمعنى : يفعل, ينفّد, يقوم ب..\nمرادفات : يْدِيرْ (الأكثر إستعمالا), يْوَاسِي, يْصْنَعْ."
+          },
+          "examples": [
+            {
+              "text": "عْمَلْتْ مْلِيحْ كِي نُضْتْ بَكْرِي = فعلت خيرا عندما إستيقظت باكرا.\nأَنَا عْمَلْتْ اللِّي عْلِيَا وْ مَا كْتَبْشْ المَكْتُوبْ = لقد فعلت ما بوسعي لكن الأمر لم يكن مقدّرا لي.\nنْتَا أَخْدَمْ وْ رَبِّي يَعْمَلْ تَاوِيلْ = أنت قم بعملك و الله سيفرجها عليك."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يعمل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

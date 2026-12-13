@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-tar",
+  "rasm": "طار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fly; fliegen"
+          },
+          "examples": [
+            {
+              "text": "حَنْسَافِرْ مَعَة شِرْكِءَ مَصْرْ لِالطَّيَرَانْ.",
+              "tr": {
+                "eng": "We will travel with Egypt Air.",
+                "deu": "Wir werden mit Egypt Air fliegen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to pass quickly"
+          },
+          "examples": [
+            {
+              "text": "الوَأْتْ بِيْطِيرْ.",
+              "tr": {
+                "eng": "Time flies by."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤaːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطِيرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taar_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

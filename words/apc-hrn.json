@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hrn",
+  "rasm": "حرن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِرِن",
+      "pos": "verb",
+      "root": "ح ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "refrain from moving on; refrain from doing sth",
+            "arb": "يَمْتَنِع عن التقدم؛ يَمْتَنِع عن فعل شيئ"
+          },
+          "examples": [
+            {
+              "text": "مالك حرِنت زي الحمار؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِرِن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

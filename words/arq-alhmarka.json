@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alhmarka",
+  "rasm": "الحماركة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الحماركة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحماركة تعني الأغبياء في الدارجة الجزائرية و يقصد بها ان الشخص غبي بمعنى ان أراد شخص وصف شخص آخر بالغبي او بالحمار يكفي ان يصفه بالحمروكي او الحمروكية ث واصل هذا المصطلح و أسباب ظهوره تعود إلى كون المراركة اغبى خلق الله في الكون."
+          },
+          "examples": [
+            {
+              "text": "هل تعرف معنى الذكاء ياحمرومي؟\nالحمروكي والذكاء خطان متوازيان لا يلتقيان، حنا نموتو ويعيش سيدنا الماليك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الحماركة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-ezm",
+  "rasm": "عزم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَزَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to invite",
+            "deu": "einladen"
+          },
+          "examples": [
+            {
+              "text": "عَزَمْنَة كُلّ اِجِّرَانْ.",
+              "tr": {
+                "eng": "We invited all the neighbours."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕazam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ز م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْزِمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَزْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "intention; decision"
+          },
+          "examples": [
+            {
+              "text": "حَوِلْنَة نِرْجِعْهَة عَنْ عَزْمَهَة.",
+              "tr": {
+                "eng": "We tried to dissuade her from her decision."
+              }
+            },
+            {
+              "text": "مَفِيشْ حَدّ حَيِسْنِينِي عَنْ عَزْمِي!",
+              "tr": {
+                "eng": "No one can dissuade me from my decision."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕazm",
+      "root": "ع ز م",
+      "noun": {
+        "plural": "عَزَمَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cazam_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

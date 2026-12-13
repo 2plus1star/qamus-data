@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "apc-sdr-2",
+  "rasm": "صدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صِدِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "chest",
+            "arb": "صَدِر"
+          },
+          "examples": [
+            {
+              "text": "غطي صِدرك اللي دالعه زي النسوان اللي بترضِّع"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "صْدُور"
+      }
+    },
+    {
+      "form": "صَدِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "chest",
+            "arb": "صَدِر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صَدَّر",
+      "pos": "verb",
+      "root": "ص د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "export",
+            "arb": "يُصَدِّر"
+          },
+          "examples": [
+            {
+              "text": "أبوها عنده شركة بيصَدروا وبيتوردوا بضايع تركي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَدِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

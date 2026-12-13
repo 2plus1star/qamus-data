@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hnbt",
+  "rasm": "حنبط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَنْبَط",
+      "pos": "verb",
+      "root": "ح ن ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "get angry and his face turns red; turn red without being angry",
+            "arb": "يغضب ويحمر وجهه سواء بسبب غضب أو بدون"
+          },
+          "note": {
+            "eng": "assimilation"
+          },
+          "examples": [
+            {
+              "text": "بس حدا يجيبله سيرة المصاري بيحَنْبِط وتعا شوف شرشحته الله لايورجيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنْبَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَنْبِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَنْبِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حنبط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

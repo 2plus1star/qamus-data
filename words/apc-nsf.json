@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "slug": "apc-nsf",
+  "rasm": "نسف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن س ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "demolishing; blowing up"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَسَف",
+      "pos": "verb",
+      "root": "ن س ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "blow up; demolish"
+          },
+          "examples": [
+            {
+              "text": "أنت هيك بتنسِف كل شي حلو عملولك اياه عشان موقف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَسَّف",
+      "pos": "verb",
+      "root": "ن س ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "sieve (grains); remove the unwanted material from the grains (without water)"
+          },
+          "examples": [
+            {
+              "text": "هات السدر بدي أنَسِّف الفريكات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَسِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَسِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

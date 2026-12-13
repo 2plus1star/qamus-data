@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-atlq",
+  "rasm": "أطلق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَطْلَق",
+      "pos": "verb",
+      "root": "ط ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "release; shoot; launch",
+            "arb": "يُطْلِق"
+          },
+          "examples": [
+            {
+              "text": "اِليوم بدهم يِطْلِقوا حملة عشان تجميع مصاري للمحتاجين بالقرية"
+            },
+            {
+              "text": "اِطْلِق سراحهم مساكين هذول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَطْلَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْلِق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْلِق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أطلق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-sayr-3",
+  "rasm": "ساير",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَايَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to walk (with s.b.); to keep step (with s.b.)",
+            "deu": "mitgehen (mit j-m); folgen (j-m)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to comply (with s.o.); to indulge (s.o.)",
+            "deu": "gefällig sein (j-m); entgegenkommen (j-m)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be in agreement (with s.th.); to be consistent (with s.th.); to adapt oneself (to s.th.)",
+            "deu": "übereinstimmen (mit etw.); sich anpassen (an etw.)"
+          }
+        }
+      ],
+      "ipa": "saːjara",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَايَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَايِرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saayara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

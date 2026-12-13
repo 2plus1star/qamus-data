@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-drk",
+  "rasm": "درك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "درك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دُرْك أو دَرْوَكْ أو ذُرْكْ أو دُرْكَا أو ذُرْكَا أو دُرْكَهْ أو ذُرْكَهْ أو ضُرْكْ أو ضَرْوَكْ.\nمعناها:\nالآن، الحين، في هذه اللحظة؛ حالاً، فوراً، بسرعة، أسرع.\nأصلها:\nفصيحة: هي اختزال لعبارة \"ذا الوقت\" أي في هذا الوقت."
+          },
+          "examples": [
+            {
+              "text": "دُرْكْ وَقْتْ المَاكْلَةْ.\nحان وقت الأكل.\nرُوحْ دُرْكْ.\nإذهب حالاً."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:درك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

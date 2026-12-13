@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "arz-rkz",
+  "rasm": "ركز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَكَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put; to position; to place",
+            "deu": "aufstützen; anlehnen; setzen"
+          }
+        }
+      ],
+      "ipa": "rakaz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكِزْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَكِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to concentrate; to focus"
+          },
+          "examples": [
+            {
+              "text": "فِالأَوِّلْ التَّرْكِيزْ كَانْ عَلَة النُّطْءْ.",
+              "tr": {
+                "eng": "In the beginning, the focus was on the pronunciation."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rakkiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَكِّزْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِكِزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come to a rest; to settle; to stay",
+            "deu": "zu Liegen kommen; verweilen"
+          }
+        }
+      ],
+      "ipa": "rikiz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ك ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِكِزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكِزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rakaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

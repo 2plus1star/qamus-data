@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-erd-3",
+  "rasm": "عرض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to exhibit",
+            "deu": "ausstellen",
+            "spa": "exhibir; exponer"
+          }
+        }
+      ],
+      "ipa": "ʕaradˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرُضْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَرْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "exhibition",
+            "deu": "Ausstellung; Aktion; Angebot",
+            "spa": "exposición"
+          }
+        }
+      ],
+      "ipa": "ʕardˤ",
+      "root": "ع ر ض",
+      "noun": {
+        "plural": "عْرُوضْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.carad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

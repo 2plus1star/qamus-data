@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shsh",
+  "rasm": "صحصح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَحْصَح",
+      "pos": "verb",
+      "root": "ص ح ص ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wake up",
+            "arb": "يَسْتَيقِظ"
+          },
+          "examples": [
+            {
+              "text": "صَحْصِح عشان تيجي معي عالسوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَحْصَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَحْصِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَحْصِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صحصح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "aeb-kla",
+  "rasm": "كلا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كْلَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to eat; to live on",
+            "deu": "essen; sich ernähren von",
+            "fra": "manger; se nourrir de"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get (e.g. a slap in the face; the stick)",
+            "deu": "bekommen (z.B. eine Ohrfeige; eine Tracht Prügel)",
+            "fra": "recevoir; prendre (p.ex. une claque; une bonne fessée)"
+          }
+        }
+      ],
+      "ipa": "klaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ء ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كْلَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاكُلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 40, p. 56, p. 329, p. 353, p. 363 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.klaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

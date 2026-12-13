@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-frsh",
+  "rasm": "فرش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَش",
+      "pos": "verb",
+      "root": "ف ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "spread; lay sth out; furnish",
+            "arb": "يَفْرُش؛ يُأثِّث"
+          },
+          "examples": [
+            {
+              "text": "وعدني إِنه يُفْرُش الشقة كلها قبل العيد"
+            },
+            {
+              "text": "اُفْرُشي السجاد والله كرَّزنا من البرد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِش، يُفْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْرِش، اُفْرُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرَّش",
+      "pos": "verb",
+      "root": "ف ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "brush",
+            "arb": "يُنَظِّف بالفُرشاة"
+          },
+          "examples": [
+            {
+              "text": "فَرِّش أسنانك قبل ما تنام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

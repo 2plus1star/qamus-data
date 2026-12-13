@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-erq",
+  "rasm": "عرق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sweat"
+          }
+        }
+      ],
+      "ipa": "ʕaraʔ"
+    },
+    {
+      "form": "عِرِقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sweat",
+            "deu": "schwitzen"
+          }
+        }
+      ],
+      "ipa": "ʕiriʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِرِقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْرَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caraq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

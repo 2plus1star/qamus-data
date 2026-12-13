@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "aeb-wata",
+  "rasm": "واتى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَاتَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fit; to suit; to go with",
+            "deu": "passen (Anzug; Farbe); (gut) stehen; zusammenpassen; harmonieren",
+            "fra": "aller (bien) avec"
+          }
+        },
+        {
+          "def": {
+            "eng": "to happen coincidentally at the same time",
+            "deu": "zufällig zur gleichen Zeit geschehen/eintreten",
+            "fra": "par hasard avoir lieu en même temps"
+          }
+        }
+      ],
+      "ipa": "waːta",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ء ت ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَاتَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَاتِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 383 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.waata_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

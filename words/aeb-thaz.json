@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-thaz",
+  "rasm": "تحاز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْحَازْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be blocked",
+            "deu": "blockiert werden",
+            "fra": "to be bloqué"
+          }
+        }
+      ],
+      "ipa": "tħaːz",
+      "root": "ح و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَازْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَازْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 22 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.thaaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

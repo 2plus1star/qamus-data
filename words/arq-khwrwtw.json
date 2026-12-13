@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-khwrwtw",
+  "rasm": "خوروطو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خوروطو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني الكذب المفضوح (هراء مبالغ فيه بشدة) .\nصيغة مبالغة لكلمة خُرْطِي (الهراء) بالجزائرية . و أصلها من اللغة التركية : horata = مزاح"
+          },
+          "examples": [
+            {
+              "text": "حِكْمَة الخُورُوطُو = حكمة مبنية على أساس مزوّر .\nالخُورُوطُو دَايْرْ حَالَة فَالهَدْرَة = الكلام يعج بالكذب المفضوح ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خوروطو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

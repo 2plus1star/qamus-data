@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-khba",
+  "rasm": "خبى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hide (transitive and intransitive)",
+            "deu": "verbergen; verstecken; sich verstecken",
+            "fra": "cacher; se cacher"
+          }
+        },
+        {
+          "def": {
+            "eng": "to keep",
+            "deu": "aufheben; aufbewahren",
+            "fra": "garder"
+          }
+        }
+      ],
+      "ipa": "xabba",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ب ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَبِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 375 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xabba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

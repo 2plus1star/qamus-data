@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-hn",
+  "rasm": "حن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "see phrase"
+          }
+        }
+      ]
+    },
+    {
+      "form": "حَنّ",
+      "pos": "verb",
+      "root": "ح ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be tender; be affectionate; be compassionate; miss sth or sb"
+          },
+          "examples": [
+            {
+              "text": "حِن على اخواتك عشان الله ييسربك مين يحِن عبناتك"
+            },
+            {
+              "text": "حَنِّيت لأيام المعهد والدراسة والشطحات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

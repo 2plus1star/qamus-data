@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "aeb-trshq",
+  "rasm": "طرشق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرْشَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dissolve; to explode; to burst",
+            "deu": "sich auflösen; explodieren; platzen",
+            "fra": "se dissoudre; détoner; éclater"
+          }
+        },
+        {
+          "def": {
+            "eng": "to burst (tr.); to pop (tr.)",
+            "deu": "knallen lassen; platzen lassen; knallende Geräusche hervorrufen",
+            "fra": "faire éclater; faire craquer"
+          }
+        }
+      ],
+      "ipa": "tˤarˤʃaq",
+      "root": "ط ر ش ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرْشَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطَرْشَقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَّرْشَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to burst (with a bang); to explode",
+            "deu": "(mit Knall) platzen; explodieren",
+            "fra": "éclater; détoner"
+          }
+        },
+        {
+          "def": {
+            "deu": "rissig werden (Haut; Leder)"
+          }
+        }
+      ],
+      "ipa": "tˤtˤarˤʃaq",
+      "root": "ط ر ش ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَّرْشَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطَّرْشَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 93, p. 105, p. 401 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 403 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tarshaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

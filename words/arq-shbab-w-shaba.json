@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-shbab-w-shaba",
+  "rasm": "شباب و شابة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شباب و شابة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "للأشخاص أو للأشياء بمعنى جميل و جميلة أو بمعنى جيد و جيدة"
+          },
+          "examples": [
+            {
+              "text": "هاذي الفيلا شابة أي جميلة\nأدي من هذا التمر هذا التمر شباب أي خذ من هذا التمر إنه جيد"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شباب و شابة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

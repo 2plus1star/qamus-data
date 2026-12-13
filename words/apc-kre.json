@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-kre",
+  "rasm": "كرع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرَع",
+      "pos": "verb",
+      "root": "ك ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "burp",
+            "arb": "يَتَجشَّأ"
+          },
+          "examples": [
+            {
+              "text": "ما بصير تكرِّع بالمسجد هيك بتئذي المصلين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْرَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَرَّع",
+      "pos": "verb",
+      "root": "ك ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "burp repeatedly",
+            "arb": "يَتَجشَّأ باستمرار"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَرِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَرِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كرع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

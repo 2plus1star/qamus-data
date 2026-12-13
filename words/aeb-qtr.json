@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "slug": "aeb-qtr",
+  "rasm": "قطر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Qatar",
+            "deu": "Katar",
+            "fra": "Qatar"
+          }
+        }
+      ],
+      "ipa": "qatˤarˤ",
+      "pos_note": {
+        "eng": "proper noun"
+      }
+    },
+    {
+      "form": "قَطَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to distill",
+            "deu": "destillieren",
+            "fra": "distiller"
+          }
+        },
+        {
+          "def": {
+            "eng": "to drip",
+            "deu": "tropfen machen/ lassen; tröpfeln",
+            "fra": "verser goutte à goutte"
+          }
+        }
+      ],
+      "ipa": "qatˤtˤarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَطَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "tropfen"
+          }
+        }
+      ],
+      "ipa": "qtˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْطُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 372 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qatar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

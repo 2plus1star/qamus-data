@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ya-adaa-tkhyyr",
+  "rasm": "يا أداة تخيير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يا أداة تخيير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "الأصل في الياء هو اداة نداء لكنها تستعمل في العامية الجزائرية أيضا للتخيير و هاذا تأثير من التركية (Ya = إمّا/سواء)\nمثلا بالتركية نقول : Ya gitmek Ya da bekle = إمّا الذهاب أو الانتظار (بالعربية) = يَا لْمْرْوَحْ يَا تْسْنَّى (بالدارجة الجزائرية)."
+          },
+          "examples": [
+            {
+              "text": "يَا تْرُوحْ وَحْدْكْ يَا نْجِي نْحَاوْزْكْ : إما ترحل من تلقاء نفسك أو سأتي لطرك ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يا أداة تخيير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

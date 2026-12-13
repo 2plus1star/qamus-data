@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-rghb",
+  "rasm": "رغب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِغِب",
+      "pos": "verb",
+      "root": "ر غ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "desire",
+            "arb": "يَرْغَب"
+          },
+          "examples": [
+            {
+              "text": "عبدالله كا يِرْغَب بهالشي وصار اللي بده اياه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِغِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْغَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْغَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَغَّب",
+      "pos": "verb",
+      "root": "ر غ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb desire sth",
+            "arb": "يُرَغِّب"
+          },
+          "examples": [
+            {
+              "text": "صار الشيخ يرَغِّب الناس بموضوع الزوة الثانية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَغَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَغِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَغِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رغب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

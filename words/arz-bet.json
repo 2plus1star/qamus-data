@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-bet",
+  "rasm": "بعت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to send",
+            "deu": "schicken"
+          },
+          "examples": [
+            {
+              "text": "بَعَتْلِي جَوَابْ مِسَوجَرْ.",
+              "tr": {
+                "eng": "He sent me a registered letter.",
+                "deu": "Er schickte mir einen eingeschriebenen Brief."
+              }
+            },
+            {
+              "text": "بَعَتْنَاهَة تِطْلُبْ المُدِيرْ.",
+              "tr": {
+                "eng": "We sent her to get the manager."
+              }
+            },
+            {
+              "text": "السِّرْكَة بَعَتِتُو هِنَاكْ عَشَانْ يِدْرِسْ اِنْجِلِيزِي.",
+              "tr": {
+                "eng": "The company sent him there to learn English."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baʕat",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْعَتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bacat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

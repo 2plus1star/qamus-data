@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nde",
+  "rasm": "ندع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدَّع",
+      "pos": "verb",
+      "root": "ن د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "drip (rain)"
+          },
+          "examples": [
+            {
+              "text": "الدنيا بتنَدِّع مرة ما شاء الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَدِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَدِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ندع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

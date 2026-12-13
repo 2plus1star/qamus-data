@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-lbd",
+  "rasm": "لبد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبَد",
+      "pos": "verb",
+      "root": "ل ب د",
+      "senses": [
+        {
+          "def": {
+            "eng": "calm down",
+            "arb": "يَهْدَأ"
+          },
+          "examples": [
+            {
+              "text": "الْبِد ولك بعدين فيك؟"
+            },
+            {
+              "text": "بس طعميته قتلة لَبَد سبحان الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْبِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْبِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لبد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

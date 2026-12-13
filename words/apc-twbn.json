@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twbn",
+  "rasm": "طوبن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوبَن",
+      "pos": "verb",
+      "root": "ط و ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be filled with smoke",
+            "arb": "يمتلِئ بالدخان"
+          },
+          "examples": [
+            {
+              "text": "أول ما طَوبَنت الغرفة خليتهم يفتحوا البيبان والشبابيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوبَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَوبِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَوبِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طوبن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

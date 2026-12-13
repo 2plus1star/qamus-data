@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zbn",
+  "rasm": "زبن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَبَن",
+      "pos": "verb",
+      "root": "ز ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hide",
+            "arb": "يَخْتَبِئ"
+          },
+          "examples": [
+            {
+              "text": "أول ما شافتنا ركضت عالغرفة وزَبَنت حالها بدهاش ايانا نشوفها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَبَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْبِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْبِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زبن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

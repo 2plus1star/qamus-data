@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-ankhmd",
+  "rasm": "انخمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْخَمَد",
+      "pos": "verb",
+      "root": "خ م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleep"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "اِنْخِمِد بالبلكونة فش وسع بالغرفة"
+            },
+            {
+              "text": "أول ما صحت عليه صوتين اِنْخَمَد"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "sleep; be quiet",
+            "arb": "يَنام؛ يَهْدَأ"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْخَمَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْخِمِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْخِمِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انخمد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

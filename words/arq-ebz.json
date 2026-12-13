@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ebz",
+  "rasm": "عبز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عبز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عَبَّزْ, يْعَبَّزْ = إضغط, يضغط .\nمن اللغة التركية العثمانية : آپاز أو هاپاز = التجويف الذي يتركه الضغط براحة اليد ."
+          },
+          "examples": [
+            {
+              "text": "عَبّزْ القَفْلَة بَاشْ يَشْعَلْ الضَوْ = إضغط على القفل ليشتعل المصباح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عبز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

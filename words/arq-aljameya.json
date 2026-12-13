@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-aljameya",
+  "rasm": "الجامعية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الجامعية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الجامعية هي كل قحبة تقرا في مؤسسة اسمها جامعة ( حاشا البعض )\nتقرا فالجامعة غير باش تبعد على دارهم وتدير رايها العطاية دايرتها خدمة لونتوراج تاعها الغابة وتعرف الطريق خير مالحلوف"
+          },
+          "examples": [
+            {
+              "text": "ابليس رغم كفره لم يتزوج بجامعية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الجامعية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-shakh",
+  "rasm": "شاخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَاخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enjoy oneself; to have a good time",
+            "deu": "sich amüsieren; es sich gut gehen lassen",
+            "fra": "s’amuser; se faire plaisir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be over the moon",
+            "deu": "überglücklich sein",
+            "fra": "être aux anges"
+          }
+        }
+      ],
+      "ipa": "ʃaːx",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ي خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَاخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشِيخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaax_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

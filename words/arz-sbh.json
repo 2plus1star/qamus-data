@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "arz-sbh",
+  "rasm": "صبح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَبَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to begin the day",
+            "deu": "den Tag beginnen"
+          },
+          "examples": [
+            {
+              "text": "صَبَاحْ الخَيرْ. أَلَّاهْ يِصَبَّحَكْ بِالخَيرْ.",
+              "tr": {
+                "eng": "Good morning! - Good morning!",
+                "deu": "Guten Morgen! - Guten Morgen!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to wish sb. good morning",
+            "deu": "einen guten Morgen wünschen"
+          },
+          "examples": [
+            {
+              "text": "مَصَحَّبِتْشْ عَلَينَة.",
+              "tr": {
+                "eng": "She did not wish us good morning.",
+                "deu": "Sie hat uns keinen guten Morgen gewünscht."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤabbaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ب ح"
+    },
+    {
+      "form": "صِبِحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to start the new day",
+            "deu": "einen neuen Tag beginnen"
+          },
+          "examples": [
+            {
+              "text": "تِصْبَحْ عَلَة خَيرْ. وِنْتَة مِنْ أَهْلُو.",
+              "tr": {
+                "eng": "Good night. - Good night to you.",
+                "deu": "Gute Nacht. - Gute Nacht."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to become",
+            "deu": "werden"
+          }
+        }
+      ],
+      "ipa": "sˤibiħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِبِحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْبَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صُبْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "morning",
+            "deu": "Morgen"
+          },
+          "examples": [
+            {
+              "text": "خَرَجُو الصُّبْحْ.",
+              "tr": {
+                "eng": "They set out in the morning.",
+                "deu": "Sie brachen am Morgen auf."
+              }
+            },
+            {
+              "text": "وِصِلْ اِنَّهَرْدَة الصُّبْحْ.",
+              "tr": {
+                "eng": "He arrived today in the morning.",
+                "deu": "Er kam heute in der Frühe an."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤubħ",
+      "root": "ص ب ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sabbah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-kd",
+  "rasm": "كد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَدّ",
+      "pos": "verb",
+      "root": "ك د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "toil; work very hard",
+            "arb": "يَكِد"
+          },
+          "examples": [
+            {
+              "text": "بحب الزلمة يكِد ويتعب عحاله وبشغله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

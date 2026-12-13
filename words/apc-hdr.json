@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-hdr",
+  "rasm": "حضر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِضِر",
+      "pos": "verb",
+      "root": "ح ض ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "attend",
+            "arb": "يَحْضَر"
+          },
+          "examples": [
+            {
+              "text": "هو أنا لازم أحْضَر العرس الأهبل تبعهم؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِضِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْضَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْضَر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَضَّر",
+      "pos": "verb",
+      "root": "ح ض ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "prepare; get ready",
+            "arb": "يُحَضِّر"
+          },
+          "examples": [
+            {
+              "text": "حَضِّر حالك بدنا نطلع أخرى شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَضِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَضِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حضر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

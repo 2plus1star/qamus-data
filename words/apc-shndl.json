@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-shndl",
+  "rasm": "شندل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَنْدَل",
+      "pos": "verb",
+      "root": "ش ن د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost"
+          },
+          "examples": [
+            {
+              "text": "شندل من هون"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "tumble; trip; go",
+            "arb": "يَتعثر؛ يذهب"
+          },
+          "examples": [
+            {
+              "text": "كان يلعب قام شندل عن البسكليت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَنْدَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَنْدِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَنْدِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شندل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

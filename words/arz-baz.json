@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-baz",
+  "rasm": "باظ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get damaged; to break down; to become useless",
+            "deu": "kaputt gehen"
+          }
+        }
+      ],
+      "ipa": "baːzˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب و ظ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبُوظْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baaz_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

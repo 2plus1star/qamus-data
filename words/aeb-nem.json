@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "aeb-nem",
+  "rasm": "نعم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْعَمْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "yes",
+            "deu": "ja",
+            "fra": "oui"
+          }
+        },
+        {
+          "def": {
+            "eng": "pardon?",
+            "deu": "wie bitte?",
+            "fra": "comment?"
+          }
+        }
+      ],
+      "ipa": "nʕam",
+      "pos_note": {
+        "eng": "response particle"
+      },
+      "root": "ن ع م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 712 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ncam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

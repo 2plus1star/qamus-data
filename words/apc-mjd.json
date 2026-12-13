@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-mjd",
+  "rasm": "مجد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَجِد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ج د",
+      "senses": [
+        {
+          "def": {
+            "eng": "glory",
+            "arb": "مَجْد"
+          },
+          "examples": [
+            {
+              "text": "عايش على أمجاد الانجليز من 100 سنة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَمْجَاد"
+      }
+    },
+    {
+      "form": "مَجَّد",
+      "pos": "verb",
+      "root": "م ج د",
+      "senses": [
+        {
+          "def": {
+            "eng": "glorify",
+            "arb": "يُمَجِّد"
+          },
+          "examples": [
+            {
+              "text": "يغص باله ما ازنخه بده وحدة تضلها تمجِّد فيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَجَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَجِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَجِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مجد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

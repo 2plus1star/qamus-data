@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-khbz-2",
+  "rasm": "خبز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bake bread",
+            "deu": "Brot backen",
+            "spa": "hacer pan"
+          }
+        }
+      ],
+      "ipa": "xabaz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ب ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْبِزْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِبْزْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bread",
+            "deu": "Brot",
+            "spa": "pan"
+          }
+        }
+      ],
+      "ipa": "xəbz",
+      "root": "خ ب ز"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.xabaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

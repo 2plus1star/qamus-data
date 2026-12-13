@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "slug": "aeb-bed",
+  "rasm": "بعد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take away; to move away; to carry away",
+            "deu": "wegbringen; wegtragen",
+            "fra": "éloigner; emporter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to go away (from); to step aside; to keep away (from)",
+            "deu": "weggehen (von); sich entfernen (von); zur Seite gehen; beiseite treten; sich fernhalten (von)",
+            "fra": "s’eloigner (de); s’absenter (de); s’écarter (de); se tenir a l'écart (de)"
+          }
+        }
+      ],
+      "ipa": "baʕʕad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَعَّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَعْدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "after",
+            "deu": "nach",
+            "fra": "après"
+          }
+        }
+      ],
+      "ipa": "baʕd",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ع د"
+    },
+    {
+      "form": "بَعْدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "then; afterwards",
+            "deu": "dann; danach; nachher; anschließend",
+            "fra": "après; puis; ensuite"
+          }
+        }
+      ],
+      "ipa": "baʕd",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب ع د"
+    },
+    {
+      "form": "بْعِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go/get away from; to be far away from; to avoid sb./sth.",
+            "deu": "weggehen von; sich entfernen von; fern sein von; etw. (ver)meiden; j-n meiden",
+            "fra": "s’éloigner de; être loin de; éviter qn./qc."
+          }
+        }
+      ],
+      "ipa": "bʕid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْعِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْعِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بُعْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "distance; remoteness",
+            "deu": "Entfernung (in Zeit und Raum); Sichentfernen",
+            "fra": "distance; éloignement"
+          }
+        },
+        {
+          "def": {
+            "eng": "dimension; aspect",
+            "deu": "Dimension; Aspekt",
+            "fra": "dimension; aspect"
+          }
+        }
+      ],
+      "ipa": "buʕd",
+      "root": "ب ع د",
+      "noun": {
+        "plural": "بْعَادْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 630 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 645 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 154, p. 419, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baccad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

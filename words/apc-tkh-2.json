@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-tkh-2",
+  "rasm": "طخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَخّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "shooting"
+          },
+          "examples": [
+            {
+              "text": "مش قادر أنام من صوت الطخ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَخّ",
+      "pos": "verb",
+      "root": "ط خ خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "shoot; exaggerate; lie",
+            "arb": "يُطلِق النار؛ يُبالِغ؛ يَكْذِب"
+          },
+          "examples": [
+            {
+              "text": "طَخّته المجندة أربع فشكات إِجن براسه واستشهد الله يرحمه"
+            },
+            {
+              "text": "أنو بقى يطُخ علينا انه معه مصاري عفق وبيشتري المخيم باللي فيه؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَخّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطُخّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طُخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

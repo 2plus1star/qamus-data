@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-shayt-baletsh",
+  "rasm": "شايط بالعطش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شايط بالعطش",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدرجة الجزائرية تعني : يكاد يهلك من العطش, يموت عطشا.\nأصلها عربي فصيح : شاط فلان تعني هلك و مات.\nعبارة مرادفة : مَيَّتْ بَالعْطَشْ.\nو نقول بالجزائرية : شَايَطْ بمعنى جف حلقه. و الفعل يْشِيطْ بمعنى ينشف من الماء, يجف حلقه."
+          },
+          "examples": [
+            {
+              "text": "نْهَارْ كَامَلْ نْهَنْبَرْ فَالسَمْشْ رَانِي شَايَطْ بَالعْطَشْ= قضيت اليوم كله أعمل تحت أشعة الشمس أنا أموت عطشا."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شايط بالعطش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

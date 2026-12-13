@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-nsq",
+  "rasm": "نسق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسَق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن س ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "pattern"
+          },
+          "examples": [
+            {
+              "text": "خلينا نستمر عنفس النَّسَق واذا ماجاب نتيجة بنشوف دكتور ثاني"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَسَّق",
+      "pos": "verb",
+      "root": "ن س ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "coordinate",
+            "arb": "يُنَسِّق"
+          },
+          "examples": [
+            {
+              "text": "نسقوا بين بعض وخبروني وينتا أنسب يوم الكم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَسِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَسِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

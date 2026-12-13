@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-khtb",
+  "rasm": "خطب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get engaged (with); to ask to marry",
+            "deu": "anhalten (um); sich verloben (mit)"
+          },
+          "examples": [
+            {
+              "text": "اِنْتِي مَخْطُوبَة؟ لَى، لِسَّة.",
+              "tr": {
+                "eng": "Are you (f.) engaged? - No, not yet.",
+                "deu": "Bist du (f.) verlobt? - Nein, noch nicht."
+              }
+            },
+            {
+              "text": "اِنْتَة خَاطِبْ؟ لَى، لِسَّة.",
+              "tr": {
+                "eng": "Are you (m.) engaged? - No, not yet.",
+                "deu": "Bist du (m.) verlobt? - Nein; noch nicht."
+              }
+            },
+            {
+              "text": "صَرْحِتُو بِئِنَّهَا مَخْطُوبَة غَصْبْ عَنْهَا لِالوَزِيرْ.",
+              "tr": {
+                "eng": "She confessed to him that she was engaged against her will to the minister."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xatˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ط ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْطُبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "خَاطِبْ",
+          "اسم المفعول": "مَخْطُوبَة"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xatab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

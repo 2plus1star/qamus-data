@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-ayd",
+  "rasm": "أيد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَيِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "e-e Neuigkeit; e-e Zeugenaussage bestätigen"
+          }
+        },
+        {
+          "def": {
+            "deu": "etwas in Ordnung bringen; eine Arbeit sorgfältig verrichten"
+          }
+        }
+      ],
+      "ipa": "ajjid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَيِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَيِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 59 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ayyid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

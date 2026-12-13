@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hasb",
+  "rasm": "حاسب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاسَب",
+      "pos": "verb",
+      "root": "ح س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "pay for; hold accountable",
+            "arb": "يَدْفَع؛ يُحاسِب"
+          },
+          "examples": [
+            {
+              "text": "بدك تحاسبني على علاقة قديمة إِلي كانت قبل الزواج ؟"
+            },
+            {
+              "text": "ليش حاسَبِت عني ماهو معي مصاري؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاسَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاسِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاسِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاسب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

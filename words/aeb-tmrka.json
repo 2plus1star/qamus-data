@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-tmrka",
+  "rasm": "تمركى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَرْكَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "markiert; notiert; (an der Kasse) verbucht werden"
+          }
+        }
+      ],
+      "ipa": "tmarˤka",
+      "root": "م ر ك ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَرْكَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَرْكِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 403 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tmarka_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

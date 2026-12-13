@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "arz-astbdl",
+  "rasm": "استبدل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَبْدِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to replace"
+          },
+          "examples": [
+            {
+              "text": "حَوِلْتْ أَسْتَبْدِلْ الأَجْزَاءْ العَطْلَانَة.",
+              "tr": {
+                "eng": "I tried to replace the broken parts."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istabdil",
+      "root": "ب د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَبْدِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَبْدِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istabdil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

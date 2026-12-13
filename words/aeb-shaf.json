@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-shaf",
+  "rasm": "شاف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَافْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to see; to look (at); to watch",
+            "deu": "sehen; ansehen; hinsehen; zusehen",
+            "fra": "voir; regarder"
+          }
+        }
+      ],
+      "ipa": "ʃaːf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش و ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَافْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشُوفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَافْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "boss",
+            "deu": "Chef; Arbeitgeber",
+            "fra": "chef"
+          }
+        }
+      ],
+      "ipa": "ʃaːf",
+      "root": "ش ء ف",
+      "noun": {
+        "plural": "شِيفَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 53, p. 357 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 591 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

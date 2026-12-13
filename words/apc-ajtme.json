@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ajtme",
+  "rasm": "اجتمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِجْتَمَع",
+      "pos": "verb",
+      "root": "ج م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "meet",
+            "arb": "يَجْتَمِع"
+          },
+          "examples": [
+            {
+              "text": "اجْتَمَعنا مع المدير الإِداري اليوم وحكالنا عن التغيرات اللي رح تنعمل بالشركة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِجْتَمَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْتِمِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْتَمِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اجتمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

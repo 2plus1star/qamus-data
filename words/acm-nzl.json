@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "acm-nzl",
+  "rasm": "نزل",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِزَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go down; to descend; to get off; to dismount",
+            "deu": "hinuntergehen; hinabgehen; aussteigen; absteigen",
+            "spa": "bajar"
+          }
+        }
+      ],
+      "ipa": "nizal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِزَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْزِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَزَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "j-n aussteigen lassen"
+          }
+        }
+      ],
+      "ipa": "nazzal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ز ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَزَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَزِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.nizal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

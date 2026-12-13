@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-rda",
+  "rasm": "رضى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَضَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to satisfy"
+          }
+        }
+      ],
+      "ipa": "rˤadˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَضَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْضِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِضِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be satisfied; to be content",
+            "deu": "zufrieden sein; einwilligen"
+          }
+        }
+      ],
+      "ipa": "ridˤi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ض ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِضِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْضَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "رَاضِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

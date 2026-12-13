@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-smana",
+  "rasm": "سمانة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سمانة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "أسبوع ( سبعة أيام) .\nمن الإسبانية : semana .\nأنظر : سيمانة"
+          },
+          "examples": [
+            {
+              "text": "السمانه الجاية عندي امتحان = لدي امتحان الاسبوع المقبل"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سمانة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

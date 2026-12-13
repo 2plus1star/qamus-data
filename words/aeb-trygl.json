@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-trygl",
+  "rasm": "تريڨل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْرِيڨِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be arranged; to be done; to be repaired",
+            "deu": "geregelt werden; erledigt werden; repariert werden",
+            "fra": "être réglé; être réparé"
+          }
+        }
+      ],
+      "ipa": "triːgil",
+      "root": "ر ڨ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْرِيڨِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْرِيڨِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.triigil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

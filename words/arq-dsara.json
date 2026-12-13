@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dsara",
+  "rasm": "دسارة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دسارة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية تعني : تجاوز الحدود, الوقاحة.\nأصلها : جسارة و قُلبت الجيم دال على عادة نطق سكان الجزائر العاصمة قديما, مثل جزائر : دْزَايَرْ , باب الجزيرة : باب الدْزِيرَة ."
+          },
+          "examples": [
+            {
+              "text": "بَرْكَا مَالدْسَارَة مَارَانِيشْ دَاقْمَكْ = إلزم حدودك فأنا لست من عمرك لتتكلم معي بهته الطريقة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دسارة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

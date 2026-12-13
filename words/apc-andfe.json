@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-andfe",
+  "rasm": "اندفع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْدَفَع",
+      "pos": "verb",
+      "root": "د ف ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "act impulsively; be paid",
+            "arb": "يَنْدَفِع؛ يتِم دَفْع"
+          },
+          "examples": [
+            {
+              "text": "مش مبرر إِنه يِنْدِفِع هيك عشان لساتكم يادوب مخطوبين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْدَفَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدِفِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدِفِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اندفع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

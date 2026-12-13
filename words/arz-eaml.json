@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-eaml",
+  "rasm": "عامل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to treat",
+            "deu": "behandlen"
+          }
+        }
+      ],
+      "ipa": "ʕaːmil",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَامِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَامِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَامِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "worker",
+            "deu": "Arbeiter"
+          }
+        }
+      ],
+      "ipa": "ʕaːmil",
+      "root": "ع م ل",
+      "noun": {
+        "plural": "عُمَّالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caamil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

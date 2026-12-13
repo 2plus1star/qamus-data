@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rws",
+  "rasm": "روس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوَّس",
+      "pos": "verb",
+      "root": "ر و س",
+      "senses": [
+        {
+          "def": {
+            "eng": "head (a document)",
+            "arb": "يُرَوِّس"
+          },
+          "examples": [
+            {
+              "text": "خلي المدير يرَوِّس الورقة ويوقعها عشان تبين انها رسمية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "acm-lgf",
+  "rasm": "لگف",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِگَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to catch; to grab",
+            "deu": "fangen; erwischen"
+          }
+        }
+      ],
+      "ipa": "ligaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ق ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لِگَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْگَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.ligaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

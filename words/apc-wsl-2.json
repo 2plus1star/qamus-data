@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-wsl-2",
+  "rasm": "وصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِصِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arrive; to connect (intr.)",
+            "deu": "gelangen zu; ankommen; eine Verbindung haben (z.B. Internet)",
+            "spa": "llegar"
+          }
+        }
+      ],
+      "ipa": "wəsˤel",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِصِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.wesel_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

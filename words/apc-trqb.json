@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-trqb",
+  "rasm": "ترقب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْرَقَّب",
+      "pos": "verb",
+      "root": "ر ق ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "await; watch for",
+            "arb": "يتَرَقَّب"
+          },
+          "examples": [
+            {
+              "text": "كلنا بنِتْرقَّب التعديل الوزاري الجديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْرَقَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْرَقَّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْرَقَّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ترقب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

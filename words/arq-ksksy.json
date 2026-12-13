@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ksksy",
+  "rasm": "كسكسي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كسكسي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الكُسْكُسْ : أكلة أمازيغية منتشرة في كامل المغرب الكبير (الجزائر المغرب تونس ليبيا) تحضر من الدقيق، و تسقى في الاصل بمرق الدجاج او اللحم او اللبن .\nو يمكن ان تؤكل بالزبيب او البطيخ او العنب .\nالكسكس انواع كثيرة . كل منطقة في الجزائر لها طريقتها الخاصة في تحظيره و اسم خاص بكل وصفة. مثلا:\nفي الوسط و الغرب : يسمى طْعَامْ\nفي الشرق : بَرْبُوشَة ، مَسْفُوفْ (كسكس بالعنب الجاف او بالبازلاء و اللبن)\nفي الجنوب : كَسَكْسِي"
+          },
+          "examples": [
+            {
+              "text": "عشاء امس كان كسكسي باللحم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كسكسي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

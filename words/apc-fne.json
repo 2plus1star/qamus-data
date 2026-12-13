@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fne",
+  "rasm": "فنع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَنَّع",
+      "pos": "verb",
+      "root": "ف ن ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make troubles"
+          },
+          "examples": [
+            {
+              "text": "أنت بدكاش تعقل؟ بدك تضلك تفَنِّعلنا هيك!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَنَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَنِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَنِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فنع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

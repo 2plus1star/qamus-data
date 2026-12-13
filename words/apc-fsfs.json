@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fsfs",
+  "rasm": "فسفس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسْفَس",
+      "pos": "verb",
+      "root": "ف س ف س",
+      "senses": [
+        {
+          "def": {
+            "eng": "gossip; divulge a secret; sew a sedition"
+          },
+          "examples": [
+            {
+              "text": "أنا متأكِّد إِنه في حدا كا بيفَسْفِس له كل شي بغيابنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسْفَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَسْفِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَسْفِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فسفس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

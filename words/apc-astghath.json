@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-astghath",
+  "rasm": "استغاث",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَغَاث",
+      "pos": "verb",
+      "root": "غ ي ث",
+      "senses": [
+        {
+          "def": {
+            "eng": "appeal for help"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَغِيثوا بالناس الكبار بلكي الله يحنن قلوبهم عليكم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَغَاث",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَغِيث",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَغِيث"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استغاث",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

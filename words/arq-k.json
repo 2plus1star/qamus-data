@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-k",
+  "rasm": "ك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كَـ قبل الفعل المضارع تلعب في اللهجة المغربية نفس الدور الذي تلعبه قاعد قبل الفعل المضارع في اللهجة الحجازية و عَمْ قبل الفعل المضارع في اللهجة السورية و بَـ قبل الفعل المضارع في اللهجة المصرية أي أنها تدل على الزمن الحاضر.. قاعد أكتب = كَنْكْتْبْ = عم أكتب = بَكتب\nملاحظة: في اللهجة الهلالية المغربية سَايْرْ قبل الفعل المضارع تفيد نفس الشيء.. آشْ سَايْرْ تْقُولْ؟ = ماذا تقول؟"
+          },
+          "examples": [
+            {
+              "text": "_ك،فالنذهب للبيت:حسنا،فالنذهب للببت\n-سويت الشغله؟! ، تمام :سويت الشغله، ك\n-Did you do your homework?, ok\n- ماشي بالمصري"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

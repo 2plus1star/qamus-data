@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hakm-alshmea",
+  "rasm": "حاكم الشمعة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حاكم الشمعة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي شرة معناها يستنى"
+          },
+          "examples": [
+            {
+              "text": "لها معنيان:\nهو طعام المساجين ( الراسيون)\nهو أكلة تصنع للكلاب"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حاكم الشمعة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-sha-2",
+  "rasm": "صحة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صِحَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "health",
+            "deu": "Gesundheit"
+          },
+          "examples": [
+            {
+              "text": "صِحِّتُو تَعْبَانَة شْوَيَّة.",
+              "tr": {
+                "eng": "He is not so well.",
+                "deu": "Es geht ihm nicht so gut."
+              }
+            },
+            {
+              "text": "الحَمْدُو لِلَّاهْ اِبْنِي عَمُّو صِحِّتُو كْوَيِّسْ بَعْدْ العَمَلِيَّة..",
+              "tr": {
+                "eng": "Fortunately, his (paternal) cousin is fine after the operation."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "truth"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ نِتْأَكِّدْ مِنْ صِحِّءَ الخَبَرْ.",
+              "tr": {
+                "eng": "We have to verify the truth of the message."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤiħħa",
+      "root": "ص ح ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sihha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

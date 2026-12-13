@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-batl",
+  "rasm": "باطل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باطل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- مجانا ، بدون مقابل.\nمرادف : ڨْرَاتْوِي (ڨ =G).\n2- بدون فائدة/ بدون جدوى : فِي بَاطَلْ ."
+          },
+          "examples": [
+            {
+              "text": "1- شْرِيتْ زُوجْ سْرَابَتْ وُ الطَّرْوَازْيَامْ عْطَاهَالِي بَاطَلْ : اشتريت منشفتين و الثالثة اعطاني اياها مجانا .\n2- هْدَرْتْ مْعَاهْ فِي بَاطَلْ ،مَا بْغَاشْ يْبَدَلْ رَايُو : تكلمت معه بلا جدوى، لم يغير رأيه ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باطل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

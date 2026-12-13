@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rak-awt",
+  "rasm": "راك آوت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راك آوت",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية شائعة الإستعمال خصوصا في مناطق الوسط و تعني : أنت خارج مجال التغطية , أنت خارج الموضوع , أنت لا تركّز معنا .\nالترجمة الحرفية :\nرَاكْ = إنّكَ (رَاكِي للمؤنث و رَاكُمْ لكل من الجمع المؤنث و المذكر)\nآوْتْ = في الخارج , خارجا . من اللغة الإنكليزية : out ."
+          },
+          "examples": [
+            {
+              "text": "رَاكْ آَوْتْ الُيُومْ , وَاشْبِيكْ ؟ = أنت خارج مجال التغطية اليوم , مابك ؟\nغَدْوَة لِيكْزَامَان وْ رَانِي آَوْتْ قَاعْ وَاشْ كَايَنْ = غدا الإمتحاج و أنا خارج التغطية تماما فيما يخص المراجعة .\nالهَدْرَة عْلِيهَا وْ هِيَّ رَاهِي آوْتْ = الكلام عنها و هي خارج مجال التغطية ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راك آوت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

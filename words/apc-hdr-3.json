@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-hdr-3",
+  "rasm": "حضر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَضَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prepare",
+            "deu": "zubereiten; vorbeiten",
+            "spa": "preparar"
+          }
+        }
+      ],
+      "ipa": "ħadˤdˤar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَضِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حِضِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to attend",
+            "deu": "teilnehmen",
+            "spa": "asistir"
+          }
+        }
+      ],
+      "ipa": "ħədˤer",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ض ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِضِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْضَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.haddar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

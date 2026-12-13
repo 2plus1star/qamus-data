@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-khla-3",
+  "rasm": "خلى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّى",
+      "pos": "verb",
+      "root": "خ ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "let; allow",
+            "arb": "يَجْعَل شخص"
+          },
+          "examples": [
+            {
+              "text": "خَلِّيني أساعدك ياغبي. مش رح تقدر عليها لحالك."
+            },
+            {
+              "text": "كدحه كف خلاه يعيط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَلِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَلِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خلى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

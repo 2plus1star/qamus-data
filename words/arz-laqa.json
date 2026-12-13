@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-laqa",
+  "rasm": "لاقى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاقَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to find; to discover"
+          },
+          "examples": [
+            {
+              "text": "مَعِرِفْتْشْ أَلَائِي صَحْبِي فْأَيّ حِتَّة.",
+              "tr": {
+                "eng": "I could not find my friend anywhere."
+              }
+            },
+            {
+              "text": "اِلِّي يْدَوَّرْ يِلَائِي.",
+              "tr": {
+                "eng": "Seek and you shall find.",
+                "deu": "Wer suchet; der findet."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "laːʔa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ل ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاقَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلَاقِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.laaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

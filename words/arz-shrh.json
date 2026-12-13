@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-shrh",
+  "rasm": "شرح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to explain"
+          },
+          "examples": [
+            {
+              "text": "صَحْبِي كَانْ بِيِشْرَحْلِي الرِّيَاضَة.",
+              "tr": {
+                "eng": "My friend used to explain mathematics to me."
+              }
+            },
+            {
+              "text": "هَشْرَحْ حَجَاتْ كِتِيرْ مُمْكِنْ تِيجِي فْدِمَاغَكْ.",
+              "tr": {
+                "eng": "I will explain many things that might come to your mind."
+              }
+            },
+            {
+              "text": "الشَّرْحْ هَيْكُونْ أَبْسَطْ بِكِتِيرْ السَّنَادِي وِدَة لِّي أَنَى بَوْعِدْكُمْ بِيهْ.",
+              "tr": {
+                "eng": "The explanation will be much simpler this year, and that's what I promise you."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃarˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْرَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to slice; to cut into slices"
+          }
+        }
+      ],
+      "ipa": "ʃarˤrˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَرَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sharah_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

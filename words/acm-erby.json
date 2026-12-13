@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "acm-erby",
+  "rasm": "عربي",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَبِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arab",
+            "deu": "Araber",
+            "spa": "árabe"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب",
+      "noun": {
+        "plural": "عَرَبْ"
+      }
+    },
+    {
+      "form": "عَرَبِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arabic (language)",
+            "deu": "Arabisch (Sprache)",
+            "spa": "árabe"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب"
+    },
+    {
+      "form": "عَرَبِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arab; Arabian",
+            "deu": "arabisch",
+            "spa": "árabe; arábigo"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب",
+      "noun": {
+        "plural": "عَرَبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.carabi_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

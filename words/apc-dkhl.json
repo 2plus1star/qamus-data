@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-dkhl",
+  "rasm": "دخل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَخِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د خ ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "business income; revenue; business"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَخَل",
+      "pos": "verb",
+      "root": "د خ ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "enter",
+            "arb": "يَدْخُل"
+          },
+          "examples": [
+            {
+              "text": "اُدْخُل بسرعة الدنيا سقعة برة"
+            },
+            {
+              "text": "خَطْرة دخلت علينا بسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَخَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُدْخُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُدْخُل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دخل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

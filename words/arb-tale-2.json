@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-tale-2",
+  "rasm": "طالع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَالَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to read (s-t); to study (s-t); to peruse (s-t)",
+            "deu": "lesen (etw.); durchlesen (etw.); studieren (etw.)"
+          }
+        }
+      ],
+      "ipa": "tˤaːlaʕa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ط ل ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَالَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطَالِعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.taalaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghrq",
+  "rasm": "غرق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غْرُقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drown",
+            "deu": "ertrinken",
+            "fra": "se noyer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to sink",
+            "deu": "versinken",
+            "fra": "couler"
+          }
+        },
+        {
+          "def": {
+            "eng": "to perish",
+            "deu": "untergehen; zugrunde gehen",
+            "fra": "périr"
+          }
+        }
+      ],
+      "ipa": "ɣrˤuq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غْرُقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْرُقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غُرْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Tiefe (e-s Wassers; Hutes; Schrankes); Tiefsein"
+          }
+        }
+      ],
+      "ipa": "ɣurˤq",
+      "root": "غ ر ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 419, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghraq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

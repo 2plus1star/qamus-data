@@ -15,6 +15,15 @@ Browse it at **https://qamusna.pages.dev**, where you can also add a word.
 | `pictures/` | Small drawings that illustrate entries (grayscale PNG: black ink, grey shade, white empty). Format in `SCHEMA.md` |
 | `SCHEMA.md` | The word-entry format, field by field: what every key means, which are required, the allowed values |
 | `validate.py` | Checks every entry against `SCHEMA.md` (standard-library Python 3.9+). Runs in CI on every push and pull request |
+| `imports/` | The importers that copy other open dictionaries into `words/` (one per source), `sources.json` (every source: name, link, licence, what to cite) and `takedown.py` (remove one source's entries) |
+
+## Imported dictionaries
+
+Most entries are copied from other openly licensed dictionaries by the scripts in
+`imports/`. Each such entry says where it came from, in its `sources`, `credits`
+and `imported` keys, and is marked `"unreviewed"`. `imports/sources.json` lists
+every source with its licence. `python3 imports/takedown.py --counts` shows how
+many entries each one contributed.
 
 ## License
 

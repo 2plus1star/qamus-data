@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dharqaz",
+  "rasm": "ذارقاز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذارقاز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ذَارْقَازْ (القاف ينطق گ G مثل الجيم المصرية)\nهو مصطلح جزائري من اللغة الأمازيغية يستعمل في الدارجة الجزائرية بمعني : رجل كامل الرجولة.\nآرقاز Argaz ⴰⵔⴳⴻⵣ بالأمازيغية تعني الرَجُلْ.\nمرادفات أخرى بالجزائرية : فْحَلْ, لِيزُّومْ, رَاجَلْ وْ نُصْ."
+          },
+          "examples": [
+            {
+              "text": "الدْزِيرِي ذَارْقَازْ, مَا يَحْقَرْشْ وْ عَنْدُو النِّيفْ = الجزائري رجل حقيقي, لا يظلم و كرامته فوق كل شيء."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ذارقاز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

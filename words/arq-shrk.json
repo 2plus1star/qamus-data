@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shrk",
+  "rasm": "شرك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شرك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "شَرَّكْ يْشَرَّكْ\nمعناها:\nمزّق، قطّع.\nكما تفيد معنى الثرثرة، الغتبة وكشف الأسرار، فيقال: فمه مْشَرَّكْ أي ثرثار، كاشف الأسرار، يغتاب كثيراً، يكثر الحديث وكأن فمه ممزق.\nأصلها:\nفصيحة: من شرَّقَ يشرِّق تشريقًا؛ حيث تم تبديل القاف كافاً في اللهجة. يقال: شَرَّقَ اللَّحْمَ فِي الشَّمْسِ أي قَدَّدَهُ وَبَسَطَهُ فِي الشَّمْسِ (المعجم الوسيط). [قدَّد الشّيءَ: بالغ في شقِّه؛ قَدَّدَ الثَّوْبَ : قَطَعَهُ طُولاً؛ قدَّد اللحْمَ: قطّعه طولاً وملّحه وجفَّفه في الهواء والشّمس] (معجم اللغة العربية المعاصر)."
+          },
+          "examples": [
+            {
+              "text": "شَرَّكْ الكُرَّاسْ تَاعْ خُوهْ.\nمزّق كراس أخيه.\nمْشَرَّك الفُمّْ قَالْ لْهُمْ كُلْ شِيْ.\nالثرثار أخبرهم بكل شيء.\nمَالَكْ؟ فُمَّكْ مْشَرَّك؟\nماذا بك؟ هل فمك ممزق؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شرك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

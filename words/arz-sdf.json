@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-sdf",
+  "rasm": "صدف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَدَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to happen to"
+          }
+        }
+      ],
+      "ipa": "sˤadaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْدَفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَدَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "shells; pearls",
+            "deu": "Perlen"
+          }
+        }
+      ],
+      "ipa": "sˤadaf",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ص د ف"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sadaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "slug": "arz-mrd",
+  "rasm": "مرض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make ill; to cause to be sick",
+            "deu": "krank machen; Krankheit"
+          }
+        }
+      ],
+      "ipa": "maradˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْرِضْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَرَضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "illness; disease",
+            "deu": "Krankheit"
+          },
+          "examples": [
+            {
+              "text": "بِتِحْمِي أَأْنِعِءَ الوَجْهْ مِنْ التَّعَرُّضْ لِمُسَبِّبَاتْ الأَمْرَاضْ المَنْؤُولَة بِالهَوَة.",
+              "tr": {
+                "eng": "Face masks protect against exposure to airborne pathogens."
+              }
+            },
+            {
+              "text": "لَمَّة عَمَلُو الفُحُصَاتْ اِكْتَشَفُو إِنّ عَنْدَهَا سَرَطَانْ وِصَرْعِءَ المَرَضْ فِءَاخِرْ تَلَءَ سِنِينْ مِنْ حَيَتْهَة.",
+              "tr": {
+                "eng": "When they made the tests, the discovered that she had cancer, and she battled the disease for the last three years of her life."
+              }
+            },
+            {
+              "text": "البِلْهَرْسِيَة هِيَّة مَرَضْ طُفَيْلِي تِسَبِّبُو دِدَانْ بِتِنْتِئِلْ بِالمَيَّة المِلَوِّسَة.",
+              "tr": {
+                "eng": "Schistosomiasis is a parasitic disease caused by worms that are transmitted through contaminated water."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "marˤadˤ",
+      "root": "م ر ض",
+      "noun": {
+        "plural": "اَمْرَاضْ"
+      }
+    },
+    {
+      "form": "مَرَّضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to nurse; to attend to a patient",
+            "deu": "pflegen; sich kümmern (um)"
+          }
+        }
+      ],
+      "ipa": "marˤrˤadˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَرَّضْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِرِضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fall ill (with); to get sick; to contract",
+            "deu": "krank werden"
+          },
+          "examples": [
+            {
+              "text": "مِرِضْ بِالمَلَرْيَة فَرِجِعْ الاِنْجِلْتِرَة.",
+              "tr": {
+                "eng": "He contracted malaria and returned to England."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "miridˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِرِضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْرَضْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.marad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shart",
+  "rasm": "شارط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَارَط",
+      "pos": "verb",
+      "root": "ش ر ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "challenge; bet",
+            "arb": "يَتَحَدَّى؛ يُراهِن"
+          },
+          "examples": [
+            {
+              "text": "أشارَطَك إِنه رح يدشِّر الشغل من أول اسبوع؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَارَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَارِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَارِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شارط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

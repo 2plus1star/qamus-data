@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-asr-3",
+  "rasm": "أصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَصَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to insist",
+            "deu": "bestehen (auf)",
+            "spa": "insistir"
+          }
+        }
+      ],
+      "ipa": "ʔasˤarr",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ص ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَصَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصِرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.asarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

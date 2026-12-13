@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-rbe",
+  "rasm": "ربع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رُبُع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "quantifier"
+      },
+      "root": "ر ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "one fourth; quarter",
+            "arb": "رُبْع"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رُبُع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "a very large piece of land (1000 donum)"
+          },
+          "examples": [
+            {
+              "text": "بقى عنا رُبُع تلا بلعا"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رْبَاع"
+      }
+    },
+    {
+      "form": "رَبْع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "part; place; city"
+          },
+          "examples": [
+            {
+              "text": "فش أحلى من رحلات تنراح عكل رُبُوع بلادي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رُبُوع"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ربع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-ealm",
+  "rasm": "عالم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَالَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "world",
+            "deu": "Welt"
+          },
+          "examples": [
+            {
+              "text": "المَدِينَة دِي مِنْ أَأْدَمْ المُدُنْ فِالعَالَمْ.",
+              "tr": {
+                "eng": "This town belongs to the oldest cities in the world."
+              }
+            },
+            {
+              "text": "عَصِمِءَ المَكْسِيكْ بِتُتْعْتَبَرْ وَحْدَة مِنْ أَزْحَمْ المُدُنْ فِالعَالَمْ كُلُّو."
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːlam",
+      "root": "ع ل م",
+      "noun": {
+        "plural": "عَوَالِمْ"
+      }
+    },
+    {
+      "form": "عَالِمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "scientist; scholar"
+          },
+          "examples": [
+            {
+              "text": "اِضْطَهَدْ النِّظَامْ عُلَمَة وِبَحِسِينْ وِئِضْطَرِّءَ أَعْدَادْ مِنْهُمْ لِالهُرُوبْ.",
+              "tr": {
+                "eng": "The regime persecuted scientists and researchers many of them were forced to flee."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːlim",
+      "noun": {
+        "plural": "عُلَمَا"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caalam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

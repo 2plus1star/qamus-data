@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-rshh-2",
+  "rasm": "رشح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَشْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cold; the sniffles",
+            "deu": "Erkältung; Schnupfen",
+            "spa": "resfriado"
+          }
+        }
+      ],
+      "ipa": "raʃħ",
+      "root": "ر ش ح"
+    },
+    {
+      "form": "رَشَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to catch a cold",
+            "deu": "sich verkühlen; Schnupfen bekommen",
+            "spa": "resfriarse"
+          }
+        }
+      ],
+      "ipa": "raʃʃaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر ش ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَشَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَشِّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.rasheh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

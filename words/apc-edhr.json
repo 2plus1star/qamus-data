@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-edhr",
+  "rasm": "عذر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُذُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "excuse",
+            "arb": "عُذُر"
+          },
+          "examples": [
+            {
+              "text": "ليش ما اجيت عالعزا؟ شو عذرك هالمرَّة؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْذَار"
+      }
+    },
+    {
+      "form": "عَذَر",
+      "pos": "verb",
+      "root": "ع ذ ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "pardon; give sb an excuse",
+            "arb": "يَعْذُر"
+          },
+          "examples": [
+            {
+              "text": "اُعْذُريها المرة ماصارلهاش أسبوع مرملة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَذَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْذُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُعْذُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عذر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

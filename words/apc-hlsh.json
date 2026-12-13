@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hlsh",
+  "rasm": "حلش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلَش",
+      "pos": "verb",
+      "root": "ح ل ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "prune the grass using a sickle",
+            "arb": "يُقَلِّم العشب باستخدام المنجل"
+          },
+          "examples": [
+            {
+              "text": "اِحْلِش الحشيش ولا بربي حيايا وعقارب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْلِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حلش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

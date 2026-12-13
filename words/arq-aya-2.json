@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-aya-2",
+  "rasm": "أيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أيا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- تستعمل كأداة للنداء : أَيَّا = تعال , أَيَّايْ = تعالي , أَيَّاوْ = تعالوا .\n2- صيغة أخرى لنطق : هيّا .\n3- أداة تعجّب من اللغة التركية : aya ! (الألف و الياء ينطقان مخففتان) ."
+          },
+          "examples": [
+            {
+              "text": "1- أيّا أَلّهْنَا = تعال الى هنا , أيَّاوْ عَنْدِي لَلدَّارْ = تعالو الى منزلي .\n2- أَيَّا نْرُوحُو (هَيَّا نْرُوحُو) = هيا نذهب/ هيّا بنا .\n3- أَيَّا ! مَاكَاشْ مَنْهَا ! = لا أصدّق ! غير معقول !"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:أيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

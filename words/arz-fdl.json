@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "slug": "arz-fdl",
+  "rasm": "فضل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَضَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prefer"
+          },
+          "examples": [
+            {
+              "text": "مَرْيَمْ بِتْفَضَّلْ اِسْكِنْدِرِيَّة عَلَة البِلَادْ التَّنْيَة.",
+              "tr": {
+                "eng": "Miryam prefers Alexandria to the other cities."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fadˤdˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَضَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَضَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَضْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "goodness; benevolence; kindness",
+            "deu": "Güte; Huld"
+          }
+        }
+      ],
+      "ipa": "fadˤl",
+      "root": "ف ض ل"
+    },
+    {
+      "form": "فِضِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stay; to remain",
+            "deu": "bleiben"
+          },
+          "examples": [
+            {
+              "text": "فِضِلْ هِنَاكْ عَلَة مَدَة شَهْرْ.",
+              "tr": {
+                "eng": "He stayed there for a month."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fidˤil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ض ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِضِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْضَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِضِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to keep"
+          },
+          "examples": [
+            {
+              "text": "فِضِلْ مَاشِي فِالشَّارِعْ.",
+              "tr": {
+                "eng": "He kept walking in the street."
+              }
+            },
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            },
+            {
+              "text": "شَاهْ مَحْمُودْ فِضِلْ يِلْعَبْ دَورْ مُهِمّ فِالسِّيَاسَة الاِرَنِيَّة.",
+              "tr": {
+                "eng": "Shah Mahmoud kept playing an important role in Iranian politics."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fidˤil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ض ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِضِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْضَلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.faddal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

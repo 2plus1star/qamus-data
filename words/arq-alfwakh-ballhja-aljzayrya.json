@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alfwakh-ballhja-aljzayrya",
+  "rasm": "الفواكه باللهجة الجزائرية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الفواكه باللهجة الجزائرية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تشينا هي البرتقال ، الطامسة هي البرتقال الكبير الحامض .\nبعويد هو الإجاص أو الكمثرى\nالدلاع هو البطيخ الأحمر\nالفقوس أو البطيخ أو الكنطالو هو الشمّام أو البطيخ الأصفر\nالكرموس هو التين\nالكمّصارةهي التين الشوكي\nالنوا دو كوكو هو جوز الهند\nالبرقوق هو الدراق\nطوماطيش أو طوماطيس هي الطماطم\nالفراز هو الفراولة\nاللّيم أو القارص هو الليمون\nالبانان هو الموز banana\nالمشماش هو المشمش\nالنكتارين هو نوع من الخوخ\nحَبّ المُلوك هو الكرز\nالديناف أو المشيمشة هو المشمش الهندي أو الأسكدنيا أو البشملة أو البوصاع"
+          },
+          "examples": [
+            {
+              "text": "في حال لم تجد الفاكهة التي تبحث عنها إما نسيت أن أكتبها ، أو لم أكتبها لأن نطقها نفسه مثل العربية\nمثل : العنب ، التمر ، التوت ، الأناناس ، التفاح ، الرمان ، الكيوي."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الفواكه باللهجة الجزائرية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "aeb-batyr",
+  "rasm": "باتير",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاتِيرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "die bereits rot gefärbten Feskappen mit dem bātīḏ̣ūṛ (batidor) genannten Stock ausklopfen"
+          }
+        }
+      ],
+      "ipa": "baːtiːr",
+      "root": "ب ت ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاتِيرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَتِيرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَاتِيرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Ausklopfen der gefärbten Fese mit einem Stock"
+          }
+        }
+      ],
+      "ipa": "baːtiːr",
+      "root": "ب ت ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 398sq. (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 426 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baatiir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

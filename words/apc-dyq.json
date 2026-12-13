@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-dyq",
+  "rasm": "ضيق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضِيِّق",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "tight",
+            "arb": "ضَيِّق"
+          },
+          "examples": [
+            {
+              "text": "بنطلونك ضِيِّق. بدك تطلعي فيه هيك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ضَيَّق",
+      "pos": "verb",
+      "root": "ض ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "narrow; cause a problem",
+            "arb": "يُضَيِّق؛ يتسبَّب بمشكلة"
+          },
+          "examples": [
+            {
+              "text": "بطلنا نقدر ننزل نشتغل غربا عشان اليهود عمالهم بضيقوا علينا بمسألة التصاريح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَيَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَيِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَيِّق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ضِيق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض ي ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "narrowness; anxiety; shortage"
+          },
+          "examples": [
+            {
+              "text": "مريت بفترة ضِيق لفترة بس بعدين ربنا فرجها"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضيق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

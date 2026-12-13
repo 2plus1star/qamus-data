@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-namws-namwsa",
+  "rasm": "ناموس ناموسة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ناموس ناموسة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "ناموسة جمع ( ناموس)\nالناموسة هي البعوضة."
+          },
+          "examples": [
+            {
+              "text": "قرصتني ناموسة البارح"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ناموس ناموسة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

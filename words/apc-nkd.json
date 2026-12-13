@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "apc-nkd",
+  "rasm": "نكد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِكِد",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ك د",
+      "senses": [
+        {
+          "def": {
+            "eng": "peevish; moody; ill-tempered",
+            "arb": "نَكِد"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَكَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ك د",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being peevish; moody; ill-tempered"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَكَّد",
+      "pos": "verb",
+      "root": "ن ك د",
+      "senses": [
+        {
+          "def": {
+            "eng": "feel sad, moody and ill-tempered; make sb feel feel sad, moody and ill-tempered"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَكَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَكِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَكِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نكد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

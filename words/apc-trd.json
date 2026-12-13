@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "slug": "apc-trd",
+  "rasm": "طرد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرْد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "parcel",
+            "arb": "طَرْد"
+          },
+          "examples": [
+            {
+              "text": "شفتهم بوزعوا طْرودِة أكل عالمحتاجين بالشتوية الله يجزيهم الخير"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "طْرُودِة"
+      }
+    },
+    {
+      "form": "طَرَّد",
+      "pos": "verb",
+      "root": "ط ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "go back and forth; keep moving in order to finish tasks"
+          },
+          "examples": [
+            {
+              "text": "من الصبح وهو بيطَرِّد ما قعد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَرِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَرِّد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَرَد",
+      "pos": "verb",
+      "root": "ط ر د",
+      "senses": [
+        {
+          "def": {
+            "eng": "kick sb out",
+            "arb": "يَطْرُد"
+          },
+          "examples": [
+            {
+              "text": "اُطْرُديها من دارك أقسم بالله ما بتستاهل تنقنى يدوؤ"
+            },
+            {
+              "text": "رحت عنده عالمكتب تخيل إِنه طَرَدني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْرُد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُطْرُد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طرد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

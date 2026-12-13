@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-basl",
+  "rasm": "باسل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باسل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "من اللغة التركية : besili (مشحّم , مليء بالدهون) تستعمل كوصف للأكل الثقيل على المعدة و أيضا الأشخاص المملين و المزعجين الذين يرفعون الضغط .\nالبْسَالَة : الإزعاج .\nيَبْسَالْ/يْبَسَّلْ = يقوم بإزعاج اللآخرين .\nمرادفات أخرى في الجزائرية : صَامَطْ - گَامَشْ - يْعَيِّ - لَگْيَة ..."
+          },
+          "examples": [
+            {
+              "text": "بْنَادَمْ بَاسَلْ = شخص مزعج يرفع الضغط .\nبَرْكَا مَا تَبْسَالْ عْلِيَّا = توقّف عن إزعاجي ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باسل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

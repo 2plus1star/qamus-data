@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "aeb-khadm",
+  "rasm": "خادم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَادِمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "black woman; black servant (f); black slave (f)",
+            "deu": "Schwarzafrikanerin; schwarze Dienerin; Negerin; Negerdienerin (früher: Negerhaussklavin); Negersklavin",
+            "fra": "négresse; esclave noire"
+          }
+        }
+      ],
+      "ipa": "xaːdim",
+      "root": "خ د م",
+      "noun": {
+        "plural": "خْدَمْ"
+      }
+    },
+    {
+      "form": "خَادِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "working",
+            "deu": "arbeitend",
+            "fra": "travaillant"
+          }
+        }
+      ],
+      "ipa": "xaːdim",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "خ د م",
+      "noun": {
+        "plural": "خَادْمِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 45, p. 65, p. 144, p. 443, p. 518, p. 577, p. 590 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaadim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

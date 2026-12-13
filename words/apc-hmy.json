@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hmy",
+  "rasm": "حمي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِمِي",
+      "pos": "verb",
+      "root": "ح م ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "feel hot",
+            "arb": "يشعُر بالحر"
+          },
+          "examples": [
+            {
+              "text": "حْمِيت بدي أشلح الجُبِّة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِمِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْمِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

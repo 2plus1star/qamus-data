@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "slug": "arz-sab",
+  "rasm": "ساب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to leave; to abandon",
+            "deu": "lassen; verlassen; aufgeben"
+          },
+          "examples": [
+            {
+              "text": "بَعْدْ مَى سَابْ الجَمْعَة، اِبْتَدَة يِشْتَغَلْ فِي الوِزَارَة.",
+              "tr": {
+                "eng": "After he left the university he started to work in the ministry."
+              }
+            },
+            {
+              "text": "سَابُو البَلَدْ أَسْنَاءْ الحَرْبْ.",
+              "tr": {
+                "eng": "They left the country during the war."
+              }
+            },
+            {
+              "text": "أَنَى مِشْ حَسِبْهَة وَحْدَهَة هِنَة.",
+              "tr": {
+                "eng": "I will not leave her here alone.",
+                "deu": "Ich werde sie hier nicht alleine lassen."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to let; to allow"
+          },
+          "examples": [
+            {
+              "text": "حَيسْ كِدَة سِبِينِي أَفَكَّرْ هَنِعْمِلْهَة اِزَّايْ.",
+              "tr": {
+                "eng": "As it is like this, let me think how we will do it."
+              }
+            },
+            {
+              "text": "اِوْعَة تْسِيبْ طِفْلَكْ يِدْعَكْ عِنَيهْ!",
+              "tr": {
+                "eng": "Don't let your child rub their eyes!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to let go (of)"
+          },
+          "examples": [
+            {
+              "text": "سِيبْ الكَابْلْ!",
+              "tr": {
+                "eng": "Let go of the cable!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to became loose; to become slack",
+            "deu": "lose; locker werden"
+          },
+          "examples": [
+            {
+              "text": "الحَبْلْ سَابْ فَجْأَة.",
+              "tr": {
+                "eng": "Suddenly, the rope yielded."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسِيبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

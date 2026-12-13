@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-rwh",
+  "rasm": "روح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to return; to go home; to return home",
+            "deu": "zurückgehen; nach Hause gehen; heimkehren",
+            "fra": "retourner; rentrer (à la maison); revenir à la maison"
+          }
+        }
+      ],
+      "ipa": "rˤawwaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ر و ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَوَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رُوحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "spirit; soul; person",
+            "deu": "Geist; Seele; Person",
+            "fra": "âme; personne"
+          }
+        }
+      ],
+      "ipa": "rˤuːħ",
+      "root": "ر و ح",
+      "noun": {
+        "plural": "رْوَاحْ"
+      }
+    },
+    {
+      "form": "رُوحْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "myself; yourself etc.",
+            "deu": "mich selbst; dich selbst etc.",
+            "fra": "me; te etc.; moi-même; toi-même etc."
+          }
+        }
+      ],
+      "ipa": "rˤuːħ",
+      "root": "ر و ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 374 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 46, p. 444, p. 509, p. 582 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 256 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.rawwah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

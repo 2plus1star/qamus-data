@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alkatshman",
+  "rasm": "الكاتشمان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الكاتشمان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "*هذه الكلمة تعني مفترق طرق لأربع جهات ، وأصلها من اللغة الفرنسية : quatre chemins\nولكن كثير من الكلمات التي ورثها الجزائريون من الحقبة الاستعمارية بدأت تنقرض ، والكلمة التي ذُكرت أعلاه واحدة منها .*"
+          },
+          "examples": [
+            {
+              "text": "ــ زوج كروسات قاسو بعضهم . .\nــ وين صرات ؟\nــ ف الكاتشمان بالضبط ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الكاتشمان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

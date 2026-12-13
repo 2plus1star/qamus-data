@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alsrf",
+  "rasm": "الصرف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الصرف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "معناه النقود المعدنية أو الفَكّة باللغة العربية."
+          },
+          "examples": [
+            {
+              "text": "- عندك الصَّرْف ؟ أي عندك الفكّة أو المبلغ مجزئ بالنقود المعدنية.\n- و قد يكون معناه أحيانا القصف بالكلام و العبارات الرنانة و شديدة اللهجة ، كأن تقول عندي الصَّرْف أي سأسمعك ما لا تطيق من الكلام و أفحمك."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الصرف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

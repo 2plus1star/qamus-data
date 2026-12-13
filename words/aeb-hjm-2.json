@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-hjm-2",
+  "rasm": "هجم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هْجِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to attack",
+            "deu": "einen Angriff starten; attackieren; vorwärts stürmen",
+            "fra": "lancer une attaque; attaquer; donner l’assaut"
+          }
+        }
+      ],
+      "ipa": "hʒim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ج م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هْجِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْجِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hzhim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

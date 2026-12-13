@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "acm-shark",
+  "rasm": "شارك",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَارَكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to join (sb.)",
+            "deu": "sich j-m anschließen; sich j-m hinzugesellen",
+            "spa": "unirse a; participar"
+          }
+        }
+      ],
+      "ipa": "ʃaːrak",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ش ر ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَارَكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَارِكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.shaarak_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

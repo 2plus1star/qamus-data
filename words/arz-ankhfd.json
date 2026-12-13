@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-ankhfd",
+  "rasm": "انخفض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْخَفَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become low; to decline; to be reduced"
+          },
+          "examples": [
+            {
+              "text": "البِيَاتْ اِشْسِتْوِي هِيَّة حَالَة يِنْخِفِضْ فِيهَة نَشَاطْ الحَيَوَنَاتْ.",
+              "tr": {
+                "eng": "Hibernation is a state in which animal activity is reduced."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "inxafadˤ",
+      "root": "خ ف ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْخَفَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْخِفِضْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِنْخِفِضْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.inxafad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

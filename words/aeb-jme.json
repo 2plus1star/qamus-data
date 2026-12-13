@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-jme",
+  "rasm": "جمع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جْمَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to collect; to pick up; to unite; to add",
+            "deu": "sammeln; aufsammeln; einsammeln; vereinen; addieren",
+            "fra": "collectionner; ramasser; unir; additioner"
+          }
+        }
+      ],
+      "ipa": "ʒmaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جْمَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْمَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 53, p. 336 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhmac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

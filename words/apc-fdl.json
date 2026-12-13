@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-fdl",
+  "rasm": "فضل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَضِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ض ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "favour; good action",
+            "arb": "مَعْروف"
+          },
+          "examples": [
+            {
+              "text": "أفضالك مغرقيتني ومغرقة عيلتي ليوم الدين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَفْضَال"
+      }
+    },
+    {
+      "form": "فَضَّل",
+      "pos": "verb",
+      "root": "ف ض ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "prefer; do sb a favour; serve food to sb"
+          },
+          "examples": [
+            {
+              "text": "ما بفَضِّل أنت اللي تحكي مع الزلام خلي حدا من إِخوانك يحكي"
+            },
+            {
+              "text": "فَضِّلهم كنافة بدل الفواكه أزكى وأبهج"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَضَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَضِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَضِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فضل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

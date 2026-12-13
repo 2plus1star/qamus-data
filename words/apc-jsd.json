@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-jsd",
+  "rasm": "جسد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَسَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "body",
+            "arb": "جَسَد"
+          },
+          "examples": [
+            {
+              "text": "احنا الفلسطينيين كلنا مثل الجَسَد الواحِد"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَجْسَاد"
+      }
+    },
+    {
+      "form": "جَسَّد",
+      "pos": "verb",
+      "root": "ج س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "embody",
+            "arb": "يُجَسِّد"
+          },
+          "examples": [
+            {
+              "text": "هي جَسَّدت دور الأم بكل معانيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَسَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَسِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَسِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جسد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

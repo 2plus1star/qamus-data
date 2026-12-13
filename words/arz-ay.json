@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-ay",
+  "rasm": "اي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَيّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "which",
+            "deu": "welche(r, -s)"
+          },
+          "examples": [
+            {
+              "text": "أَخُوكْ يِتْعَلِّمْ أَيّ لُغَة؟",
+              "tr": {
+                "eng": "Which language does your brother learn."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔajj",
+      "pos_note": {
+        "eng": "interrogative"
+      }
+    },
+    {
+      "form": "اَيّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "any",
+            "deu": "welch(e, -r, -s) auch immer"
+          },
+          "examples": [
+            {
+              "text": "اِزَا حَصَلْ أَيّ تَغْيِيرْ، اِتِّصِلْ بِييَة!",
+              "tr": {
+                "eng": "If there occurs any change, call me!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ajj",
+      "pos_note": {
+        "eng": "pronoun"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qayy_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

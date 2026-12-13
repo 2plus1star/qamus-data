@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "apc-fshr",
+  "rasm": "فشر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَشَر",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ف ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "nonsense!"
+          },
+          "examples": [
+            {
+              "text": "فَشَر! والله ما أخليه ياخذها على جثتي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "فَشِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "lying; bragging",
+            "arb": "الكذب؛ المُباهاة"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَشَّر",
+      "pos": "verb",
+      "root": "ف ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "lie; brag",
+            "arb": "يكذِب؛ يُباهِي"
+          },
+          "examples": [
+            {
+              "text": "إِجى يفَشِّر علينا بالورثة والسفر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَشَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَشِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَشِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فشر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

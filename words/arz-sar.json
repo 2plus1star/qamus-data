@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-sar",
+  "rasm": "صار",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to start"
+          },
+          "examples": [
+            {
+              "text": "صَارِءَ خِلَفَاتْ شَخْصِيَّة بَينْ آعْضَاءْ الأَنْدِيَّة دِي.",
+              "tr": {
+                "eng": "Personal disputes arose between the members of the clubs."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to become"
+          },
+          "examples": [
+            {
+              "text": "وِحْنَة مِنْ حَبِّنَة صَارْ مِنَّة.",
+              "tr": {
+                "eng": "And who loves us, belongs to us."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصِيرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

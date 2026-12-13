@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-wshwsh",
+  "rasm": "وشوش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَشْوِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to whisper",
+            "deu": "zuflüstern"
+          }
+        }
+      ],
+      "ipa": "waʃwiʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ش و ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَشْوِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَشْوِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.washwish_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

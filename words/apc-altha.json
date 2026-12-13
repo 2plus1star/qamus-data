@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-altha",
+  "rasm": "التحى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَحَى",
+      "pos": "verb",
+      "root": "ل ح ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "grow beard",
+            "arb": "يربِّي لحية"
+          },
+          "examples": [
+            {
+              "text": "بس أخي يِلْتِحِي بعرف انه رح ييروح يطلب بنت جديدة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَحَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْتِحِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْتِحِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:التحى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-dhra-2",
+  "rasm": "ذرى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَرَى",
+      "pos": "verb",
+      "root": "ذ ر ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "scatter (wheats); sit",
+            "arb": "يَنشُر (القمح)؛ يَجْلِس"
+          },
+          "examples": [
+            {
+              "text": "تعال نذري بعيد عن الشمس"
+            },
+            {
+              "text": "القمحات مرطبين اذْرِيهم بسرعة عشان مايسوسوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَرَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذْرِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِذْرِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذَرَّى",
+      "pos": "verb",
+      "root": "ذ ر ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "shear (sheep)",
+            "arb": "يجِز صوف الخروف"
+          },
+          "examples": [
+            {
+              "text": "مين عندكم بيذَرِّي الخواريف؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَرَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَرِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَرِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذرى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

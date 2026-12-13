@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "slug": "arz-qtr",
+  "rasm": "قطر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tow"
+          },
+          "examples": [
+            {
+              "text": "كَانْ لَازِمْ يُؤْطُرُو العَرَبِيَّة لِجَّرَجْ.",
+              "tr": {
+                "eng": "They had to tow the car to the garage."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔatˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْطُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drip"
+          }
+        }
+      ],
+      "ipa": "ʔatˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْطُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَطْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "train",
+            "deu": "Zug; Eisenbahn"
+          },
+          "examples": [
+            {
+              "text": "الأَطْرْ اِلِّي بِيْرُوحْ أَسْوَانْ وَائِفْ عَلَة رَصِيفْ نِمْرَة خَمْسَة.",
+              "tr": {
+                "eng": "The train going to Aswan stands at platform number five."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔatˤr",
+      "root": "ق ط ر",
+      "noun": {
+        "plural": "قُطُرَاتْ"
+      }
+    },
+    {
+      "form": "قُطْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "diameter"
+          }
+        },
+        {
+          "def": {
+            "eng": "country"
+          }
+        }
+      ],
+      "ipa": "ʔutˤr",
+      "root": "ق ط ر",
+      "noun": {
+        "plural": "اَقْطَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qatar_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

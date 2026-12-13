@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-flk",
+  "rasm": "فلك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَلَك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "celestial body; orbit; celestial bodies; orbits; astronomy"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَلَّك",
+      "pos": "verb",
+      "root": "ف ل ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "be allergic to sth",
+            "arb": "يتحسس من شيء"
+          },
+          "examples": [
+            {
+              "text": "بس أكلت موز جسمي فَلَّك كله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَلَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَلِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَلِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فلك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-frh-2",
+  "rasm": "فرح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "happiness; joy",
+            "deu": "Freude",
+            "spa": "alegría"
+          }
+        }
+      ],
+      "ipa": "faraħ",
+      "root": "ف ر ح"
+    },
+    {
+      "form": "فِرِحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be happy; to be pleased (about)",
+            "deu": "glücklich sein; sich freuen (über)",
+            "spa": "alegrarse"
+          }
+        }
+      ],
+      "ipa": "fəreħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِرِحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.farah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

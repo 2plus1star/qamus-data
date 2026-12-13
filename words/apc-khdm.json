@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-khdm",
+  "rasm": "خدم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَدَم",
+      "pos": "verb",
+      "root": "خ د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "serve",
+            "arb": "يَخْدِم"
+          },
+          "examples": [
+            {
+              "text": "إِمك بدهاش كِنِّة، إِمَّك بدها مين يِخْدِمها ويِخْدِم بناتها."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَدَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْدِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْدِم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَدَّم",
+      "pos": "verb",
+      "root": "خ د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "serve sb continuously"
+          },
+          "examples": [
+            {
+              "text": "أنت جايبني أخَدِّم عليك وعإِمك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَدَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَدِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَدِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خدم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

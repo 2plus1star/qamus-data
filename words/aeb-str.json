@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "aeb-str",
+  "rasm": "سطر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَطِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to draw a line",
+            "deu": "eine Linie ziehen; unterstreichen; linieren",
+            "fra": "dessiner une ligne"
+          }
+        }
+      ],
+      "ipa": "satˤtˤir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ط ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَطِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَطِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْطَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cover; to veil; to disguise; to conceal",
+            "deu": "bedecken; verschleiern; verhüllen; verbergen",
+            "fra": "couvrir; voiler; masquer; cacher"
+          }
+        },
+        {
+          "def": {
+            "eng": "to protect",
+            "deu": "(be)schützen",
+            "fra": "protéger"
+          }
+        }
+      ],
+      "ipa": "stˤarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ت ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْطَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْطُرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sattir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

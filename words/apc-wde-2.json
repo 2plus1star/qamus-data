@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-wde-2",
+  "rasm": "وضع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَضِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ض ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "position; situation",
+            "arb": "وَضْع؛ حالَة"
+          },
+          "examples": [
+            {
+              "text": "وَضِعنا بعد هالغلا مش منيح بالمرة"
+            },
+            {
+              "text": "أوْضاع البلد صعبة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْضَاع"
+      }
+    },
+    {
+      "form": "وَضَع",
+      "pos": "verb",
+      "root": "و ض ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "put; place",
+            "arb": "يَضَع"
+          },
+          "note": {
+            "eng": "MSA"
+          },
+          "examples": [
+            {
+              "text": "الاحتلال وَضَع يده عمناطق كثيرة مثل جبل صبيح والشيخ جراح اللي لازالوا بيحاولوا ياخذوه لليوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَضَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَضَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وضع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

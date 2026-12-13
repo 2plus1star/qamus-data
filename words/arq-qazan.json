@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qazan",
+  "rasm": "قازان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قازان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة تركية : kazan تعني مِرْجَل (وعاء كبير)\nتستعمل في الدارجة الجزائرية لوصف:\n1- القدر أو الوعاء الضخم .\n2- للدلالة على الكثرة أو الضخامة ."
+          },
+          "examples": [
+            {
+              "text": "1- جَابُو قَازَانْ نْتَاعْ رُوزْ بَاشْ يْوْكْلُو لْغَاشِي : جلبوا وعاءا ضخما من الأرز لاطعام الناس .\n2- شْرْبْ قَازَانْ مَا : شرب كثيرا من الماء ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قازان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qarn",
+  "rasm": "قارن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَارَن",
+      "pos": "verb",
+      "root": "ق ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "compare",
+            "arb": "يُقارِن"
+          },
+          "examples": [
+            {
+              "text": "لا تْقارِن وضعك بوضعي. أنا صارلي زمان بهالكار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَارَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَارِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَارِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قارن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

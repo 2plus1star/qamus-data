@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "slug": "arz-eql",
+  "rasm": "عقل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَقْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mind; intellect",
+            "deu": "Verstand"
+          },
+          "examples": [
+            {
+              "text": "العَأْلْ السَّلِيمْ فِجِسْمْ السَّلِيمْ.",
+              "tr": {
+                "eng": "A sound mind in a sound body."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaʔl",
+      "root": "ع ق ل",
+      "noun": {
+        "plural": "عُقُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caql_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

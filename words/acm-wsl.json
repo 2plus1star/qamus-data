@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "acm-wsl",
+  "rasm": "وصل",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وُصَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arrive",
+            "deu": "gelangen zu; ankommen",
+            "spa": "llegar"
+          }
+        }
+      ],
+      "ipa": "wusˤal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وُصَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَوصَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take sb. to (a place)",
+            "deu": "j-n bringen zu (einem Ort)"
+          }
+        }
+      ],
+      "ipa": "wasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْوَصِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَصِلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bill",
+            "deu": "Rechnung"
+          }
+        }
+      ],
+      "ipa": "wasˤil",
+      "root": "و ص ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.wusal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

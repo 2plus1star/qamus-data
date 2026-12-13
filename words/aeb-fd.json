@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-fd",
+  "rasm": "فد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be sick and tired of; to be fed up with",
+            "deu": "genug haben von etw.; die Nase voll haben von etw.",
+            "fra": "avoir assez de"
+          }
+        }
+      ],
+      "ipa": "fadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

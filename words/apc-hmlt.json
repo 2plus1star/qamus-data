@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-hmlt",
+  "rasm": "حملت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِمْلَت",
+      "pos": "verb",
+      "root": "ح م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "get pregnant",
+            "arb": "تَحْمِل (طفل)"
+          },
+          "note": {
+            "eng": "Used with females only"
+          },
+          "examples": [
+            {
+              "text": "هي خايفة تِحْمَل عالمانِع"
+            },
+            {
+              "text": "أول ما تجوَّزَت حِمْلت على طول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِمْلَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "تِحْمَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْمَلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حملت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

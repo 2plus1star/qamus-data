@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "slug": "aeb-kht",
+  "rasm": "خط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "line; (hand)writing",
+            "deu": "Linie; Strich; Schrift(zug)",
+            "fra": "ligne; trait; écriture"
+          }
+        },
+        {
+          "def": {
+            "eng": "furrow",
+            "deu": "Furche",
+            "fra": "sillon"
+          }
+        }
+      ],
+      "ipa": "xatˤtˤ",
+      "root": "خ ط ط",
+      "noun": {
+        "plural": "خْطُوطْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 500 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xatt_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

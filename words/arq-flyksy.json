@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-flyksy",
+  "rasm": "فليكسي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فليكسي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فْلِيكْسِي أي تعبئة الرصيد (الهاتف النقال مثلاً)، تستعملُ كفعل فْلِيكْسِيلِي أيضاً.\nمشتقة منَ الكلمة flexible التي تعني المرونة ، استعملتها مؤسسة جيزي كعرض للهاتف النقال."
+          },
+          "examples": [
+            {
+              "text": "فْلِيكْسِيلِي عَشْرَة لاَفْ.\nعَبِئ لِي عَشَرَة آلاَف."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فليكسي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "slug": "apc-asme",
+  "rasm": "اسمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اسمع",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "listen"
+          },
+          "note": {
+            "eng": "Command to listen\nSame as Lebanese"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "سمع"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "استمع"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:اسمع",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

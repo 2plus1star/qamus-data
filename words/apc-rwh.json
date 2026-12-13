@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-rwh",
+  "rasm": "روح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "soul",
+            "arb": "روح"
+          },
+          "examples": [
+            {
+              "text": "بيهمنيش الشكل. بدي أتجوز وحدة روحْها حلوة وتكون سِت بيت معدَّلِة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَرْوَاح"
+      }
+    },
+    {
+      "form": "رَوَّح",
+      "pos": "verb",
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "leave; pick sb up somewhere",
+            "arb": "يُغادِرْ؛ يُقِل شخص"
+          },
+          "examples": [
+            {
+              "text": "كمان شوي جاي أحمد يرَوِّحني"
+            },
+            {
+              "text": "تتملكعش للصبح وروح بدري"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

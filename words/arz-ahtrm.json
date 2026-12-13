@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-ahtrm",
+  "rasm": "احترم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَرَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to respect"
+          },
+          "examples": [
+            {
+              "text": "المُلُوكْ دَولْ تَنُّهُمْ يِحْتِرْمُو الدِّينْ المَصْرِي الأَدِيمْ.",
+              "tr": {
+                "eng": "These kings have always respected the old Egyptian religion."
+              }
+            },
+            {
+              "text": "اِتْوَأَّعِءَ الهُدْنَة فَحْتَرَمِءَ الأُوَّاتْ الاِتِّفَقِيَّة.",
+              "tr": {
+                "eng": "The armistice was signed and the forces respected the agreement."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iħtarˤam",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَرَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتِرِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ihtaram_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

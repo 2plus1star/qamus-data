@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghm",
+  "rasm": "غم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make something disappear by covering it",
+            "deu": "etwas verschwinden lassen; indem man es verdeckt; den Blicken entzieht",
+            "fra": "faire disparaître qc. en le recouvrant/en le masquant"
+          }
+        },
+        {
+          "def": {
+            "eng": "to cause anxiety; to cause anguish; to distress; to sadden",
+            "deu": "Angst machen; Sorgen bereiten; traurig machen; betrüben",
+            "fra": "causer de l'angoisse; causer des soucis; chagriner; peiner; attrister"
+          }
+        }
+      ],
+      "ipa": "ɣamm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغُمّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "anguish; distress; sadness; oppressive sorrow(s)",
+            "deu": "Angst; Besorgnis; Kummer; Not; Leid; Traurigkeit; bedrückende Sorge(n)",
+            "fra": "angoisse; souci accablant; détresse; chagrin; tristesse; souci(s) accablant(s)"
+          }
+        }
+      ],
+      "ipa": "ɣamm",
+      "root": "غ م م",
+      "noun": {
+        "plural": "غْمُومْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 352 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghamm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

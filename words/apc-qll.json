@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qll",
+  "rasm": "قلل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَّل",
+      "pos": "verb",
+      "root": "ق ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "reduce; lessen; diminish",
+            "arb": "يُقَلِّل"
+          },
+          "examples": [
+            {
+              "text": "شو عملوا بالوكالة؟ دمجوا الشعبتين مع بعض وحطوا معلم واحد عشان يقَلِّلوا مصاريف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَلِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَلِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

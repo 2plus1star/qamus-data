@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tkrbs",
+  "rasm": "تكربس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْكَرْبِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to do a somersault",
+            "deu": "einen Purzelbaum schlagen",
+            "fra": "faire une culbute; faire une roulade"
+          }
+        }
+      ],
+      "ipa": "tkarˤbis",
+      "root": "ك ر ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْكَرْبِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكَرْبِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tkarbis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

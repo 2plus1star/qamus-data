@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bqwr",
+  "rasm": "بقور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَقْوَر",
+      "pos": "verb",
+      "root": "ب ق ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make holes in sth",
+            "arb": "يُحدِث حُفَر بشيء"
+          },
+          "examples": [
+            {
+              "text": "مسك الجندي المسدس وصار يطخطخ عالباب بَقْوَره الله لا يجبره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَقْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَقْوِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَقْوِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بقور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

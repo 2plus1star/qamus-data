@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-artbt",
+  "rasm": "ارتبط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِرْتَبَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be connected (to/with)"
+          },
+          "examples": [
+            {
+              "text": "الفَيْلَاتْ بِتْكُنْ مُرْتَبِطَة بِبَعْضَهَا عَنْ طَرِقْ لِنْكَاتْ.",
+              "tr": {
+                "eng": "The files are connected to each other via links."
+              }
+            },
+            {
+              "text": "حَنِتْنَاوِلْ حَجَاتْ كِتِيرْ مُتَفَرِّقَة وِمِشْ مِرْتَبِطَة بِبَعْضْ.",
+              "tr": {
+                "eng": "We will deal with many dispersed things that are not related to one another."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "irtabatˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِرْتَبَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْتِبِطْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مُرْتَبِطْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.irtabat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

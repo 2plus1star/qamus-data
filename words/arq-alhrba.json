@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alhrba",
+  "rasm": "الهربة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الهربة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "إمّا :\n1- الهروب (المعنى الأصلي)\n2- التقدم و التطور (معنى مجازي)\n3- مغادرة الجزائر إلى أوروبا (معنى مجازي)"
+          },
+          "examples": [
+            {
+              "text": "الهَرْبَة تْسَلَّكْ = الهروب فيه النجاة .\nيَتْقُوعَرْ عْلَى النَاسْ , زَعْمَا الهَرْبَة يَاهْ ! = يتصرف بعجرفة , يعتقد أن هاذا هو التقدم !\nيْلِيقْ الهَرْبَة مَنْ هَاذْ البْلَادْ = يجب الخروج من الجزائر"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الهربة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

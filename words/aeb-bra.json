@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "slug": "aeb-bra",
+  "rasm": "برا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَّا",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "outside",
+            "deu": "draußen",
+            "fra": "dehors"
+          }
+        }
+      ],
+      "ipa": "barˤrˤa",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب ر ر"
+    },
+    {
+      "form": "بْرَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get well; to recover; to heal",
+            "deu": "gesund werden; genesen; heilen",
+            "fra": "guérir"
+          }
+        }
+      ],
+      "ipa": "brˤaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ر ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْرَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بْرَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sharpen (pencil)",
+            "deu": "spitzen; zuspitzen (Schreibrohr; Bleistift)",
+            "fra": "tailler (crayon)"
+          }
+        }
+      ],
+      "ipa": "braː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْرَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 432, p. 621 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 47, p. 362 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 47, p. 361 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.barra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

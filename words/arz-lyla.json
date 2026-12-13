@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "arz-lyla",
+  "rasm": "ليلة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَيْلَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Layla",
+            "deu": "Layla"
+          }
+        }
+      ],
+      "ipa": "lajla",
+      "pos_note": {
+        "eng": "proper noun"
+      }
+    },
+    {
+      "form": "لَيلَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "night; evening",
+            "deu": "Nacht; Abend"
+          }
+        }
+      ],
+      "ipa": "leːla",
+      "root": "ل ي ل",
+      "noun": {
+        "plural": "لَيَالِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.layla_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arb-jsd-2",
+  "rasm": "جسد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَسَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "body",
+            "deu": "Körper"
+          }
+        }
+      ],
+      "ipa": "dʒasad",
+      "root": "ج س د",
+      "noun": {
+        "plural": "أَجْسَادْ"
+      }
+    },
+    {
+      "form": "جَسَّدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to embody; to incarnate"
+          }
+        }
+      ],
+      "ipa": "dʒassada",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج س د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَسَّدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجَسِّدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.gasad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

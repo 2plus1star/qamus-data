@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-tyb",
+  "rasm": "طيب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَيِّب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "kind-hearted; tasty"
+          },
+          "examples": [
+            {
+              "text": "أنتو جماعة طَيبين ومحترمين وبسشرفنا انه نناسبكم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَيِّب",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ط ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "OK!",
+            "arb": "حسناً"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَيَّب",
+      "pos": "verb",
+      "root": "ط ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "perfume; make sb feel good (gladden sb's heart expecially when he is disappointed); reconcile with sb; make up with sb"
+          },
+          "examples": [
+            {
+              "text": "روح يما برضاي عليك طَيِّب خاطرها"
+            },
+            {
+              "text": "أبو منصور طَيَّب وايّاه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَيِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَيِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طيب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

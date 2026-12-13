@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-ek",
+  "rasm": "عك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَكّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "mess",
+            "arb": "فوضى"
+          },
+          "examples": [
+            {
+              "text": "ماشفتش زي العَك تبعه بحياتي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَكّ",
+      "pos": "verb",
+      "root": "ع ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "mess up; do not do well in the exam; fail the exam"
+          },
+          "examples": [
+            {
+              "text": "كنت حاسس انه رح يعُك الدنيا هالحمار"
+            },
+            {
+              "text": "عَكِّيت بالامتحان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَكّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعُكّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عُكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

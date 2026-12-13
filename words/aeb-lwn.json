@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-lwn",
+  "rasm": "لون",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَوِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to color",
+            "deu": "ausmalen",
+            "fra": "colorier"
+          }
+        }
+      ],
+      "ipa": "lawwin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَوِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَوِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لُونْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "color",
+            "deu": "Farbe",
+            "fra": "couleur"
+          }
+        }
+      ],
+      "ipa": "luːn",
+      "root": "ل و ن",
+      "noun": {
+        "plural": "لْوَانْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 176, p. 292, p. 451, p. 510 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lawwin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

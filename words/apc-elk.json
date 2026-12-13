@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-elk",
+  "rasm": "علك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِلْك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "mastic; chewing-gum"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَلَك",
+      "pos": "verb",
+      "root": "ع ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "chew (gum)",
+            "arb": "يَمْضُغ (عِلْكَة)"
+          },
+          "examples": [
+            {
+              "text": "أوعك تِعْلِك قدام المدير ولا بسفعحك بالدفتر عنص وجهك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْلِك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَلَّك",
+      "pos": "verb",
+      "root": "ع ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "chew (gum) (repeatedly)",
+            "arb": "يَمْضُغ (عِلْكَة) (بشكل متكرر)"
+          },
+          "examples": [
+            {
+              "text": "ما أوقحها طول ما أنا بحكي معها وهي بتِعلك مثل الحيوان المجتر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَلِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَلِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:علك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

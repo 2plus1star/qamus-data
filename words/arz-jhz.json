@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-jhz",
+  "rasm": "جهز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَهِّزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prepare; to make ready",
+            "deu": "vorbereiten"
+          }
+        }
+      ],
+      "ipa": "gahhiz",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ج ه ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَهِّزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَهِّزْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِجَهِّزْ",
+          "اسم الفاعل": "مِجَهِّزْ"
+        }
+      }
+    },
+    {
+      "form": "جِهِزْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get ready; to prepare"
+          }
+        }
+      ],
+      "ipa": "gihiz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِهِزْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْهَزْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gahhiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

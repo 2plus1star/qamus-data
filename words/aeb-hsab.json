@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "aeb-hsab",
+  "rasm": "حساب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْسَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bill",
+            "deu": "Rechnung",
+            "fra": "addition"
+          }
+        },
+        {
+          "def": {
+            "eng": "counting; calculation",
+            "deu": "Zählung; Kalkül; Kalkulation; (Be)rechnung",
+            "fra": "comptage; calcul"
+          }
+        },
+        {
+          "def": {
+            "eng": "deposit",
+            "deu": "Anzahlung",
+            "fra": "dépôt; acompte"
+          }
+        },
+        {
+          "def": {
+            "eng": "consideration",
+            "deu": "Überlegung",
+            "fra": "considération"
+          }
+        }
+      ],
+      "ipa": "ħsaːb",
+      "root": "ح س ب",
+      "noun": {
+        "plural": "حْسَابَاتْ"
+      }
+    },
+    {
+      "form": "حْسَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to regard as; to consider",
+            "deu": "betrachten als; halten für",
+            "fra": "considérer comme; tenir pour"
+          }
+        },
+        {
+          "def": {
+            "eng": "to judge; to estimate; to assume; to imagine",
+            "deu": "beurteilen; (ein)schätzen; mutmaßen; sich vorstellen",
+            "fra": "juger; estimer; présumer; s'imaginer"
+          }
+        }
+      ],
+      "ipa": "ħsaːb",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ح س ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْسَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْسَابْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 523 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hsaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

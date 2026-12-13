@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tbn",
+  "rasm": "تبن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِبِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hay; chaff",
+            "arb": "تِبْن"
+          },
+          "examples": [
+            {
+              "text": "عنا بالمزرعة ملان تِبِن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تَبَّن",
+      "pos": "verb",
+      "root": "ت ب ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "prepare hay or chaff for animals to eat",
+            "arb": "يُحَضِّر التِّبِن"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَبَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَبِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَبِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

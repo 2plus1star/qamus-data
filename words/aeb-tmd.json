@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "slug": "aeb-tmd",
+  "rasm": "تمد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lie down",
+            "deu": "sich hinlegen",
+            "fra": "s'étendre"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be drawn [weapon]",
+            "deu": "gezogen werden [Waffe]",
+            "fra": "être dégainé [arme]"
+          }
+        }
+      ],
+      "ipa": "tmadd",
+      "root": "م د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tmadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

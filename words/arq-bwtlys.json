@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bwtlys",
+  "rasm": "بوتليس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بوتليس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : الكابوس, الحلم المزعج.\nكلمة مركبة من شقيّن : بُو (أصلها أبُو) أي صاحب, و تَلِّيس بالأمازيغية و تعني كيس الخيش أو الشِوال.\nمصطلحات أخرى لكوابيس النوم في الدارجة الجزائرية :\nالجْهَامَة و هي الجاثوم أو شلل النوم . كأن نقول بالجزائرية : حَكْمَتْنِي الجْهَامَة أي شعرت بالجاثوم في الليل.\nحْمَارْ اللِّيلْ و هو السير أثناء النوم. و نقول بالجزائرية عن شخص يسير أثناء نومه : ضَرْبُو حْمَارْ اللِيلْ."
+          },
+          "examples": [
+            {
+              "text": "مَا تَرْقُدْ وَقْتْ العَاصَرْ مَا تْشُوفْ بُوتَلّيسْ = لا تنم بين العصر و المغرب حتى لا ترى كوابيس."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بوتليس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

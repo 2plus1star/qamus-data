@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-ndm",
+  "rasm": "ندم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْدِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to regret sth.",
+            "deu": "etw. bedauern; etw. bereuen",
+            "fra": "regretter qc."
+          }
+        }
+      ],
+      "ipa": "ndim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْدِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ndim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

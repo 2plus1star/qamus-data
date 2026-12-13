@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-bad",
+  "rasm": "باض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاض",
+      "pos": "verb",
+      "root": "ب ي ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "lay eggs; complain; show dissastisfaction",
+            "arb": "يَضَع بَيْضْ؛ يشتكِي"
+          },
+          "examples": [
+            {
+              "text": "كل ماحدا بحكي معه بصير يْبِيض"
+            },
+            {
+              "text": "جاجتنا باضَت اليوم بيضَة اجى ابن الجيران لطشها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبِيض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بِيض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:باض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

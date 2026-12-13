@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-antkhb",
+  "rasm": "انتخب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْتَخَب",
+      "pos": "verb",
+      "root": "ن خ ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "elect",
+            "arb": "يَنْتَخِب"
+          },
+          "examples": [
+            {
+              "text": "روحوا اِنْتِخِبوا صابر عارف كرئيس للبلدية فش أحسن منه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْتَخَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِخِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتِخِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انتخب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

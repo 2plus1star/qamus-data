@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tqre",
+  "rasm": "تقرع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تقرع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تْقَرَّعْ تْڨَرّعْ أو تْكَرَّعْ أو تْگَرّعْ\nمعناها:\nتجشَّأ، أخرج هواء من المعدة عبر الفم.\nأصلها:\nفصيحة: تكرَّعَ يتكرَّع تكرُّعًا. تكرَّع بعد الشَّرَه: تجشَّأ، ثارت نفسه للقيء. يقال: أكل كثيرًا فأخذ يتكرَّع."
+          },
+          "examples": [
+            {
+              "text": "مَنْ البَارَحْ وْهُوَ يَتْڨَرّعْ!\nهو يتجشأ منذ أمس.\nتْڨَرّعْ تَڨْرِيعَهْ تْكَسَّرْ الحْجَرْ.\nتجشّأ جشأة مدوّية."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تقرع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

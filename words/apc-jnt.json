@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-jnt",
+  "rasm": "جنط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَنْط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ن ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "wheel-rim",
+            "arb": "حأفَّة عجل السيّارَة"
+          },
+          "examples": [
+            {
+              "text": "ركتبلها جْنُوط جديد"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْنُوط"
+      }
+    },
+    {
+      "form": "جَنَّط",
+      "pos": "verb",
+      "root": "ج ن ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "go bankrupt",
+            "arb": "يُفْلِس"
+          },
+          "examples": [
+            {
+              "text": "احنا جَنَّطنا بعد العيد وفش رواتب من هون لشهرين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَنَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَنِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَنِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جنط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

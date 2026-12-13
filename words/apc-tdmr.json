@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "apc-tdmr",
+  "rasm": "تدمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْدَمَّر",
+      "pos": "verb",
+      "root": "د م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be damaged; be depressed"
+          },
+          "note": {
+            "eng": "voicing"
+          },
+          "examples": [
+            {
+              "text": "اِتْدَمَّر الله لا يردك وأنا مالي ومالك"
+            },
+            {
+              "text": "شوفوا ياحرام كيف سوريا تْدَمَّرت بالكامل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْدَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْدَمَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْدَمَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تدمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

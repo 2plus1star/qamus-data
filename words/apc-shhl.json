@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shhl",
+  "rasm": "شهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَهَّل",
+      "pos": "verb",
+      "root": "ش ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "move; hurry up",
+            "arb": "يتحرك؛ يُسرع"
+          },
+          "examples": [
+            {
+              "text": "شهِّل يا عمو ورانا أشغال!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَهِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَهِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

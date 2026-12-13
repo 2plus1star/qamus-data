@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-byar",
+  "rasm": "بيار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْيَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "die Seitensträhnen der Webkette mit der Hand in Gruppen teilen"
+          }
+        }
+      ],
+      "ipa": "bjaːrˤ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ب ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْيَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْيَارْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 395 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.byaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

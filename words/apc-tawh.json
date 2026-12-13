@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tawh",
+  "rasm": "تأوه",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَأَوُّه",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء و ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "moan; moaning",
+            "arb": "أنين"
+          },
+          "examples": [
+            {
+              "text": "والله المسكين طول الليل وهو بيتأوَّه. تخيل إِني سامع تَأوُّهه من بعيد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْأَوَّه",
+      "pos": "verb",
+      "root": "ء و ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "moan",
+            "arb": "يئِن"
+          },
+          "examples": [
+            {
+              "text": "تضلكاش تِتأوَّه هيك ولا بعدين بقولوا عنك إِنك خيخة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْأَوَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَوَّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْأَوَّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأوه",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

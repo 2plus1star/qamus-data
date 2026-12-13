@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-tbe-3",
+  "rasm": "طبع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبَعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to print (s.th.); to seal (s.th.); to stamp (s.th.); to imprint (s.th.)",
+            "deu": "drucken (etw.); siegeln; stempeln; aufprägen"
+          }
+        }
+      ],
+      "ipa": "tˤabaʕa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ب ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَطْبَعُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَبْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "peculiarity; characteristic; nature; character",
+            "deu": "Besonderheit; Merkmal; Eigenschaft; Charakter; Wesenszug (e-r Person)"
+          }
+        },
+        {
+          "def": {
+            "eng": "temper; disposition",
+            "deu": "Gemüt; Stimmung"
+          }
+        }
+      ],
+      "ipa": "tˤabʕ",
+      "root": "ط ب ع",
+      "noun": {
+        "plural": "طِبَاعْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tabaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

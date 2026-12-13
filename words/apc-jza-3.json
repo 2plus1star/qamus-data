@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-jza-3",
+  "rasm": "جزى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَزَّى",
+      "pos": "verb",
+      "root": "ج ز ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "suffice; be enough",
+            "arb": "يكفي"
+          },
+          "note": {
+            "eng": "Source: الخليل"
+          },
+          "examples": [
+            {
+              "text": "هذا المبلغ بيجزيك ولا بدك كمان ؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَزَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَزِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَزِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جزى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

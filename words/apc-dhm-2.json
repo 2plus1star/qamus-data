@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-dhm-2",
+  "rasm": "ذم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَمّ",
+      "pos": "verb",
+      "root": "ذ م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "denounce; disparage; vilify"
+          },
+          "examples": [
+            {
+              "text": "لما سألت شيخ المسجد عنه صار يذِم فيه وبأهله ونصحني ما أعطيهم بنتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَمّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذِمّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذِمّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

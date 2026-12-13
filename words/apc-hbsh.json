@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hbsh",
+  "rasm": "هبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَبَش",
+      "pos": "verb",
+      "root": "ه ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "take large quantities of sth; steal; beat; hit",
+            "arb": "يأخُذ كميات كبيرة من شيء؛ يسرُق؛ يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "اهْبِشلك ست سبع تنكات ماحدا داري عنك"
+            },
+            {
+              "text": "ولك ليش هَبَشْته؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

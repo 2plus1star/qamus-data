@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-than-2",
+  "rasm": "تهان",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْهَانْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be insulted; to be humiliated; to be offended",
+            "deu": "beleidigt werden; gedemütigt werden; beschimpft werden",
+            "fra": "être insulté; être humilié; être offensé"
+          }
+        }
+      ],
+      "ipa": "thaːn",
+      "root": "ه و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْهَانْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْهَانْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.thaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

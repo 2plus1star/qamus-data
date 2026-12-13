@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tmlq",
+  "rasm": "تملق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَمَلُّق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "sucking up to sb; cajoling"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْمَلَّق",
+      "pos": "verb",
+      "root": "م ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "suck up to sb; cajole",
+            "arb": "يَتَمَلَّق"
+          },
+          "examples": [
+            {
+              "text": "بدك ترقيات ومصاري عفِق؟ اِتْمَلَّق لمديرك يا كبير وضلك هوِّيله من هون لحديت مايكبر راسه."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَلَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَلَّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَلَّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تملق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

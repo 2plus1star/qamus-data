@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dahm",
+  "rasm": "داهم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَاهَم",
+      "pos": "verb",
+      "root": "د ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "storm",
+            "arb": "يُداهِم؛ يقْتَحِم"
+          },
+          "examples": [
+            {
+              "text": "الجيش وقتها داهَم المخيم وطخ عالشباب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَاهَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَاهِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَاهِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:داهم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

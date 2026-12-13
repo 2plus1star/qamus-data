@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-hd",
+  "rasm": "هد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to demolish; to break down"
+          },
+          "examples": [
+            {
+              "text": "هَدُّو الخِيَمْ.",
+              "tr": {
+                "eng": "The took down the tents."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهِدّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَهْدُودْ",
+          "اسم الفاعل": "هَادِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

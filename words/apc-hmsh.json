@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hmsh",
+  "rasm": "حمش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِمِش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "very jealous, brave and gallant",
+            "arb": "غيور وشُجاع وشهم"
+          },
+          "examples": [
+            {
+              "text": "شايفة ابنك حِمِش اسم الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَمَش",
+      "pos": "verb",
+      "root": "ح م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "intervene to break the fight",
+            "arb": "يَتَدَخَّل لفض النزاع"
+          },
+          "examples": [
+            {
+              "text": "اِحْمِش بينهم طنيب عولاياك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْمِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

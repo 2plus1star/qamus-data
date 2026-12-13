@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-rhm",
+  "rasm": "رحم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَحِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ح م",
+      "senses": [
+        {
+          "def": {
+            "eng": "womb",
+            "arb": "رَحِم"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَرْحَام"
+      }
+    },
+    {
+      "form": "رَحَم",
+      "pos": "verb",
+      "root": "ر ح م",
+      "senses": [
+        {
+          "def": {
+            "eng": "have mercy on sb",
+            "arb": "يَرْحَم"
+          },
+          "examples": [
+            {
+              "text": "أنت ما رَحَمِتها عشان حضرتك تطلب منها الرّحمِة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَحَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْحَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رْحَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رحم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

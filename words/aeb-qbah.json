@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "aeb-qbah",
+  "rasm": "قباح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْبَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become unpolite; to become rude",
+            "deu": "unhöflich; ungezogen werden",
+            "fra": "devenir impoli"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get ugly",
+            "deu": "hässlich werden",
+            "fra": "devenir moche; devenir laid"
+          }
+        }
+      ],
+      "ipa": "qbaːħ",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "ق ب ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْبَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْبَاحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 396 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qbaah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

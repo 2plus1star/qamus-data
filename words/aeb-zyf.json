@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-zyf",
+  "rasm": "ظيف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَيِّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to welcome sb.; to accomodate sb.; to host sb.; to guest sb.",
+            "deu": "j-n empfangen; j-n aufnehmen; j-m Gastfreundschaft gewähren; j-n beherbegen",
+            "fra": "accueillir qn.; recevoir qn.; donner l’hospitalité à qn.; héberger qn."
+          }
+        }
+      ],
+      "ipa": "ðˤajjif",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ي ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَيِّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظَيِّفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظِيفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "guest",
+            "deu": "Gast",
+            "fra": "invité; convive; hôte"
+          }
+        }
+      ],
+      "ipa": "ðˤiːf",
+      "root": "ض ي ف",
+      "noun": {
+        "plural": "ظْيُوفْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 93, p. 584, p. 591 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhayyif_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

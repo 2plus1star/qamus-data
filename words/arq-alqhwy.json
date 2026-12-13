@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alqhwy",
+  "rasm": "القهوي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "القهوي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "القَهْوي والجمع قَهْوييِن هي وصف لون البُنْ (القهوة) في اللهجة الجزائرية العامية\nوتطلق ايضا على لون البشرة عند الشعب الجزائري نسبة الى لون البشرة\nتم تداولها على نطاق واسع في عام 2019 اثناء وبعد الحراك الشعبي الذي عصف بحكم العصابة الحاكمة انذاك\nتم تحريف هذا التعريف على نحوٍ متعمدٍ من قِبل شِرْذِمَةٍ ، فاصبحت تصف كل قبيح سيئ (كما في التعريف السابق"
+          },
+          "examples": [
+            {
+              "text": "القهوي لون بشرة الذين يعيشون في الجنوب وبعض الولايات الشمالية والساحلية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:القهوي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

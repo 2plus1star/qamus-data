@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-sad",
+  "rasm": "صاد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَاد",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "free",
+            "arb": "مُتَفَرِّغ"
+          },
+          "examples": [
+            {
+              "text": "شكلك صاد اليوم ماعليكاش شغل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَاد",
+      "pos": "verb",
+      "root": "ص ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "hunt; look for a perfect match",
+            "arb": "يَصِيد؛ يبحث عن شريك حياة"
+          },
+          "examples": [
+            {
+              "text": "أبوي بيصِيد قنافذ وبشويهم"
+            },
+            {
+              "text": "ولك يا هبلة صِيديبك واحد من كلية الهندسة ولا الطب وتعمليش غلطتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصِيد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صِيد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صاد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

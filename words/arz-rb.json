@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "arz-rb",
+  "rasm": "رب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "master; leader",
+            "deu": "Herr; Meister; Führer"
+          },
+          "examples": [
+            {
+              "text": "كَانْ عُضْوْ فِجَمْعِيِّءَ أَرْبَابْ العَمَلْ الفَرَنْسِيَّة وِعُضْوْ الجَمْعِيَّة الوَطَنِيَّة الفَرَنْسِيَّة.",
+              "tr": {
+                "eng": "He was a member of the French Employers' Association and member of the French National Assembly."
+              }
+            },
+            {
+              "text": "الحُكُومَة اِدِّءَ أَرْبَابْ الطَّرِيئَة مَكَانْ آخَرْ فِضَحْيِءَ المَدِينَة.",
+              "tr": {
+                "eng": "The government gave the masters of the order another location in the suburbs of the city."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "Lord; God",
+            "deu": "Gott"
+          },
+          "examples": [
+            {
+              "text": "الأُسْتَازْ فَوْزِي فَرْحَانْ جِدَّنْ عَشَانْ رَبِّنَة أَنْعَمْ عَلَيهْ بِوَلَدْ.",
+              "tr": {
+                "eng": "Mr. Fauzi is very happy because our Lord blessed him with a son."
+              }
+            },
+            {
+              "text": "العَبْدْ فِالتَّفْكِيرْ، وِالرَّبّ فِالتَّدْبِيرْ.",
+              "tr": {
+                "eng": "The servant thinks, and the Lord directs.; Man proposes, God disposes.",
+                "deu": "Der Mensch denkt, Gott lenkt."
+              }
+            },
+            {
+              "text": "اِلِّي فِيهْ الخَيرْ يِئَدِّمُو رَبِّنَة.",
+              "tr": {
+                "eng": "All good things come from God.",
+                "deu": "Alles Gute kommt von Gott."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rˤabb",
+      "root": "ر ب ب",
+      "noun": {
+        "plural": "اَرْبَابْ"
+      }
+    },
+    {
+      "form": "رَبّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to beat"
+          }
+        }
+      ],
+      "ipa": "rˤabb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَبّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُرُبّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رُبّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fruit mash; fruit pulp; thickened juice"
+          }
+        }
+      ],
+      "ipa": "rubb",
+      "noun": {
+        "plural": "رُبُوبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rabb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

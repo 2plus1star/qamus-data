@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-ewz",
+  "rasm": "عوظ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوِّظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to replace",
+            "deu": "ersetzen",
+            "fra": "remplacer"
+          }
+        }
+      ],
+      "ipa": "ʕawwiðˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع و ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوِّظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَوِّظْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُوظْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "instead of; in place of",
+            "deu": "anstatt; an Stelle von",
+            "fra": "au lieu de"
+          }
+        }
+      ],
+      "ipa": "ʕuːðˤ",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ع و ض"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 634 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cawwidh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

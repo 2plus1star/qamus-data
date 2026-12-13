@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "slug": "arz-brd",
+  "rasm": "برد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "coldness",
+            "deu": "Kälte"
+          },
+          "examples": [
+            {
+              "text": "الدِّنْيَة بَرْدْ.",
+              "tr": {
+                "eng": "It is cold",
+                "deu": "Es ist kalt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "cold; flu",
+            "deu": "Verkühlung; Erkältung"
+          },
+          "examples": [
+            {
+              "text": "هُوَّة وَاخِدْ بَرْدْ شْوَيَّة.",
+              "tr": {
+                "eng": "He has caught a slight cold.",
+                "deu": "Er hat sich leicht verkühlt."
+              }
+            },
+            {
+              "text": "اِزَا كَانْ عَنْدَهَة بَرْدْ، مِشْ لَازِمْ تُخْرُجْ.",
+              "tr": {
+                "eng": "If she has a cold, she must not go out."
+              }
+            },
+            {
+              "text": "اِزَّايْ تِحْمِي طِفْلَكْ مِنْ نَزْلَاتْ البَرْدْ؟ بَلَاشْ مُضَادّ حَيَوِي عَمَّالْ عَلَة بَطَّالْ!",
+              "tr": {
+                "eng": "How can you protect your child from colds: avoid giving antibiotics unnecessarily."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "bard",
+      "root": "ب ر د"
+    },
+    {
+      "form": "بَرَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cool (down); to make cold",
+            "deu": "abkühlen"
+          }
+        }
+      ],
+      "ipa": "barˤrˤad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَرَّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بِرِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become cold",
+            "deu": "abkühlen"
+          },
+          "examples": [
+            {
+              "text": "الأَكْلْ بِرِدْ.",
+              "tr": {
+                "eng": "The food has become cold."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to feel cold",
+            "deu": "frieren"
+          }
+        }
+      ],
+      "ipa": "birid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ر د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِرِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْرَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bard_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shqf",
+  "rasm": "شقف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقَّف",
+      "pos": "verb",
+      "root": "ش ق ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut sth into small pieces",
+            "arb": "يقطِّع لقطع صغيرة"
+          },
+          "examples": [
+            {
+              "text": "خلي اللحام يشَقِّفلك اللحمة لشُقَف صغسؤة أكبر من راس العصفور"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَقِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَقِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شقف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

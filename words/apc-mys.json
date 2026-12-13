@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-mys",
+  "rasm": "ميص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَيَّص",
+      "pos": "verb",
+      "root": "م ي ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "spoil sb"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي مَيَّصوا غير اخواته التافهات."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَيَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَيِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَيِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ميص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

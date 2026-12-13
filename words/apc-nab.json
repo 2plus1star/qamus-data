@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-nab",
+  "rasm": "ناب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاب",
+      "pos": "verb",
+      "root": "ن و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "deputize; acton behalf of sb; have (good deeds or bad deeds)"
+          },
+          "examples": [
+            {
+              "text": "يمّا برضاي عليك خذ سكبة هاللبن لجارتنا ام تحسين حرام بينوبك أجر وثواب"
+            },
+            {
+              "text": "نوب عن أخوك مش مشكلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينُوب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نُوب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَاب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ي ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "canine tooth",
+            "arb": "ناب"
+          },
+          "examples": [
+            {
+              "text": "لو شفت كيف الأسد بحديقة الحيوانات بقلقيليا غرز أنْيابه بإِيد الولد"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْيَاب"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

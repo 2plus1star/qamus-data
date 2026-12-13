@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "aeb-khmj",
+  "rasm": "خمج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خْمَجْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "filth; dirt(iness); decay; rot",
+            "deu": "Dreck; Schmutz(igkeit); Verfall; Fäulnis; Verwesung",
+            "fra": "boue; saleté; pourriture"
+          }
+        },
+        {
+          "def": {
+            "eng": "filth (fig.); dirtiness (fig.); dirty deals; corruption",
+            "deu": "Schmutzigkeit (fig.); Verderbtheit; schmutzige Geschäfte; Korruption",
+            "fra": "saleté (fig.); sales affaires; corruption"
+          }
+        }
+      ],
+      "ipa": "xmaʒ",
+      "root": "خ م ج"
+    },
+    {
+      "form": "خْمِجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rot",
+            "deu": "verrotten; verfaulen",
+            "fra": "pourrir"
+          }
+        }
+      ],
+      "ipa": "xmiʒ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ م ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْمِجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْمِجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xmazh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

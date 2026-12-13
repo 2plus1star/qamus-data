@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "slug": "apc-qme",
+  "rasm": "قمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَمِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppression",
+            "arb": "اِضطِهاد"
+          },
+          "examples": [
+            {
+              "text": "متعودين عالقَمِع والظلم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَمَّع",
+      "pos": "verb",
+      "root": "ق م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut off the tough stems of Okra",
+            "arb": "يَقْتَص الجزء العلوي من النبات مثل الباميا"
+          },
+          "examples": [
+            {
+              "text": "قمَّعِت 10 كيلو باميا لحالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَمِّع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَمَع",
+      "pos": "verb",
+      "root": "ق م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppress",
+            "arb": "يِقْمَع"
+          },
+          "examples": [
+            {
+              "text": "نزلنا مظاهرات عند دوار الساعة فقَمَعونا الشرطة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "beat sb; hit sb"
+          },
+          "note": {
+            "eng": "Source: رماضين"
+          },
+          "examples": [
+            {
+              "text": "وِدِّي أَقْمَعُه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَمَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْمَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْمَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

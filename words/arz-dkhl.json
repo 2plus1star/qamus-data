@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "slug": "arz-dkhl",
+  "rasm": "دخل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَخَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enter",
+            "deu": "hineingehen; eintreten"
+          },
+          "examples": [
+            {
+              "text": "مَدَخَلْنَاشْ عَشَانْ كَانْ فِيهْ طَبُورْ طَوِيلْ.",
+              "tr": {
+                "eng": "We did not enter because there was a long row."
+              }
+            },
+            {
+              "text": "خَدَمْ فِالهِنْدْ مِنْ لِي وِبَعْدَينْ دَخَلْ الكَتِيبَة الرَّبْعَة مِنْ الجَيشْ المَصْرِي عَنْدْ اِعَادِءَ تَنْظِيمُو.",
+              "tr": {
+                "eng": "He served in India from 1870 to 1876, and then he joined the 4th Battalion of the Egyptian Army when it was reorganized."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to penetrate; to enter"
+          },
+          "examples": [
+            {
+              "text": "الخَلَايَة السَّرَطَنِيَّة بِتُدْخُلْ عَلَة أَنْسِجِءَ السَّدْيْ وِبِتْشُؤّ طَرِئْهَة لِالغُدَدْ اللِمْفَوِيَّة.",
+              "tr": {
+                "eng": "The cancer cells enter breast tissue and make their way to the lymph nodes."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to fit"
+          },
+          "examples": [
+            {
+              "text": "أَهَمّ حَاجَة اِنّ البُوزْ بِتَاعْ الكَبْلْ يِدْخُلْ فِالجِهَازْ الاِلِكْتِرَونِي اِلِّي نْتَى بِتِشْحِنُو.",
+              "tr": {
+                "eng": "The important thing is that the end of the cable fits into the electronic device which you are charging."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "daxal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَخَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُدْخُلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "دَاخِلْ"
+        }
+      }
+    },
+    {
+      "form": "دَخَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make enter; to ask in"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ دَخَّلِتُو المَدْرَسَة عَمْنَوِّلْ وِمَحْمُودْ هَيُدْخُلْ السَّنَة دِي.",
+              "tr": {
+                "eng": "She let Ahmad enter the school last year, and Mahmud will enter this year"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "daxxal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَخَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَخَّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.daxal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

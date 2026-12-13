@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hsb",
+  "rasm": "حسب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "according; depending"
+          }
+        },
+        {
+          "def": {
+            "eng": "lineage",
+            "arb": "نَسَب"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَحْسَاب"
+      }
+    },
+    {
+      "form": "حَسَب",
+      "pos": "verb",
+      "root": "ح س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "calculate; reckon",
+            "arb": "يَحْسِب (أرقام)؛ يظن؛ يفترض"
+          },
+          "examples": [
+            {
+              "text": "اِحْسِب 390 زائد 78 قديش بيطلعوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْسِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْسِب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَسَّب",
+      "pos": "verb",
+      "root": "ح س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "calculate; reckon",
+            "arb": "يَحْسِب (أرقام)؛ يظن؛ يفترض"
+          },
+          "examples": [
+            {
+              "text": "صار يحَسِّب بهالفواتير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَسِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَسِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حسب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

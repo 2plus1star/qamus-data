@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aed",
+  "rasm": "أعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَعَدّ",
+      "pos": "verb",
+      "root": "ع د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "prepare",
+            "arb": "يُعَِد"
+          },
+          "examples": [
+            {
+              "text": "أَعَديت للحفلة كل المستلزمات والحوايج وطلبت من إِخوتي يجيبولي النواقص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَعَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَعِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

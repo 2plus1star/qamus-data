@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-jghm",
+  "rasm": "جغم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُغُم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "sip",
+            "arb": "جُغُب"
+          },
+          "examples": [
+            {
+              "text": "شربت جُغُم مية أبل ريقي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جْغُومِة"
+      }
+    },
+    {
+      "form": "جَغَم",
+      "pos": "verb",
+      "root": "ج غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bite into sth; sip",
+            "arb": "يقْضِم"
+          },
+          "examples": [
+            {
+              "text": "جَغَم أولها بعدين حسيت انها ماعجبتوش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَغَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْغُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْغُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جغم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-nhb-2",
+  "rasm": "نهب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَهِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "pillage; robbery; loot"
+          },
+          "examples": [
+            {
+              "text": "نهبوا المكان نَهِب وماخلوا فيه شي!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَهَب",
+      "pos": "verb",
+      "root": "ن ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "pillage; rob; loot"
+          },
+          "examples": [
+            {
+              "text": "معروف مين نَهَب البلد وخلاها بهالمنظر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَهَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْهَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْهَب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نهب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-ghdr",
+  "rasm": "غدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَدِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "trechery",
+            "arb": "غَدْر"
+          },
+          "examples": [
+            {
+              "text": "أكثر شي بكرهه هو الغَدِر وانه الواحد يعض الأيد اللي انمدتله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "غَدَر",
+      "pos": "verb",
+      "root": "غ د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "act treacherously to sb; betray sb",
+            "arb": "يَغْدُر"
+          },
+          "examples": [
+            {
+              "text": "أمَّنتك عبيتي وعرضي وبالأخير غَدَرِت فيني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَدَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْدُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُغْدُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غدر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

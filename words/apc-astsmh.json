@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-astsmh",
+  "rasm": "استسمح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَسْمَح",
+      "pos": "verb",
+      "root": "س م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "ask for forgiveness; take a permission",
+            "arb": "يَطْلُب السماح؛ يستأذِن"
+          },
+          "examples": [
+            {
+              "text": "بدي أسْتَسْمِح منك أطلع قبل نهاية المحاضرة بعشر دقايق عشان ألحق أوصل المحاضرة اللي بعدها"
+            },
+            {
+              "text": "بوسي إِيد حماك واِسْتَسْمِحي منه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَسْمَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَسْمِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَسْمِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استسمح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

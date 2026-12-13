@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-gawry",
+  "rasm": "ڭاوري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڭاوري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و تعني الأجنبي الغربي غالبا ابيض البشرة .\nجمعها هو ڭْوْرْ gwər .\nو أصلها تركي من gâvur و تعني كافر ."
+          },
+          "examples": [
+            {
+              "text": "را واحد لڭاوري ماجي .\n= انظر انه اجنبي غربي قادم ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ڭاوري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

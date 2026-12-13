@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-bth",
+  "rasm": "بطح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَطَح",
+      "pos": "verb",
+      "root": "ب ط ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "attack viciously",
+            "arb": "يهجُم بعنف"
+          },
+          "examples": [
+            {
+              "text": "منطق يعني يِبْطَح أخوه قدام كل هالعالم؟ شو العالم بدها تحكي عنه؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَطَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْطَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْطَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بطح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

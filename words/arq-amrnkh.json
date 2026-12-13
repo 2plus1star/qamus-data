@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-amrnkh",
+  "rasm": "امرنكه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "امرنكه",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ليست على مايرام"
+          },
+          "examples": [
+            {
+              "text": "لما الانسان يعاني من ضائقة مالية يقول راهي امرنكه"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:امرنكه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

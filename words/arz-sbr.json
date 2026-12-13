@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "slug": "arz-sbr",
+  "rasm": "صبر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَبَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make patient"
+          },
+          "examples": [
+            {
+              "text": "أَلَّاهْ يِصَبَّرَكْ!",
+              "tr": {
+                "eng": "May God give you patience!"
+              }
+            },
+            {
+              "text": "أَصَبَّرْ أَلْبِي عَلَة بَالْ مَى تِجِينِي.",
+              "tr": {
+                "eng": "I will be patient until you come to me."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to embalm"
+          },
+          "examples": [
+            {
+              "text": "الأُسْتَازْ اِتْكَلِّمْ فِي تَصْبِيرْ المَيِّتِينْ فِمَصْرْ الأَدِيمَة.",
+              "tr": {
+                "eng": "The professor talked about embalming of the dead in Old Egypt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤabbarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَبَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَبَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَبْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "patience",
+            "deu": "Geduld"
+          },
+          "examples": [
+            {
+              "text": "الصَّبْرْ طَيِّبْ.",
+              "tr": {
+                "eng": "It is good to be patient.",
+                "deu": "Geduld ist eine Tugend."
+              }
+            },
+            {
+              "text": "اِسْصَبْرْ طَرِيئْ السَّلَامَة.",
+              "tr": {
+                "eng": "Patience is the safe way."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤabr",
+      "root": "ص ب ر"
+    },
+    {
+      "form": "صَبْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "aloe"
+          },
+          "examples": [
+            {
+              "text": "كَانُو الفَرَعْنَة يِسْتَعْمِلُو الصَّبْرْ فِي تَحْنِيطْ المَيِّتِينْ.",
+              "tr": {
+                "eng": "The pharaos used aloe in embalming the dead."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤabr",
+      "root": "ص ب ر"
+    },
+    {
+      "form": "صِبِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be patient"
+          },
+          "examples": [
+            {
+              "text": "أُصْبُرْ لَحْظَة!",
+              "tr": {
+                "eng": "Wait a second!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to wait (for)"
+          },
+          "examples": [
+            {
+              "text": "أُمَّالْ أُصْبُرْ عَلَيَّة!",
+              "tr": {
+                "eng": "Wait for me then!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤibir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ب ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صِبِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصْبُرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَابِرْ",
+          "اسم المفعول": "مَصْبُورْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sabbar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-kasr",
+  "rasm": "كاسر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَاسَر",
+      "pos": "verb",
+      "root": "ك س ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "bargain (lowering the price); do arm wrestling"
+          },
+          "examples": [
+            {
+              "text": "صار بده يكاسِرني بالسعر"
+            },
+            {
+              "text": "تعا كاسِرني نشوف أنو بده يربح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَاسَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَاسِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَاسِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كاسر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

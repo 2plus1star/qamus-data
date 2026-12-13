@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-eana",
+  "rasm": "عانى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَانَى",
+      "pos": "verb",
+      "root": "ع ن ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "suffer from",
+            "arb": "يُعانِي"
+          },
+          "examples": [
+            {
+              "text": "والله الوحدة بتعانِي أول الجيزة بعديها بتسلك الأمور"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَانَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَانِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَانِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عانى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

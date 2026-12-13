@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-ed-4",
+  "rasm": "عد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to count (s-t)",
+            "deu": "zählen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to regard (s-b/s-t as)",
+            "deu": "betrachten (j-n/etw. als)"
+          }
+        }
+      ],
+      "ipa": "ʕadda",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعُدُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.cadda_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

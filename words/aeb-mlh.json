@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-mlh",
+  "rasm": "ملح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to salt",
+            "deu": "salzen",
+            "fra": "saler"
+          }
+        }
+      ],
+      "ipa": "mallaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَلَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِلْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "salt",
+            "deu": "Salz",
+            "fra": "sel"
+          }
+        }
+      ],
+      "ipa": "milħ",
+      "root": "م ل ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 152, p. 505 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.mallih_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

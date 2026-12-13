@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-bnk",
+  "rasm": "بنك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَنْكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "bench",
+            "deu": "Sitzbank; Bank; Bankgestell Bank zum Hinaufsteigen aufs Bett",
+            "fra": "banc"
+          }
+        }
+      ],
+      "ipa": "bank",
+      "root": "ب ن ك",
+      "noun": {
+        "plural": "بْنَاكْ"
+      }
+    },
+    {
+      "form": "بَنِّكْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sit; to sit (oneself) down",
+            "deu": "sitzen; sich (gemütlich) hinsetzen",
+            "fra": "être assis; s'asseoir (conforablement)"
+          }
+        }
+      ],
+      "ipa": "bˤannik",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ب ن ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَنِّكْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَنِّكْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 149, p. 520, p. 585 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 643 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bank_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

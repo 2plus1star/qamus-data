@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arz-talb",
+  "rasm": "طالب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَالِبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "student",
+            "deu": "Student"
+          },
+          "examples": [
+            {
+              "text": "بَيتْ الطَّلَبَة فِي وُصْطْ البَلَدْ.",
+              "tr": {
+                "eng": "The students’ hostel is in the city centre.",
+                "deu": "Das Studentenheim ist im Stadtzentrum."
+              }
+            },
+            {
+              "text": "فِفَصْلِنَة فِيهْ تَمَنْطَاشَرْ طَالِبْ جِدِيدْ.",
+              "tr": {
+                "eng": "There are 18 new students in our class."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤaːlib",
+      "root": "ط ل ب",
+      "noun": {
+        "plural": "طَلَبَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taalib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

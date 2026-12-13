@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mafyhash",
+  "rasm": "مافيهاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مافيهاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تستعمل التعبير عن فقدان الأمل في حدوث شيء ما .\nو بالعكس عبارة \"فِيهَا\" تعني ان الأمر مؤكد الحدوث ."
+          },
+          "examples": [
+            {
+              "text": "A : زَعْمَا تَتْسَڨَمْ الحَالَة ؟\nB: آوّاهْ ، مَافِيهَاشْ .\n..................\nA : هل أعتقد ان الأوضاع ستتحسن ؟\nB : لا ، لا أمل يلوح في الأفق ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مافيهاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

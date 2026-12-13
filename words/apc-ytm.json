@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-ytm",
+  "rasm": "يتم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يَتَّم",
+      "pos": "verb",
+      "root": "ي ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb an orphan; kill the father of the kidd"
+          },
+          "examples": [
+            {
+              "text": "اليهود يَتَّموه وهو ببطن إِمه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يَتَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِيَتِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "يَتِّم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "يِتِم",
+      "pos": "verb",
+      "root": "ي ت م",
+      "senses": [
+        {
+          "def": {
+            "eng": "become an orphan"
+          },
+          "examples": [
+            {
+              "text": "الولد يِتِم عبكير يا حرام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يِتِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ييتَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِيتَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:يتم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

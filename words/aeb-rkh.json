@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "slug": "aeb-rkh",
+  "rasm": "رخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَخّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "einstürzen (Plafond); sich senken (Boden)"
+          }
+        },
+        {
+          "def": {
+            "deu": "eine Finte machen; täuschen (im Spiel)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to loosen; to relax",
+            "deu": "lockern; loslassen",
+            "fra": "relâcher; donner du mou"
+          }
+        }
+      ],
+      "ipa": "rˤaxx",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر خ خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَخّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرِخّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رُخّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "rook",
+            "deu": "Turm im Schachspiel",
+            "fra": "tour (échecs)"
+          }
+        }
+      ],
+      "ipa": "rˤuxx",
+      "root": "ر خ خ"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 351 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raxx_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

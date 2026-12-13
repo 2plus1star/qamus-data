@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "arz-hmd",
+  "rasm": "همد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to throw down; to cast down",
+            "deu": "hinunterwerfen; hinunterschleudern"
+          }
+        }
+      ],
+      "ipa": "hamad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هِمِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get tired; to get exhausted",
+            "deu": "müde; erschöpft werden"
+          },
+          "examples": [
+            {
+              "text": "هِمِدْ مِنْ كُتْرْ الشُّغْلْ.",
+              "tr": {
+                "eng": "He grew tired from all the work."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "himid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هِمِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hamad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

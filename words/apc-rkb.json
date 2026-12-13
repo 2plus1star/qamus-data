@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "slug": "apc-rkb",
+  "rasm": "ركب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رِكِب",
+      "pos": "verb",
+      "root": "ر ك ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "mount; ride; go along"
+          },
+          "examples": [
+            {
+              "text": "ماعرفنا نِرْكَب عبعض أنا واياه كل حدا فينا من عالم مختلف"
+            },
+            {
+              "text": "اِرْكَب بسرعة الدنيا مطر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِكِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْكَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْكَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَكَّب",
+      "pos": "verb",
+      "root": "ر ك ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb mount; make sb ride (causative); install"
+          },
+          "examples": [
+            {
+              "text": "رَكِّبها معك ماهي طريقها عطريقك"
+            },
+            {
+              "text": "رَكَّبني ورا عشان فش وسعة قدام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَكَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَكِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَكِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ركب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

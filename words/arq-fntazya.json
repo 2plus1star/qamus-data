@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-fntazya",
+  "rasm": "فنطازية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فنطازية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فَنْطَازِيَّة أو تْفَنْطِيزْ = خيلاء , أبّهة , طنطنة . من اللغة التركية : fantaziye بنفس المعنى .\nلهاذا يطلق الإسم على استعراض تقليدي للفرسان على الخيول بالبارود منتشر بشكل كبير في كامل التراب الجزائري .\nيَتْفَنْطَزْ = يتعالى و يسترجل ."
+          },
+          "examples": [
+            {
+              "text": "حَبَّسْ عَلِينَّا الفَنْطَازِيَّة تَاعَكْ مَارَاكْ تَخْلَعْ فِي حَتّى وَاحَدْ = توقف عن الإستعراض أنت لا تخيف أحدا"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فنطازية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-lbas",
+  "rasm": "لباس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لباس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "(لباس) يعني ذكر ملابس داخلية من رجال فقط و\n( لباسة) او (لبسة) معنى ملابس داخلية او كلوت من نساء فقط. و جمع لباسات."
+          },
+          "examples": [
+            {
+              "text": "مثلا :\nماما انا اريد اروح السوك علمود ما عندي لباس.\nماما انا اريد اذهب الى السوق لانه ليس عندي ملابس داخلية."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:لباس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

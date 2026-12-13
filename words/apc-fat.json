@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-fat",
+  "rasm": "فات",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَات",
+      "pos": "verb",
+      "root": "ف و ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "enter; miss sth (sth escapes a person)",
+            "arb": "يَدْخُل؛ يَفوت"
+          },
+          "examples": [
+            {
+              "text": "فوت أهلا وسهلا"
+            },
+            {
+              "text": "فاتَتني هاي كيف ما أخذت بالي انهم اربعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَات",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفُوت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فُوت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فات",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

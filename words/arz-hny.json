@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-hny",
+  "rasm": "حنی",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَنَی",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bend; to twist",
+            "deu": "biegen; krümmen"
+          }
+        }
+      ],
+      "ipa": "ħana",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنَی"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْنِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَنَّی",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dye with henna",
+            "deu": "mit Henna färben"
+          }
+        }
+      ],
+      "ipa": "ħanna",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَنَّی"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَنِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hanaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

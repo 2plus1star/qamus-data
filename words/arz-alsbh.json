@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "slug": "arz-alsbh",
+  "rasm": "الصبح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الصُّبْحْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "in the morning",
+            "deu": "am Morgen"
+          },
+          "examples": [
+            {
+              "text": "بِيْحِبّ يِشْرَبْ فِنْجَانْ أَهْوَة الصُّبْحْ.",
+              "tr": {
+                "eng": "He likes to drink a cup of coffee in the morning.",
+                "deu": "Er trinkt gerne eine Tasse Kaffee am Morgen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "isˤsˤubħ",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ص ب ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.is_subh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

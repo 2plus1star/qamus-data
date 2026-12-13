@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-ql",
+  "rasm": "قل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلّ",
+      "pos": "verb",
+      "root": "ق ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "be reduced; bediminished; be less"
+          },
+          "examples": [
+            {
+              "text": "هو فكَّر انه منسوب المي قَلّ بس شكله انفلم مسكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقِلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

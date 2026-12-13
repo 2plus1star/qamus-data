@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "apc-wqt-2",
+  "rasm": "وقت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَقْتْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "when",
+            "deu": "wenn; als",
+            "spa": "cuando"
+          }
+        }
+      ],
+      "ipa": "waʔt",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "و ق ت"
+    },
+    {
+      "form": "وَقْتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "time",
+            "deu": "Zeit",
+            "spa": "tiempo"
+          }
+        }
+      ],
+      "ipa": "waʔt",
+      "root": "و ق ت",
+      "noun": {
+        "plural": "قَوْقَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000768",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

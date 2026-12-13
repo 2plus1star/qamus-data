@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-swd-2",
+  "rasm": "سود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْوَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become black",
+            "deu": "schwarz werden",
+            "spa": "ponerse negro"
+          }
+        }
+      ],
+      "ipa": "swadd",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "س و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْوَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْوَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.swadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sny",
+  "rasm": "سني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الْسْنِي بسكون السين كلمة جزائرية تعني الصينية سواء المعدينة أو الخشبية أو البلاستيكية التي يوضع عليها الطعام و الأطباق أو تقدم بها القهوة."
+          },
+          "examples": [
+            {
+              "text": "- أخرج الْسْنِي من الفورنو أي أخرج الصينية من الفرن.\n- ضع الأطباق في الْسْنِي و قدِمْها للضيوف أي ضعها في الصينية و قدمها للضيوف"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

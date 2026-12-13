@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jbry",
+  "rasm": "جبري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جبري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "متخلّف , غير متحضّر , خشن و جلف و غليظ في تعاملاته .\nالمؤنث : جَبْرِيَّة . الجمع (مؤنث و مذكر) : جْبُورَا .\nالتَجْبُورِيتْ = التخلّف و الجلافة .\nمرادفات أخرى في الجزائرية : Kavi كَاڥِي ."
+          },
+          "examples": [
+            {
+              "text": "هَاذَاكْ السَيَّدْ جَبْرِي مَاشِي ضْرِيفْ = ذلك الشخص خشن جلف لا يحسن فن اللباقة .\nالبْلَادْ تْعَمّْرَتْ جْبُورَا = البلد إمتلأ بالمتخلفين الأجلاف ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جبري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

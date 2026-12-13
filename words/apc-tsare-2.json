@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tsare-2",
+  "rasm": "تصارع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْصَارَع",
+      "pos": "verb",
+      "root": "ص ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "wrestle",
+            "arb": "يَتَصارَِع"
+          },
+          "examples": [
+            {
+              "text": "اِتْصارَعوا عالسكيت بدناش فضايح هههه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْصَارَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَارَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْصَارَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَصَارُع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "fight; struggle"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تصارع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

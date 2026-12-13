@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-hl-3",
+  "rasm": "حل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "solution",
+            "deu": "Lösung",
+            "spa": "solución"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "root": "ح ل ل",
+      "noun": {
+        "plural": "حْلُولْ"
+      }
+    },
+    {
+      "form": "حَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to untie; to solve (problem); to dissolve",
+            "deu": "lösen (Knoten; Problem); auflösen",
+            "spa": "solucionar"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000080",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

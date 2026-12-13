@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-tflsf",
+  "rasm": "تفلسف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْفَلْسَف",
+      "pos": "verb",
+      "root": "ف ل س ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "pontificate about sth in a very idealistic way; critize sth or sb in an annoying way"
+          },
+          "examples": [
+            {
+              "text": "تقعجش تِتْفَلْسَف والله إِحنا ما ناقصينك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْفَلْسَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْفَلْسَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْفَلْسَف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْفِلْسِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ل س ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "pontificating about sth in a very idealistic way; critizing sth or sb in an annoying way"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفلسف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

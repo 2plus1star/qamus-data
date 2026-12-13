@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nny",
+  "rasm": "نني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نَمْ (فعل أمر) بلغة الأطفال . من اللغة التركية : ninni (تهويدة لتنويم الأطفال)"
+          },
+          "examples": [
+            {
+              "text": "نَنِّي نَنِّي يَا بَشَّة , وَاشْ نْدِيرُو لَلْعْشَا ؟ نْدِيرُو جَارِي بَالدَبْشَة , وْ تْجِي بَنْتِي تَتْعَشَّى/يْجِي وْلِيدِي يَتْعَشَّى .\nنامي نامي أيتها القطة , ماذا سنطبخ للعشاء؟ نصنع حساءا بالكزبرة , و تأتي أبنتي لتتعشى /يأتي إبني ليتعشى .\n(تهويدة جزائرية لتنويم الأطفال)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

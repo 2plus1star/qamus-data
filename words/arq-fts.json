@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-fts",
+  "rasm": "فتس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فتس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فتّس/فتّسي ، بفتح الفاء وشد التاء، وتعني اهرب، كلمة تستعمل بكثرة في لغة شباب برج بوعريريج الجزائرية، وهي مرادفة لكلمة فحّت والتي تستعمل في نفس المنطقة وما جاورها من مدن."
+          },
+          "examples": [
+            {
+              "text": "هيا نفتّسو! بمعنى لنهرب!"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فتس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-zn",
+  "rasm": "ظن",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَنّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to think",
+            "deu": "denken; meinen"
+          },
+          "examples": [
+            {
+              "text": "أَظِنّ كَمَانْ شُفْتَكْ فِكَّفِتِرْيَة.",
+              "tr": {
+                "eng": "I think, I also saw you in the canteen."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zˤann",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ظ ن ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَنّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِظِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zann_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

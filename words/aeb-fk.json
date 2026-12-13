@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-fk",
+  "rasm": "فك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take away; to grab; to snatch; to remove",
+            "deu": "wegnehmen; an sich reißen; entreißen; entwenden; entfernen",
+            "fra": "enlever; arracher; prendre par la force; retirer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stop taking care of sb.; to leave sb. aside; to leave sb. in peace",
+            "deu": "aufhören; sich um j-n zu kümmern; j-n links liegen lassen; j-n in Frieden lassen",
+            "fra": "cesser de s’occuper de qn.; laisser de côté qn.; laisser en paix qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to cup",
+            "deu": "schröpfen (Barbier)",
+            "fra": "pumer"
+          }
+        }
+      ],
+      "ipa": "fakk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ك ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفُكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 352, p. 729 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fakk_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

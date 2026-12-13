@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-er",
+  "rasm": "عر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عُرّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "so many kids"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَرّ",
+      "pos": "verb",
+      "root": "ع ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "disgrace; shame; dishonour; walk briskly"
+          },
+          "examples": [
+            {
+              "text": "يعني بحياته مار علي شي زي هيك اشي بيخزي وبيعِر"
+            },
+            {
+              "text": "ماله عَرّ هيك بس سمع اسم ناهِد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

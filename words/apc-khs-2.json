@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-khs-2",
+  "rasm": "خص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خُصّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ص ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "it is a tent that is made of tree leaves and branches"
+          },
+          "examples": [
+            {
+              "text": "والله قاعدة في الخُص وعينها بتلُص"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "خْصَاص"
+      }
+    },
+    {
+      "form": "خَصّ",
+      "pos": "verb",
+      "root": "خ ص ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "belong to; own",
+            "arb": "يَخُص"
+          },
+          "examples": [
+            {
+              "text": "البنت هاي بتخُصني. الك عندي شي؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَصّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخُصّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خُصّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

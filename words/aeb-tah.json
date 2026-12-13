@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-tah",
+  "rasm": "طاح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَاحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fall; to decrease; to decline",
+            "deu": "fallen; hinunterfallen; sinken",
+            "fra": "tomber; baisser"
+          }
+        },
+        {
+          "def": {
+            "eng": "to come across (sb./sth.)",
+            "deu": "geraten an (j-n/etw.); j-n treffen",
+            "fra": "trouver (qn./qc.); rencontrer (qn.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to do harm to sb.; to bring misfortune upon sb.",
+            "deu": "j-m Leid/Schaden zufügen; Unheil über j-n bringen",
+            "fra": "causer un mal à qn."
+          }
+        }
+      ],
+      "ipa": "tˤaːħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ي ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَاحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطِيحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 58, p. 359 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

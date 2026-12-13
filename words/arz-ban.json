@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arz-ban",
+  "rasm": "بان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَانْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to appear; to seem",
+            "deu": "scheinen; sich zeigen; es scheint, dass; sich herausstellen"
+          },
+          "examples": [
+            {
+              "text": "بَايِنْ عَلَيهْ تَعْبَانْ.",
+              "tr": {
+                "eng": "He seems to be tired.",
+                "deu": "Er scheint müde zu sein."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːn",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَانْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَانْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "بَايِنْ"
+        }
+      }
+    },
+    {
+      "form": "بَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Egyptian willow"
+          }
+        }
+      ],
+      "ipa": "baːn"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

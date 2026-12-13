@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-khls",
+  "rasm": "خلص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pay",
+            "deu": "zahlen; bezahlen (machen); j-n veranlassen zu bezahlen",
+            "fra": "payer"
+          }
+        }
+      ],
+      "ipa": "xallasˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَلَّصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْلُصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to earn (money); to be paid; to be remunerated",
+            "deu": "(Geld) verdienen; entlohnt werden",
+            "fra": "gagner (de l’argent); être acquitté; être rémunéré"
+          }
+        }
+      ],
+      "ipa": "xlusˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلُصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْلُصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 77, p. 372 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xallas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

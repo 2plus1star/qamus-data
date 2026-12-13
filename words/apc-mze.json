@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "slug": "apc-mze",
+  "rasm": "مزع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَزِع",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "م ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "Damn!; It is an expression that means that the speaker hopes that the hearer gets ripped off"
+          },
+          "examples": [
+            {
+              "text": "أنو قالك تشيلها؟ مَزِع!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَزِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "tearing sth off"
+          }
+        }
+      ]
+    },
+    {
+      "form": "مَزَع",
+      "pos": "verb",
+      "root": "م ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "tear off; rip off",
+            "arb": "يُمَزِّق"
+          },
+          "examples": [
+            {
+              "text": "في حيوان مَزَع الورقة اللي كانت عالطاولة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَزَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْزَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْزَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَزَّع",
+      "pos": "verb",
+      "root": "م ز ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "tear off; pull with force",
+            "arb": "يُمَزِّق؛ يَشِد"
+          },
+          "examples": [
+            {
+              "text": "مَزِّع الصورة بسرعة قبل ما يقراها حدا"
+            },
+            {
+              "text": "يا الله مَزَّعلي شعري الحيوان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَزَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَزِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَزِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مزع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

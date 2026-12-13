@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hzm",
+  "rasm": "حزم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَزِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "firmness",
+            "arb": "حَزْم"
+          },
+          "examples": [
+            {
+              "text": "احكيله بكل حَزِم انك بدك تيجي تعد التنكات وتشوف كمية الجفت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَزَم",
+      "pos": "verb",
+      "root": "ح ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "tie in a bundle",
+            "arb": "يربط بحزمة"
+          },
+          "examples": [
+            {
+              "text": "أنت كل مادق الكوز بالجرة بتحزمي أمتعتك وبتطلبي الطلاق. الحياة الزوجية بدها صبر وتفاهم."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْزِم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَزَّم",
+      "pos": "verb",
+      "root": "ح ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "tie in a bundle; make sb wear the seat belt",
+            "arb": "يربط بحزمة؛ يجعل شخص يردتدي حزام الأمان"
+          },
+          "examples": [
+            {
+              "text": "خليه يحَزِّم هالعيدان عشان ماينكبوا عالأرض"
+            },
+            {
+              "text": "حَزِّم أخوك عشان بعرفش يِتْحَزَّم لحاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَزِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَزِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حزم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

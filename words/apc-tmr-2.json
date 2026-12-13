@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tmr-2",
+  "rasm": "طمر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَمِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "burial",
+            "arb": "دَفْن"
+          }
+        }
+      ]
+    },
+    {
+      "form": "طَمَر",
+      "pos": "verb",
+      "root": "ط م ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "bury",
+            "arb": "يَدْفِن"
+          },
+          "examples": [
+            {
+              "text": "جيب نص شيكل واُطْمُره بالأرض بيجوز ينبتلك 10 نصاص ههههه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَمَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْمُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُطْمُر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طمر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

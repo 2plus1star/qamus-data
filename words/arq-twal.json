@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-twal",
+  "rasm": "توال",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "توال",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بمعنى :\n1- بمحاذات ، بجانب، قريبا من.. . (و تستعمل بهاذا المعنى في كامل الجزائر)\nمرادفات : حْذَا ، قُدَّامْ .\n2- عند ، إلى . (تستعمل بهاذا المعنى في الشرق الجزائري بالخصوص)"
+          },
+          "examples": [
+            {
+              "text": "1- اْرْوَاحْ اْقْعْدْ تْوَالِي : تعال اجلس بجانبي .\n2- رَاحْ تْوَالْ دَارْ عَمُّو : ذهب عند عمه /الى منزل عمه ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:توال",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

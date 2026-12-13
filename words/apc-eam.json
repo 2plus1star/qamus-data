@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-eam",
+  "rasm": "عام",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَام",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "general",
+            "arb": "عام"
+          },
+          "examples": [
+            {
+              "text": "بشكل عام أنا بحب البساس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَام",
+      "pos": "verb",
+      "root": "ع و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "float"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَام",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعُوم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عُوم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عام",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

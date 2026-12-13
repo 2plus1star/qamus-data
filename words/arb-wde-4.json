@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-wde-4",
+  "rasm": "ودع",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَدَّعَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to say goodbye (to)",
+            "deu": "sich verabschieden (von)"
+          }
+        }
+      ],
+      "ipa": "waddaʕa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و د ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَدَّعَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوَدِّعُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.waddaca_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

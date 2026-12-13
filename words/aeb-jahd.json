@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-jahd",
+  "rasm": "جاهد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاهِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fight; to go to the holy war; to go to jihad",
+            "deu": "kämpfen; in den Heiligen Krieg ziehen; in den Dschihad ziehen",
+            "fra": "combattre; faire la guerre sainte; aller au djihad"
+          }
+        }
+      ],
+      "ipa": "ʒaːhid",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ج ه د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاهِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجَاهِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhaahid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

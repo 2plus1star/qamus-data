@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-jara",
+  "rasm": "جارى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَارَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to adjust (to); to conform (to)",
+            "deu": "sich anpassen (an)"
+          },
+          "examples": [
+            {
+              "text": "مِشْ عَوْزَة تْجَارِي المَوضَة.",
+              "tr": {
+                "eng": "She does not want to conform to the fashion of the day."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gaːra",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ج ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَارَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجَارِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gaara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

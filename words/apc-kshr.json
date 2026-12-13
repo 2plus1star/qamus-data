@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-kshr",
+  "rasm": "كشر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِشِر",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "sb who frowns all the time"
+          }
+        }
+      ]
+    },
+    {
+      "form": "كَشَّر",
+      "pos": "verb",
+      "root": "ك ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "frown; grimace st sb",
+            "arb": "يَعْبِس"
+          },
+          "examples": [
+            {
+              "text": "ليش كَشَّر بوجهي والله ماعملتله شي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَشَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَشِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَشِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كشر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

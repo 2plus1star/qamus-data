@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-tdhwr",
+  "rasm": "تدهور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَدَهْوُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ه و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "deterioration",
+            "arb": "تَدَهْوُر"
+          },
+          "examples": [
+            {
+              "text": "صحة أبوكم بتَدَهْوُر. بنصحكم تسافروا فيه عالأردن تشوفوله دكتور هناك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْدَهْوَر",
+      "pos": "verb",
+      "root": "د ه و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "deteriorate",
+            "arb": "يَتَدَهْوَر"
+          },
+          "note": {
+            "eng": "voicing"
+          },
+          "examples": [
+            {
+              "text": "الحال تْدَهْوَر والأوضاع الاقتصادية زي العمى صايرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْدَهْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْدَهْوَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْدَهْوَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تدهور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

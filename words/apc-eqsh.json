@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-eqsh",
+  "rasm": "عقش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَقِّش",
+      "pos": "verb",
+      "root": "ع ق ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "play with sth and try to fix it"
+          },
+          "examples": [
+            {
+              "text": "أعطيتها الريموت وصارت تعَقِّش فيه بس خرب بزياده"
+            },
+            {
+              "text": "حاول عَقِّش فيها شوي بلكي بتتصلح وبتشتغل منيح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَقِّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَقِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَقِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عقش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

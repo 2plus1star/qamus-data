@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-ltsh",
+  "rasm": "لطش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَطِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "beating; hitting; stealing"
+          },
+          "examples": [
+            {
+              "text": "هالخد تعب من كثر اللطش عليه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَطَش",
+      "pos": "verb",
+      "root": "ل ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "steal; filch; hit; beat"
+          },
+          "examples": [
+            {
+              "text": "هيّاته جنبك اُلْطُشه"
+            },
+            {
+              "text": "واحنا قريب دوّار المنارة اجى ابن حرام ولَطَش الكيس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْطُش، يُلْطُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْطُش، اُلْطُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَطَّش",
+      "pos": "verb",
+      "root": "ل ط ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; beat (repeatedly); flirt with sb"
+          },
+          "examples": [
+            {
+              "text": "طول ماهي ماشية والشباب يلَطشوها"
+            },
+            {
+              "text": "ابنها العاطل ضله يلَطِّش بالصغار لحد ما وقع بايدين جماعة رفَّشَت ببطنه ومشته عالصراط المستقيم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَطِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَطِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لطش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-nath",
+  "rasm": "ناطح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاطِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ط ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "the beam in a traditional plough",
+            "arb": "هو الجزء الذي يربط البرك والذكر في المحراث."
+          },
+          "note": {
+            "eng": "Tools used in agriculture"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَاطَح",
+      "pos": "verb",
+      "root": "ن ط ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "reply to sb in a rude way; argue with sb in a very disrespectful way"
+          },
+          "examples": [
+            {
+              "text": "مش حلوة مرة تناطِح بالزلام بأي قعدة والله مافي حلوة بحقي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاطَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَاطِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَاطِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ناطح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

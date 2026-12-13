@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tas",
+  "rasm": "طاس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طاس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كأس عريض من الزجاج ، البلاستيك أو المعدن بدون مقبض .\nالجمع : طِيسَانْ\nطَاسَة = الطاس الذي ستعمل في الحمام أو النقل الماء.\nالطَاسَة ايضا هي كناية عن الخمر ( مثلا : هَادَاكْ السْيّْدْ مْبْلِي بْالطَاسَة : ذلك الشخص مبتلى بمعاقرة الخمر) .\nكلمة طاس في الاصل تركية (tas) انتقلت الى قواميس اللغة العربية و حتى الفرنسية (tasse) لكن في الفرنسية تعني كأس بمقبض (فنجان).\nفي الجزائر تستعمل كلمة طاس في معناها التركي ( bol بالفرنسية)."
+          },
+          "examples": [
+            {
+              "text": "طَاسْ تَاعْ لْبْنْ = كأس أو إناء خاص باللبن.\nمْبْلِي بْالطَاسَة = مدمن على شرب الخمر."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طاس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

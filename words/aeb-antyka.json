@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-antyka",
+  "rasm": "أنتيكة",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْتِيكَة",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "antique; ancient",
+            "deu": "antik; alt",
+            "fra": "antique; ancien"
+          }
+        }
+      ],
+      "ipa": "antiːka",
+      "root": "ء ن ت ي ك"
+    },
+    {
+      "form": "أَنْتِيكَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "antiquities; antique stuff; antiquarian bookseller; period furniture",
+            "deu": "altertümliches Zeug; Antiquitäten; Altertümlichkeiten; Stilmöbel; Antiquariat"
+          }
+        }
+      ],
+      "ipa": "antiːka",
+      "root": "ء ن ت ك",
+      "noun": {
+        "plural": "أَنْتَايْكْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 547sq., p. 606 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.antiika_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

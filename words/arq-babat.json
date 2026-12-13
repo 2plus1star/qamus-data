@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-babat",
+  "rasm": "بابات",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بابات",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري من أصل تركي : baba بمعنى : الأب , الوالد .\n(الباء الممدودة تنطق مخففة)\nبَابَاتْ فْلَانْ = والد فلان\nبَابَا = أبي\nبَابَانَا = أبونا\nبَابَاكْ = أبوك\nبَابَاكُمْ = أبوكم\nبَابَاهْ = أبوه\nبَابَاهَا = أبوها\nبَابَاهٌمْ = أبوهم\nاليْمَّاتْ = الأم"
+          },
+          "examples": [
+            {
+              "text": "عَيَّطْلِي لْبَابَاكْ نَهْدَرْ مْعَاهْ = ناديلي أبوك لأتكلم معه .\nبَابَاتْ صَاحْبِي عَسَّكْرِي = والد صديقي جندي في الجيش ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بابات",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

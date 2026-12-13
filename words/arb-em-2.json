@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arb-em-2",
+  "rasm": "عم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "paternal uncle; Onkel"
+          }
+        }
+      ],
+      "ipa": "ʕamm",
+      "root": "ع م م",
+      "noun": {
+        "plural": "أَعْمَامْ"
+      }
+    },
+    {
+      "form": "عَمَّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become general; to be common; to be prevalent"
+          }
+        },
+        {
+          "def": {
+            "eng": "to spread (in/to s.th.); to comprise (s.th.); to encompass (s.th.); to pervade (s.th.)"
+          }
+        }
+      ],
+      "ipa": "ʕamma",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع م م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعُمُّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.camm_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

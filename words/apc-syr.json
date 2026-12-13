@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "apc-syr",
+  "rasm": "سير",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَير",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "A belt of leather or striped fabric, either cotton or wool, and the wide type of it was called \"Laundy\".",
+            "arb": "حزام من جلد أو قماش مقلم، إِما قطني أو صوفي، وكانوا يسمون العريض منه \"اللاوندي\"."
+          },
+          "examples": [
+            {
+              "text": "ما تنسى تحط السير عشان يثبت السروال"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "traffic; walk"
+          },
+          "examples": [
+            {
+              "text": "بديش أعطِّل السِّير!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَيَّر",
+      "pos": "verb",
+      "root": "س ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb move; make sb keep in motion",
+            "arb": "يُسَيِّر"
+          },
+          "examples": [
+            {
+              "text": "ربنا سَيَّر الأمور كلها عشان تضبط أموره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَيَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَيِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَيِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سير",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

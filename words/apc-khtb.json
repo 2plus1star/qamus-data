@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-khtb",
+  "rasm": "خطب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطَب",
+      "pos": "verb",
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "propose; ask for sb's hand; give people a religious sermon",
+            "arb": "يتقدِّم لخِطْبَة؛ يعطي خُطْبَة دينيَّة"
+          },
+          "examples": [
+            {
+              "text": "شيخ المسجد اليوم رح يِخْطُب عن موضوع الفساد والسرقات الله يستره"
+            },
+            {
+              "text": "يا عمي اُخْطُبها سنة وبعديها ربها بفرجها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْطُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُخْطُب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَطَّب",
+      "pos": "verb",
+      "root": "خ ط ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb engaged; marry sb off (before the actual wedding ceremony)"
+          },
+          "examples": [
+            {
+              "text": "أهلها الله يسامحهم خَطَّبوها عبكير وترّكوها الجامعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَطِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَطِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خطب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

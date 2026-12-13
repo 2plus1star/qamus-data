@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "aeb-slh",
+  "rasm": "صلح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَلَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to repair",
+            "deu": "reparieren",
+            "fra": "réparer"
+          }
+        },
+        {
+          "def": {
+            "deu": "wieder gut; tauglich machen; in guten Zustand bringen"
+          }
+        },
+        {
+          "def": {
+            "deu": "wieder gut/tauglich machen; in guten Zustand bringen"
+          }
+        }
+      ],
+      "ipa": "sˤalˤlˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصَلَّحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صْلَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be useful",
+            "deu": "nützlich sein",
+            "fra": "être utile"
+          }
+        }
+      ],
+      "ipa": "sˤlaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صْلَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَصْلَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sallah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

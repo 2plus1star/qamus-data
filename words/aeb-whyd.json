@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-whyd",
+  "rasm": "وحيد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَحِيدْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "only",
+            "deu": "einzig; alleinig",
+            "fra": "seul"
+          }
+        }
+      ],
+      "ipa": "waħiːd",
+      "root": "و ح د"
+    },
+    {
+      "form": "وْحَيِّدْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "one",
+            "deu": "einer; eine",
+            "fra": "un; une"
+          }
+        }
+      ],
+      "ipa": "wħajjid",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "و ح د"
+    },
+    {
+      "form": "وْحَيِّدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "(little) rascal; (one hell of a) shyster",
+            "deu": "(kleiner) Schlawiner; Schlingel; Gauner; Ganove; (verdammt) schlauer Bursche",
+            "fra": "(petit) coquin; filou; (un sacré) lascar"
+          }
+        }
+      ],
+      "ipa": "wħajjid",
+      "root": "و ح د",
+      "noun": {
+        "plural": "وْحَيّدِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 485, p. 491 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wahiid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-rmh",
+  "rasm": "رمح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رُمُح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "spear",
+            "arb": "رُمُح"
+          },
+          "examples": [
+            {
+              "text": "اليوم لما بقينا بالمتحف ورجونا شكل الرِّماح القديمة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "رِمَاح"
+      }
+    },
+    {
+      "form": "رَمَح",
+      "pos": "verb",
+      "root": "ر م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "go quickly; run",
+            "arb": "يذهب بسرعة؛ يركُض"
+          },
+          "examples": [
+            {
+              "text": "بس أخته تقول بدها تطلع بيستموت بس لما بنت عمه تحكيله انها لسة ناوية تطلع بيِرْمَح ومابيصدق إِنه يوخذها ويجيبها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَمَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْمَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْمَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رمح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

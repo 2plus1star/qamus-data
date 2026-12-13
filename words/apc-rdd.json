@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rdd",
+  "rasm": "ردد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدَّد",
+      "pos": "verb",
+      "root": "ر د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "repeat",
+            "arb": "يُرَدِّد"
+          },
+          "examples": [
+            {
+              "text": "رَدِّد ورا الأذان أحسنلك من كل هالحكي الفاضي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَدِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَدِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ردد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

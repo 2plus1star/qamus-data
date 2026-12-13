@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arz-safr",
+  "rasm": "سافر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَافِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to travel",
+            "deu": "reisen"
+          },
+          "examples": [
+            {
+              "text": "حَنْسَافِرْ مَعَة شِرْكِءَ مَصْرْ لِالطَّيَرَانْ.",
+              "tr": {
+                "eng": "We will travel with Egypt Air.",
+                "deu": "Wir werden mit Egypt Air fliegen."
+              }
+            },
+            {
+              "text": "مُحَمَّدْ سَافِرْ الصِّعِيدْ.",
+              "tr": {
+                "eng": "Ahmad travelled to Upper Egypt."
+              }
+            },
+            {
+              "text": "بِيْسَافِرْ كُلّ سَنَة فْشَهْرْ يُلْيُو، وْبِيِرْجَعْ فِشَهْرْ سِبْتَمْبِرْ.",
+              "tr": {
+                "eng": "He travels every year in July and returns in September."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saːfir",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س ف ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَافِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَافِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saafir_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

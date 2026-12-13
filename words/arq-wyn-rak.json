@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-wyn-rak",
+  "rasm": "وين راك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وين راك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني : أين أنتَ ؟ (النطق : وَرَّاكْ)\nللمؤنث : وِينْ رَاكِي ؟ (النطق : وَرَّاكِي)\nللجمع المذكر و المؤنث : وِينْ رَاكُمْ (النطق : وَرَّاكُمْ)"
+          },
+          "examples": [
+            {
+              "text": "A : آلُو , وِينْ رَاكْ ؟\nB : رَانِي فالدَّارْ .\nA : ألو , أين أنت ؟\nB : إنني في البيت ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:وين راك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

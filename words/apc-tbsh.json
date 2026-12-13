@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-tbsh",
+  "rasm": "طبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَبَش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "stuff; problems; details"
+          },
+          "examples": [
+            {
+              "text": "أهلي طَبَشهم كثير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طَبَش",
+      "pos": "verb",
+      "root": "ط ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "shatter; hit",
+            "arb": "يتَكَسَّر ويتحطم؛ يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "وقع عالأرض وتطبش هالمسكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْبُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُطْبُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَبَّش",
+      "pos": "verb",
+      "root": "ط ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "break sth; shatter sth; beat sb severely"
+          },
+          "examples": [
+            {
+              "text": "لما كسر الشاف تبع التمر الهندي. أبوه طَبَّشه تطبيش عشان يحرِّم مرة ثانية يلعب بالكرة بالصالة عند الضيوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَبَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَبِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَبِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

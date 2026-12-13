@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qalwly",
+  "rasm": "قالولي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قالولي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قالولي هو مصطلح جزائري يعني أخبروني"
+          },
+          "examples": [
+            {
+              "text": "قالولي بلي رحتي : اخبروني انك ذهبت"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قالولي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

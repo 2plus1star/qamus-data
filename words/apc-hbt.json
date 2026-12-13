@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hbt",
+  "rasm": "حبط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبَّط",
+      "pos": "verb",
+      "root": "ح ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "disappoint; thwart"
+          },
+          "examples": [
+            {
+              "text": "لما فتحتله سيرة المشروع صار يحَبِّط فيني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَبِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَبِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حبط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

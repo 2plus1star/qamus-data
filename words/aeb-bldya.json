@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "aeb-bldya",
+  "rasm": "بلدية",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلَدِيَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "municipality; town hall",
+            "deu": "Gemeinde; Stadtverwaltung; Rathaus",
+            "fra": "municipalité; hôtel de ville"
+          }
+        }
+      ],
+      "ipa": "baladiːja",
+      "root": "ب ل د",
+      "noun": {
+        "plural": "بَلَدِيَّاتْ"
+      }
+    },
+    {
+      "form": "بَلْدِيَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "townswoman; city dweller (f)",
+            "deu": "Städterin",
+            "fra": "citadine"
+          }
+        }
+      ],
+      "ipa": "baldiːja",
+      "root": "ب ل د",
+      "noun": {
+        "plural": "نْسَا بَلْدِيَّة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 279 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baladiiya_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

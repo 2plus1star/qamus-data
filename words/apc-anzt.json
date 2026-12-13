@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-anzt",
+  "rasm": "انزت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْزَتّ",
+      "pos": "verb",
+      "root": "ز ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "be dropped; be thrown; be ignored"
+          },
+          "examples": [
+            {
+              "text": "هذا مصحف! بيصيرش يِنْزَتّ هون وهون!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْزَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْزَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْزَتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انزت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

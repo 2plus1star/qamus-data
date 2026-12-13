@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dshe",
+  "rasm": "دشع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَشَع",
+      "pos": "verb",
+      "root": "د ش ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "rush",
+            "arb": "يَهْرَع"
+          },
+          "examples": [
+            {
+              "text": "لما قالوا أنه فيه بوفيه دَشَعْنا كلنا زي الهجين الواقع بسلة تين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَشَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْشَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْشَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دشع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

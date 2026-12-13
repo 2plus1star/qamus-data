@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hyr",
+  "rasm": "حير",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَيَّر",
+      "pos": "verb",
+      "root": "ح ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "confuse; bewilder",
+            "arb": "يُحيِّر"
+          },
+          "examples": [
+            {
+              "text": "هيك بتكون حَيَّرتني. مابتقدر تغيِّر اللون طيِّب؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَيَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَيِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَيِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حير",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

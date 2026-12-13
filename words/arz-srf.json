@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "slug": "arz-srf",
+  "rasm": "صرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spend",
+            "deu": "ausgeben"
+          },
+          "examples": [
+            {
+              "text": "صَرَفْتْ كُلّ اِلِّي كُنْتْ مْحَوِّشُو",
+              "tr": {
+                "eng": "I spent everything I had saved."
+              }
+            },
+            {
+              "text": "يِصْرِفْ الفِلُوسْ لَمَّة يِجِيلُو مَزَاجْ.",
+              "tr": {
+                "eng": "He spends the money when he feels like it."
+              }
+            },
+            {
+              "text": "بِيِصْرِفْ كُلّ الفِلُوسْ عَالعَيلَة.",
+              "tr": {
+                "eng": "He spends all his money on the family."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to cash"
+          },
+          "examples": [
+            {
+              "text": "صَرَفْ الشِّيكْ فِالمَصْرِفْ.",
+              "tr": {
+                "eng": "He cashed the check in the bank."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to divert; to drain"
+          },
+          "examples": [
+            {
+              "text": "الغَسَّالَة مَتِصْرِفْشْ المَيَّة وَلَة تُعْصُرْ.",
+              "tr": {
+                "eng": "The washing machine is not draining water and is not spinning."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤarˤaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْرِفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "صَارِفْ",
+          "اسم المفعول": "مَصْرُوفْ"
+        }
+      }
+    },
+    {
+      "form": "صَرَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to discharge; to lay off"
+          }
+        },
+        {
+          "def": {
+            "eng": "to dispose of; to get rid of"
+          }
+        }
+      ],
+      "ipa": "sˤarˤrˤaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصَرَّفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِصَرَّفْ",
+          "اسم المفعول": "مِصَرَّفْ"
+        }
+      }
+    },
+    {
+      "form": "صِرْفْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "pure; unmixed"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرِءَ أُطْنْ صِرْفْ بَسّ.",
+              "tr": {
+                "eng": "She only bought pure cotton."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤirf"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saraf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

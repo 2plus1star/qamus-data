@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arb-abtda-3",
+  "rasm": "ابتدأ",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِبْتَدَأَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to begin (with st); to start (with st)"
+          }
+        }
+      ],
+      "ipa": "ʔibtadaʔa",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ب د ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِبْتَدَأَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْتَدِئُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ibtada_a_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

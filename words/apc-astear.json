@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astear",
+  "rasm": "استعار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَعَار",
+      "pos": "verb",
+      "root": "ع ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "borrow",
+            "arb": "يَقْتَرِض"
+          },
+          "examples": [
+            {
+              "text": "لما تِسْتَعِير الشغلة من حدا رجعله اياها سليمة فزر يفرك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَعَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَعِير",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَعِير"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استعار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

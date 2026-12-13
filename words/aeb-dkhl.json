@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "slug": "aeb-dkhl",
+  "rasm": "دخل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَخْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "income; revenue; yield",
+            "deu": "Einkommen; Ertrag",
+            "fra": "revenu"
+          }
+        }
+      ],
+      "ipa": "daxl",
+      "root": "د خ ل"
+    },
+    {
+      "form": "دَخِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put inside; to bring in; to make enter",
+            "deu": "hineintun; hineinbringen; eintreten machen",
+            "fra": "mettre dedans; apporter; faire entrer"
+          }
+        }
+      ],
+      "ipa": "daxxil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَخِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَخِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَّخِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to intervene; to interfere",
+            "deu": "sich einmischen",
+            "fra": "interférer; intervenir; se mêler; s'immiscer"
+          }
+        }
+      ],
+      "ipa": "ddaxil",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "د خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَّخِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَّخِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دْخَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enter; to go in",
+            "deu": "eintreten; hineingehen",
+            "fra": "entrer"
+          }
+        }
+      ],
+      "ipa": "dxal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د خ ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دْخَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُدْخُلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 48 (mistakenly daxxin), p. 371 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 24, p. 339 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.daxl_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

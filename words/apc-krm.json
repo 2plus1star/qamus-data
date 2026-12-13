@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "slug": "apc-krm",
+  "rasm": "كرم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "generosity",
+            "arb": "كَرَم"
+          }
+        }
+      ]
+    },
+    {
+      "form": "كَرِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "sprig of grapes"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "كْرُوم، كْرُومِة"
+      }
+    },
+    {
+      "form": "كِرِم",
+      "pos": "verb",
+      "root": "ك ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be generous; lavish on sb",
+            "arb": "يعطِي بكرم"
+          },
+          "examples": [
+            {
+              "text": "هلا إِجى يِكْرَم علي بعد ما عشنا الحيلة والفتيلة"
+            },
+            {
+              "text": "اِكْرَم من مالك ياخوي شو الك بمصاري أبونا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِرِم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْرَم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَرَّم",
+      "pos": "verb",
+      "root": "ك ر م",
+      "senses": [
+        {
+          "def": {
+            "eng": "reward; elevate",
+            "arb": "يُكَرِّم"
+          },
+          "examples": [
+            {
+              "text": "كانوا بدهم يكَرموني قدام كل المدرسة بس أنا مارضيتش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَرِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَرِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كرم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shakh",
+  "rasm": "شاخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَاخ",
+      "pos": "verb",
+      "root": "ش ي خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "get old",
+            "arb": "يكْبُر؛ يتقدَّم بالسِّن"
+          },
+          "examples": [
+            {
+              "text": "ماهو الواحد فيهم بس يشِيخ بفطن شو كاين مخبِّص بالزمانات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَاخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشِيخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شِيخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شاخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

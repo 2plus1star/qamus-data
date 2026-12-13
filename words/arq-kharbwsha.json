@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kharbwsha",
+  "rasm": "خاربوشة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خاربوشة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة في الدارجة الجزائرية تعني : فكرة مقلقة و مصدر هم يثير التفكير أو يدفع الى التفكير المفرط .\nبالفرنسية : un souci ."
+          },
+          "examples": [
+            {
+              "text": "دَرْتْلِي خَارَبُوشَة فِي دمَاغِي = لقد زرعت فكرة مقلقة في رأسي ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خاربوشة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

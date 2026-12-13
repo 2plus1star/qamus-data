@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "aeb-qam",
+  "rasm": "قام",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get up; to stand up",
+            "deu": "aufstehen; stehen",
+            "fra": "se lever"
+          }
+        },
+        {
+          "def": {
+            "eng": "to start; to begin",
+            "deu": "anfangen; beginnen",
+            "fra": "commencer; se mettre à"
+          }
+        }
+      ],
+      "ipa": "qaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقُومْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to support; to provide for; to sustain (family)",
+            "deu": "unterhalten; ernähren (Familie)",
+            "fra": "subvenir aux besoins de; faire vivre (famille)"
+          }
+        }
+      ],
+      "ipa": "qaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقِيمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 70, p. 357 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

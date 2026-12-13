@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alrja",
+  "rasm": "الرجاء",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الرجاء",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فريق مغربي تأسس في تاريخ غير معروف بالدار البيضاء و بقي 40 سنة بدون أي لقب، أهم مرحلة في تاريخ الفريق هو بعد اندماجه مع فريق جمعية الحليب المعروف أيضا بالأولمبيك البيضاوي، بعد الاندماج فاز الفريق الأخضر ببعض الألقاب.\nيلقب مشجعو فريق الرجاء بالقرودة أو حمير الموقف و أيضا بالعطاية نظرا لتشجيعهم الفرق الخارجية ضد أي فريق مغربي."
+          },
+          "examples": [
+            {
+              "text": "وذلك راجع بالأساس إلى ذلك الإندماج التاريخي جمعية الحليب وما أدراك ماجمعية الحليب.سنترال ليتيغ إي كانت توزع الحليب واللاعبين\nإندغوه."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الرجاء",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-haj",
+  "rasm": "هاج",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get wild"
+          },
+          "examples": [
+            {
+              "text": "خَرَجُو مِنْ المَيَّة عَشَانْ البَحْرْ حَاجْ.",
+              "tr": {
+                "eng": "They left the water because the sea was wild."
+              }
+            },
+            {
+              "text": "اِزَى كَانْ البَحْرْ هَايِجْ، مَيِئْدَرُوشْ يِعُومُو.",
+              "tr": {
+                "eng": "If the sea is wild, they can't swim."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "haːg",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهِيجْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haag_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

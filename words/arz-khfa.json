@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-khfa",
+  "rasm": "خفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hide"
+          },
+          "examples": [
+            {
+              "text": "خَفَة الخَاتِمْ فِي الشَّنْطَة.",
+              "tr": {
+                "eng": "He hid the ring in the bag."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْفِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِفِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to disappear"
+          },
+          "examples": [
+            {
+              "text": "خَدْ الشَّنْطَة وِخِفِي.",
+              "tr": {
+                "eng": "He took the bag and disappeared."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xifi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِفِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْفَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

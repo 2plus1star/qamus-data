@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "slug": "aeb-nfs",
+  "rasm": "نفس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "lüften; auslüften; durchlüften; atmen lassen"
+          }
+        }
+      ],
+      "ipa": "naffis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ف س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَفِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَفْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "soul",
+            "deu": "Seele; Lebenskraft",
+            "fra": "âme"
+          }
+        },
+        {
+          "def": {
+            "eng": "same",
+            "deu": "gleich; selb-",
+            "fra": "même"
+          }
+        }
+      ],
+      "ipa": "nafs",
+      "root": "ن ف س"
+    },
+    {
+      "form": "نَفْسْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "myself; yourself etc.",
+            "deu": "mich selbst; dich selbst etc.",
+            "fra": "me; te etc.; moi-même; toi-même etc."
+          }
+        }
+      ],
+      "ipa": "nafs",
+      "root": "ن ف س"
+    },
+    {
+      "form": "نْفَسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "breath",
+            "deu": "Atem",
+            "fra": "souffle"
+          }
+        }
+      ],
+      "ipa": "nfas",
+      "root": "ن ف س"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 370 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 444, p. 499 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 256 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 149, p. 502 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naffis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

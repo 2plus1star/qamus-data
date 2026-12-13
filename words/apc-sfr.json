@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-sfr",
+  "rasm": "سفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "travelling"
+          },
+          "examples": [
+            {
+              "text": "السَّفَر قطعة من جهنم آه والله بس نزلة الجسر هي جهنم بحد ذاتها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَفَّر",
+      "pos": "verb",
+      "root": "س ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb travel (causative)"
+          },
+          "examples": [
+            {
+              "text": "بدي أتجوز زلمة يحققلي أحلامي ويسَفِّرني ويشممني الهوا اللي ما شميته عند أهلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَفِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَفِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

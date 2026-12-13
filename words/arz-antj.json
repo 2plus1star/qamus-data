@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-antj",
+  "rasm": "انتج",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَنْتَجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to produce"
+          },
+          "examples": [
+            {
+              "text": "مَيِنْفَعْشْ يِتْعِمِلْ مَهْرَجَانْ لِالطَّمَاطِمْ فِبَلَدْ مِشْ بِتِنْتِجْ طَمَاطِمْ.",
+              "tr": {
+                "eng": "It does not make sense that a tomato festival is made in a country which doies not produce tomatoes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "antag",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اَنْتَجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِجْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مُنْتَجْ",
+          "اسم الفاعل": "مُنْتِجْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.antag_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

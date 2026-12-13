@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "acm-mshy",
+  "rasm": "مشي",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَشِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "walking",
+            "deu": "Gehen",
+            "spa": "acción de andar"
+          }
+        }
+      ],
+      "ipa": "maʃi",
+      "root": "م ش ي"
+    },
+    {
+      "form": "مَشِي",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "by foot",
+            "deu": "zu Fuß"
+          }
+        }
+      ],
+      "ipa": "maʃi",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "م ش ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.mashi_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

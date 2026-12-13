@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-ahat",
+  "rasm": "أحاط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحَاط",
+      "pos": "verb",
+      "root": "ح و ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "circulate; be surrounded; know; let sb know"
+          },
+          "examples": [
+            {
+              "text": "كان التراب يحِيط فيها من جميع الجهات"
+            },
+            {
+              "text": "بدي أحيطكم علم إِنه احتمال تقطع الكهربا بسبب شغلنا جنب الكابل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحَاط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِيط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَحِيط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحاط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

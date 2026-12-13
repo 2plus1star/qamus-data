@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-mrdf",
+  "rasm": "مردف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرْدَف",
+      "pos": "verb",
+      "root": "م ر د ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "اذهب من هنا"
+          },
+          "note": {
+            "eng": "Source: الشمال"
+          },
+          "examples": [
+            {
+              "text": "يلا مردف من هون احسنلك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يذهب"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرْدَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرْدِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرْدِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مردف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

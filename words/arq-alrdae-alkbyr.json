@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-alrdae-alkbyr",
+  "rasm": "الرضاع الكبير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الرضاع الكبير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هو مصطلح يقال للسنه لان امهم تحب ان ترضع الناس"
+          },
+          "examples": [
+            {
+              "text": "شخص: السلام عليكم\nسني: وعليكم السلام\nشخص: اريد ارضع من امك\nسني: تفضل"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الرضاع الكبير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

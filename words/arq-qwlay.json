@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qwlay",
+  "rasm": "قولاي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قولاي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سهل , بسيط . من اللغة التركية : kolay\nمرادف : سَاهَلْ (ة)"
+          },
+          "examples": [
+            {
+              "text": "خَدْمَة قُولَايْ = عمل سهل ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قولاي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dhs",
+  "rasm": "دهس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَهَس",
+      "pos": "verb",
+      "root": "د ه س",
+      "senses": [
+        {
+          "def": {
+            "eng": "run over",
+            "arb": "يَدْهَس"
+          },
+          "examples": [
+            {
+              "text": "كانت ماشية عادي بأمان الله. إِجى مستوطن ابن 66 كلب دَهَسها بسيارته وهرب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَهَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْهَس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْهَس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دهس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

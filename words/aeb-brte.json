@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-brte",
+  "rasm": "برتع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْتَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "bocken (Maultier; Esel)"
+          }
+        }
+      ],
+      "ipa": "bartaʕ",
+      "root": "ب ر ت ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرْتَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبَرْتَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.bartac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

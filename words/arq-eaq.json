@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-eaq",
+  "rasm": "عاق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عاق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عاق تعني : تفطن و تنبه و فهم .\nاما عاق بمعنى عاق الوالدين فهي : مسخوط"
+          },
+          "examples": [
+            {
+              "text": "-راه عاق بيكم -\n-أي أنه لقد تفطن لخدعتكم ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عاق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hdn",
+  "rasm": "حضن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حُضُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ض ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "lap",
+            "arb": "حُضْن"
+          }
+        },
+        {
+          "def": {
+            "eng": "hug",
+            "arb": "مُعانَقَة"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَحْضَان، حْضُون"
+      }
+    },
+    {
+      "form": "حَضَّن",
+      "pos": "verb",
+      "root": "ح ض ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hug sb excessively"
+          },
+          "examples": [
+            {
+              "text": "الوحدة فيهم بتشل أملها للثانية وبس تشوفها بتصي تحَضِّن فيها و \"حبيبتي\" و \"يا عمري!\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَضِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَضِّن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَضَن",
+      "pos": "verb",
+      "root": "ح ض ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hug",
+            "arb": "يَحْضُن"
+          },
+          "examples": [
+            {
+              "text": "أول ما حَضَنتها صارت تعيط وتشغنف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَضَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْضُن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْضُن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حضن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

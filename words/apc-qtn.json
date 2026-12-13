@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-qtn",
+  "rasm": "قطن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قُطُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ط ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "cotton",
+            "arb": "قُطْن"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَطَّن",
+      "pos": "verb",
+      "root": "ق ط ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "have excessive lint"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَطِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَطِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قطن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

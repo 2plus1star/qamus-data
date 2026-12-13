@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "slug": "arz-khas",
+  "rasm": "خاص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَاصّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "special",
+            "deu": "speziell"
+          },
+          "examples": [
+            {
+              "text": "اِتْنَشَرِءَ نَظَرِيَّة نِنِسْبِيَّة الخَاصَّة سَنَءَ أَلْفْ تُسْعُمِيَّة وِخَمْسَة.",
+              "tr": {
+                "eng": "The theory of special relativity was published in 1905."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "private",
+            "deu": "privat"
+          }
+        }
+      ],
+      "ipa": "xasˤsˤ",
+      "root": "خ ص ص"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xass_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

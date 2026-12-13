@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "arz-wse",
+  "rasm": "وسع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَسَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to widen; to make broader",
+            "deu": "verbreitern; erweitern"
+          }
+        }
+      ],
+      "ipa": "wassaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و س ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَسَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَسَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِسِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become wide",
+            "deu": "breit werden"
+          }
+        }
+      ],
+      "ipa": "wisiʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و س ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِسِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْسَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاسِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wassac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

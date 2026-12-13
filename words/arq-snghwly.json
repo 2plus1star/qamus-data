@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-snghwly",
+  "rasm": "سنغولي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سنغولي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "السنغولي هو إسم يطلقه الكراغلة أو الكرغولي (إرجع إلى تعريف الكلمة في المعجم) على باقي الأفارقة نظرا لأنهم يعتبرون أنفسهم من البيض الذين لا ينتمون للقارة الإفريقية. يرجع ذلك التفكير إلى اختلاط المني العثماني مع المني الفرنسي الأروبي ليعطي سلالة هجينة كرغلية تظن أنها فوق الأجناس. الرئيس الفرنسي ماكرون لخص كل هذا في عبارتان خلدها التاريخ \"زوجتي بردجيت أقدم من الجزائر\" و \"الجزائر وليدة فرنسا\""
+          },
+          "examples": [
+            {
+              "text": "\"بابا ميشيل فرنسي يا الافريقي السنغولي برك برك\"\n\"جدي حيدر باشا أوغلو عثماني و عينو كان زرقين يا السنغولي الإفريقي برك برك\""
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سنغولي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

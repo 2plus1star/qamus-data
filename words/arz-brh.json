@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "arz-brh",
+  "rasm": "بره",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرَّه",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "outside; outdoor",
+            "deu": "draußen; im Freien"
+          }
+        },
+        {
+          "def": {
+            "eng": "abroad",
+            "deu": "im Ausland"
+          },
+          "examples": [
+            {
+              "text": "المَدِينَة دِي هَوَاهَة فِالصَّيفْ يِرُدّ الرَّوحْ.",
+              "tr": {
+                "eng": "The weather is very pleasant in this city in summer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "barˤrˤa",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ب ر ر"
+    },
+    {
+      "form": "بَرَّه",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "abroad; outside"
+          },
+          "examples": [
+            {
+              "text": "مُعْظَمْ الأَجَانِبْ اِلِّي بْيِيجُو مَصْرْ مِنْ بِلَادْ بَرَّا مَبْيِعْرَفُشْ عَرَبِي.",
+              "tr": {
+                "eng": "Most of the foreigners that come to Egypt from abroad don't know Arabic."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "barˤrˤa"
+    },
+    {
+      "form": "بَرَّه",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "outside of",
+            "deu": "außerhalb"
+          },
+          "examples": [
+            {
+              "text": "الأَصْحَابْ اِتْأَبْلُو بَرَّة البَلَدْ.",
+              "tr": {
+                "eng": "The friends met outside the town."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "barˤrˤa",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ب ر ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.barra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

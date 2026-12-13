@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-dna",
+  "rasm": "دنا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَنَّا",
+      "pos": "verb",
+      "root": "د ن ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "stoop; lower; make sth inferior",
+            "arb": "يُدَنِّئ"
+          },
+          "examples": [
+            {
+              "text": "مين بده يدَنِّي نفسه ويسرق 10 شيكل؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَنَّا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَنِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَنِّي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَنَا",
+      "pos": "verb",
+      "root": "د ن و",
+      "senses": [
+        {
+          "def": {
+            "eng": "approach",
+            "arb": "يَدْنُو"
+          },
+          "note": {
+            "eng": "MSA"
+          },
+          "examples": [
+            {
+              "text": "فتح الشيخ ايده زي هيك وقاله \"ادْنُو الي يا ولدي\". قام الولد بلَّم مكانه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَنَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْنُو",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْنُو"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دنا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

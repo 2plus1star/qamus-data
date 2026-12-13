@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "arb-mskn-2",
+  "rasm": "مسكن",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسْكَنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "house; dwelling; abode; habitation",
+            "deu": "Haus; Wohnung; Behausung; Domizil"
+          }
+        }
+      ],
+      "ipa": "maskan",
+      "root": "س ك ن",
+      "noun": {
+        "plural": "مَسَاكِنْ"
+      }
+    },
+    {
+      "form": "مُسَكِّنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "analgesic; pain relief; sedative",
+            "deu": "schmerzlindernd; schmerzstillend"
+          }
+        }
+      ],
+      "ipa": "musakkin",
+      "root": "س ك ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.maskan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dlaea",
+  "rasm": "دلاعة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دلاعة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كي شغل اسمو نجيب فهمتني كفاش بصح ندلعو دلاعة"
+          },
+          "examples": [
+            {
+              "text": "-دلاعة حط سطوري\n-انا:راني راح نسرقها\n-دلاعة: okey zin"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دلاعة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

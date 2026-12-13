@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-teaz",
+  "rasm": "طعاز",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طعاز",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الطعيز هو قول كلام ليس له معنى.\nالمرادفات : ڨحاية"
+          },
+          "examples": [
+            {
+              "text": "مثال : بركا من الطعيز أي توقف عن قول كلام ليس له معنى."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طعاز",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "arz-tany",
+  "rasm": "تاني",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَانِي",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "again; once more",
+            "deu": "noch (einmal); wieder"
+          },
+          "examples": [
+            {
+              "text": "اِتْصَدْمُو مَعَة بَعْضْ وِمَحَدّشْ فِيهُمْ نَطَأْ بِكِلْمَة تَانِي.",
+              "tr": {
+                "eng": "They clashed and none of them said anything anymore."
+              }
+            },
+            {
+              "text": "كَلِّمِيهْ تَانِي عَلَشَانْ خَطْرِي!",
+              "tr": {
+                "eng": "Take to him again for my sake!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taːni",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ث ن ي"
+    },
+    {
+      "form": "تَانِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "second",
+            "deu": "zweite(r, -s)"
+          }
+        },
+        {
+          "def": {
+            "eng": "other",
+            "deu": "andere(r, -s)"
+          },
+          "examples": [
+            {
+              "text": "أَحْمَدْ عَاوِزْ صَنْفْ تَانِي.",
+              "tr": {
+                "eng": "Ahmad wants another type."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taːni",
+      "pos_note": {
+        "eng": "ordinal"
+      },
+      "noun": {
+        "plural": "تَانْيِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.taani_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

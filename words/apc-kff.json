@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-kff",
+  "rasm": "كفف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَفَّف",
+      "pos": "verb",
+      "root": "ك ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap sb repeatedly",
+            "arb": "يَصْفَع بشكل مُتَكَرِّر"
+          },
+          "examples": [
+            {
+              "text": "أخوها الكبير كَفَّفها مسكينة قدام الناس بالشارع. وخذلك عهيك جرصة."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَفِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَفِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كفف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-mlk",
+  "rasm": "ملك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلِك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "king",
+            "arb": "مَلِك"
+          },
+          "examples": [
+            {
+              "text": "عيشها عيشة ملوك بس هي بتستاهلش هيك عيشة وهيك جوز"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مُلُوك"
+      }
+    },
+    {
+      "form": "مَلَك",
+      "pos": "verb",
+      "root": "م ل ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "possess; own; get married or engaged"
+          },
+          "examples": [
+            {
+              "text": "مش رح أجوِّز بنتي لواحد ما بيِمْلِك أي عقار"
+            },
+            {
+              "text": "اِمْلِك عالبنت بالأول بعدين اطلع وانزل معها براحتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْلِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْلِك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ملك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

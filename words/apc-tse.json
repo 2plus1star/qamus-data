@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-tse",
+  "rasm": "تسع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِسْع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "numeral"
+      },
+      "root": "ت س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "nine"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تَسَّع",
+      "pos": "verb",
+      "root": "ت س ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get away; vove away; get off",
+            "arb": "يبتعد"
+          },
+          "note": {
+            "eng": "وسَّع"
+          },
+          "examples": [
+            {
+              "text": "تَسِّع غاد تشوف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَسَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَسِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَسِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

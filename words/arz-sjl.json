@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-sjl",
+  "rasm": "سجل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَجِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to register; to record",
+            "deu": "anmelden; registrieren; einschreiben"
+          },
+          "examples": [
+            {
+              "text": "بِيْسَجِّلُو المَوَلِيدْ فِدَفْتَرْ الأُيُدَاتْ.",
+              "tr": {
+                "eng": "They record the births in the registry book."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to record; to register (sound)",
+            "deu": "aufnehmen (Ton)"
+          }
+        }
+      ],
+      "ipa": "saggil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَجِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَجِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saggil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

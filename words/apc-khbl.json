@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-khbl",
+  "rasm": "خبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "sleep; craziness",
+            "arb": "نوم؛ جنون"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَبَل",
+      "pos": "verb",
+      "root": "خ ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb sleep; drive sb crazy"
+          },
+          "note": {
+            "eng": "Disapproving"
+          },
+          "examples": [
+            {
+              "text": "خليني أخْبِل ولادي وبعدين باجي عندك نشرب فنجان قهوة ونخرِّف"
+            },
+            {
+              "text": "ضلتها تتدلع عليه لحد ما خَبْلتُه للزلمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

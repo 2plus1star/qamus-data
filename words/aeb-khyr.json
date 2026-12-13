@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "slug": "aeb-khyr",
+  "rasm": "خير",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَيِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prefer",
+            "deu": "bevorzugen",
+            "fra": "préférer"
+          }
+        }
+      ],
+      "ipa": "xajjir",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَيِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَيِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِيرْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "better; good",
+            "deu": "besser; gut",
+            "fra": "mieux; bon; bien"
+          }
+        }
+      ],
+      "ipa": "xiːr",
+      "root": "خ ي ر"
+    },
+    {
+      "form": "خِيرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "good deed",
+            "deu": "Wohltat",
+            "fra": "bienfait"
+          }
+        }
+      ],
+      "ipa": "xiːr",
+      "root": "خ ي ر"
+    },
+    {
+      "form": "خِيرْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "Oops!; What's that!",
+            "deu": "Nanu!; Was ist denn das!; Das ist ja noch schöner!"
+          }
+        }
+      ],
+      "ipa": "xiːr",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "خ ي ر"
+    },
+    {
+      "form": "خِيرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "affluence",
+            "deu": "Wohlstand; Reichtum; Überfluss",
+            "fra": "aisance; richesse"
+          }
+        },
+        {
+          "def": {
+            "eng": "riches",
+            "deu": "Reichtümer",
+            "fra": "richesses"
+          }
+        }
+      ],
+      "ipa": "xiːr",
+      "root": "خ ي ر",
+      "noun": {
+        "plural": "خِيرَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 174 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 506 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 733 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xayyir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

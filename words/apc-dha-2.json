@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-dha-2",
+  "rasm": "ضحى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضُحَى",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "proper noun"
+      },
+      "root": "ض ح ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "The Duha prayer is the voluntary Islamic prayer between the obligatory Islamic prayers of Fajr and Dhuhr. The time for the prayer begins when the sun has risen to the height of a spear, which is fifteen or twenty minutes after sunrise, until just before the sun passes its zenith."
+          },
+          "examples": [
+            {
+              "text": "صليت الضُحَى ولا بعدك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "ضَحَّى",
+      "pos": "verb",
+      "root": "ض ح ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "sacrifice; kill an animal in an Islamic way",
+            "arb": "يضَحِّي من أل شخص أو يضَحِّي بأضحية إِسلامسة"
+          },
+          "examples": [
+            {
+              "text": "ناوين يضَحِّوا هالعيد ولا زي كل مرة فش مصاري؟"
+            },
+            {
+              "text": "مرته كثير محترمة وياما ضَحَّت عشان بيتها وولادها بس هو مش وجه نعمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَحَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يضَحِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ضَحِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ضحى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

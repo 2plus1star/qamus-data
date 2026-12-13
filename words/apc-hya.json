@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-hya",
+  "rasm": "حيا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَيَا",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ي ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "bashfulness; modesty; pudency"
+          },
+          "examples": [
+            {
+              "text": "الحمدلله الحَيا عند بعض الناس معدوم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَيَّا",
+      "pos": "verb",
+      "root": "ح ي ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "greet",
+            "arb": "يحيِّي"
+          },
+          "examples": [
+            {
+              "text": "حَيّاني من برّاة منافسه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَيَّا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحيّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حيّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حيا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

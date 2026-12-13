@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-abna-frnsa-wtrkya",
+  "rasm": "أبناء فرنسا وتركيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أبناء فرنسا وتركيا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "(أبناء فرنسا) هذه الاسم سمي عليهم نتيجة الاستعمار الفرنسي هوا ليس كأي استعمار ، لانه استعمار مليئ بالاغتصابات القاصرات و الأمهات بعد قتل رجالهم ومن بعدها اغتصبو لهم نسائهم إلى أن ولدت دولة اسمها الجزائر و ماذا عن جتت القتلى !؟ جثت القتلى إلى يومنا هذا وهي في متحف فرنسا"
+          },
+          "examples": [
+            {
+              "text": "انا ابن جزائري ❎\nانا ابن فرنسي ☑️"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:أبناء فرنسا وتركيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

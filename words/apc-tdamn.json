@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tdamn",
+  "rasm": "تضامن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَضَامُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ض م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "solidarity",
+            "arb": "تَضامُن"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْضَامَن",
+      "pos": "verb",
+      "root": "ض م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "express solidarity with",
+            "arb": "يَتَضامَن"
+          },
+          "examples": [
+            {
+              "text": "فيصل تْضامَن معنا بشكل كبير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْضَامَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْضَامَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْضَامَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تضامن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

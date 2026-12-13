@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-zahr",
+  "rasm": "ظاهر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَاهِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to seem",
+            "deu": "scheinen",
+            "fra": "sembler"
+          }
+        }
+      ],
+      "ipa": "ðˤaːhir",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ظ ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَاهِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظَاهِرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظَاهِرْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "visible; apparent",
+            "deu": "sichtbar werdend; offensichtlich",
+            "fra": "visible; apparent"
+          }
+        }
+      ],
+      "ipa": "ðˤaːhir",
+      "pos_note": {
+        "eng": "active participle"
+      },
+      "root": "ظ ه ر",
+      "noun": {
+        "plural": "ظَاهْرِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhaahir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

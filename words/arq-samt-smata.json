@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-samt-smata",
+  "rasm": "صامط صماطة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صامط صماطة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عدة معاني :\n1- بمعنى أكل بدون طعم او ينقصه ملح\n2- بمعنى شخص ثقيل الظل . مرادف : بَاسَلْ\n3- بمعنى ممل .\nالصْمَاطَة: الملل و الضجر"
+          },
+          "examples": [
+            {
+              "text": "1- جَا الطَّاجِينْ صَامَطْ مافيه حتَّا بَنَّة : طبق الطاجين كان سيئا و بدون طعم .\n2- هاداك لبْناَدَمْ صَامَطْ : ذالك الشخص ثقيل الظل .\n3- لْيُومْا نْهَاْر صَامَطْ : هاذا اليوم ممل ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صامط صماطة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

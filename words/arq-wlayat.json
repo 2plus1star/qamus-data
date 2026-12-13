@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-wlayat",
+  "rasm": "ولايات",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ولايات",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الولايات و مفردها ولاية وهي المحافظة أو المقاطعة أو المدينة في الدولة."
+          },
+          "examples": [
+            {
+              "text": "في الجزائر العديد من الولايات أي المحافظات أو المقاطعات و لكل ولاية لهجتها و عاداتها الخاصة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ولايات",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

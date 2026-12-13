@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-ksf",
+  "rasm": "كسف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make ashamed; to shame; to embarrass",
+            "deu": "verlegen machen"
+          },
+          "examples": [
+            {
+              "text": "اِنْتَة دَيْمَنْ كِدَة كَسْفَانَة.",
+              "tr": {
+                "eng": "You always make us feel ashamed.",
+                "deu": "Du beschämst uns immer so."
+              }
+            },
+            {
+              "text": "أَلَّاهْ يِكْسِفَكْ!",
+              "tr": {
+                "eng": "You should be ashamed!",
+                "deu": "Schäm dich!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kasaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك س ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسِفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "كَاسِفْ",
+          "اسم المفعول": "مَكْسُوفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kasaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

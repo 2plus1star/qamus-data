@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arb-shdd-2",
+  "rasm": "شدد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَدَّدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to strengthen (s.th.); to intensify (s.th.); to make (s.th.) strong",
+            "deu": "stärken; verstärken"
+          }
+        },
+        {
+          "def": {
+            "eng": "to exert pressure (on sb./s.th.); to be strict (to s.b.)",
+            "deu": "Druck ausüben (auf j.n./etw.); streng sein (mit j.m.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to intensify",
+            "deu": "verstärken"
+          }
+        },
+        {
+          "def": {
+            "eng": "to double; to geminate",
+            "deu": "verdoppeln; geminieren"
+          }
+        }
+      ],
+      "ipa": "ʃaddada",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَدَّدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشَدِّدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.shaddada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

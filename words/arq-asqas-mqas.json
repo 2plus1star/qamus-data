@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-asqas-mqas",
+  "rasm": "اسقاس مقاس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اسقاس مقاس",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة امازيغية شاويةتعني العام الجديد\nيقولها الشاويين في يناير"
+          },
+          "examples": [
+            {
+              "text": "مثلا:\nمصطفى:اليوم1/01/2023\nعبد السلام:ايه اليوم اسقاس مقاس"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اسقاس مقاس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

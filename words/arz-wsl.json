@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "slug": "arz-wsl",
+  "rasm": "وصل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "receipt",
+            "deu": "Quittung"
+          }
+        }
+      ],
+      "ipa": "wasˤl",
+      "root": "و ص ل",
+      "noun": {
+        "plural": "وُصُلَاتْ"
+      }
+    },
+    {
+      "form": "وَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deliver"
+          }
+        },
+        {
+          "def": {
+            "eng": "to accompany; to take to",
+            "deu": "begleiten; hinbringen"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة سَابْ اِجَّمْعَة وَصَّلِتُو لِالبَوَّابَة.",
+              "tr": {
+                "eng": "When he left the university, she saw him to the gate."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to connect"
+          },
+          "examples": [
+            {
+              "text": "مِنْ أَهَمّ الاِنْجَزَاتْ اِلِّي تْحَأَّئِءَ فِفَتْرَة دِي هِيَّة حَفْرْ قَنَاهْ بِتْوَصَّلْ بَينْ البَحْرْ الأَحْمَرْ والنِّيلْ.",
+              "tr": {
+                "eng": "One of the most important achievements during this period was the digging of a canal connecting the Red Sea and the Nile."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَصَّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِصِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to arrive",
+            "deu": "ankommen"
+          },
+          "examples": [
+            {
+              "text": "تِوْصَلْ بِالسَّلَامَة!",
+              "tr": {
+                "eng": "Have a good trip! Godspeed!",
+                "deu": "Gute Reise!"
+              }
+            },
+            {
+              "text": "وِصِلْ حَوَالِي السَّاعَة سَبْعَة.",
+              "tr": {
+                "eng": "He arrived around seven o'clock."
+              }
+            },
+            {
+              "text": "اِلِّي حَصَلْ وَصَلْ.",
+              "tr": {
+                "eng": "Don’t cry over spilt milk!",
+                "deu": "Was passiert ist; ist passiert."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to reach"
+          },
+          "examples": [
+            {
+              "text": "الحَضَارَة المَصْرِيَّة الأَدِيمَة أَخْبَرْهَا وِصْلِتْنَة عَنْ طَرِيئْ نُصُوصْ مُوَسَّقَة مَكْتُوبَة عَالبَرْدِيَّاتْ وِحِطَانْ المَعَابِدْ.",
+              "tr": {
+                "eng": "The news of ancient Egyptian civilization has reached us through documented texts written on papyrus and temple walls."
+              }
+            },
+            {
+              "text": "الاِشْتِرَكِيَّة كَانِءَ نُفُهَا جَامِدْ أَوِي وِوِصْلِءَ لِالحُكْمْ بَعْدْ سَوْرَاتْ فِبَعْضْ بِلَادْ المَنْطِئَة.",
+              "tr": {
+                "eng": "Socialism had a very strong influence and came to power after revolutions in some countries in the region."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wisˤil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِصِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْصَلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاصِلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wasl_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

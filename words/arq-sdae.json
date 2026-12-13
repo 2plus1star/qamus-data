@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sdae",
+  "rasm": "صداع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صداع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هذه الكلمة صداع بسكون الصاد وفتح الدال للتعبير عن الضجر و المملل و أصلها كلمة صداع برفع الصاد و هو وجع الرأس، تقال أيضا صداعات على وزن ضربات وهي صيغة مبالغة و جمع"
+          },
+          "examples": [
+            {
+              "text": "في اللهجة الجزائرية تقول : صدعتوني بهدرتكم - نتوما صدعات - صدعونا هاد الناس - ما نبغيش اللي يصدعني - ما نحملش الصداع"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صداع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

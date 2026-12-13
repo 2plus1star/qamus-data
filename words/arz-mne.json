@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arz-mne",
+  "rasm": "منع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to forbid",
+            "deu": "verbieten; verboten"
+          },
+          "examples": [
+            {
+              "text": "التَّدْخِينْ مَمْنُوعْ دَخْلْ المَدْرَسَة.",
+              "tr": {
+                "eng": "Smoking is forbidden inside the school."
+              }
+            },
+            {
+              "text": "مَدَامْ اِنْتُو شَيْفِينْ اِنّ التَّدْخِينْ غَلَطْ، طَيِّبْ، مَتِمْنَعُو السَّجَايِرْ أَصْلَنْ.",
+              "tr": {
+                "eng": "Since you think smoking is wrong, why don't you ban cigarettes all together?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to keep off",
+            "deu": "abhalten"
+          }
+        }
+      ],
+      "ipa": "manaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ن ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْنَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَمْنُوعْ",
+          "اسم الفاعل": "مَانِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.manac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

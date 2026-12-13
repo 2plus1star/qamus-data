@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "arz-lqa",
+  "rasm": "لقى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَقَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to find",
+            "deu": "finden"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة رَوَّحْتْ البَيتْ لَئَيتْ كُلّ النَّاسْ دِي أُدَّامْ الأَهْوَة.",
+              "tr": {
+                "eng": "When I went home I found all these people in front of the café.."
+              }
+            },
+            {
+              "text": "كِتِيرْ مِنْ اِتْطَلَبَة مِشْ لَأْيِينْ سَكَنْ.",
+              "tr": {
+                "eng": "Many students can't find housing."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to find; to regard as"
+          },
+          "examples": [
+            {
+              "text": "فِالأَوِّلْ لَأَى صُعُوبَة فِتَعَلُّمْ الاللُغَة العَرَبِيَّة.",
+              "tr": {
+                "eng": "In the beginning, he found learning Arabi difficult."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "laʔa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَقَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْقَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.laqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

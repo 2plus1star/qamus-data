@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tata",
+  "rasm": "تأتأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَأْتَأ",
+      "pos": "verb",
+      "root": "ت ء ت ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "stutter",
+            "arb": "يُتأتِئ"
+          },
+          "examples": [
+            {
+              "text": "ابنها الصغير بصف سابع لساته بيتأتِئ كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَأْتَأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَأْتِئ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَأْتِئ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تأتأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

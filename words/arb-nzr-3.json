@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arb-nzr-3",
+  "rasm": "نظر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَظَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "looking; glancing; scrutinizing"
+          }
+        },
+        {
+          "def": {
+            "eng": "opinion; view"
+          }
+        }
+      ],
+      "ipa": "naðˤar",
+      "root": "ن ظ ر",
+      "noun": {
+        "plural": "أَنْظَارْ"
+      }
+    },
+    {
+      "form": "نَظَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to look (at); to see; to view; to regard; sehen",
+            "deu": "blicken (auf, zu)"
+          }
+        }
+      ],
+      "ipa": "naðˤara",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ظ ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَظَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْظُرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.nazar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

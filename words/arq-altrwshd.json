@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-altrwshd",
+  "rasm": "التروشد",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "التروشد",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "التروشد هي كلمة تصف التحايل و التثعلب وعدم إستخدام النية في العمل."
+          },
+          "examples": [
+            {
+              "text": "هذا الفتى يتروشد = هذا الفتى يتحايل، هذا الفتى قحبون"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:التروشد",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rde",
+  "rasm": "ردع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدَع",
+      "pos": "verb",
+      "root": "ر د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "deter",
+            "arb": "يَرْدَع"
+          },
+          "examples": [
+            {
+              "text": "أنت ولا شي بيِرْدَعَك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْدَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِرْدَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ردع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

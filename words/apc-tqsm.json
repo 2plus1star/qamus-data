@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tqsm",
+  "rasm": "تقسم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقَسَّم",
+      "pos": "verb",
+      "root": "ق س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be divided",
+            "arb": "يَنْقَسِم"
+          },
+          "examples": [
+            {
+              "text": "أبوي مارضي الورث يِتْقَسَّم لحد ما أخوي يخلص توجيهي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَسَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَسَّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَسَّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقسم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

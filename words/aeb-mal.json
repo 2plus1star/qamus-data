@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-mal",
+  "rasm": "مال",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fortune",
+            "deu": "Vermögen",
+            "fra": "fortune"
+          }
+        }
+      ],
+      "ipa": "maːl",
+      "root": "م و ل"
+    },
+    {
+      "form": "مَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to incline; to bend over; to stoop",
+            "deu": "neigen; sich neigen; sich zuneigen; sich vorneigen",
+            "fra": "pencher; se pencher; incliner; s’incliner"
+          }
+        }
+      ],
+      "ipa": "maːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ي ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمِيلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 38 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-aya",
+  "rasm": "آيا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "آيا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري للتعبير عن الإستغراب و التعجب . من اللغة التركية : aya (عجبًا!)\nملاحظة : لا يجب الخلط بين آيَا (عجبًا!) حيث تنطق الياء الممدودة بدون تشديد, و آيَّا صيغة النداء (تعال) حيث تنطق الياء الممدودة بالشدّة و يتم تصريف الكلمة مع ضمائر المخاطب :\nانتَ = آيَّا , أنتِ = آيَّايْ , أنتم/أنتن = آيَّاوْ ."
+          },
+          "examples": [
+            {
+              "text": "A : يقولون انهم سوف يخفّضون رواتبنا .\nB : عجبا !! لم تمر مدة طويلة منذ اخر مرة خفّضوها ! .\nA : قَالَكْ رَاحْ يْنَقْصُولْنَا فَالخُلْصَة .\nB : آيَا !! يَاكْ غِيرْ كِيمَا دَارُوهَا ! ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:آيا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

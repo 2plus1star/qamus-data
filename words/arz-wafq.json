@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-wafq",
+  "rasm": "وافق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَافِقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to agree",
+            "deu": "zustimmen; einverstanden sein"
+          }
+        }
+      ],
+      "ipa": "waːfiʔ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "و ف ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَافِقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَافِقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.waafi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

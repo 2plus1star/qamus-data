@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-sadf-2",
+  "rasm": "صادف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَادَفَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to meet (s.b.) accidentally",
+            "deu": "(zufällig) treffen (j.n.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to concur (with s.th.); to fall (on a given date)",
+            "deu": "zusammenfallen (mit etw.); fallen (auf etw.)"
+          }
+        }
+      ],
+      "ipa": "sˤaːdafa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ص د ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَادَفَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصَادِفُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saadafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-shhr-2",
+  "rasm": "شهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَهَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "month",
+            "arb": "شَهْر"
+          },
+          "examples": [
+            {
+              "text": "لسة ماخلصنا شَهَر وصاير مخلص التنك تبع المي"
+            },
+            {
+              "text": "قعدت عنا ثلاث شْهُور خلاص بكفيها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "شْهُور"
+      }
+    },
+    {
+      "form": "شَهَر",
+      "pos": "verb",
+      "root": "ش ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb famous; popularize",
+            "arb": "يجعل شخص أو شيء مشهور"
+          },
+          "examples": [
+            {
+              "text": "والله وشَهَروه لهالبندوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَهَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْهِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْهِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَهَّر",
+      "pos": "verb",
+      "root": "ش ه ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "defame; slander",
+            "arb": "يسيء سمعة شخص؛ يُشَهِّر به"
+          },
+          "examples": [
+            {
+              "text": "أخوي مش قصده يشَهِّر فيها بس هي الله يستر علينا وعليها ممشاها بطّال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَهَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَهِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَهِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شهر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

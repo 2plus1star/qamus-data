@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "aeb-khdm",
+  "rasm": "خدم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَدِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to employ sb.; to hire sb.",
+            "deu": "j-n beschäftigen; j-n einstellen",
+            "fra": "employer qn.; embaucher qn."
+          }
+        },
+        {
+          "def": {
+            "eng": "to make sth. work/function",
+            "deu": "etw. zum Funktionieren bringen",
+            "fra": "faire fonctionner/marcher qc."
+          }
+        }
+      ],
+      "ipa": "xaddim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَدِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخَدِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْدِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to work",
+            "deu": "arbeiten",
+            "fra": "travailler"
+          }
+        },
+        {
+          "def": {
+            "eng": "to serve",
+            "deu": "dienen",
+            "fra": "servir"
+          }
+        }
+      ],
+      "ipa": "xdim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْدِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْدِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 6, p. 57, p. 65sq., p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xaddim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

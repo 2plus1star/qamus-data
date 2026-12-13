@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-ksb",
+  "rasm": "كسب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِسِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "exploitation"
+          },
+          "examples": [
+            {
+              "text": "خلاص بكفيك أربعة ولا الشغلة كِسِب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كِسِب",
+      "pos": "verb",
+      "root": "ك س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "earn; gain; acquire",
+            "arb": "يَكْسَب"
+          },
+          "examples": [
+            {
+              "text": "كْسِبِت خبرة بشغلي بالوكالة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كِسِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْسَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْسَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَسَّب",
+      "pos": "verb",
+      "root": "ك س ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb gain, earn or acquire (causative)"
+          },
+          "examples": [
+            {
+              "text": "بدي أكسْبَك أنا عفكرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَسِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَسِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كسب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ntq",
+  "rasm": "نتق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتَق",
+      "pos": "verb",
+      "root": "ن ت ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "vomit",
+            "arb": "يَتَقَيَّأ"
+          },
+          "examples": [
+            {
+              "text": "اِنْتُق عادي عشان ترتاح"
+            },
+            {
+              "text": "الله يقرفه واحنا بالحفلة نتق على طاولة الاكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نتق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-astghrb",
+  "rasm": "استغرب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَغْرَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be astonished; to be amazed"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَغْرَبْتْ أَوِي لَمَّة شُفْتُو أُدَّامِي.",
+              "tr": {
+                "eng": "I was quite startled when I saw him in front of me."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaɣrˤab",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَغْرَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَغْرِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istagrab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

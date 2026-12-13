@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-kds",
+  "rasm": "كدس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَدِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pile up",
+            "deu": "anhäufen; stapeln",
+            "fra": "entasser"
+          }
+        }
+      ],
+      "ipa": "kaddis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك د س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَدِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَدِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كُدْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heap; pile",
+            "deu": "Haufen; Stapel",
+            "fra": "tas"
+          }
+        }
+      ],
+      "ipa": "kuds",
+      "root": "ك د س",
+      "noun": {
+        "plural": "كْدَاسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kaddis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

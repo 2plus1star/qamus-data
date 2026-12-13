@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-rsh",
+  "rasm": "رش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَشّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sprinkle; to spray",
+            "deu": "anspritzen; ansprühen"
+          },
+          "examples": [
+            {
+              "text": "يَبُويَة عَلَة النَّاسْ هِنَاكْ. زَحْمَة أَوِي. تِرُشّ المَلْحْ مَيِنْزِلْشْ.",
+              "tr": {
+                "eng": "My God, all these people there. It is really crowded. No room to swing a cat.",
+                "deu": "Mein Gott, so viele Menschen dort. Es ist eine Gedränge. Wie die Sardinen in der Dose."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rˤaʃʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ش ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَشّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرُشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rashsh_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

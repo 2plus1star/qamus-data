@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "apc-kmsh",
+  "rasm": "كمش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَمَش",
+      "pos": "verb",
+      "root": "ك م ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "take a handful of sth; catch sb; arrest sb; shrink"
+          },
+          "examples": [
+            {
+              "text": "هذا النوع من القما بيِكْمِش مع الغسيل"
+            },
+            {
+              "text": "هو خايف انه الشرطة يُكْمُشوه"
+            },
+            {
+              "text": "اِكْمِش منيح تضلكاش تنقي هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَمَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْمِش، يُكْمُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْمِش، اُكْمُش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كمش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

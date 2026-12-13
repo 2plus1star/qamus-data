@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-hdf-2",
+  "rasm": "حدف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَدَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cast; to toss"
+          }
+        },
+        {
+          "def": {
+            "eng": "to delete"
+          },
+          "examples": [
+            {
+              "text": "بِالشَّكْلْ دَى هَتِئْدَرْ تِحْزِفْ كُلّ البَرَامِجْ اِلِّي مَوْجُودَة عَنْدَكْ عَلَة جِهَازْ الكُمْبِيُوتَرْ مِنْ جُزُرْهَة.",
+              "tr": {
+                "eng": "Like this, you will be able to delete all the programmes which are on your computer completely."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħadaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَدَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْدِفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْدُوفْ",
+          "اسم الفاعل": "حَادِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hadaf_003",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

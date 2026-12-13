@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-krfs",
+  "rasm": "كرفص",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كرفص",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كرْفص وكرْفس تعني طوَى وغالبا ماتعني الطي العشوائي والمكرفص المطوي المعوج والتكرفيس الطي والاعوجاج.\nتأثيل :\nلعلها لغة قديمة في قرفص (قفص) أو كرفس من كفس."
+          },
+          "examples": [
+            {
+              "text": "كَرْفَصْت الورقة !"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كرفص",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

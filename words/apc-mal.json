@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-mal",
+  "rasm": "مال",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَال",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "money; wealth"
+          },
+          "note": {
+            "eng": "Non-count"
+          },
+          "examples": [
+            {
+              "text": "هاي أمْوال دولة والله لتُسأل عنها يوم القيامة"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "money; wealth (type)"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَمْوَال"
+      }
+    },
+    {
+      "form": "مَال",
+      "pos": "verb",
+      "root": "م ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "incline; bend"
+          },
+          "examples": [
+            {
+              "text": "دير بالك مالَت الصيينية هسه بتوقع الصحون عليك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَال",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمِيل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مِيل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مال",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

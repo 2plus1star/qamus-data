@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-astqbl",
+  "rasm": "استقبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَقْبَل",
+      "pos": "verb",
+      "root": "ق ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "receive",
+            "arb": "يَسْتَقْبِل"
+          },
+          "examples": [
+            {
+              "text": "مارضيش يِسْتَقْبِلني بداره قال شو؟ عنده عمال والكذاب ما طاحوا العمال داره من أكثر من شهر"
+            },
+            {
+              "text": "اِسْتَقْبِل الرسالة من البريد أنت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَقْبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَقْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَقْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استقبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aetrd",
+  "rasm": "اعترض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَرَض",
+      "pos": "verb",
+      "root": "ع ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "oppose; reject",
+            "arb": "يَعْتِرِض"
+          },
+          "examples": [
+            {
+              "text": "اذا مش عاجبك اِعْتِرِض هذا حقك بالأخير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَرَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِرِض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتِرِض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اعترض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

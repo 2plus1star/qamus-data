@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-tfr",
+  "rasm": "طفر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَفَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "pennilessness; bankrupcy"
+          },
+          "examples": [
+            {
+              "text": "الله يرحم أيام الطَّفَر والبهدلة!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "طِفِر",
+      "pos": "verb",
+      "root": "ط ف ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "get tired; be tired; be fed up; be sick of sth",
+            "arb": "يتعب؛ يمل؛ يضجر"
+          },
+          "examples": [
+            {
+              "text": "أنا طْفِرِت منكم حرام عليكم سيبوني بحالي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِفِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْفِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِطْفِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طفر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

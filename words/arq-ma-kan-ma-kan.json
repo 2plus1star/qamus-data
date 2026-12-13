@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ma-kan-ma-kan",
+  "rasm": "ما كان ما كان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ما كان ما كان",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تأتي بعدة معان, منها :\n- ليس ذلك بالشيء الذي يستحق.\n- ليس بتلك الجودة, ليست ذات قيمة, ليست في المستوى\n- ليس كما كنت أتصور (بشكل سلبي).\n- ليس بالشيء الصعب.\nمرادف : مَاشِي حَاجَة, مَاهْنَاشْ ."
+          },
+          "examples": [
+            {
+              "text": "خَدْمَة مَا كَانْ مَا كَانْ = عمل غير متقن.\nالدْرَاهَمْ كَايَنْ وَ العَقْلِيَة مَا كَانْ مَا كَانْ = غني لكنه تافه ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ما كان ما كان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

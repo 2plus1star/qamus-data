@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-lme",
+  "rasm": "لمع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shine; to let shine; to make shiny",
+            "deu": "leuchten; glitzern; glänzen; leuchten lassen; glitzern lassen; glänzen lassen; glänzend machen",
+            "fra": "briller; luire; faire briller; rendre luisant"
+          }
+        }
+      ],
+      "ipa": "lammaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَمَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لْمَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shine; to glitter; to gleam",
+            "deu": "scheinen; glänzen; leuchten",
+            "fra": "briller; scintiller; luire"
+          }
+        }
+      ],
+      "ipa": "lmaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْمَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَلْمَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lammac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

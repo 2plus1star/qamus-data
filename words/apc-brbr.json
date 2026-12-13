@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-brbr",
+  "rasm": "بربر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَرْبَر",
+      "pos": "verb",
+      "root": "ب ر ب ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "talk gibberish; talk",
+            "arb": "يتكلم كلام غير مفهوم؛ يتكلم"
+          },
+          "examples": [
+            {
+              "text": "دخل الجندي عالدار وبربر شي مافهماهوش"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَرْبَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَرْبِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَرْبِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بربر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-sagh",
+  "rasm": "صاغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَاغ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "safe; complete"
+          }
+        }
+      ]
+    },
+    {
+      "form": "صَاغ",
+      "pos": "verb",
+      "root": "ص ي غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "phrase",
+            "arb": "يَصِيغ"
+          },
+          "examples": [
+            {
+              "text": "أنت احفظها وصِيغها بطريقتك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَاغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصِيغ، يصُوغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صِيَغ، صُوغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صاغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

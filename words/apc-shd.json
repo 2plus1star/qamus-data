@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-shd",
+  "rasm": "شد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "pulling; tightening",
+            "arb": "شَد؛ سَحْب؛ تضَييق"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَدّ",
+      "pos": "verb",
+      "root": "ش د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "pull; tighten; toughen sb; be strict and very serious to teach sb sth",
+            "arb": "يَشِد؛ يسحب؛ يُضَيِّق"
+          },
+          "examples": [
+            {
+              "text": "شِدّ الحزام منيح بلاش ما يسحل البنطلون"
+            },
+            {
+              "text": "الحق على إمك ما شَدّّت عليكِ بموضوع الترتيب والنظافة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tghnant",
+  "rasm": "تغنانت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تغنانت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : المشاحنة و العناد, الإصرار على الرأي رغم وضوح الخطأ.\nالفعل : يْغَانَنْ = يشاحن, يتشبّث برأيه و يغلق رأسه و لا يدع أي مجال للنقاش.\nو المْغَانَّة هي نفسها تَغْنَانْتْ.\nالكلمة أصلها أمازيغي : ⵜⴰⴴⵏⴰⵏⵜ (تَاغْنَانْتْ) بنفس المعنى : عناد.\nمرادفات أخرى بالجزائرية :\nمْشَانْنَة و الفعل : يْشَانَنْ,\nمْغَالْبَة و الفعل : يْغَالَبْ,\nزْكَارَة و الفعل : يْزَكَّرْ,\nتْمَنْكِيرْ و الفعل : يَتْمَنْكَرْ."
+          },
+          "examples": [
+            {
+              "text": "رَاكْ غَالَطْ أَسْتَعْرَفْ وْ بَرْكَاكْ مَالتَغْنَانْتْ = أنت مخطئ إعترف و توقف عن العناد."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تغنانت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tawsa",
+  "rasm": "تاوسة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تاوسة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالدارجة الجزائرية تعني : مبلغ من المال يُقدَّم كهدية و تهنئة في الأفراح و المناسبات كالأعراس و حفلات الخطوبة و الختان او النجاح الدراسي.\nالفعل يْتَوَّسْ بالدارجة الجزائرية يعني يقدّم التَّاوْسَة."
+          },
+          "examples": [
+            {
+              "text": "A : رَانِي مَعْرُوضْ لْعُرْسْ صَاحْبِي, شْحَالْ نْمَدّْ التَّاوْسَة ؟\nB : ايلَا صَاحْبَكْ الرُّوحْ بَالرُّوحْ تَوّْسْلُو مَلْيُون.\nA : أنا مدعُوّ لزفاف صديق, كم المبلغ الذي أقدمه له ؟\nB : اذا كان صديقك المقرّب قدم له عشرة آلاف دينار جزائري (مليون سنتيم)."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تاوسة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

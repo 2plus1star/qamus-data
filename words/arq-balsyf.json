@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-balsyf",
+  "rasm": "بالسيف",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالسيف",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و تعني: اجباريا , غصبا و رغما عنك .\nعبارة جزائرية من اصل عربي (ب = حرف جر و السيف هو اداة قتال قديمة)\nانتشرت هته العبارة بسبب استعمال السيف قديما (كناية عن الحرب) لحمل الاخرين على فعل الاشياء التي لا يرغبون بها و اجبارهم على الطاعة ."
+          },
+          "examples": [
+            {
+              "text": "تَخْدَمْ بَالسِّيفْ عْلِيكْ = تعمل غصبا عنك .\nنَبْغِيهَا بَالسِّيفْ عْلِيَا = أحبها رغما عن نفسي (خارج ارادتي) .\nالصْمَاطَة نْتَاعْ بَالسِّيفْ = الإلحاح المتكرر لإجبار الشخص على التنازل ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالسيف",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

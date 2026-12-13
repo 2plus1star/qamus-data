@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tymn",
+  "rasm": "تيمن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْيَمَّن",
+      "pos": "verb",
+      "root": "ي م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "emulate sb as a good omen",
+            "arb": "يُقَلِّد شيء ظناً من أنه فأل خير"
+          },
+          "examples": [
+            {
+              "text": "طبعاً تْيَمَّنت بأخوي وسميت بنتي البكر فاطمة عاسم إِمي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْيَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْيَمَّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْيَمَّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تيمن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dbh",
+  "rasm": "ضبح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضبح",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الضبيح والتضباح بمعنى الصياح والضبحة الصيحة.\nكما تستعمل مجازا (لعله حديث) كبديل لِ التبراح بمعنى أنه يُسمِّع بالشيء أو يظهرمحاسنه ويجلب العين بذلك.\nمن المرادفات : العياط، التبراح."
+          },
+          "examples": [
+            {
+              "text": "- وعلاه راك تضبّح صباح ربي! (على ايه أراك تضبح باكر الصبح) = لماذا تصرّخ باكر الصبح.\n- برْكَ ما تضبّح، الليل! = توقف عن الصراخ فالوقت ليل.\n- سمعتو يضبّح = سمعته يصيح."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ضبح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

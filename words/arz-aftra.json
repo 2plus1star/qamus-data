@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-aftra",
+  "rasm": "افترى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِفْتَرَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to slander"
+          },
+          "examples": [
+            {
+              "text": "وَلَّى، دَولْ نَاسْ نَمَرْدَة بْيِفْتِرُو عَالحُكُومَة.",
+              "tr": {
+                "eng": "Indeed, they are ungrateful people slandering the government."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iftara",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِفْتَرَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتِرِى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِفْتِرِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.iftara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

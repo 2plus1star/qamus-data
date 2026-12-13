@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-lbt",
+  "rasm": "لبط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِبِط",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "dim-witted; slow-witted"
+          },
+          "examples": [
+            {
+              "text": "بدي أحكيلك شي بس تزعلش مني. أنت لِبِط عفكرة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَبَط",
+      "pos": "verb",
+      "root": "ل ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit sb; kick sb",
+            "arb": "يَضْرِب؛ يَرْفُس"
+          },
+          "examples": [
+            {
+              "text": "لَبَطته البقرة لَبْطَة قوية صار معاه دسك المسكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُلْبُط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُلْبُط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَبَّط",
+      "pos": "verb",
+      "root": "ل ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "be sticky; become sticky or clotted"
+          },
+          "examples": [
+            {
+              "text": "ديري بالك إِيديك ما يلَبطين من العسل"
+            },
+            {
+              "text": "إِجري لَبَّطن من اللبصة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَبِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَبِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لبط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

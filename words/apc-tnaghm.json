@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-tnaghm",
+  "rasm": "تناغم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَنَاغُم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "harmony",
+            "arb": "تَناغُم"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْنَاغَم",
+      "pos": "verb",
+      "root": "ن غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be harmonious with sth; go in-line with sth",
+            "arb": "يَتَناغَم"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْنَاغَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْنَاغَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْنَاغَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تناغم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

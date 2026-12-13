@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-jyr",
+  "rasm": "جير",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِير",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "lime",
+            "arb": "جير"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَيَّر",
+      "pos": "verb",
+      "root": "ج ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "endorse (check)"
+          },
+          "examples": [
+            {
+              "text": "بكرة بتروح عند الموَّظف اللي اسمه جرير رح يساعدك تجَيِّر هالشيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَيَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَيِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَيِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جير",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

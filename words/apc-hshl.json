@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "apc-hshl",
+  "rasm": "هشل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَشِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ش ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of packing one's perosanl belongings and leaving"
+          }
+        }
+      ]
+    },
+    {
+      "form": "هَشَل",
+      "pos": "verb",
+      "root": "ه ش ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pack one's perosanl belongings and leave"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَشَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْشَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْشَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هشل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

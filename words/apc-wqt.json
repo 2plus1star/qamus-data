@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-wqt",
+  "rasm": "وقت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَقِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ق ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "time",
+            "arb": "وَقْت"
+          },
+          "examples": [
+            {
+              "text": "أوقاتنا كلها كان طوش فش ذكرى عليها العين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوقَات"
+      }
+    },
+    {
+      "form": "وَقَّت",
+      "pos": "verb",
+      "root": "و ق ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "time sth; schedule a time for sth"
+          },
+          "examples": [
+            {
+              "text": "يعتي أنت وَقَّتتها هلا حبكت معك تعملها؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَقَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَقِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَقِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وقت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

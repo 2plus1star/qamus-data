@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-beq",
+  "rasm": "بعق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَعَق",
+      "pos": "verb",
+      "root": "ب ع ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "yell; shout; cry loudly",
+            "arb": "يصرُخ؛ يبكي بصوت مرتفع"
+          },
+          "examples": [
+            {
+              "text": "أول ما الدكتور حط إِيده عليها بَعَقَت بهالصوت ولا حدا عرف يسكتها. كثير نكدة بنتي طالعة لعمّاتها."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَعَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْعَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْعَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بعق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

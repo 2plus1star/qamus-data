@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "aeb-sr",
+  "rasm": "صر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "ein Bündel schnüren"
+          }
+        }
+      ],
+      "ipa": "sˤarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصُرّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صَرّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "großes Wäsche-; Kleiderbündel"
+          }
+        }
+      ],
+      "ipa": "sˤarˤrˤ",
+      "root": "ص ر ر"
+    },
+    {
+      "form": "صَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to delight",
+            "deu": "erfreuen",
+            "fra": "faire plaisir"
+          }
+        }
+      ],
+      "ipa": "sˤarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْصُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 352 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 500 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

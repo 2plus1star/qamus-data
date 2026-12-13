@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-radd",
+  "rasm": "رادد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَادَد",
+      "pos": "verb",
+      "root": "ر د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "respond to criticism and advice in a mean way"
+          },
+          "examples": [
+            {
+              "text": "بنصحه عشان الدخان والسهر صار يرادِد فيني بكل وقاحة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَادَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَادِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَادِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رادد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

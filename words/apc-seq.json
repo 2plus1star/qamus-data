@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-seq",
+  "rasm": "صعق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَعَق",
+      "pos": "verb",
+      "root": "ص ع ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "give sb a shock; hit sb with a thunderbolt"
+          },
+          "examples": [
+            {
+              "text": "بلاش ما يِصْعَقك الرعد اللي بره فوت بسرعة"
+            },
+            {
+              "text": "اِصْعَقه بالخبر الأزفت. عمتي جاية عنا الأسيوع الجاي مع زرِّيعتها وحكت رح يقعدوا شهر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَعَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْعَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْعَق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صعق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

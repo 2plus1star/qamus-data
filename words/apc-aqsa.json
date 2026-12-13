@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-aqsa",
+  "rasm": "أقصى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَقْصَى",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "comparative"
+      },
+      "root": "ق ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "more; most; maximum"
+          },
+          "examples": [
+            {
+              "text": "وصلت لأَقْصَى درجات الارتياح معهم الحمدلله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَقْصَى",
+      "pos": "verb",
+      "root": "ق ص ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "remove sb to a far place"
+          },
+          "examples": [
+            {
+              "text": "طلب الحاكم إِنهم يِقْصوه لبلاد بعيدة عشان يرتاحوا من شره"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَقْصَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْصِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أقصى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

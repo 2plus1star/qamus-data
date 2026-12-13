@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-lhs",
+  "rasm": "لحس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَحَس",
+      "pos": "verb",
+      "root": "ل ح س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lick",
+            "arb": "يَلْعَق"
+          },
+          "examples": [
+            {
+              "text": "كيف لَحَس الكيكة الله يقرفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْحَس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْحَس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَحَّس",
+      "pos": "verb",
+      "root": "ل ح س",
+      "senses": [
+        {
+          "def": {
+            "eng": "lick repeatedly",
+            "arb": "يَلْعَق بشكل متكرر"
+          },
+          "examples": [
+            {
+              "text": "ضله يلَحِّس بالتفاحة لحد ما همطت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَحِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَحِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لحس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

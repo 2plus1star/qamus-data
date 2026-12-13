@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "arz-akl",
+  "rasm": "اكل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَكِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to feed",
+            "deu": "füttern"
+          },
+          "examples": [
+            {
+              "text": "بِيِشْأَة عَشَانْ يِوَكِّلْ العِيَّالْ.",
+              "tr": {
+                "eng": "He toils to feed the children.",
+                "deu": "Er müht sich ab; die Kinder zu ernähren."
+              }
+            },
+            {
+              "text": "اِنَّهَرْدَة بِيْوَكِّلُو الحَيَوَنَاتْ بَدْرِي.",
+              "tr": {
+                "eng": "Today they feed the animals early.",
+                "deu": "Heute füttern sie die Tiere früh."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔakkil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَكِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِأَكِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَكْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "food",
+            "deu": "Essen"
+          },
+          "examples": [
+            {
+              "text": "النَّاسْ بِيِعْمِلُو كُلّ أَنْوَاعْ الأَكْلْ فِالأَعْيَادْ.",
+              "tr": {
+                "eng": "People make all kinds of food in the feasts."
+              }
+            },
+            {
+              "text": "مَعَنْدُهُمْشْ أَكْلْ كْفَايَة.",
+              "tr": {
+                "eng": "They don't have enough food."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔakl",
+      "root": "ء ك ل"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.akkil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

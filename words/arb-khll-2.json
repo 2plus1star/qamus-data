@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arb-khll-2",
+  "rasm": "خلل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pickle in vinegar; to preserve; to marinate",
+            "deu": "in Essig einlegen; präservieren; marinieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pick"
+          }
+        },
+        {
+          "def": {
+            "eng": "to part; to comb",
+            "deu": "scheiteln; kämmen"
+          }
+        }
+      ],
+      "ipa": "xallala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخَلِّلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sid_10098",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

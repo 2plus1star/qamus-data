@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-qsa",
+  "rasm": "قصة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut; haircut",
+            "deu": "Schnitt"
+          }
+        }
+      ],
+      "ipa": "ʔasˤsˤa",
+      "root": "ق ص ص",
+      "noun": {
+        "plural": "قَصَّاتْ"
+      }
+    },
+    {
+      "form": "قِصَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "story; tale",
+            "deu": "Geschichte; Erzählung"
+          },
+          "examples": [
+            {
+              "text": "الإِصَّة فَكَّرِتْهَة بِلِّي حَصَلْ هِنَاكْ.",
+              "tr": {
+                "eng": "The story reminded her of what happened there."
+              }
+            },
+            {
+              "text": "فِمُعْظَمْ فِدْيُهَاتِي بَحِبّ اِنّ السَّرْدْ يِكُونْ فِيهْ خَطّ دِرَامِي كَئِنِّنَة نِحْكِي إِصَّة.",
+              "tr": {
+                "eng": "In most of my videos, I like the narration to have a dramatic line as if we are telling a story."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔisˤsˤa",
+      "noun": {
+        "plural": "قِصَصْ"
+      }
+    },
+    {
+      "form": "قُصَّة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hair cut over the forehead in bangs; fringe",
+            "deu": "Stirnhaar; Stirnfransen"
+          },
+          "examples": [
+            {
+              "text": "قَصِّتْلِي الأُصَّة.",
+              "tr": {
+                "eng": "She cut my fringes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔusˤsˤa",
+      "root": "ق ص ص",
+      "noun": {
+        "plural": "قُصَصْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qassa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

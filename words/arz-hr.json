@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "slug": "arz-hr",
+  "rasm": "حر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "heat",
+            "deu": "Hitze"
+          },
+          "examples": [
+            {
+              "text": "الدِّنْيَة حَرّ أَوِي اِنَّهَرْدَة.",
+              "tr": {
+                "eng": "It’s very hot today."
+              }
+            },
+            {
+              "text": "اِفْتَحْ التَّكْيِيفْ عَشَانْ الدِّنْيَة حَرّ.",
+              "tr": {
+                "eng": "Turn the air conditioner on because it is hot.",
+                "deu": "Schalte die Klimaanlage ein, weil es heiß ist."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħarˤrˤ",
+      "root": "ح ر ر"
+    },
+    {
+      "form": "حُرّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "free; independent",
+            "deu": "frei; unabhängig"
+          }
+        }
+      ],
+      "ipa": "ħurr",
+      "root": "ح ر ر",
+      "noun": {
+        "plural": "اَحْرَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.harr_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-ejb",
+  "rasm": "عجب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَجَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to please; to be appealing",
+            "deu": "gefallen; jem. gefallen"
+          },
+          "examples": [
+            {
+              "text": "الشَّنْطَة دِي عَجَبِتْنِي أَوِي.",
+              "tr": {
+                "eng": "I liked this bag very much."
+              }
+            },
+            {
+              "text": "مَصْرْ عَجَبِتْنِي كِتِيرْ.",
+              "tr": {
+                "eng": "I liked Cairo a lot."
+              }
+            },
+            {
+              "text": "مَعَجَبْهُمْشْ اِلِّي كَانْ مَكْتُوبْ فِجُّرْنَانْ.",
+              "tr": {
+                "eng": "They do not like what was written in the newspaper."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕagab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ج ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَجَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْجِبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "عَاجِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cagab_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

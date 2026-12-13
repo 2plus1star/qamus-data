@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "slug": "arz-fth",
+  "rasm": "فتح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open",
+            "deu": "öffnen"
+          },
+          "examples": [
+            {
+              "text": "اِفْتَحْ الشِّبَّاكْ!",
+              "tr": {
+                "eng": "Open the window!",
+                "deu": "Mach das Fenster auf!"
+              }
+            },
+            {
+              "text": "سَابْ البَابْ مَفْتُوحْ.",
+              "tr": {
+                "eng": "He left the door open."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to turn on",
+            "deu": "einschalten"
+          },
+          "examples": [
+            {
+              "text": "اِفْتَحْ التَّكْيِيفْ عَشَانْ الدِّنْيَة حَرّ.",
+              "tr": {
+                "eng": "Turn the air conditioner on because it is hot.",
+                "deu": "Schalte die Klimaanlage ein, weil es heiß ist."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fataħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ت ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتَحْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَتْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "conquest",
+            "deu": "Eroberung"
+          }
+        }
+      ],
+      "ipa": "fatħ",
+      "root": "ف ت ح",
+      "noun": {
+        "plural": "فُتُوحْ"
+      }
+    },
+    {
+      "form": "فَتَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open wide"
+          }
+        }
+      ],
+      "ipa": "fattaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَتَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fatah_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-khbr",
+  "rasm": "خبر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "something new; (an item of) news",
+            "deu": "Neuigkeit; Nachricht"
+          },
+          "examples": [
+            {
+              "text": "أَخْبَارَكْ إَيهْ؟",
+              "tr": {
+                "eng": "How are you?",
+                "deu": "Wie geht es dir?"
+              }
+            },
+            {
+              "text": "الخَبَرْ إَيهْ؟",
+              "tr": {
+                "eng": "What’s the matter?",
+                "deu": "Was ist los?"
+              }
+            },
+            {
+              "text": "لَمَّة تْشُوفُو، اِدِّينِي خَبَرْ!",
+              "tr": {
+                "eng": "When you see him, let me know!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "knowledge"
+          },
+          "examples": [
+            {
+              "text": "اِحْنَة بَأَا أَخْبَرْنَا إَيهْ فِي المَوْضُوعْ دَا؟",
+              "tr": {
+                "eng": "Then, what do we know about this?"
+              }
+            },
+            {
+              "text": "الحَضَارَة المَصْرِيَّة الأَدِيمَة أَخْبَرْهَا وِصْلِتْنَة عَنْ طَرِيئْ نُصُوصْ مُوَسَّقَة مَكْتُوبَة عَالبَرْدِيَّاتْ وِحِطَانْ المَعَابِدْ.",
+              "tr": {
+                "eng": "The news of ancient Egyptian civilization has reached us through documented texts written on papyrus and temple walls."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xabarˤ",
+      "root": "خ ب ر",
+      "noun": {
+        "plural": "اَخْبَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xabar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-ghyr-2",
+  "rasm": "غير",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَيَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to change (s-th)",
+            "deu": "ändern; umsteigen (Bus; Zug usw.)",
+            "spa": "cambiar"
+          }
+        }
+      ],
+      "ipa": "ɣajjar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "غ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَيَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَيِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَيرْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "another",
+            "deu": "ein anderer/s; eine andere",
+            "spa": "otro/a"
+          }
+        }
+      ],
+      "ipa": "ɣeːr",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "غ ي ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000205",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

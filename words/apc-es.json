@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-es",
+  "rasm": "عس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَسّ",
+      "pos": "verb",
+      "root": "ع س س",
+      "senses": [
+        {
+          "def": {
+            "eng": "grope your way along; grope your way across; spread; fan out",
+            "arb": "يتَحسَّس بيديه"
+          },
+          "examples": [
+            {
+              "text": "كانت الدنيا معتمة كحل وما كنت شايفة مليح فحاولت أعِسّ شوي ويادوب وصلت للضو"
+            },
+            {
+              "text": "يللا عِسُّوا بكل مكا! ترجعوش إِلا وانتو معكم أخبار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَسّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِسّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِسّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

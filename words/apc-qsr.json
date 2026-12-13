@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-qsr",
+  "rasm": "قصر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قُصُر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "shortness",
+            "arb": "قُصْر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَصَّر",
+      "pos": "verb",
+      "root": "ق ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "shorten; neglect to do sth"
+          },
+          "examples": [
+            {
+              "text": "اذا بدك أي شي احكي لخالد والله ما بيقَصِّر"
+            },
+            {
+              "text": "قَصره أكثر من هيك ولا بصير يشحوط عالأرض، بصير؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَصِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَصِّر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِصِر",
+      "pos": "verb",
+      "root": "ق ص ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "become short",
+            "arb": "يَقْصَر"
+          },
+          "examples": [
+            {
+              "text": "بديش الثوب يِقْصَر أكثر من هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِصِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِقْصَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-astmd",
+  "rasm": "استمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَمَدّ",
+      "pos": "verb",
+      "root": "م د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "derive from; draw upon"
+          },
+          "examples": [
+            {
+              "text": "احنا يا أستاذ بْنِسْتَمِد منَّك قوتنا وأملنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَمَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَمِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَمِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استمد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

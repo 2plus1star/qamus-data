@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-qsb",
+  "rasm": "قصب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "an edible piece of sugar cane"
+          }
+        }
+      ]
+    },
+    {
+      "form": "قَصَّب",
+      "pos": "verb",
+      "root": "ق ص ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "skim top-soil off (land) with the tool \"q a s s aa b i y y e\""
+          },
+          "examples": [
+            {
+              "text": "جبنا زلمة يقَصِّبلنا الأرض كلها ب200 شيكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَصِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَصِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قصب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

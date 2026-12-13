@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "aeb-dar",
+  "rasm": "دار",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "house; home",
+            "deu": "Haus",
+            "fra": "maison"
+          }
+        },
+        {
+          "def": {
+            "eng": "family",
+            "deu": "Familie",
+            "fra": "famille"
+          }
+        }
+      ],
+      "ipa": "daːrˤ",
+      "root": "د و ر",
+      "noun": {
+        "plural": "دْيَارْ"
+      }
+    },
+    {
+      "form": "دَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn",
+            "deu": "sich drehen; sich umdrehen; sich wenden; abbiegen",
+            "fra": "tourner"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stroll",
+            "deu": "spazieren gehen",
+            "fra": "se balader"
+          }
+        },
+        {
+          "def": {
+            "eng": "to walk around; to drive around; to cruise",
+            "deu": "herumgehen; herumspazieren; herumfahren",
+            "fra": "faire un tour; faire un tour en voiture"
+          }
+        },
+        {
+          "def": {
+            "eng": "to surround; to encircle",
+            "deu": "umzingeln; umgeben; einkreisen",
+            "fra": "entourer"
+          }
+        }
+      ],
+      "ipa": "daːrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدُورْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 10, p. 45, p. 49, p. 69, p. 433, p. 444, p. 501, p. 582 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.daar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-awde",
+  "rasm": "أودع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَوْدَع",
+      "pos": "verb",
+      "root": "و د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "deposit",
+            "arb": "يودِع"
+          },
+          "examples": [
+            {
+              "text": "بدي أودِعلك بالبنك مصاري. أعطيني تفاصيل حسابك"
+            },
+            {
+              "text": "اودِعلي مصاري بالبنك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَوْدَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُودِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُودِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أودع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

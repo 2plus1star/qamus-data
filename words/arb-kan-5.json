@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "slug": "arb-kan-5",
+  "rasm": "كان",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَانَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be; to exist; to happen; to take place",
+            "deu": "sein"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be"
+          }
+        }
+      ],
+      "ipa": "kaːna",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَانَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَكُونُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَانَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to humble oneself; to submit oneself; to resign oneself"
+          }
+        }
+      ],
+      "ipa": "kaːna",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَانَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَكِينُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.kaana_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

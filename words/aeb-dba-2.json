@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-dba-2",
+  "rasm": "دبا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دْبَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to crawl",
+            "deu": "kriechen",
+            "fra": "ramper"
+          }
+        }
+      ],
+      "ipa": "dbaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "د ب ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دْبَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْبِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dbaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

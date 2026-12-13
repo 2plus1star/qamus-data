@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-qla",
+  "rasm": "قلى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to roast gently",
+            "deu": "anbraten",
+            "fra": "faire sauter"
+          }
+        }
+      ],
+      "ipa": "qalla",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَلِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qalla_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

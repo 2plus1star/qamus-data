@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aftth",
+  "rasm": "افتتح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِفْتَتَح",
+      "pos": "verb",
+      "root": "ف ت ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "inaugurate",
+            "arb": "يَفْتَتِح"
+          },
+          "examples": [
+            {
+              "text": "اِفْتَتَحوا فرع لجامعة الخضوري برام الله بشارع المعاهد جنب وزارة التربية والتعليم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِفْتَتَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْتَتِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْتَتِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:افتتح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

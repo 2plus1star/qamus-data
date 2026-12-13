@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "slug": "arz-dwr",
+  "rasm": "دور",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَوَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cause to turn",
+            "deu": "drehen lassen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to look (for s.o. / s.th.)",
+            "deu": "suchen (j-n / etw.)"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي يْدَوَّرْ يِلَائِي.",
+              "tr": {
+                "eng": "Seek and you shall find.",
+                "deu": "Wer suchet; der findet."
+              }
+            },
+            {
+              "text": "بِيْدَوَّرُو عَلَة شَأَّى جْدِيدَة.",
+              "tr": {
+                "eng": "They are looking for a new flat.",
+                "deu": "Sie suchen eine neue Wohnung."
+              }
+            },
+            {
+              "text": "مَجْدِي بِيْدَوَّرْ عَلَة مِينْ؟ بِيْدَوَّرْ عَلَة سَمِيرَة.",
+              "tr": {
+                "eng": "Who is Magid looking for? - He is looking for Samira."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dawwarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د و ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَوَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَوَّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَورْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "floor; storey",
+            "deu": "Stockwerk; Reihe"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة سَكْنِينْ فِي الدَّورْ الأَوَّلَانِي.",
+              "tr": {
+                "eng": "They live on the first floor.",
+                "deu": "Sie leben im ersten Stock."
+              }
+            },
+            {
+              "text": "الشَّأَّة فِي الدَّورْ التَّالِتْ.",
+              "tr": {
+                "eng": "The flat is on the third floor.",
+                "deu": "Die Wohnung ist im dritten Stock."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "turn"
+          },
+          "examples": [
+            {
+              "text": "الدَّورْ عَلَيكْ.",
+              "tr": {
+                "eng": "It is your turn."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "role"
+          },
+          "examples": [
+            {
+              "text": "أَتْزَكَّرْ مَوْئِفْ حَدَسْلِي مَعَة كُمِدْيَانْ مَعْرُوفْ اِخْتَارُو مُخْرِجْ لِدَورْ البُطُولَة فِمُسَلْسَلْ مِنْ تَأْلِيفِي.",
+              "tr": {
+                "eng": "I remember an incident that happened to me with a famous comedian whom a director had chosen for the lead role in a series I wrote."
+              }
+            },
+            {
+              "text": "شَاهْ مَحْمُودْ فِضِلْ يِلْعَبْ دَورْ مُهِمّ فِالسِّيَاسَة الاِرَنِيَّة.",
+              "tr": {
+                "eng": "Shah Mahmoud kept playing an important role in Iranian politics."
+              }
+            },
+            {
+              "text": "اِتْمَيِّزْ بِئُدْرِتُو عَلَة تَجْسِيدْ الأَدْوَارْ الصَّعِدِيَّة وِالرِّفِيَّة وِالتَّرِخِيَّة بِنَفْسْ المَهَارَة اِلِّي يِجَسِّدْ بِيهَة الأَدْوَارْ العَصْرِيَّة وِبِالخُصُوصْ أَدْوَارْ رَاجِلْ البُلِيسْ وِوَكِيلْ النِّيَابَة.",
+              "tr": {
+                "eng": "He was distinguished by his ability to embody Upper Egyptian, rural, and historical roles with the same skill with which he embodied modern roles, especially the roles of the policeman and the public prosecutor."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "doːr",
+      "root": "د و ر",
+      "noun": {
+        "plural": "اَدْوَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.dawwar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

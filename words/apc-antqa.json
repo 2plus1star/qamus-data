@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-antqa",
+  "rasm": "انتقى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْتَقَى",
+      "pos": "verb",
+      "root": "ن ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "choose; select"
+          },
+          "examples": [
+            {
+              "text": "اِنْتِقِي مقرداتك منيح. شو \"مرحبا يادواب\"؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْتَقَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِقِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتِقِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انتقى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

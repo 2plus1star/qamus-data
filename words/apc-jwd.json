@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-jwd",
+  "rasm": "جود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جُوَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "generosity",
+            "arb": "كَرَم"
+          },
+          "examples": [
+            {
+              "text": "شو هالجُوَد الحاتمي اللي نزل عليك فجأة؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَوَّد",
+      "pos": "verb",
+      "root": "ج و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "recite the Quraan in accordance with certain rules of pronunciation and intonation",
+            "arb": "يُجَوِِّد في التلاوة القرآن"
+          },
+          "examples": [
+            {
+              "text": "لما كنا بمدارس تحفيظ القرآن بذنابة كانوا يعلمونا عالتجويد وكيف لازم نجوِّد بالقرآن من صف أول ابتدائي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَوَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَوِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَوِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جود",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

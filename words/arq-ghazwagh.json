@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghazwagh",
+  "rasm": "غازواغ",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غازواغ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "موسى الحلاقة، أو موس في اللهجة المصرية.\nأصل الكلمة فرنسية."
+          },
+          "examples": [
+            {
+              "text": "أعطيني الغازواغ ديالي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غازواغ",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

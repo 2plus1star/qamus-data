@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mskrbsh",
+  "rasm": "مسكربش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مسكربش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مسكربش كلمة أصلها أعجمي ؛ استخدمت منذ القدم وتعني البقاء في المأوى للإحتماء من البرد أو الحرارة"
+          },
+          "examples": [
+            {
+              "text": "اسكربش لا نيكو بسيس ( عبارة متداولة فالشيش بيش)\nويك راك خو ؟. راني مسكربش فلوكال\nواش صحبي قريتو ليوم ؟. لا برك اسكربشنا كور الصباح"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مسكربش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

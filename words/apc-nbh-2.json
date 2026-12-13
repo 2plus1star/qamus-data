@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-nbh-2",
+  "rasm": "نبه",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبَّه",
+      "pos": "verb",
+      "root": "ن ب ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "alert sb; warn sb"
+          },
+          "examples": [
+            {
+              "text": "نبِِّه عمرتك ماتجيبش سيرة لأهلها لحديت ما نكتب الكتاب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَّه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَبِّه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَبِّه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبه",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

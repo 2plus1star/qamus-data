@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "slug": "apc-tfl",
+  "rasm": "تفل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِفِل",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stingy",
+            "arb": "بخِيل"
+          },
+          "examples": [
+            {
+              "text": "هدول نسوان تِفِل بتطلعش منهم ال10 شيكل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تِفِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "coffee residue",
+            "arb": "باقي القهوة"
+          },
+          "note": {
+            "eng": "non-count"
+          },
+          "examples": [
+            {
+              "text": "من كثر ما أنا جعانة كان نفسي أكل التِفِل اللي بالفنجان"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تَفَل",
+      "pos": "verb",
+      "root": "ت ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "spit",
+            "arb": "يَبْصُق"
+          },
+          "examples": [
+            {
+              "text": "تَفَل عليه تَفْلِة معتبرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَفَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْفِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْفِل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَفَّل",
+      "pos": "verb",
+      "root": "ت ف ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "salivate; spit",
+            "arb": "يسيل اللعاب؛ يبصُق"
+          },
+          "examples": [
+            {
+              "text": "بكون يتَفِّل وهو يحكي الله يقرفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَفَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَفِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَفِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

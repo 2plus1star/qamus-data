@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-dfn",
+  "rasm": "دفن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ف ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "burial",
+            "arb": "دَفْن"
+          },
+          "examples": [
+            {
+              "text": "وينتا الدَفِن وصلاة الميت؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "دَفَن",
+      "pos": "verb",
+      "root": "د ف ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "burry",
+            "arb": "يَدْفِن"
+          },
+          "examples": [
+            {
+              "text": "أنا دَفَنتُه بإِيدي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدْفِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِدْفِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دفن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

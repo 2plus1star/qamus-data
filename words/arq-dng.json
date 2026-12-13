@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dng",
+  "rasm": "دنڨ",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دنڨ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "دنڨ بالنون المشدودة بمعنى أنظر او أمعن النظر"
+          },
+          "examples": [
+            {
+              "text": "دنڨ لهذاك السيد !"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دنڨ",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

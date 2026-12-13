@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hatr",
+  "rasm": "هاتر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَاتَر",
+      "pos": "verb",
+      "root": "ه ت ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be engaged in a war of words"
+          },
+          "examples": [
+            {
+              "text": "بدَّك تضل تهاتِر أنت واياه لحد ما حدا فيكم يزهق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَاتَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَاتِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَاتِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هاتر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

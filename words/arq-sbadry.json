@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sbadry",
+  "rasm": "سبادري",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سبادري",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "حذاء قماشي مريح .\nسْبَادْرِي من الفرنسية : espadrille ."
+          },
+          "examples": [
+            {
+              "text": "ألْبَسْ سْبَادْرِي بَاشْ تْرَيَّحْ رَجْلِيكْ = ارتد حذاءا قماشيا لتريح قدميك ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سبادري",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

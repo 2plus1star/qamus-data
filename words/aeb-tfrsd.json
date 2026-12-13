@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "slug": "aeb-tfrsd",
+  "rasm": "تفرصد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْفَرْصَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "sich erregen"
+          }
+        }
+      ],
+      "ipa": "tfarˤsˤad",
+      "root": "ف ر ص د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْفَرْصَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْفَرْصَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 403 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tfarsad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

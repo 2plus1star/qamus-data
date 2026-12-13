@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-mrq-2",
+  "rasm": "مرق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pass by",
+            "deu": "vorbeigehen an",
+            "spa": "pasar por"
+          }
+        }
+      ],
+      "ipa": "maraʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "م ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْرُقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَرَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pass by",
+            "deu": "vorbeigehen an",
+            "spa": "pasar por"
+          }
+        }
+      ],
+      "ipa": "marraʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَرِّقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.mara_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

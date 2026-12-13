@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-nshf",
+  "rasm": "نشف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نِشِفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dry; to get dry",
+            "deu": "trocknen; trocken werden"
+          },
+          "examples": [
+            {
+              "text": "التِّرْعَة خَلَاصْ نِشْفِتْ.",
+              "tr": {
+                "eng": "The canal has dried up."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "niʃif",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ش ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِشِفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْشَفْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "نَاشِفْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nishif_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

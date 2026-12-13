@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-tab",
+  "rasm": "تاب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَاب",
+      "pos": "verb",
+      "root": "ت و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "repent; no longer make sb do sth",
+            "arb": "يتوب؛ يمنع شخص عن القيام بشيئ"
+          },
+          "examples": [
+            {
+              "text": "الله يتوب علي وأبطِّل السكر والنسوان"
+            },
+            {
+              "text": "أنا تايِب عن هالذنب من زمان"
+            },
+            {
+              "text": "الزلمة تاب وندم وبطَّل يعمل هالذنب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَاب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتُوب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تُوب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تاب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

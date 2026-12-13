@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-qshr",
+  "rasm": "قشر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِشِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "outer skin or layer; dandruff"
+          },
+          "examples": [
+            {
+              "text": "تعا ارمي القِشِر بالزبالة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَشِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "death",
+            "arb": "موت"
+          },
+          "examples": [
+            {
+              "text": "لما 4 بيوت بالمخيم يصيبها القَشِر من ورى هالبوم الشؤم شو معناتها؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَشَّر",
+      "pos": "verb",
+      "root": "ق ش ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "peel",
+            "arb": "يُقَشِّر"
+          },
+          "examples": [
+            {
+              "text": "وفاء الله يرضى عليك قَشريلي حبتين كلمنتينا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَشَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَشِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَشِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قشر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

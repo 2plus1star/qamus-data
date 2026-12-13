@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hd-2",
+  "rasm": "هد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدّ",
+      "pos": "verb",
+      "root": "ه د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "demolish"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي هَدّ دار أبو اسماعيل؟ اليهود فش غيرهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

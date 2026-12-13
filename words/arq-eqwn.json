@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-eqwn",
+  "rasm": "عقون",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عقون",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "لهذه الكلمة معنيان في الجزائر: الأول هو أبكم لا يقدر على الكلام، والثاني: شخصٌ به جنّةٌ أي ليس له عقل سويّ وهو أقل درجة من الجنون."
+          },
+          "examples": [
+            {
+              "text": "راجل عقون."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عقون",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

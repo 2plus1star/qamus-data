@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-ejn",
+  "rasm": "عجن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَجِن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "kneading"
+          },
+          "examples": [
+            {
+              "text": "صدقيني عَجِنها بوخذش منك ربع ساعة!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَجَن",
+      "pos": "verb",
+      "root": "ع ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "knead",
+            "arb": "يَعْجِن"
+          },
+          "examples": [
+            {
+              "text": "جيبي اللقن عشان نعجن"
+            },
+            {
+              "text": "اِعْجِني منيح بلاش ما يتكتل الطحين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَجَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْجِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْجِن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَجَّن",
+      "pos": "verb",
+      "root": "ع ج ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "become wet, sticky and shapeless like dough"
+          },
+          "examples": [
+            {
+              "text": "عَجَّنت الفطاير شو أعمل؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَجَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَجِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَجِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عجن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alberan",
+  "rasm": "البعران",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "البعران",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "البعران في الحقيقة هي جمع بعير\nاما معناها الأخر هو المؤخرة الكبيرة المتدلية و يمكن ان تكون صفة عن الغيرة و الحسد"
+          },
+          "examples": [
+            {
+              "text": "هاد المرأة بعرانها كبير\nنشوف فيك حكمك البعران من الغيرة تاعك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:البعران",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

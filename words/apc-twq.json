@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-twq",
+  "rasm": "طوق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَوق",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "hair hoop",
+            "arb": "طوق الشعر"
+          },
+          "examples": [
+            {
+              "text": "اذا بتضلي تلبسي طْواق الشعر هاي بتصلعي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "طْوَاق"
+      }
+    },
+    {
+      "form": "طَوَّق",
+      "pos": "verb",
+      "root": "ط و ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "encircle; surround",
+            "arb": "يُطَوِّق"
+          },
+          "examples": [
+            {
+              "text": "الجيش طَوَّق القرية بأكملها وصاروا يفوتوا عالبيوت بالسلاح عشان الناس تعترف وين مكان يحيى الله يرحمه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَوَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَوِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَوِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طوق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

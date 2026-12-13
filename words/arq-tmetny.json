@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-tmetny",
+  "rasm": "طمعتني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طمعتني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "جعلتني أتعلق بالأمل في شيء ثم تخلّيت عني و تستخدم غالبًا عندما يشعر شخص أن الآخر جعله يتوقع شيئًا جيدًا، لكنه لم يحصل عليه في النهاية"
+          },
+          "examples": [
+            {
+              "text": "طمعتني بلا فايدة"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طمعتني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

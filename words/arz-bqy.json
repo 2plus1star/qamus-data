@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-bqy",
+  "rasm": "بقي",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَقَّي",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to keep; to reserve"
+          },
+          "examples": [
+            {
+              "text": "بَئَّيتْ شْوَيِّءَ أَكْلْ لِئَحْمَدْ.",
+              "tr": {
+                "eng": "I left some food for Ahmad."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baqqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَقَّي"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبَقِّى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِبَقِّى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baqqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-zn-2",
+  "rasm": "ظن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ظ ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "assumption; suspicion"
+          },
+          "examples": [
+            {
+              "text": "لهلا هاي كلها ظنون وفش شي عالأكيد لسة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "ظُنُون"
+      }
+    },
+    {
+      "form": "ظَنّ",
+      "pos": "verb",
+      "root": "ظ ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "think",
+            "arb": "يَظُن"
+          },
+          "examples": [
+            {
+              "text": "حرام تظُن فيها هيك الرسول عليه السلا قال \"إِن بعض الظَّن إِثم\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يظُنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ظُنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ظن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sward",
+  "rasm": "صوارد",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صوارد",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الصْوَارَدْ : الأموال .\nالمفرد : صُورْدِي (مال)\nمرادف أخر : الدّْرَاهَمْ ، لْحَلَّا ."
+          },
+          "examples": [
+            {
+              "text": "يْلِيقْ بَزَّافْ الصْوَارَدْ بَاشْ تْدِيرْ لَاڥُونِيرْ : تحتاج الى الكثير من المال لتضمن المستقبل."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:صوارد",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

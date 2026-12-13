@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-tqswe",
+  "rasm": "تقصوع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْقِصوِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ص و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "swaying",
+            "arb": "تَمايُل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْقَصْوَع",
+      "pos": "verb",
+      "root": "ق ص و ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "sway",
+            "arb": "يتَمايل"
+          },
+          "examples": [
+            {
+              "text": "بتتقصوَع بمشيتها بنص الشارع كأنها بمرقص"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَصْوَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَصْوَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَصْوَع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقصوع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

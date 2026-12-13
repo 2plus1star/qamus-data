@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-mea",
+  "rasm": "معى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعَّى",
+      "pos": "verb",
+      "root": "م ع ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "bleat",
+            "arb": "يثغو"
+          },
+          "examples": [
+            {
+              "text": "سمعت كيف معَّى للغنما كأنه غنمة خنطق منطق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَعَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَعِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَعِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:معى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shfyk",
+  "rasm": "شفيك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شفيك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "شْفِيْكْ = ما بك\nيستعمل المصطلح في قطر والإمارات ولكن شْفِيْكْ شائعة في قطر أكثر.\nوفي الإمارات يشيع إستعمال شو فيك أكثر والمعنى ذاته."
+          },
+          "examples": [
+            {
+              "text": "ماذا بك اليوم ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شفيك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

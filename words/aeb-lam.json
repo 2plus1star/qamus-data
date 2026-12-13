@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-lam",
+  "rasm": "لام",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to blame",
+            "deu": "tadeln; Vorwürfe machen",
+            "fra": "blâmer; faire des reproches"
+          }
+        }
+      ],
+      "ipa": "laːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلُومْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "the letter lām",
+            "deu": "der Buchstabe Lām",
+            "fra": "la lettre lām"
+          }
+        }
+      ],
+      "ipa": "laːm",
+      "root": "ل ء م"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 48, p. 358 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 48 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.laam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

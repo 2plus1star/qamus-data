@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-atbst",
+  "rasm": "اتبسط",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْبَسَطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enjoy; to be pleased",
+            "deu": "sich erfreuen (an); genießen (etw)"
+          },
+          "examples": [
+            {
+              "text": "اِتْبَصَطْتْ فِسْكِنْدِرِيَّة؟ أَوِي، أَوِي.",
+              "tr": {
+                "eng": "Did you enjoy yourself in Alexandria? - Very much."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itbasatˤ",
+      "root": "ب س ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْبَسَطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبِسِطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itbasat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

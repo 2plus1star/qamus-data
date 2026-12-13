@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-ashtra",
+  "rasm": "اشترى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِشْتَرَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to buy; to purchase",
+            "deu": "kaufen"
+          },
+          "examples": [
+            {
+              "text": "فِعْلَنْ اِشْتَرَة حَجَاتْ كِتِيرْ.",
+              "tr": {
+                "eng": "He really bought many things."
+              }
+            },
+            {
+              "text": "اِشْتَرَة جَمِيعْ الكُتُبْ مِنْ مَصْرْ.",
+              "tr": {
+                "eng": "He bought all the books in Egypt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iʃtara",
+      "pos_note": {
+        "eng": "form XIII"
+      },
+      "root": "ش ر ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِشْتَرَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْتِرِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ishtiri_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

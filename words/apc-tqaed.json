@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tqaed",
+  "rasm": "تقاعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَقَاعُد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "retirement",
+            "arb": "تَقاعُد"
+          },
+          "examples": [
+            {
+              "text": "الوكالة مرت عليها فترة فتحت باب التَقاعُد المبكر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْقَاعَد",
+      "pos": "verb",
+      "root": "ق ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "retire",
+            "arb": "يَـتَقاعَد"
+          },
+          "examples": [
+            {
+              "text": "وينتا نبيل بيتْقاعَد؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْقَاعَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْقَاعَد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْقَاعَد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تقاعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

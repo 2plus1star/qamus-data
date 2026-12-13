@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-bas",
+  "rasm": "باس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mischief",
+            "deu": "Unheil; Schlechtes",
+            "fra": "malheur"
+          }
+        }
+      ],
+      "ipa": "baːs",
+      "root": "ب ء س"
+    },
+    {
+      "form": "بَاسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kiss",
+            "deu": "küssen",
+            "fra": "embrasser"
+          }
+        }
+      ],
+      "ipa": "baːs",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب و س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبُوسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 46 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

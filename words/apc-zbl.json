@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-zbl",
+  "rasm": "زبل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِبِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "manure",
+            "arb": "روث الحيوانات"
+          },
+          "examples": [
+            {
+              "text": "جيب زِبِل عشان شجرة الجوافة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَبَّل",
+      "pos": "verb",
+      "root": "ز ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "manure sth",
+            "arb": "يضع روث الحيوانات في مكان"
+          },
+          "examples": [
+            {
+              "text": "زَبِّل الطابون مليح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَبَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَبِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَبِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَبَل",
+      "pos": "verb",
+      "root": "ز ب ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "ignore",
+            "arb": "يَتَجاهَل"
+          },
+          "examples": [
+            {
+              "text": "اِزْبِليه وشوفي كيف رح يركض وراك ويحفى عشان ينول الرضا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَبَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْبِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِزْبِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زبل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

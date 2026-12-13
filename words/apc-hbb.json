@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hbb",
+  "rasm": "حبب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبَّب",
+      "pos": "verb",
+      "root": "ح ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb love (causative)",
+            "arb": "يُحَبِّب"
+          },
+          "examples": [
+            {
+              "text": "حاولي حَبِّبيه فيك بالكلمة الحلوة والدلع والغنج. تخليهوش ينفر منك نصيحة ولا بطقها عليك جيزة ثانية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَبِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَبِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حبب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-aljzayr",
+  "rasm": "الجزائر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الجزائر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الأسم العثماني لدولة الجزائر .\nالجزائر لغة هي جمع جزيرة ( فعيلة تجمع على وزن فعائل . مثلا : فضيلة: فضائل ، مدينة: مدائن ، شعيرة: شعائر).\nأطلق الإسم أولا على مدينة مَزْغَنَّة ( الجزائر العاصمة حاليا) بسبب الجزر الصغيرة التي كانت على واجهتها البحرية فكان يقال \"بلاد الجزائر\" ثم تم تعميم الإسم على كامل الإيالة العثمانية و صارت تسمى إيالة الجزائر .\nبعد دخول الفرنسيين اشتقوا من كلمة الجزيرة Algézira اسم العاصمة Alger (تنطق اَلْجِي) و \"الجزيرة\" كان الاسم الذي يطلقة السكان على اكبر الجزر في الواجهة البحرية للمدينة . و من اسم العاصمة اشتق اسم البلد Algérie (اَلْجِيرِي)."
+          },
+          "examples": [
+            {
+              "text": "هل انت الجزائر ؟؟ ههههه\nلا أنا اكبر منك يا زبي"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الجزائر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

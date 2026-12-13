@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jles",
+  "rasm": "جلعص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَلْعَص",
+      "pos": "verb",
+      "root": "ج ل ع ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "mash food with hands",
+            "arb": "يهرس الطعام باليدين"
+          },
+          "examples": [
+            {
+              "text": "جَلْعِص يا حبيبي بالمعمول ما احنا لاقينه بالشارع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَلْعَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَلْعِص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَلْعِص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جلعص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shyea",
+  "rasm": "شيعة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شيعة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشيعة أحد أكبر المذاهب الرئيسية في الدين الإسلامي.\nكلمة شيعة تعني في العربية (أنصار وأتباع) وشيعة علي تعني أنصار وأتباع علي.\nيؤمن الشيعة أن علي بن أبي طالب هو خليفة رسول الله ويتوارثها ذريته ويكونون أئمة للمسلمين\nويؤمن الشيعة بالإمامة والأئمة هم علي وذريته وعددهم أثني عشر إماما والإمام عندهم معصوم .\nووظيفة الإمام هي الرئاسة في شؤون الدنيا والدين. وتعتبر الإمامة والعصمة أصل من أصول الدين.\nويتواجد الشيعة حول العالم لكن يتركزون في إيران والخليج العربي والعراق ولبنان وأذربيجان واليمن.\nالشيعة ينقسمون إلى طوائف وفرق فمنهم الجعفريين والإسماعيليين والزيديين."
+          },
+          "examples": [
+            {
+              "text": "مَادَارْ وَالُو مِي أَدَّى الشِيعَة = لم يفعل شيئا لكن الأمر إلتصق بسمعته ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شيعة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

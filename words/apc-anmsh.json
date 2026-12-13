@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-anmsh",
+  "rasm": "انمسح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْمَسَح",
+      "pos": "verb",
+      "root": "م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "be wiped; be deleted"
+          },
+          "examples": [
+            {
+              "text": "كم مرة لازم تِنْمِسِح الأرض؟ عشان جايينا ضيوف."
+            },
+            {
+              "text": "أنا آسفة اِنْمَسَح رقمك من عندي بالغلط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْمَسَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْمِسِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْمِسِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انمسح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

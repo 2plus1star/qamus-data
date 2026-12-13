@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-lqb",
+  "rasm": "لقب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَقَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ق ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "title",
+            "arb": "لَقَب"
+          },
+          "examples": [
+            {
+              "text": "بحبش الألْقاب عادي ناديني ناصر بدون دكتور"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَلْقَاب"
+      }
+    },
+    {
+      "form": "لَقَّب",
+      "pos": "verb",
+      "root": "ل ق ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "give sb a title"
+          },
+          "examples": [
+            {
+              "text": "لما كان بالمدرسة كانوا يلَقبوه \"الأسد الكاسر\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَقَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَقِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَقِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لقب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

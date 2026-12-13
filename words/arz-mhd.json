@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "arz-mhd",
+  "rasm": "مهد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَهْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cradle"
+          }
+        }
+      ],
+      "ipa": "mahd",
+      "root": "م ه د",
+      "noun": {
+        "plural": "مُهُودْ"
+      }
+    },
+    {
+      "form": "مَهِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to prepare"
+          },
+          "examples": [
+            {
+              "text": "المُزَكْرَاتْ دِي مَهِّدِءَ الطَّرِيئْ الاِشْتِبَكَاتْ عَنِيفَة وِكَانِءَ بِمَسَابِءَ مُقَدِّمَة لِحَرْبْ العَلَمِيَّة الأُولَة.",
+              "tr": {
+                "eng": "These negotiations paved the way for clashes and was like a prelude to the First World War."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "mahhid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَهِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَهِّدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِمَهِّدْ",
+          "اسم الفاعل": "مِمَهِّدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mahd_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-hmd",
+  "rasm": "حمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمْد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise",
+            "arb": "مَدْح"
+          },
+          "examples": [
+            {
+              "text": "مش فاهمة منطقك؟ حَمْد ربنا بده سبب؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَمَد",
+      "pos": "verb",
+      "root": "ح م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "praise",
+            "arb": "يَمْدَح"
+          },
+          "examples": [
+            {
+              "text": "الواحد لازم يِحْمِد الله عالدوام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْمِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْمِد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

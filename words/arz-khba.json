@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-khba",
+  "rasm": "خبى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَبَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hide"
+          },
+          "examples": [
+            {
+              "text": "كَانْ مِخَبِّي السِّجَارَة وَرَى ضَهْرُو.",
+              "tr": {
+                "eng": "H ewas hiding the cigarette behind his back."
+              }
+            },
+            {
+              "text": "خَبَّة الكِنْزْ فْمَغَارَة كِبِيرَة.",
+              "tr": {
+                "eng": "He hid the treasure in a big cave."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xabba",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ب ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَبَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخَبِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xabba_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

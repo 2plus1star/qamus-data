@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "apc-khnfs",
+  "rasm": "خنفس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَنْفَس",
+      "pos": "verb",
+      "root": "خ ن ف س",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep silent; be quiet"
+          }
+        },
+        {
+          "def": {
+            "eng": "speak; utter a word"
+          },
+          "examples": [
+            {
+              "text": "أول ما خَنْفَس خَمَعُه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَنْفَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَنْفِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَنْفِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خنفس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

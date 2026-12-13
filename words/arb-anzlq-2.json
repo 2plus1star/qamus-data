@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-anzlq-2",
+  "rasm": "انزلق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْزَلَقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to glide; to slide; to slip",
+            "deu": "gleiten; rutschen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to ski",
+            "deu": "to ski"
+          }
+        },
+        {
+          "def": {
+            "eng": "to skate",
+            "deu": "eislaufen"
+          }
+        }
+      ],
+      "ipa": "ʔinzalaqa",
+      "pos_note": {
+        "eng": "form VII"
+      },
+      "root": "ز ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْزَلَقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْزَلِقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.inzalaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

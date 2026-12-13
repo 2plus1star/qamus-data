@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-batwlyst",
+  "rasm": "باطوليست",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باطوليست",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تطلق على الشخص الذي يرغب بأن يحصل على كل شيء مجانا دون أن يدفع أي دينار .\nالكلمة مشتقة من بَاطْلْ = بدون مقابل أو ببلاش في الجزائرية . أنظر : باطل"
+          },
+          "examples": [
+            {
+              "text": "السيد هاذاك بَاطُولِيسْتْ ، ما يحوّسش يشري يحوّس تعطيه كلش باطل .\nذالك الشخص بَاطُولِيسْتْ ،لا يريد أن يشتري بل يرغب بأن تعطيه كل شيء مجانا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باطوليست",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-aetad-3",
+  "rasm": "اعتاد",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَادَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to grow accustomed (to st/sb); to get used (to sb/st)",
+            "deu": "sich gewöhnen (an etw./j-n)"
+          }
+        }
+      ],
+      "ipa": "ʔiʕtaːda",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ع و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَادَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْتَادُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ictaada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "aeb-sman",
+  "rasm": "سمان",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِمَّانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "quails",
+            "deu": "Wachteln",
+            "fra": "cailles"
+          }
+        }
+      ],
+      "ipa": "simmaːn",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س م ن",
+      "noun": {
+        "plural": "سِمَّانَاتْ"
+      }
+    },
+    {
+      "form": "سْمَانْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become fat",
+            "deu": "(zu) dick werden; fett werden",
+            "fra": "devenir gros"
+          }
+        }
+      ],
+      "ipa": "smaːn",
+      "pos_note": {
+        "eng": "form XI"
+      },
+      "root": "س م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْمَانْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمَانْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 76, p. 540sq. (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p.5, p. 396 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.simmaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

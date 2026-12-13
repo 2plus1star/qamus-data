@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shhyha",
+  "rasm": "شحيحة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شحيحة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة جزائرية وتعني حصالة وهذه الكلمة مأخوذة من كلمة \"مشحاح\" وتعني بخيل اي ان الشخص يبخل على نفسه لكي يجمع المال في حصالته لذلك اسمها شحيحة"
+          },
+          "examples": [
+            {
+              "text": "يما راني شريت شحيحة باش نلم شوية دراهم = امي لقد اشتريت حصالة لكي اجمع القليل من المال"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شحيحة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

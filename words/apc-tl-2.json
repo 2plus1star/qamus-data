@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-tl-2",
+  "rasm": "طل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَلّ",
+      "pos": "verb",
+      "root": "ط ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "visit; show; appear",
+            "arb": "يزور؛ يبيِّن"
+          },
+          "examples": [
+            {
+              "text": "طُل على عمك شوي عشان حرام ماعندوش حدا"
+            },
+            {
+              "text": "شفته طَلّ راسه من الشباك بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطُلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طُلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

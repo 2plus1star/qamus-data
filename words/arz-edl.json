@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "arz-edl",
+  "rasm": "عدل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put straight",
+            "deu": "gerade richten"
+          }
+        }
+      ],
+      "ipa": "ʕadal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْدِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَدِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put right; to put in order; to set straight",
+            "deu": "gerade richten"
+          },
+          "examples": [
+            {
+              "text": "تَخْفِيفْ الأُيُودْ عَلَة العُمْلَة الصَّعْبَة وِتَعْدِيلْ السِّيَسَاتْ خَلُّو الجَوّ الاِسْتِسْمَارِي يِبْأَة أَحْسَنْ شُوَيَّة.",
+              "tr": {
+                "eng": "Easing restrictions on hard currency and adjusting policies made the investment climate slightly better."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaddil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع د ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَدِّلْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِعَدِّلْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.cadal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

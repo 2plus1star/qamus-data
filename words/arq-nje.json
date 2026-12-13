@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-nje",
+  "rasm": "نجع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نجع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "نجع ينجع: الإصابة من أحدهم (بالكلام أو الفعل) أو ما قد ينتج عنه من استفزاز. قد تستخدم أيضا كمرادف للقَرْص باليد."
+          },
+          "examples": [
+            {
+              "text": "بركا ما تنجع في خوك = اي توقف عن التعدي على اخيك أو استفزازه"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نجع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

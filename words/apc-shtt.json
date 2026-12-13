@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-shtt",
+  "rasm": "شتت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَتَّت",
+      "pos": "verb",
+      "root": "ش ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "distract; scatter; expell sb from home",
+            "arb": "يُشَتِّت"
+          },
+          "examples": [
+            {
+              "text": "بديش شي يشَتِّتني هالفترة عندي امتحانات"
+            },
+            {
+              "text": "أنو اللي شَتَّت جدودنا وهدم بيوتنا مش اليهود؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَتَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَتِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَتِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شتت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

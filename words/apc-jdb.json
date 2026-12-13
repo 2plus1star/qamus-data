@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jdb",
+  "rasm": "جدب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدَب",
+      "pos": "verb",
+      "root": "ج د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "pretend to be naive; pretend to be dumb; pretend to be oafish",
+            "arb": "يتظاهر بالبلاهة"
+          },
+          "examples": [
+            {
+              "text": "شو يعني أخوك بيِجْدِبها علي وعامل حاله بعرفش شي عن ضريبة المسقَّفات؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْدِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْدِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جدب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

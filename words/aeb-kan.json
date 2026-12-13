@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "aeb-kan",
+  "rasm": "كان",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَانْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be; to exist",
+            "deu": "sein; existieren; sich befinden",
+            "fra": "être; exister"
+          }
+        }
+      ],
+      "ipa": "kaːn",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك و ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَانْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكُونْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَانْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "if",
+            "deu": "wenn; falls; wofern",
+            "fra": "si"
+          }
+        }
+      ],
+      "ipa": "kaːn",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ك و ن"
+    },
+    {
+      "form": "كَانْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "only",
+            "deu": "nur",
+            "fra": "seulement"
+          }
+        }
+      ],
+      "ipa": "kaːn",
+      "root": "ك و ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 357 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 701sq. (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 685 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kaan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

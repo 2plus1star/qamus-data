@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "arz-elq",
+  "rasm": "علق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَلَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hang"
+          },
+          "examples": [
+            {
+              "text": "عَلَّأْ هُدُمْهَة عَالشَّمَّاعَة.",
+              "tr": {
+                "eng": "He hang her clothes on the hanger."
+              }
+            },
+            {
+              "text": "النَّاسْ بِتِشْتِرِي شَمْعْ مُلَوَّنْ وِتِتْفَنِّنْ فِتَزْوِئُو وِتِعَلَّؤُو فِالأَسْوَاءْ وِالدَّكَكِينْ.",
+              "tr": {
+                "eng": "People buy colored candles, decorate them creatively and hang them up in the markets and shops."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get stuck; to jam"
+          },
+          "examples": [
+            {
+              "text": "عَنْدِي مُشْكِلَة فِالمَارْشَدَيرْ، سَعَاتْ بِيِعَلَّأْ.",
+              "tr": {
+                "eng": "I have a problem with the marcher, it sometimes jams."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕallaʔ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعَلَّقْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْعَلَّقْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.callaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

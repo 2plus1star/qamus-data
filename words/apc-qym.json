@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-qym",
+  "rasm": "قيم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَيِّم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ي م",
+      "senses": [
+        {
+          "def": {
+            "eng": "valuable; worthy"
+          },
+          "examples": [
+            {
+              "text": "بحب أتعلم القرآن عند أم مصعب عشان بحس انه الواحد بيوخذ منها علم قَيِّم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَيَّم",
+      "pos": "verb",
+      "root": "ق ي م",
+      "senses": [
+        {
+          "def": {
+            "eng": "assess; evaluate",
+            "arb": "يُقَيِّم"
+          },
+          "examples": [
+            {
+              "text": "المدير مستحيل يقَيِّم بناء عكفائتك دايما عنده اعتبارات أخرى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَيَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَيِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَيِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قيم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

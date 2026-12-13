@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-sfq",
+  "rasm": "سفق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفَق",
+      "pos": "verb",
+      "root": "س ف ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "hit; strike; beat",
+            "arb": "يَضْرِب"
+          },
+          "examples": [
+            {
+              "text": "اُسْفُق الباب وأنت طالع عشان يقولوا عنك هيبة وهيك"
+            },
+            {
+              "text": "لو شفت الكف اللي سَفَقته اياه قبل ما أطلع من عندهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْفُق، يُسْفُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْفُق، اُسْفُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سفق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

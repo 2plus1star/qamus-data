@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yh",
+  "rasm": "يه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يه",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يّْه yyəh أو أَيّْه ayyəh کلمة مغربية و جزائرية تعني \"نعم\" أو \"أجل\" أو \"بلى\" ."
+          },
+          "examples": [
+            {
+              "text": "-يّْهْ عَندك الصح .\n=بلى انت على حق."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

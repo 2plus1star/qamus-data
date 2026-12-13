@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-smt-2",
+  "rasm": "صمت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَمْت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص م ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "silence",
+            "arb": "صَمْت"
+          },
+          "examples": [
+            {
+              "text": "دخلت عندهم عالغرفة كان صَمْت رهيب بعدين ستي صارت تعيِّط"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَمَت",
+      "pos": "verb",
+      "root": "ص م ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "be silent",
+            "arb": "يَصْمُت"
+          },
+          "examples": [
+            {
+              "text": "أحيانا الواحد بيختار يِصْمُت عشان مايجرح اللي قدامه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَمَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْمُت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُصْمُت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صمت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-ghrb",
+  "rasm": "غرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرْب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "غ ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "West",
+            "arb": "غَرْبِي"
+          }
+        }
+      ]
+    },
+    {
+      "form": "غَرَّب",
+      "pos": "verb",
+      "root": "غ ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "settle sb abroad; estrange; go the the West"
+          },
+          "examples": [
+            {
+              "text": "البنات بتغرَّبنش لحالهن"
+            },
+            {
+              "text": "غَرِّب الوجهة بلكي بتغير جو شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

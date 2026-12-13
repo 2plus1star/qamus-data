@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-shkl-2",
+  "rasm": "شكل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to constitute; to form",
+            "deu": "darstellen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to shape; to create",
+            "deu": "abbilden"
+          }
+        }
+      ],
+      "ipa": "ʃakkala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشَكِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَكْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "form; appearance; shape",
+            "deu": "Form; Aussehen; Erscheinung"
+          }
+        }
+      ],
+      "ipa": "ʃakl",
+      "root": "ش ك ل",
+      "noun": {
+        "plural": "أَشْكَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.shakkala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

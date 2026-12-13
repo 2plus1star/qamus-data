@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "slug": "arq-ray",
+  "rasm": "راي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- الرأي أو وجهة النظر .\n2- ستيل غنائي جزائري ظهر في عشرينيات القرن الماضي في القطاع الوهراني (الغرب الجزائري) و بالضبط في مدينة سِيدِي بَلْعَبَاسْ و تم تحديثه في الستينات في كل من مدينة عَيْنْ تِيمُوشَنْتْ و بَلْعَبَاسْ ثم انتقل الى مدينة وَهْرَانْ في نهاية السبعينات و بداية الثمانينات أين تطوَّر و تفرع الى عدة انواع ،و من وهران التي تعتبر عاصمة الرَايْ انطلقت هذه الموسيقى الجزائرية نحو العالمية .\nموسيقى الرَايْ تلاقي رواجا كبيرا وليس فقط في موطنها الجزائر ،انما في كامل دول المغرب الكبير و فرنسا و تقام لها مهرجانات سنوية عديدة في الجزائر و حتى خارجها ."
+          }
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

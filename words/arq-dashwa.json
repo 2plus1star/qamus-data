@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dashwa",
+  "rasm": "داشوا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "داشوا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تعني هذه الكلمة (ماذا) و هده الكلمة من اللهجة الجيجلية اي لهجة مدينة جيجل بالجزائر و يتميز سكانها بتكلمهم بلهجة مختلفة عن باقي ارجاء الوطن حيث يصعب فهم بعض كلماتها"
+          },
+          "examples": [
+            {
+              "text": "داشوا اللي نجيب من المارشي\nو تعني\nماذا احضر من السوق"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:داشوا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

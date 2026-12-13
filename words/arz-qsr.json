@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "arz-qsr",
+  "rasm": "قسر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَسَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shorten"
+          }
+        }
+      ],
+      "ipa": "ʔasar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَسَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْصُورْ",
+          "اسم الفاعل": "قاصِرْ"
+        }
+      }
+    },
+    {
+      "form": "قِسِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become short"
+          },
+          "examples": [
+            {
+              "text": "كُلّ مَى تْزِيدْ كِمِّيِّءَ الفِرُوسْ فِلُعَابْ الحَيَوَانْ اِلِّي عَضَّكْ كُلّ مَى تِئْصَرْ فَتْرِءَ الحَضَانَة.",
+              "tr": {
+                "eng": "The more virus there is in the saliva of the animal that bit you, the shorter the incubation period."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔisir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِسِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْصَرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "قاصِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qasar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

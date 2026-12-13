@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-qrr",
+  "rasm": "قرر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَّر",
+      "pos": "verb",
+      "root": "ق ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "decide; cross-question sn in order to make him confess",
+            "arb": "يُقَرِّر؛ ينزع اعتراف من شخص من خلال التحقيق والأسئلة المتتالية"
+          },
+          "examples": [
+            {
+              "text": "الشرطي عرف كيف يقَرِّره كل شي بكفين"
+            },
+            {
+              "text": "قَرَّرت بخصوص المشروع الجديد ولا لسى مش مبين معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَرِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَرِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قرر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

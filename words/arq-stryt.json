@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-stryt",
+  "rasm": "ستريت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ستريت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سْتْرِيت ،\nكلمه انجليزية معناها ان الشخص على الفطرة السليمة،\nوبالفصحى تسمى مُغَايِر ، مُغَايِرَة."
+          },
+          "examples": [
+            {
+              "text": "-شخص مثلي الجنس: ليش ما تحبني ؟\n- شخص على الفطرة: انا اسف انا مو بس ستريت ، انا سوبر ستريت"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ستريت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

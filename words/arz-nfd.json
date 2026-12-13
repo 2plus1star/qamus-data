@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-nfd",
+  "rasm": "نفد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَفَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to disappear; not to be available any more"
+          },
+          "examples": [
+            {
+              "text": "نِفِدْ بَنْزِينْ صَوبَرْ مِنْ مَحَطَّاتْ البَنْزِينْ.",
+              "tr": {
+                "eng": "Super (petrol) disappeared from the petrol stations."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nafad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ف ذ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَفَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْفَدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nafad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-khls",
+  "rasm": "خلص",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to finish; to end",
+            "deu": "beenden; zum Abschluss bringen; fertigmachen"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ",
+              "tr": {
+                "eng": "You have to finish this task tomoorow."
+              }
+            },
+            {
+              "text": "أَنَى",
+              "tr": {
+                "eng": "I have finished, Miss!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xallasˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخَلَّصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خُلُصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come to an end; be finished",
+            "deu": "enden; zu Ende gehen"
+          }
+        }
+      ],
+      "ipa": "xulusˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خُلُصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلَصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xallas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

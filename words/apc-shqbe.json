@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-shqbe",
+  "rasm": "شقبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَقْبَع",
+      "pos": "verb",
+      "root": "ش ق ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "اذهب من هنا"
+          },
+          "note": {
+            "eng": "Source: جنين"
+          },
+          "examples": [
+            {
+              "text": "شَقْبِع من وجهي"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go; fall down backwards",
+            "arb": "يَذهَب؛ يقع على ظهره"
+          },
+          "examples": [
+            {
+              "text": "امبارح شَقْبَعِت بنص السوق الله لا يورجيكي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَقْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَقْبِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَقْبِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شقبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

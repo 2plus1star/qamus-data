@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-asrm",
+  "rasm": "اصرم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اصرم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "اصرم هي كلمة تطلق على انسان داير كي زبي مثل منصف"
+          },
+          "examples": [
+            {
+              "text": "يا منصيف نتااا ودحصرم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اصرم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

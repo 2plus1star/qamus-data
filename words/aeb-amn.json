@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-amn",
+  "rasm": "أمن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَمِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to believe; to trust",
+            "deu": "glauben; vertrauen",
+            "fra": "croire; avoir confiance"
+          }
+        }
+      ],
+      "ipa": "ammin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ء م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَمِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَمِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَمْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "security; safety",
+            "deu": "Sicherheit",
+            "fra": "sécurité; sûreté"
+          }
+        }
+      ],
+      "ipa": "amn",
+      "root": "ء م ن"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 58, p. 371 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ammin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

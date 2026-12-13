@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-astshf",
+  "rasm": "استشف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَشَفّ",
+      "pos": "verb",
+      "root": "ش ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "discern"
+          },
+          "examples": [
+            {
+              "text": "من هيك نص وسخ، الواحد بيِسْتَشِف إِنه الكاتب باقي ساكِن بواقع أوسَخ"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَشَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَشِفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَشِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استشف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

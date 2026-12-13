@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "apc-bst",
+  "rasm": "بسط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَسَط",
+      "pos": "verb",
+      "root": "ب س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb happhy; gladden",
+            "arb": "يَسْعِد"
+          },
+          "examples": [
+            {
+              "text": "والله بَسَطْتيني بهالخبر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَسَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْسِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْسِط"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَسَّط",
+      "pos": "verb",
+      "root": "ب س ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "simplify; sell in a stall; sit down on the ground",
+            "arb": "يُبَسِّط؛ يَبيع ببسطة؛ يجلس على الأرض"
+          },
+          "examples": [
+            {
+              "text": "والله هسه ببسِّطلك هون وهات حدا يطرني"
+            },
+            {
+              "text": "هو بَسَّط الموضوع النا هيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَسَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَسِّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَسِّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بسط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

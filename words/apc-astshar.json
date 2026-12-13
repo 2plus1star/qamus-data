@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astshar",
+  "rasm": "استشار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَشَار",
+      "pos": "verb",
+      "root": "ش و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "consult",
+            "arb": "يَسْتَشِير"
+          },
+          "examples": [
+            {
+              "text": "بدي أستشيرك بشغلة ضرورية بتخص منى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَشَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَشِير",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَشِير"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استشار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

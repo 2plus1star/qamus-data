@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-sla-4",
+  "rasm": "صلى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَلَّى",
+      "pos": "verb",
+      "root": "ص ل ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pray",
+            "arb": "يُصَلِّى"
+          },
+          "examples": [
+            {
+              "text": "بدي أصَلِّى وبلحقكم بعدين مش مطولة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَلَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَلِّى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَلِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صلى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

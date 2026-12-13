@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "slug": "apc-fsd",
+  "rasm": "فسد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَسَد",
+      "pos": "verb",
+      "root": "ف س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "become corrupt; go off; spoil; divulge"
+          },
+          "examples": [
+            {
+              "text": "خايفة أخلاقك تِفْسِد"
+            },
+            {
+              "text": "في حدا واطي فَسَد علي لأهلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْسِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْسِد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَسَّد",
+      "pos": "verb",
+      "root": "ف س د",
+      "senses": [
+        {
+          "def": {
+            "eng": "divulge",
+            "arb": "يُفْشِي سِر"
+          },
+          "examples": [
+            {
+              "text": "أنو اللي حاول يفَسِّد أخلاقك؟"
+            },
+            {
+              "text": "في حدا فَسَّد علي الله لايوفقه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَسَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَسِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَسِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فسد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

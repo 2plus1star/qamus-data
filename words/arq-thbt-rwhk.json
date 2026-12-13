@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-thbt-rwhk",
+  "rasm": "ثبت روحك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثبت روحك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : ركّز و أنت تتذكر أو تسترجع حدث ما.\n\"يَثْبَتْ\" على الشيء بالجزائرية يعني : يتذكره جيدا و بتركيز عال."
+          },
+          "examples": [
+            {
+              "text": "ثَبَّتْ رُوحَكْ وِينْ دَرْتْ المْفَاتَحْ = ركّز و تذكّر أين وضعت المفاتيح.\nA : أَثْبَتْ عْلَى البْلَاصَة هَاذْي بَاشْ مَا نَتْبَحّْرُوشْ مَنْبَعْدْ = ركّز على هته البقعة كي لا نضيع فيما بعد.\nB : خْلَاصْ رَانِي ثَابَتْ عْلِيهَا = لا تقلق لقد سجلتها في الذاكرة."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ثبت روحك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

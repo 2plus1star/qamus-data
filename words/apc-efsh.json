@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "slug": "apc-efsh",
+  "rasm": "عفش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِفِش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "untidy; messy",
+            "arb": "فوضوي"
+          },
+          "examples": [
+            {
+              "text": "أنت كيف بدك تتجوزي وغرفتك دايماً عِفشِة هيك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَفِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "the house furniture",
+            "arb": "اثاث المنزل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَفَش",
+      "pos": "verb",
+      "root": "ع ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "make a mess; make sth messy and disorganized",
+            "arb": "يتسبَّب بفوضى بالمكان"
+          },
+          "examples": [
+            {
+              "text": "الله يهديه هالمحمد عَفَش الغربة وراح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَفَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْفِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْفِش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَفَّش",
+      "pos": "verb",
+      "root": "ع ف ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "furnish"
+          },
+          "examples": [
+            {
+              "text": "إِذا بدك ايانا ننقُل عدار جديدة بندنا نعَفِّش من أول وجديد عشان بحبش أفوت ععفش قديم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَفَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَفِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَفِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عفش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

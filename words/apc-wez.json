@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-wez",
+  "rasm": "وعظ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَعِظ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ع ظ",
+      "senses": [
+        {
+          "def": {
+            "eng": "preaching people; giving religious sermons and advice"
+          }
+        }
+      ]
+    },
+    {
+      "form": "وَعَظ",
+      "pos": "verb",
+      "root": "و ع ظ",
+      "senses": [
+        {
+          "def": {
+            "eng": "preach",
+            "arb": "يَعِظ"
+          },
+          "examples": [
+            {
+              "text": "رحنا عالمسجد وصار الشيخ صار يوعِظ فينا بخصوص شعرنا وأظافرنا الطويلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَعَظ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوعِظ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوعِظ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَعَّظ",
+      "pos": "verb",
+      "root": "و ع ظ",
+      "senses": [
+        {
+          "def": {
+            "eng": "preach",
+            "arb": "يَعِظ"
+          },
+          "examples": [
+            {
+              "text": "أحلى شي بيصير يوَعِّظ بالناس وحلال وحرام وهو الغلط راكبه من ساسه لراسه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَعَّظ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَعِّظ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَعِّظ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وعظ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-dfa-3",
+  "rasm": "دفى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَفَّى",
+      "pos": "verb",
+      "root": "د ف ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "warm sth",
+            "arb": "يدفِّئ"
+          },
+          "examples": [
+            {
+              "text": "دَفِّي حالك منيح الدنيا برة سقعة حليت"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَفَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَفِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَفِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دفى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-msms",
+  "rasm": "مصمص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَصْمَص",
+      "pos": "verb",
+      "root": "م ص م ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "suck on sth (repeatedly)"
+          },
+          "examples": [
+            {
+              "text": "ماسك الشبشب وبيمَصْمِص فيه قلعاط اللي يقلعطه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَصْمَص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَصْمِص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَصْمِص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مصمص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

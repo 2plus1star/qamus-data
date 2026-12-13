@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-shbe",
+  "rasm": "شبع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شِبِع",
+      "pos": "verb",
+      "root": "ش ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "become satiated",
+            "arb": "يَشْبَع"
+          },
+          "examples": [
+            {
+              "text": "أنا شْبِعِت الحمدلله فش داعي تجيبي أخرى صينية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شِبِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْبَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْبَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَبَّع",
+      "pos": "verb",
+      "root": "ش ب ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "satiate sb",
+            "arb": "يُشْبِع"
+          },
+          "examples": [
+            {
+              "text": "ياخي شَبِّعهم بدارك بدال ما يجرصوك هيك قدام الناس عدنهم مش شايفين الأكل بحياتهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَبَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَبِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَبِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شبع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

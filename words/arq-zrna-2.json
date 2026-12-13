@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zrna-2",
+  "rasm": "زرنة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زرنة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "موسيقى جزائرية بالمزمار .\nمن اللغة التركية : zurna ."
+          },
+          "examples": [
+            {
+              "text": "يَشْطَحْ عْلَى الزُرْنَة = يرقص على انغام موسيقى الزُرْنَة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زرنة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

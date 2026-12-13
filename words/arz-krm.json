@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "arz-krm",
+  "rasm": "كرم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be generous (to); to be friendly (towards)",
+            "deu": "freigebig sein; gut behandeln"
+          }
+        }
+      ],
+      "ipa": "karˤam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك ر م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْرِمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَرَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "generosity",
+            "deu": "Großzügigkeit"
+          },
+          "examples": [
+            {
+              "text": "كَرَمْهَة زَادْ عَنْ الحَدّ.",
+              "tr": {
+                "eng": "She was too generous."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "karˤam",
+      "root": "ك ر م"
+    },
+    {
+      "form": "كَرَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to honour"
+          }
+        }
+      ],
+      "ipa": "karˤrˤam",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك ر م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكَرَّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.karam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

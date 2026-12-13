@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-lmm",
+  "rasm": "لمم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَمَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "different things that have been collected from different sources (usually of a low-quality)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لَمَّم",
+      "pos": "verb",
+      "root": "ل م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "collect; gather (usually the leftovers)",
+            "arb": "يَجْمَع (عادة تكون البقايا)"
+          },
+          "examples": [
+            {
+              "text": "والله مرت علينا أيام فش عنا أكِل زي الناس نوكله. بقيت ألمِّملي شوي من هون وشوي من هون والجيران يفقدونا بشوية أكل وهيك ربنا سترها معنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَمَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَمِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَمِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لمم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "aeb-zdm",
+  "rasm": "ظدم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْدُمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bump into; to crash into; to hit",
+            "deu": "etw. rammen; gegen etw. stoßen; auf etw. aufprallen",
+            "fra": "emboutir; heurter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to descend on/upon; to attack; to charge at; to force one's way into",
+            "deu": "hereinbrechen über; attackieren; herfallen über; mit Gewalt eindringen",
+            "fra": "s'abattre sur; attaquer; foncer sur; pénetrer de force"
+          }
+        },
+        {
+          "def": {
+            "eng": "to shock",
+            "deu": "schockieren",
+            "fra": "choquer"
+          }
+        }
+      ],
+      "ipa": "ðˤdum",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْدُمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُظْدُمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 122 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zdum_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

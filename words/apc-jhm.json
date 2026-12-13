@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-jhm",
+  "rasm": "جهم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِهِم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "broad-shouldered",
+            "arb": "عريض المنكبين"
+          },
+          "examples": [
+            {
+              "text": "بحب الزلمة يكون طويل وجِهِم هيك بحس إِله هيبة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَهَّم",
+      "pos": "verb",
+      "root": "ج ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "frown",
+            "arb": "يَعْبِس"
+          },
+          "examples": [
+            {
+              "text": "من وين صاير بعرف يجَهِّم الأزعر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَهَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَهِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَهِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جهم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

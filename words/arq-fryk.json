@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-fryk",
+  "rasm": "فريك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فريك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الفريك هو القمح قبل ان ييبس ويصفر في سنبله يتم جمعه وحرقه بالنار قليلا وتيبيسه ثم طحنه ويصنع منه الحساء خاصة في شهر رمضان"
+          },
+          "examples": [
+            {
+              "text": "سؤال : واش درتو فطور اليوم؟\nجواب : بوراك وشربة فريك اي حساء"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فريك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

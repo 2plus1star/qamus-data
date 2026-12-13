@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-qr",
+  "rasm": "قر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قُرّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "a donkey foal",
+            "arb": "ابن الحمار"
+          },
+          "examples": [
+            {
+              "text": "انت مثل القُرْ, فش شي عسنانك مر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَرّ",
+      "pos": "verb",
+      "root": "ق ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "confess; acknowledge; envy sb",
+            "arb": "يَعْتَرِف؛ يحسِد"
+          },
+          "examples": [
+            {
+              "text": "خليه يقُر من حاله"
+            },
+            {
+              "text": "قَرّ علي تقال بس وهياتني لاشغل ولا وسخام من وراه عيونه وحسده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقُرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

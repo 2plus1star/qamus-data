@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-nwe",
+  "rasm": "نوع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَوَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to vary"
+          }
+        }
+      ],
+      "ipa": "nawwaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَوَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَوعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "type; sort",
+            "deu": "Art; Sorte"
+          },
+          "examples": [
+            {
+              "text": "حَصَلْ بِنْهُمْ نَوعْ مِنْ الاِسْتِلْطَافْ وِالوِدّ وِالصَّدَاءَة وِرَسَمْهَة فِلُحَاتْ عَدِيدَة.",
+              "tr": {
+                "eng": "There developped some kind of sympathy, affection and friendship between them and he drew her in many pictures."
+              }
+            },
+            {
+              "text": "الخَطّ الكُوفِي هُوَّة أَأْدَمْ نَوعْ مِنْ الخَطّ العَرَبِي.",
+              "tr": {
+                "eng": "Kufic script is the oldest type of Arabic script."
+              }
+            },
+            {
+              "text": "النَّاسْ بِيِعْمِلُو كُلّ أَنْوَاعْ الأَكْلْ فِالأَعْيَادْ.",
+              "tr": {
+                "eng": "People make all kinds of food in the feasts."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "noːʕ",
+      "root": "ن و ع",
+      "noun": {
+        "plural": "اَنْوَاعْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nawwac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

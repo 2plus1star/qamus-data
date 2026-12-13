@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arz-trh",
+  "rasm": "طرح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to present; to come forward with; to pose"
+          },
+          "examples": [
+            {
+              "text": "طَرَحْ سُؤَالْ مُهِمّ.",
+              "tr": {
+                "eng": "He posed an important question."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to yield"
+          },
+          "examples": [
+            {
+              "text": "شَجَرِءَ لَوْ مَتِتْرَحْشْ.",
+              "tr": {
+                "eng": "If wishes were horses, beggars would ride."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to subtract"
+          }
+        }
+      ],
+      "ipa": "tˤaraħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْرَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tarah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-bla-mzya",
+  "rasm": "بلا مزية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بلا مزية",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عيارة جزائرية تعني : لا شكر على واجب .\nمْزِيَّة = معروف , جميل ."
+          },
+          "examples": [
+            {
+              "text": "A : صَحَّة (صَحِّيتْ)\nB : بْلَا مْزِيَّة !\nA : شكرا (شكرا لك)\nB : لا شكر على واجب !"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بلا مزية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

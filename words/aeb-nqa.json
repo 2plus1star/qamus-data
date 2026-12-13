@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "aeb-nqa",
+  "rasm": "نقى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "reinigen; Schädliches beseitigen; Unkraut jäten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to epilate",
+            "deu": "enthaaren; epilieren",
+            "fra": "épiler"
+          }
+        }
+      ],
+      "ipa": "naqqa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَقِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 375 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.naqqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

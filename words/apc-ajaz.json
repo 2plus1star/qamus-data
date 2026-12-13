@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ajaz",
+  "rasm": "أجاز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَجَاز",
+      "pos": "verb",
+      "root": "ج و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "permit; allow",
+            "arb": "يَسْمَح"
+          },
+          "examples": [
+            {
+              "text": "يا شيخنا جِيزله إِنه يفطر برمضان مش شايفه كيف مش قادر يعلق عرجليه؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَجَاز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُجِيز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جِيز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أجاز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

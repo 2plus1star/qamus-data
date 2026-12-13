@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-adan",
+  "rasm": "أدان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَدَان",
+      "pos": "verb",
+      "root": "د ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "condemn; criminalize",
+            "arb": "يُدِين؛ يُجَرِّم"
+          },
+          "examples": [
+            {
+              "text": "مافي شي يدِينهم لأنهم عرفوا يخبوا كل الأدلِّة ويتلاعبوا بالقانون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَدَان",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِين",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِين"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أدان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-mlh",
+  "rasm": "ملح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "salt",
+            "deu": "Salz"
+          },
+          "examples": [
+            {
+              "text": "فَصّ مَلْحْ وِدَابْ.",
+              "tr": {
+                "eng": "He vanished into thin air.",
+                "deu": "Er ist wie vom Erdboden verschwunden."
+              }
+            },
+            {
+              "text": "يَبُويَة عَلَة النَّاسْ هِنَاكْ. زَحْمَة أَوِي. تِرُشّ المَلْحْ مَيِنْزِلْشْ.",
+              "tr": {
+                "eng": "My God, all these people there. It is really crowded. No room to swing a cat.",
+                "deu": "Mein Gott, so viele Menschen dort. Es ist eine Gedränge. Wie die Sardinen in der Dose."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "malħ",
+      "root": "م ل ح",
+      "noun": {
+        "plural": "اَمْلَاحْ"
+      }
+    },
+    {
+      "form": "مَلَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make salty",
+            "deu": "salzig machen"
+          }
+        },
+        {
+          "def": {
+            "eng": "oxidieren",
+            "deu": "to oxidise"
+          }
+        }
+      ],
+      "ipa": "mallaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَلَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَلَّحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.malh_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

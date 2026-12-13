@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "slug": "arb-erd-2",
+  "rasm": "عرض",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "symptom",
+            "deu": "Symptom"
+          }
+        }
+      ],
+      "ipa": "ʕaradˤ",
+      "root": "ع ر ض",
+      "noun": {
+        "plural": "أَعْرَاضْ"
+      }
+    },
+    {
+      "form": "عَرَضَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to show (st); to put on display (st); to exhibit (st)",
+            "deu": "ausstellen (etw.); darbieten (etw.)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to offer (st to sb)",
+            "deu": "anbieten (j-m etw.)"
+          }
+        }
+      ],
+      "ipa": "ʕaradˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرَضَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَعْرِضُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَرْضْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "presentation; display",
+            "deu": "Darstellung; Ausstellung"
+          }
+        }
+      ],
+      "ipa": "ʕardˤ",
+      "root": "ع ر ض",
+      "noun": {
+        "plural": "عُرُوضْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.carad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-tshajr-2",
+  "rasm": "تشاجر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَشَاجَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to quarrel with one another",
+            "deu": "miteinander streiten"
+          }
+        }
+      ],
+      "ipa": "taʃaːdʒara",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ش ج ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَشَاجَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَتَشَاجَرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.tashaagara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hwawy",
+  "rasm": "هواوي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هواوي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الشخص الكاذب الذي يميل مع الهواء ويقال الهوا يديك ويجيبك أي يأخذك ويأتي بك"
+          },
+          "examples": [
+            {
+              "text": "الهواوية منين جاك القفطان أي أيتها الكاذبة من أين جاءك القفطان .\nلا تصدقه إنه هواوي."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:هواوي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-jdl",
+  "rasm": "جدل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَدَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "controversy; quarrel; debate",
+            "arb": "جَدَل"
+          }
+        }
+      ]
+    },
+    {
+      "form": "جَدَّل",
+      "pos": "verb",
+      "root": "ج د ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "braid",
+            "arb": "يُظَفِّر"
+          },
+          "examples": [
+            {
+              "text": "علمت جوزها كيف يجَدِّل الشعر وعمللها جَدُّولِة كثير حلوة بشعرها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَدَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَدِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَدِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جدل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

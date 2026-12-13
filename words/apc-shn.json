@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-shn",
+  "rasm": "شن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَنّ",
+      "pos": "verb",
+      "root": "ش ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "look; look up",
+            "arb": "يَنْظُر؛ يَنْظُر للأعلى"
+          },
+          "examples": [
+            {
+              "text": "شن على الولاد اذا بلبعوا بالحديقة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "arz-teb",
+  "rasm": "تعب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make tired; to wear out",
+            "deu": "ermüden"
+          },
+          "examples": [
+            {
+              "text": "لَيهْ تِتْعِبْ نَفْسَكْ وِتْشِيلْ الحَجَاتْ التِّئِيلَة دِي عَلَة رَاسَكْ؟",
+              "tr": {
+                "eng": "Why do you exhaust yourself carrying these heavy things on your head?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "taʕab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتِعِبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تِعِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get tired",
+            "deu": "müde werden"
+          },
+          "examples": [
+            {
+              "text": "تِعِبْتْ كْتِيرْ وِلَازِمْ أَنَامْ.",
+              "tr": {
+                "eng": "I got very tired and have to sleep."
+              }
+            },
+            {
+              "text": "هُوَّة تِعِبْ خَالِصْ عَشَانْ كَانْ صَايِمْ اِنَّهَرْدَة.",
+              "tr": {
+                "eng": "He got very tired because he was fasting today."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to make efforts; to take troubles"
+          },
+          "examples": [
+            {
+              "text": "يَامَة تِعْبِءَ الأُمّ عَشَانْ وِلَدْهَة!",
+              "tr": {
+                "eng": "How much troubles took the mother for her children!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tiʕib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ت ع ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تِعِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "تَعْبَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tacab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

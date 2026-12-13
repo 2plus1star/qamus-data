@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alqdash",
+  "rasm": "القداش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "القداش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الـقَـداش هو التلميذ في الكُـتاب والمدرسة ، وأظنها تدل على نفس المعنى كذلك في الأمازيغية . .\nــ وتعني أيضا الذي يقوم بالخدمة الخفيفة ، في المنزل ، ومؤنثه ( قَـداشة ) . .\nــ وتدل كذلك على مَن يقوم بخدمة الضيوف ، في وليمة أو عرس ."
+          },
+          "examples": [
+            {
+              "text": "•• مثال :\nالعـرس كبير والقدادشة ناقصين !\n( العُرس كبير والخَدم قليلون ! )"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:القداش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

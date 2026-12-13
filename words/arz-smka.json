@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "slug": "arz-smka",
+  "rasm": "سمكة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمَكَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "fish",
+            "deu": "Fisch"
+          },
+          "examples": [
+            {
+              "text": "اِسْأَلُو إِزَة كَانْ مَعَاهْ سَمَكْ!",
+              "tr": {
+                "eng": "Ask him whether he has (any) fish!",
+                "deu": "Frag ihn, ob er Fisch hat!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "samaka",
+      "pos_note": {
+        "eng": "unit noun"
+      },
+      "root": "س م ك",
+      "noun": {
+        "plural": "اَسْمَاكْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.samaka_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

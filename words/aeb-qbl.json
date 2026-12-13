@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "slug": "aeb-qbl",
+  "rasm": "قبل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قْبَلْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "before",
+            "deu": "vor (zeitlich und rangmäßig)",
+            "fra": "avant"
+          }
+        }
+      ],
+      "ipa": "qbal",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ق ب ل"
+    },
+    {
+      "form": "قْبَلْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "before; previously",
+            "deu": "zuvor; davor; (schon) vorher; früher",
+            "fra": "d’abord; avant"
+          }
+        }
+      ],
+      "ipa": "qbal",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق ب ل"
+    },
+    {
+      "form": "قْبَلْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "formerly; once",
+            "deu": "früher; einst",
+            "fra": "autrefois"
+          }
+        }
+      ],
+      "ipa": "qbal",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ق ب ل"
+    },
+    {
+      "form": "قْبِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to accept; to agree",
+            "deu": "annehmen; einverstanden sein; empfangen",
+            "fra": "accepter; être d’accord"
+          }
+        }
+      ],
+      "ipa": "qbil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ب ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْبِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْبِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 57, p. 65, p. 629 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 65, p. 644 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 644 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qbal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-sdm-2",
+  "rasm": "صدم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَدَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bump (into s-t); to strike (against s-t); to crash (against s-t); to run (against/into s-t)",
+            "deu": "anstoßen (gegen etw.); schlagen (gegen etw.); krachen (gegen etw.); fahren (gegen etw.)"
+          }
+        }
+      ],
+      "ipa": "sˤadama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص د م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَدَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَصْدِمُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sadama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

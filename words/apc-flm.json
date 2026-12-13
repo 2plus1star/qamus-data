@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-flm",
+  "rasm": "فلم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِلِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "film; movie",
+            "arb": "فِلْم"
+          },
+          "examples": [
+            {
+              "text": "الصبح كله نايم وبالليل مقضِّيها أفْلام ومسلسلات"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَفْلَام"
+      }
+    },
+    {
+      "form": "فَلَم",
+      "pos": "verb",
+      "root": "ف ل م",
+      "senses": [
+        {
+          "def": {
+            "eng": "prank sb; deceive; depend on sb to do sth then that person does not show up or refrain from doing it"
+          },
+          "examples": [
+            {
+              "text": "أركنت عليها تجيبلي الثومات راحت فَلَمتني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَلَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْلِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْلِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فلم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

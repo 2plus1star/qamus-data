@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jzm",
+  "rasm": "جزم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَزَم",
+      "pos": "verb",
+      "root": "ج ز م",
+      "senses": [
+        {
+          "def": {
+            "eng": "assert",
+            "arb": "يُؤكِّد"
+          },
+          "examples": [
+            {
+              "text": "هو جَزَم إِنه بصيرش يعملوا حصر إِرث قبل ما يحلوا مشاكل الحدود تبعتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَزَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْزِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْزِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جزم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

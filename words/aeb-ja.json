@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-ja",
+  "rasm": "جا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come",
+            "deu": "kommen",
+            "fra": "venir"
+          }
+        }
+      ],
+      "ipa": "ʒaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be located",
+            "deu": "sich befinden",
+            "fra": "se trouver"
+          }
+        }
+      ],
+      "ipa": "ʒaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْجِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 49, p. 363 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zhaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

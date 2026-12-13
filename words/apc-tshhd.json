@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-tshhd",
+  "rasm": "تشهد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَشَهُّد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "Tashahhud which literally means 'testimony' or 'witness' is recited when a person sits or kneels down during second rakah or last rakah of the prayer (salah)."
+          },
+          "examples": [
+            {
+              "text": "الأستاذ حكى انه رح يسمعلنا التَّشَهُّد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْشَهَّد",
+      "pos": "verb",
+      "root": "ش ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "say Shahaada \"I bear witness that there is no deity but God, and I bear witness that Muhammad is the messenger of God\" because you will be killed"
+          }
+        },
+        {
+          "def": {
+            "eng": "say Shahaada \"I bear witness that there is no deity but God, and I bear witness that Muhammad is the messenger of God\""
+          },
+          "examples": [
+            {
+              "text": "تْشَهَّدت بس وصلت الدار!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْشَهَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْشَهَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْشَهَّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تشهد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-fel",
+  "rasm": "فعل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فِعِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "action; verb",
+            "arb": "فِعِل"
+          },
+          "examples": [
+            {
+              "text": "أَفْعالك كلها غلط"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَفْعَال"
+      }
+    },
+    {
+      "form": "فَعَل",
+      "pos": "verb",
+      "root": "ف ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "do; make",
+            "arb": "يَفْعَل"
+          },
+          "examples": [
+            {
+              "text": "شفت سيدنا إِسحاق لما حكا لأبوه بآية \"يا أبت افْعَل ما تؤمر\". هيك الولاد لازم يكونوا مطيعين وبارين بأهاليهم."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَعَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْعَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْعَل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَعَّل",
+      "pos": "verb",
+      "root": "ف ع ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "activate",
+            "arb": "يُفَعِّل"
+          },
+          "examples": [
+            {
+              "text": "فَعِّل حسابك بالبنك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَعَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَعِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَعِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فعل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

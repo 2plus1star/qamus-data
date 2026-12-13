@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hwm",
+  "rasm": "حوم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوَّم",
+      "pos": "verb",
+      "root": "ح و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "have an inspection tour to check that all the crops have been harvested fully and notion is left"
+          },
+          "examples": [
+            {
+              "text": "بدي أحَوِّملي شوي عالقمح أتأكد إِنه مش ضايل شي بده لقاط"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَوِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَوِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حوم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

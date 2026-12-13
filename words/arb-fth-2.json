@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "arb-fth-2",
+  "rasm": "فتح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتَحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to open",
+            "deu": "öffnen; aufmachen"
+          }
+        }
+      ],
+      "ipa": "fataħa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ت ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتَحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْتَحُو"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَتْحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "opening",
+            "deu": "Öffnen"
+          }
+        },
+        {
+          "def": {
+            "eng": "conquest; capture",
+            "deu": "Eroberung"
+          }
+        }
+      ],
+      "ipa": "fatħ",
+      "root": "ف ت ح"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.fataha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

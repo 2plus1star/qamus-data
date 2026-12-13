@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-bal",
+  "rasm": "بال",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "well-being",
+            "deu": "Wohlbefinden",
+            "fra": "bien-être"
+          }
+        },
+        {
+          "def": {
+            "eng": "mind",
+            "deu": "Sinn",
+            "fra": "esprit"
+          }
+        }
+      ],
+      "ipa": "baːl",
+      "root": "ب و ل"
+    },
+    {
+      "form": "بَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ball",
+            "deu": "(Fest-)Ball",
+            "fra": "bal"
+          }
+        }
+      ],
+      "ipa": "bˤaːlˤ",
+      "root": "ب ء ل"
+    },
+    {
+      "form": "بَالْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to urinate",
+            "deu": "urinieren; Wasser lassen",
+            "fra": "uriner"
+          }
+        }
+      ],
+      "ipa": "baːl",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَالْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبُولْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 38, p. 41 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 41, p. 501 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

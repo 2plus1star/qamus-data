@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-atslh",
+  "rasm": "اتصلح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْصَلَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be repaired; to get fixed",
+            "deu": "repariert werden"
+          },
+          "examples": [
+            {
+              "text": "العَرَبِيَّة لَازِمْ تِتْصَلَّحْ بُكْرَة.",
+              "tr": {
+                "eng": "The car has to get repaired tomorrow."
+              }
+            },
+            {
+              "text": "العَرَبِيَّة مِشْ حَتِتْصَلَّحْ لِحَدّ الاِسْبُوعْ اِجَّيّ.",
+              "tr": {
+                "eng": "The car will not get repaired until next week."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itsˤallaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ل ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْصَلَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَلَّحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْصَلَّحْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsallah_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

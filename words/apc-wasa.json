@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wasa",
+  "rasm": "واسى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَاسَى",
+      "pos": "verb",
+      "root": "و س ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "console",
+            "arb": "يواسِي"
+          },
+          "examples": [
+            {
+              "text": "إِجيت أواسِي فيه صار يتنفتر فيني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَاسَى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَاسِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَاسِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:واسى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

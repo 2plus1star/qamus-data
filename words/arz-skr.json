@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "slug": "arz-skr",
+  "rasm": "سكر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَكَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make drunk",
+            "deu": "betrunken machen"
+          }
+        }
+      ],
+      "ipa": "sakarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَكَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "سَاكِرْ"
+        }
+      }
+    },
+    {
+      "form": "سِكِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get drunk",
+            "deu": "sich betrinken"
+          },
+          "examples": [
+            {
+              "text": "سِكِرْ طِينَة.",
+              "tr": {
+                "eng": "He got completely drunk."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sikir",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِكِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْكَرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سُكَّرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sugar",
+            "deu": "Zucker"
+          },
+          "examples": [
+            {
+              "text": "اِشْتَرِءَ شَايْ وِسُكَّرْ.",
+              "tr": {
+                "eng": "She bought tea and sugar."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sukkarˤ",
+      "root": "س ك ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sakar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

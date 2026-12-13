@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "apc-lhn-2",
+  "rasm": "لحن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَحْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "melody; tune",
+            "deu": "Melodie",
+            "spa": "melodía"
+          }
+        }
+      ],
+      "ipa": "laħn",
+      "root": "ل ح ن"
+    },
+    {
+      "form": "لَحَّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to compose",
+            "deu": "komponieren",
+            "spa": "componer"
+          }
+        }
+      ],
+      "ipa": "laħħan",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ل ح ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْلَحِّنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.lahen_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

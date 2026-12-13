@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arb-sabq-2",
+  "rasm": "سابق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَابَقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to compete (with s.b.); to vie (with s.b.)",
+            "deu": "wettkämpfen (mit j.m.)"
+          }
+        }
+      ],
+      "ipa": "saːbaqa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س ب ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَابَقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَابِقُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَابِقْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "preceding; previous; prior",
+            "deu": "ehemalig; früher-"
+          }
+        }
+      ],
+      "ipa": "saːbiq",
+      "root": "س ب ق"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saabaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

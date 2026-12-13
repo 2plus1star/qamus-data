@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-rn",
+  "rasm": "رن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "ringing; calling"
+          }
+        }
+      ]
+    },
+    {
+      "form": "رَنّ",
+      "pos": "verb",
+      "root": "ر ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "ring; call",
+            "arb": "يرِن؛ يتَّصِل"
+          },
+          "examples": [
+            {
+              "text": "رِن علي أخرى ساعة بكون الجو صار أروق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

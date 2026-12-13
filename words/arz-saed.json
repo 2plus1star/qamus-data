@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arz-saed",
+  "rasm": "ساعد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَاعِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to help; assist",
+            "deu": "helfen"
+          },
+          "examples": [
+            {
+              "text": "رُحْنَة المَطْعَمْ المَحَلِّي مَعَة ضِيُوفْ أَجَانِبْ.",
+              "tr": {
+                "eng": "We went to the local restaurant with foreign guests."
+              }
+            },
+            {
+              "text": "إِيدْ عَلَة إِيدْ تِسَاعِدْ.",
+              "tr": {
+                "eng": "You scratch my back and I'll scratch yours."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saːʕid",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "س ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَاعِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسَاعِدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِسَاعِدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saacid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

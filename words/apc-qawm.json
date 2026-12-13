@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qawm",
+  "rasm": "قاوم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاوَم",
+      "pos": "verb",
+      "root": "ق و م",
+      "senses": [
+        {
+          "def": {
+            "eng": "resist",
+            "arb": "يُقاوِم"
+          },
+          "examples": [
+            {
+              "text": "اِحنا من 70 سنة بِنقاوِم الظلم والاحتلال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاوَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَاوِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَاوِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاوم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

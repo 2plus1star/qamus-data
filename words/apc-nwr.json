@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-nwr",
+  "rasm": "نور",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نُور",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "light",
+            "arb": "نور"
+          },
+          "examples": [
+            {
+              "text": "نوري غطى عالشمس هههه"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَوَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "plural"
+      },
+      "root": "ن و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "gypsies"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَوَّر",
+      "pos": "verb",
+      "root": "ن و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "bloom; shine; become fresh; enlighten; advance sb's knowledge",
+            "arb": "يزهر؛ يتألق؛ يثري معرفة شخص"
+          },
+          "examples": [
+            {
+              "text": "اشرب زيت زيتون عالريق وشوف كيف وجهم رح ينَوِّر"
+            },
+            {
+              "text": "ياخي نَوِّرني واحكيلي كيف أتصرف معها"
+            },
+            {
+              "text": "نوَّر الزرع بشهر 5"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَوَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَوِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَوِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نور",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

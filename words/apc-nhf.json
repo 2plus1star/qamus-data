@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "slug": "apc-nhf",
+  "rasm": "نحف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نُحُف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ح ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "have the same thin size of X; as thin as X"
+          },
+          "examples": [
+            {
+              "text": "بتوقع جود نُحُف رند"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نِحِف",
+      "pos": "verb",
+      "root": "ن ح ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose weight; become thin"
+          },
+          "examples": [
+            {
+              "text": "اِنْحَفلك عالقليل خمسة كيلو عشان يفوت فيك البنطلون"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نِحِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْحَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْحَف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَحَّف",
+      "pos": "verb",
+      "root": "ن ح ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb lose weight (causative)"
+          },
+          "examples": [
+            {
+              "text": "صار همها الوحيد انها تنَحِّف حالها بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَحَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَحِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَحِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نحف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

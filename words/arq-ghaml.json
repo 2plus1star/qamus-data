@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ghaml",
+  "rasm": "غامل",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غامل",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يعني واحد يڤهم يحب يضحك الناس ولا يدير عفسة تاع ترفيه بصح ما يقيسهاش كامل كيما أغلب اليوتيبرز الجزائريين و الغاملين تاع إنستاڤرام ذوي المستوى الردئ"
+          },
+          "examples": [
+            {
+              "text": "جامي شفت واحد غامل كيما ريفكا ولا ڤروابي، الغمالة يا الزح\nاصبحت الغمالة و الغاملين عنوان لأي برنامج تلفزيوني تبثه القنوات الجزائرية"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:غامل",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

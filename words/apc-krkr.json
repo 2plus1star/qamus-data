@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-krkr",
+  "rasm": "كركر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرْكَر",
+      "pos": "verb",
+      "root": "ك ر ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "collect",
+            "arb": "يَجْمَع"
+          },
+          "examples": [
+            {
+              "text": "كَركِر أغراضك وسافر"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "tickle",
+            "arb": "يُدَغْدِغ"
+          },
+          "examples": [
+            {
+              "text": "ياباي ما أسقع وجهك تعال كَركِرني عشان أضحك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرْكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَرْكِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَرْكِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كركر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

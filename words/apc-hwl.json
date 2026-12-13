@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-hwl",
+  "rasm": "حول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "the state of being cross-eyed"
+          },
+          "examples": [
+            {
+              "text": "عنده حَوَل بسيط بيتعالج بالنظارات فش داعي لعملية"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حوَّل",
+      "pos": "verb",
+      "root": "ح و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "transfer; change",
+            "arb": "يُحوِِّل"
+          },
+          "examples": [
+            {
+              "text": "بدي أحوِّل تخصصي مش مبسوطة بالحقوق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحوِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حوِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَوَل",
+      "pos": "verb",
+      "root": "ح و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "become cross-eyed"
+          },
+          "examples": [
+            {
+              "text": "أول ما تفوتي عالعريس اِحوِلِي عيونك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحوِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحوِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-myz",
+  "rasm": "ميز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَيَّز",
+      "pos": "verb",
+      "root": "م ي ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "distinguish; single sb or sth out; be biased",
+            "arb": "يُمَيِّز؛ يَنْحاز"
+          },
+          "examples": [
+            {
+              "text": "الأب نفسه بيمَيِّز بالمعاملة بين البنات والأولاد"
+            },
+            {
+              "text": "مَيِّزها بشي هدية أو أكلة أو طشِّة"
+            },
+            {
+              "text": "مَيَّزتها من لون إِيشاربها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَيَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَيِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَيِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ميز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

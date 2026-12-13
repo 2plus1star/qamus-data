@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "arz-ghly-2",
+  "rasm": "غلی",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غِلِی",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to boil",
+            "deu": "sieden; kochen"
+          }
+        }
+      ],
+      "ipa": "ɣili",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِلِی"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَلَی",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to boil; to infuse",
+            "deu": "sieden; kochen"
+          },
+          "examples": [
+            {
+              "text": "تِحُطّ كِمِّيَّة كْبِيرَة مِنْ حُبِبَاتْ الشَّايْ فِالمَيَّة وِتْخَلِّيهْ تِغْلِي مُدَّة طْوِيلَة نِسْبِيَّنْ.",
+              "tr": {
+                "eng": "You put a large amount of tea granules in the water is added to the water and let it boil for a relatively long time."
+              }
+            },
+            {
+              "text": "المَيَّة تِغْلِي.",
+              "tr": {
+                "eng": "The water is boiling."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣala",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَلَی"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْلِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gili_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

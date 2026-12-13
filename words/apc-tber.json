@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tber",
+  "rasm": "تبعر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَعَّر",
+      "pos": "verb",
+      "root": "ب ع ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "pick olives after the main harvest",
+            "arb": "يجمع ما تبقى من الزيتون على الشجرة بعد موسم الحصاد"
+          },
+          "examples": [
+            {
+              "text": "مريت عالحقل لقيت محمد بتبعر ساعدته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَعَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَعَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَعَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبعر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

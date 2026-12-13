@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-asfr",
+  "rasm": "اصفر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اَصْفَرْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "yellow",
+            "deu": "gelb; blond"
+          }
+        },
+        {
+          "def": {
+            "eng": "blonde",
+            "deu": "blond"
+          }
+        }
+      ],
+      "ipa": "asˤfar",
+      "root": "ص ف ر",
+      "noun": {
+        "plural": "صُفْرْ"
+      }
+    },
+    {
+      "form": "اِصْفَرّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn yellow",
+            "deu": "gelb werden"
+          }
+        }
+      ],
+      "ipa": "isˤfarr",
+      "root": "ص ف ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.asfar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

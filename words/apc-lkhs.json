@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-lkhs",
+  "rasm": "لخص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَخَّص",
+      "pos": "verb",
+      "root": "ل خ ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "summarize",
+            "arb": "يُلَخِّص"
+          },
+          "examples": [
+            {
+              "text": "اللي بده علامات زيادة يحاول يلَخِّصلي كتابين عن السيرة النبوية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَخَّص",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَخِّص",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَخِّص"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لخص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

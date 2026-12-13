@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ft",
+  "rasm": "فت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَتّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "paying for sth a lot"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَتّ",
+      "pos": "verb",
+      "root": "ف ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "pay for sth or sb a lot"
+          },
+          "examples": [
+            {
+              "text": "أبوي فَتّ عليه بلاوي بالجامعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفِتّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فِتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

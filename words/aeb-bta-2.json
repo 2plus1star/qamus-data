@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-bta-2",
+  "rasm": "بطا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بْطَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to last; to delay; to linger; to be late",
+            "deu": "dauern; andauern; Zeit kosten; auf sich warten lassen; sich (lange) aufhalten; sich verspäten",
+            "fra": "durer; prendre du temps; tarder; s'attarder"
+          }
+        }
+      ],
+      "ipa": "btˤaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب ط ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بْطَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْطَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.btaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

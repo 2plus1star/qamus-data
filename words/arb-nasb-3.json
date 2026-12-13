@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-nasb-3",
+  "rasm": "ناسب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَاسَبَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to suit (sb/st); to fit (sb/st)",
+            "deu": "passen zu"
+          }
+        },
+        {
+          "def": {
+            "eng": "to correspond (to); to in accordance (with); to be in agreement (with); to be compatible (with); to be consistent (with)",
+            "deu": "übereinstimmen (mit); kompatibel sein (mit); zusammenpassen (mit)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become; to befit",
+            "deu": "sich schicken; sich ziemen"
+          }
+        }
+      ],
+      "ipa": "naːsaba",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ن س ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَاسَبَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنَاسِبُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.naasaba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

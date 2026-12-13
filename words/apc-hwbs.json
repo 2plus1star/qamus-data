@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hwbs",
+  "rasm": "حوبس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَوبَس",
+      "pos": "verb",
+      "root": "ح ب س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be stuck",
+            "arb": "يَعْلَق"
+          },
+          "examples": [
+            {
+              "text": "وإِذا حُوبَسِت جوا شو أعمل؟ أصيح ولا أضل أطبِّل عالباب؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَوبَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَوبِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَوبِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حوبس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-dm-2",
+  "rasm": "ضم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضَمّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to join"
+          }
+        },
+        {
+          "def": {
+            "eng": "to comprise"
+          },
+          "examples": [
+            {
+              "text": "الدَّيرْ هُوَّة بُنَة تِضُمّ أَمَاكِنْ مَنْزِلِيَّة وِئَمَاكِنْ عَمَلْ الرُّهْبَانْ أَوْ الرَّهْبَاتْ.",
+              "tr": {
+                "eng": "A monastery is a building containing the household and working quarters of the monks or nuns."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "dˤamm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ضَمّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِضُمّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "ضَامِمْ",
+          "اسم الفاعل": "مَضْمُومْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.damm_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-nzm",
+  "rasm": "نظم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَظَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to organise; to arrange"
+          },
+          "examples": [
+            {
+              "text": "الوِزَارَة نَظَّمِءَ مَعْرَضْ كِبِيرْ.",
+              "tr": {
+                "eng": "The ministry organised a big exhibition."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "nazˤzˤam",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَظَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنَظَّمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.nazzam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

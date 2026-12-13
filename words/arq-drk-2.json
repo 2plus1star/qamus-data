@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-drk-2",
+  "rasm": "ضرك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ضرك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة مميزة للهجة الجزائرية تعني : الآن, حالا , حاليا .\nأصلها ضَرْوَكْتْ و هِي إدغام لعبارة \"ذَا الوَقْتْ\" . صيغ أخرى : ضُرْكَا , ضَرْوَكْ , ضُرْكَاتِيكْ , دُوقَا (في الجزائر العاصمة) ..."
+          },
+          "examples": [
+            {
+              "text": "ضُرْكْ نْجِي = سآتي حالا .\nنَبْدَاوْ ضُرْكْ وْلَّا أُومْبَعْدْ ؟ = هل نبدأ الآن أم بعد قليل ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ضرك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

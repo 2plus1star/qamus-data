@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-fsl-2",
+  "rasm": "فصل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَصَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be/get disconnected",
+            "deu": "unterbrochen werden/sein; getrennt sein",
+            "spa": "desconectarse; estar desconectado"
+          }
+        }
+      ],
+      "ipa": "fasˤal",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْصِلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَصْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "section; season; term; chapter",
+            "deu": "Abschnitt; Jahreszeit; Semester; Kapitel",
+            "spa": "sección; estación; semestre; capítulo"
+          }
+        }
+      ],
+      "ipa": "fasˤl",
+      "root": "ف ص ل",
+      "noun": {
+        "plural": "فْصُولْ"
+      }
+    },
+    {
+      "form": "فَصَّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get one’s clothes from the tailor (????)",
+            "deu": "schneidern lassen",
+            "spa": "cortar (un traje)"
+          }
+        }
+      ],
+      "ipa": "fasˤsˤal",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَصَّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَصِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.fasal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

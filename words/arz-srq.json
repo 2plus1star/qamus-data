@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-srq",
+  "rasm": "سرق",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to steal",
+            "deu": "stehlen"
+          },
+          "examples": [
+            {
+              "text": "الحَرَامِي تْسَجَنْ عَشَانْ كَانْ بِيِسْرَأْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "The thief was put in prison because he was stealing all the time."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saraʔ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْرَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saraq_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

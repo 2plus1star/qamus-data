@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-dna",
+  "rasm": "دنى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَنَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to move over; to move to the side",
+            "deu": "Platz machen; zur Seite rutschen",
+            "fra": "se pousser"
+          }
+        }
+      ],
+      "ipa": "danna",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "د ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَنَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْدَنَّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.danna_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

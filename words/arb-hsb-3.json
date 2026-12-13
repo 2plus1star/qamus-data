@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-hsb-3",
+  "rasm": "حسب",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَسَبَ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "according (to)",
+            "deu": "laut; gemäß"
+          }
+        }
+      ],
+      "ipa": "ħasaba",
+      "pos_note": {
+        "eng": "preposition"
+      },
+      "root": "ح س ب"
+    },
+    {
+      "form": "حَسِبَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to reckon (sth); to calculate (sth)",
+            "deu": "rechnen; berechnen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to regard (sb as sth); to think; to believe",
+            "deu": "halten (j-n/еtw. für etw.); glauben; meinen"
+          }
+        }
+      ],
+      "ipa": "ħasiba",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح س ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَسِبَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْسَبُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hasaba_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

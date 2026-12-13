@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-ltkh",
+  "rasm": "لطخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِطِخ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ط خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "idiot",
+            "arb": "غبي"
+          },
+          "note": {
+            "eng": "Source: الشمال"
+          },
+          "examples": [
+            {
+              "text": "جوزها مْن كثر ماهو لِطِخ بفكر انه القطين أصله زبيب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "لَطَخ",
+      "pos": "verb",
+      "root": "ل ط خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap",
+            "arb": "يَصْفَع"
+          },
+          "examples": [
+            {
+              "text": "كنا بنحكي عادي فجأة إِجى لَطَخني كف عوجهي بدون سبب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْطَخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْطَخ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَطَّخ",
+      "pos": "verb",
+      "root": "ل ط خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "stain; make sb dim-witted (less intelligent and interactive)",
+            "arb": "يُلَطِّخ؛ يجعل شخص أقل ذكاء وتفاعلاً مع الناس"
+          },
+          "examples": [
+            {
+              "text": "أمّا هسه شو بيعتبروني اني لَطَّخت شرف العيلة"
+            },
+            {
+              "text": "يمنى ماحدى لطَّخها وهبَّلها غيرك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَّخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَطِّخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَطِّخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لطخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

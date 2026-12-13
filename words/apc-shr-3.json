@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-shr-3",
+  "rasm": "شر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "wickedness",
+            "arb": "شَر"
+          },
+          "examples": [
+            {
+              "text": "الله يكفينا شْرورهم"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "شْرُور"
+      }
+    },
+    {
+      "form": "شَرّ",
+      "pos": "verb",
+      "root": "ش ر ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "dribble; hang the laundry",
+            "arb": "يُنَقِّط؛ ينشر الغسيل"
+          },
+          "examples": [
+            {
+              "text": "بسرعة طلع اللكن بره هياته بيشُر مي"
+            },
+            {
+              "text": "شُر الغسيل عالحبال اللي ورا الحاكورة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشُرّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

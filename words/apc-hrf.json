@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "slug": "apc-hrf",
+  "rasm": "حرف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَرْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "letter",
+            "arb": "حَرْف"
+          },
+          "examples": [
+            {
+              "text": "إِذا بتغلط بحَرْف كانت تحسب كل الكلمة غلط"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "edge",
+            "arb": "حافة"
+          },
+          "examples": [
+            {
+              "text": "دقم راسه بحَرْف الطاولة"
+            },
+            {
+              "text": "ليفي حْرُوفِة الطاولة منيح مجمعة غبرة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حْرُوف، حْرُوفِة"
+      }
+    },
+    {
+      "form": "حَرَف",
+      "pos": "verb",
+      "root": "ح ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb a pervert; make sb a deviant",
+            "arb": "يَحْرِف شخص أخلاقيّا"
+          },
+          "examples": [
+            {
+              "text": "هو بده يتزوج وحدة مجلببة عشان يِحْرِفْها بمعرفتُه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْرِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْرِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَرَّف",
+      "pos": "verb",
+      "root": "ح ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "distort; twist",
+            "arb": "يُحَرِّف"
+          },
+          "examples": [
+            {
+              "text": "صار يْحَرِِّف بالدين عكيفه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَرِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَرِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

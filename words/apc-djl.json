@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-djl",
+  "rasm": "دجل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَجَل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "deception",
+            "arb": "خِداع"
+          }
+        }
+      ]
+    },
+    {
+      "form": "دَجَّل",
+      "pos": "verb",
+      "root": "د ج ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "deceive",
+            "arb": "يَخْدَع"
+          },
+          "examples": [
+            {
+              "text": "مسكته الشرطة بيدَجِّل عالناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَجَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَجِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَجِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دجل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

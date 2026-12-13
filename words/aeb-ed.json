@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-ed",
+  "rasm": "عد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to count",
+            "deu": "zählen",
+            "fra": "compter"
+          }
+        }
+      ],
+      "ipa": "ʕadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعِدّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِدّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "now; immediately; soon",
+            "deu": "gleich; schon; bald",
+            "fra": "maintenant; déjà; bientôt"
+          }
+        }
+      ],
+      "ipa": "ʕidd",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ع د د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 642 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

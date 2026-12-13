@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "slug": "aeb-sme",
+  "rasm": "سمع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمْعْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "hearing; listening; audition",
+            "deu": "Hören; Gehör; Zuhören",
+            "fra": "audition; fait d'écouter; écoute; ouïe"
+          }
+        }
+      ],
+      "ipa": "samʕ",
+      "root": "س م ع"
+    },
+    {
+      "form": "سَمَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to let hear; to make hear",
+            "deu": "hören lassen",
+            "fra": "faire entendre"
+          }
+        }
+      ],
+      "ipa": "sammaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَمَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سْمَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hear; to listen",
+            "deu": "hören; zuhören",
+            "fra": "entendre; écouter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to obey",
+            "deu": "gehorchen",
+            "fra": "obéir"
+          }
+        }
+      ],
+      "ipa": "smaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س م ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْمَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 56, p. 148, p. 337 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.samc_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

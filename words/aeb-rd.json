@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-rd",
+  "rasm": "رد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to give back; to vomit",
+            "deu": "zurückgeben; sich übergeben",
+            "fra": "rendre; vomir"
+          }
+        },
+        {
+          "def": {
+            "eng": "to close (the door; the window)",
+            "deu": "(die Tür; das Fenster) schließen",
+            "fra": "fermer (la porte; la fenêtre)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be careful; to watch out",
+            "deu": "sich in Acht nehmen; aufpassen",
+            "fra": "faire attention"
+          }
+        },
+        {
+          "def": {
+            "eng": "to make sb./sth. out of sb./sth.; to turn sb./sth. into sb./sth.; to consider sb./sth. as",
+            "deu": "j-n/etw. aus j-m/etw. machen; j-n/etw. halten für",
+            "fra": "faire qn./qc. de qn./qc.; tenir qn./qc. pour"
+          }
+        }
+      ],
+      "ipa": "rˤadd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر د د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرُدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 352, p. 697 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.radd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

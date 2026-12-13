@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mqwany",
+  "rasm": "مقواني",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مقواني",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري يعني حرفيا : ماذا يصبّرني . يستعمل للتعبير عن الحسرة و قلّة الحيلة .\nمرادف آخر بالجزائرية : يَا حْلِيلْ .\nمَقْوَانِي = يَاحْلِيلِي\nمَقْوَاهْ = يَاحْلِيلُو\nالقاف تنطق : گ (ga) ."
+          },
+          "examples": [
+            {
+              "text": "مَقْوَاهْ قَلْبِي كَثْرُو عْلِيهْ المْحَانْ كِي يْدِيرْ ؟ = مسكين قلبي كثرت عليه الهموم ماذا بيده أن يفعل ؟\nمَقْوَانِي رَانِي نْعَانِي = ماذا يصبّرني أنا أعاني ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مقواني",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

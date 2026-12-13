@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-byd",
+  "rasm": "بيض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَيض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ي ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "eggs",
+            "arb": "بَيْض"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "وانت مروح جيب معك كرتونة بِيض"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَيَّض",
+      "pos": "verb",
+      "root": "ب ي ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "whiten",
+            "arb": "يُبَيِّيض"
+          },
+          "examples": [
+            {
+              "text": "هو بَيَّض القهوة شوي بس ماتوقعتش طعمها كمات يتغسَّر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَيَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَيِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَيِّيض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بيض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

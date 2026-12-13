@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "slug": "apc-kf",
+  "rasm": "كف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَفّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap; palm of the hand"
+          },
+          "examples": [
+            {
+              "text": "بتعرفي تقري الكَفْ؟"
+            },
+            {
+              "text": "عمري مارح أنسى الكَف المخمس اللي أعطاني اياه بالشارع"
+            },
+            {
+              "text": "ضربني كْفوف ابن الحرام"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "كْفُوف"
+      }
+    },
+    {
+      "form": "كَفّ",
+      "pos": "verb",
+      "root": "ك ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "stop",
+            "arb": "يتوقَّف"
+          },
+          "note": {
+            "eng": "MSA"
+          },
+          "examples": [
+            {
+              "text": "كُفَّي عن ملاحقته. الزلمة قالك أنه بدوش إِياكِ. خلي عندك شوية كرامة وابعدي عنه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكُفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كُفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

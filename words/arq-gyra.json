@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-gyra",
+  "rasm": "گيرة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "گيرة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحرب ، من الاسبانية : Guerra"
+          },
+          "examples": [
+            {
+              "text": "نَاضْتْ الگِيرَّة بِينَاتْهُمْ : اندلعت حرب بينهم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:گيرة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

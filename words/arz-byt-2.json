@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-byt-2",
+  "rasm": "بیت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَیتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "verse",
+            "deu": "Vers"
+          }
+        }
+      ],
+      "ipa": "beːt",
+      "root": "ب ي ت",
+      "noun": {
+        "plural": "اَبْيَاتْ"
+      }
+    },
+    {
+      "form": "بَیتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "house; home",
+            "deu": "Haus; Heim"
+          },
+          "examples": [
+            {
+              "text": "بَيتْ الطَّلَبَة فِي وُصْطْ البَلَدْ.",
+              "tr": {
+                "eng": "The students’ hostel is in the city centre.",
+                "deu": "Das Studentenheim ist im Stadtzentrum."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "beːt",
+      "root": "ب ي ت",
+      "noun": {
+        "plural": "بِیُوتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.beet_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

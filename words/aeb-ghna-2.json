@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghna-2",
+  "rasm": "غنا",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غْنَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "singing; chant",
+            "deu": "Singen; Gesang",
+            "fra": "chant"
+          }
+        }
+      ],
+      "ipa": "ɣnaː",
+      "root": "غ ن ي"
+    },
+    {
+      "form": "غْنَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enrich",
+            "deu": "bereichern; reich machen",
+            "fra": "enrichir"
+          }
+        }
+      ],
+      "ipa": "ɣnaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غْنَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَغْنِي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غْنَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "wealth",
+            "deu": "Wohlstand; Reichtum",
+            "fra": "richesse"
+          }
+        }
+      ],
+      "ipa": "ɣnaː",
+      "root": "غ ن ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 48, p. 56 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghnaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "arz-frd",
+  "rasm": "فرض",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَضْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to impose; to make pay"
+          },
+          "examples": [
+            {
+              "text": "الآضِي فَرَضْ عَلَيهْ غَرَامَة كْبِيرَة.",
+              "tr": {
+                "eng": "The judge made him pay a huge fine."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to put pressure (on)"
+          },
+          "examples": [
+            {
+              "text": "يِيجِي يِفْرِضْ عَلَيهْ اِنُّو يِشْتَغَلْ مَعَاهْ.",
+              "tr": {
+                "eng": "He is putting pressure on him to work with him."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to assume; to imagine"
+          },
+          "examples": [
+            {
+              "text": "اِفْرِضْ اِنّ دَى مِشْ صَحّ.",
+              "tr": {
+                "eng": "Assume this was not correct."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faradˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ض",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَضْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِضْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.farad_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

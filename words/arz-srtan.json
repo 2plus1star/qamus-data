@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "arz-srtan",
+  "rasm": "سرطان",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَطَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "crab(s)",
+            "deu": "Krabben"
+          }
+        }
+      ],
+      "ipa": "saratˤaːn",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س ر ط ن"
+    },
+    {
+      "form": "سَرَطَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "cancer",
+            "deu": "Krebs"
+          },
+          "examples": [
+            {
+              "text": "المَوَادّ دِي مُمْكِنْ يِكُنْ لِيهَا دَورْ فِالحِمَايَة مِنْ السَّرَطَانْ.",
+              "tr": {
+                "eng": "These substances may play a role in protecting against cancer."
+              }
+            },
+            {
+              "text": "سَرَطَانْ السَّدْيْ أَكْتَرْ السَّرْطَنَاتْ اِلِّي بِتْصِيبْ السِّتَّاتْ.",
+              "tr": {
+                "eng": "Breast cancer is the most common cancer affecting women."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saratˤaːn",
+      "root": "س ر ط ن",
+      "noun": {
+        "plural": "سَرَطَانَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sarataan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-melwm",
+  "rasm": "معلوم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "معلوم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بالطبع , أكيد , بدون شك .."
+          },
+          "examples": [
+            {
+              "text": "A : رَاكْ جَايْ غَدْوَة ؟\nB : مَعْلُومْ , السَبْعَة نْكُونْ عَنْدَكْ .\n------------------------------------\nA: هل أنت قادم غدا ؟\nB : بدون شك , على السابعة سأكون عندك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:معلوم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

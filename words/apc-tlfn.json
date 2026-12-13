@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tlfn",
+  "rasm": "تلفن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَلْفَن",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "call; make a phone call",
+            "arb": "يتصِّل؛ يجري مكالمة هاتفيَّة"
+          },
+          "examples": [
+            {
+              "text": "تَلْفِنله بسرعة قبل ما يطلع من المكتب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَلْفَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَلْفِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَلْفِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تلفن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

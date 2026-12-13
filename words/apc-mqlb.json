@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-mqlb",
+  "rasm": "مقلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَقْلَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "prank",
+            "arb": "مَقْلَب"
+          },
+          "examples": [
+            {
+              "text": "من كثر المَقالِب بطَّلت أعرفك إِيمتى بتكون جدي"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "مَقَالِب"
+      }
+    },
+    {
+      "form": "مَقْلَب",
+      "pos": "verb",
+      "root": "ق ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "prank sb; deceive; depend on sb to do sth then that person does not show up or refrain from doing it"
+          },
+          "examples": [
+            {
+              "text": "والله إِتي مركنة عليها تجيبلي دلال القهوة اللي عندها خايفة تمَقْلِبْني"
+            },
+            {
+              "text": "ابن الجلاد مَقْلَبني بألف شيكل الله لا يسامحه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَقْلَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَقْلِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَقْلِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مقلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

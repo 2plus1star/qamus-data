@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-hza",
+  "rasm": "هزأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَزَّأ",
+      "pos": "verb",
+      "root": "ه ز ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "belittle; underestimate; devalue",
+            "arb": "يقلل من قيمة"
+          },
+          "examples": [
+            {
+              "text": "عفكرة هو هيك بيهزِّء حاله وبيقلل من قيمته قدام العالم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَزَّأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَزِّء",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَزِّء"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هزأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-khf-2",
+  "rasm": "خف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَفّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become light",
+            "deu": "leicht werden",
+            "spa": "ser más ligero; volverse ligero"
+          }
+        }
+      ],
+      "ipa": "xaff",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَفّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْخِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.xaff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

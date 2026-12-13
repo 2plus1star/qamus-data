@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "arb-ja-2",
+  "rasm": "جاء",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَاءَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come",
+            "deu": "kommen"
+          }
+        }
+      ],
+      "ipa": "dʒaːʔa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاءَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجِيءُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَاءَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come",
+            "deu": "kommen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to bring (sth); to come (with)",
+            "deu": "bringen (etw.); herführen (etw.)"
+          }
+        }
+      ],
+      "ipa": "dʒaːʔa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَاءَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَجِيئُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.gaaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

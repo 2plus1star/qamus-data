@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "apc-hwn",
+  "rasm": "هون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَون",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ه و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "here",
+            "arb": "هنا"
+          },
+          "examples": [
+            {
+              "text": "شيل القشنية من هون، خلصت اكل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَون",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "A conical shaped brass tool, with a thick, strong base and a flat, thick stick used for grinding beans.",
+            "arb": "آداة نحاسية على شكل مخروطي، لها قاعدة قوية سميكة، مع عصا غليظة مفلطحة تستخدم لطحن الحبوب"
+          },
+          "examples": [
+            {
+              "text": "الهُون هون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَوَّن",
+      "pos": "verb",
+      "root": "ه و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "ease; facilitate; make things bearable"
+          },
+          "examples": [
+            {
+              "text": "طول الطريق وأنا بحاول أهَوِّن عليه الله يهَوِّن عليه"
+            },
+            {
+              "text": "هَوِّن عليه غربته بالحكي اللطيف"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَوِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَوِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

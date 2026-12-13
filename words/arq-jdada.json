@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jdada",
+  "rasm": "جدادة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جدادة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عصى طويلة تستخدم في قطف الزيتون العالي الصعب الوصول اليه باليد. وهذا الاسم مشتق من الفعل \"جدّ\" بمعنى \"قطف الزيتون\"\nكما وتعرف أيضا باسم آخر هو \"المطراق\" (mu6raaq)"
+          },
+          "examples": [
+            {
+              "text": "كِيعْجْبْني للّْحَمْ دْ جْداد بّْلْدي بْالخُصوص.\n=احب لحم الدجاج البلدي (الطبيعي) بالخصوص."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جدادة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

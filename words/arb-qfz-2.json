@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-qfz-2",
+  "rasm": "قفز",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَفَزَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jump",
+            "deu": "springen"
+          }
+        }
+      ],
+      "ipa": "qafaza",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ف ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَفَزَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْفِزُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qafaza_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

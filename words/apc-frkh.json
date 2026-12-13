@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-frkh",
+  "rasm": "فرخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرْخ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ر خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "chick; small bird"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَرَّخ",
+      "pos": "verb",
+      "root": "ف ر خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "give birth to many babies; have many kids"
+          },
+          "examples": [
+            {
+              "text": "يا الله بهالقرية شو بيفَرخوا. كل عيلة عندهم أقل شي خمس أو ست صغار وكلهم ورا بعض."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَرِّخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَرِّخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فرخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

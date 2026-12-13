@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-sqm",
+  "rasm": "سقم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سقم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..سقم ..بفتح السين والقاف مشددة..تعني في مدينة سطيف الجزائرية..الإستقامة والإعتدال."
+          },
+          "examples": [
+            {
+              "text": "نقول في المثال..للإنسان المعوج في سلوكه ومعاملاته..\nسقم روحك..أو سقم نفسك.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سقم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

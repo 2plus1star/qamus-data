@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-smgh",
+  "rasm": "صمغ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَمِغ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ص م غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "glue",
+            "arb": "صَمْغ"
+          },
+          "examples": [
+            {
+              "text": "هذا الصَّمِغ ناشِف. عندك واحد أجدد؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "صَمَّغ",
+      "pos": "verb",
+      "root": "ص م غ",
+      "senses": [
+        {
+          "def": {
+            "eng": "glue; stick",
+            "arb": "يُلْصِق شي باستخدام الصَّمْغ"
+          },
+          "examples": [
+            {
+              "text": "تعال صَمِّغلي هالدفتر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَمَّغ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يصَمِّغ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "صَمِّغ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:صمغ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

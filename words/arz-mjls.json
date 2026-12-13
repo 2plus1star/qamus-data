@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arz-mjls",
+  "rasm": "مجلس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَجْلِسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "board; court; council",
+            "deu": "Rat; Gericht; Kammer"
+          },
+          "examples": [
+            {
+              "text": "رَئِيسْ الجُمْهُرِيَّة أَلْقَة خِطَابْ مُهِمّ فِمَجْلِسْ الشَّعْبْ.",
+              "tr": {
+                "eng": "The president of the republic delivered an important speech in parliament."
+              }
+            },
+            {
+              "text": "كَانْ أَصْغَرْ عُضْوْ فِالمَجْلِسْ العَسْكَرِي.",
+              "tr": {
+                "eng": "He was the youngest member of the military council."
+              }
+            },
+            {
+              "text": "رَئِيسْ الوُزَرَاءْ زَعِيمْ الحِزْبْ اِلِّي كِسِبْ أَكْتَرِيِّءَ كَرَاسِي مَجْلِسْ النُّوَّابْ.",
+              "tr": {
+                "eng": "The prime minister is the leader of the party that won the majority of seats in the House of Representatives."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maglis",
+      "root": "ج ل س",
+      "noun": {
+        "plural": "مَجَالِسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.maglis_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

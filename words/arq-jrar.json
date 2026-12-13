@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jrar",
+  "rasm": "جرار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جرار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الديوث القواد الذي يجعل اهله يمارسون الدعارة\nالفعل جرارة يجر اهله للزنا"
+          },
+          "examples": [
+            {
+              "text": "فلان جرار يجر على اخته"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جرار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

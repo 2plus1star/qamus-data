@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-syr-3",
+  "rasm": "صير",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَيَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn (s-t/s-b into s-t/s-b)",
+            "deu": "verwandeln (etw./j-n in etw. ); machen (j-n/etw. zu j-m/etw.)"
+          }
+        }
+      ],
+      "ipa": "sˤajjara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ص ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَيَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصَيِّرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sayyara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-shwb",
+  "rasm": "شوب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَوب",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ش و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "hot",
+            "arb": "حر"
+          },
+          "examples": [
+            {
+              "text": "الجو شوب كثير"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَوب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "the hot weather",
+            "arb": "جَو حار"
+          },
+          "examples": [
+            {
+              "text": "ما استحملتش الشُّوب الكثير والرطوبة بطولكرم عشان هيك نقلت عرام الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَوَّب",
+      "pos": "verb",
+      "root": "ش و ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "be hot; feel hot",
+            "arb": "يكون حَر؛ يشعر بالحر"
+          },
+          "examples": [
+            {
+              "text": "لابسلي مية كنزة غصب عنك بدك تشوِّب."
+            },
+            {
+              "text": "شَوَّبت الدنيا صار لازمها مزجان"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَوَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَوِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَوِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شوب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

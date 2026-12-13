@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-shkl",
+  "rasm": "شكل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chat sb. up; to flirt",
+            "deu": "j-n anmachen; flirten",
+            "fra": "draguer qn.; flirter"
+          }
+        }
+      ],
+      "ipa": "ʃakkil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ك ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَكِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَكْلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "form; shape; figure",
+            "deu": "Form; Figur; Gestalt",
+            "fra": "forme"
+          }
+        }
+      ],
+      "ipa": "ʃakl",
+      "root": "ش ك ل",
+      "noun": {
+        "plural": "شْكَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 593 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shakkil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

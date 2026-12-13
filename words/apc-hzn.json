@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-hzn",
+  "rasm": "حزن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حُزُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ز ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadness",
+            "arb": "حُزْن"
+          },
+          "examples": [
+            {
+              "text": "الله لا يجب أحْزان ولا أوجاع"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَحْزَان"
+      }
+    },
+    {
+      "form": "حِزِن",
+      "pos": "verb",
+      "root": "ح ز ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "feel sad",
+            "arb": "يَحْزَن"
+          },
+          "examples": [
+            {
+              "text": "خرفتني عن الظلم اللي ذاقته ووالله حْزِنت عليها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حِزِن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْزَن"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَزَّن",
+      "pos": "verb",
+      "root": "ح ز ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadden",
+            "arb": "يُحْزِن"
+          },
+          "examples": [
+            {
+              "text": "بالاول رفضوا يعطوه موعد بس صار يحَزِّنهم عليه وعلى عليلته فشفقوا عليه ووافقوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَزِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَزِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حزن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

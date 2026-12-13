@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aetaz",
+  "rasm": "اعتاز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَاز",
+      "pos": "verb",
+      "root": "ع و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "needs; have a need",
+            "arb": "يحتاج"
+          },
+          "examples": [
+            {
+              "text": "لما تِعتاز شي خبرني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَاز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتَاز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتَاز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اعتاز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

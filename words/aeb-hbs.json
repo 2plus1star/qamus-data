@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "aeb-hbs",
+  "rasm": "حبس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَبِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to stop",
+            "deu": "anhalten; aufhalten; stoppen",
+            "fra": "arrêter; stopper"
+          }
+        }
+      ],
+      "ipa": "ħabbis",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَبِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَبِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَبْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "prison; jail",
+            "deu": "Gefängnis",
+            "fra": "prison"
+          }
+        }
+      ],
+      "ipa": "ħabs",
+      "root": "ح ب س",
+      "noun": {
+        "plural": "حْبُوسَاتْ"
+      }
+    },
+    {
+      "form": "حْبُسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mortmain good; religious endowment",
+            "deu": "Gut der Toten Hand; unveräußerliches Gut; dessen Ertrag frommen Zwecken zufließt; fromme Stiftung",
+            "fra": "bien de mainmorte; fondation religieuse"
+          }
+        }
+      ],
+      "ipa": "ħbus",
+      "root": "ح ب س",
+      "noun": {
+        "plural": "حْبَاسْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 165, p. 463 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.habbis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "slug": "apc-jwz",
+  "rasm": "جوز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَوز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "walnut",
+            "arb": "جَوْز"
+          },
+          "note": {
+            "eng": "collective noun"
+          }
+        },
+        {
+          "def": {
+            "eng": "husband",
+            "arb": "زَوْج"
+          },
+          "note": {
+            "eng": "metathesis"
+          },
+          "examples": [
+            {
+              "text": "قابلت جُوزها واحنا بالصحة وكان باين عليه انه ضعفان"
+            },
+            {
+              "text": "والله جِيزان إِخواتي كلهم محترمين ومتعلمين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "جِيزَان"
+      }
+    },
+    {
+      "form": "جَوَّز",
+      "pos": "verb",
+      "root": "ج و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "marry off",
+            "arb": "يُزَوِّج"
+          },
+          "examples": [
+            {
+              "text": "أهلي جَوَّزوني ععمر صغير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَوَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَوِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَوِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جوز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-tbns",
+  "rasm": "تبنس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَنَّس",
+      "pos": "verb",
+      "root": "ب ن س",
+      "senses": [
+        {
+          "def": {
+            "eng": "be tightened"
+          },
+          "examples": [
+            {
+              "text": "بديش الفستان يِتْبَنَّس هالقد. والله غير أبوي يطخني!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَنَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَنَّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَنَّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبنس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

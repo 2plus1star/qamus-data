@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-kebsh",
+  "rasm": "كعبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَعْبَش",
+      "pos": "verb",
+      "root": "ك ع ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "pile; bundle sth up",
+            "arb": "يُكَوِّم؛ يجمع شيء عشكل رزمة"
+          },
+          "examples": [
+            {
+              "text": "كَعْبِش أعواد الخشب وحطهن عجنب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَعْبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَعْبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَعْبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كعبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

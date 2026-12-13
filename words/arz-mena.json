@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "arz-mena",
+  "rasm": "معنى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَعْنَى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "meaning; sense",
+            "deu": "Bedeutung"
+          },
+          "examples": [
+            {
+              "text": "اِكِّلْمَة دِي مَعْنَاهَة إَيهْ؟",
+              "tr": {
+                "eng": "What is the meaning of this word?",
+                "deu": "Was heißt das Wort?"
+              }
+            },
+            {
+              "text": "أَدَبْخَانَة كِلْمَة أَدِيمَة مَعْنِتْهَة الحَمَّامْ.",
+              "tr": {
+                "eng": "Adabkhana is an old word the meaning of which is toilet."
+              }
+            },
+            {
+              "text": "مَعْنَة كِدَة اِنُّو مِشْ حَيِيجِي.",
+              "tr": {
+                "eng": "That means that he will not come.",
+                "deu": "Das heißt; dass er nicht kommen wird."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "maʕna",
+      "root": "ع ن ي",
+      "noun": {
+        "plural": "مَعَانِي"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.macna_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

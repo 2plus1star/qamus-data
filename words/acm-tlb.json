@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "acm-tlb",
+  "rasm": "طلب",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to order; to ask; to demand",
+            "deu": "bestellen; fordern",
+            "spa": "pedir"
+          }
+        }
+      ],
+      "ipa": "tˤilab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِطْلُبْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طِلَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to request",
+            "deu": "verlangen; fordern"
+          }
+        }
+      ],
+      "ipa": "tˤilab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط ل ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طِلَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْلُبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.tilab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

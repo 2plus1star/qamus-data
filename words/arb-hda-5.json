@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-hda-5",
+  "rasm": "هدأ",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَدَأَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be calm; to become calm; to calm down; to be still",
+            "deu": "ruhig sein; ruhig werden; sich beruhigen; leise sein"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stop; to subside; to abate; to die down",
+            "deu": "aufhören; abflauen; nachlassen; sich legen"
+          }
+        }
+      ],
+      "ipa": "hadaʔa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ه د ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَدَأَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَهْدَؤُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.hada_a_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

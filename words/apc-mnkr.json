@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-mnkr",
+  "rasm": "منكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَنْكَر",
+      "pos": "verb",
+      "root": "م ن ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "apply nail polish to sb's nails",
+            "arb": "يَضَع طِلاء أظافِر لشخص"
+          },
+          "examples": [
+            {
+              "text": "خليت أبوي يمَنْكِرني وشوفي شو عمل! بهدل الدنيا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَنْكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَنْكِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَنْكِر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مِنْكِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "ن ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "denying; disavowing"
+          },
+          "examples": [
+            {
+              "text": "مرته كاينة سائلته عن إِذا إِمه معها خبر بموضوع السيارة وهو باقي مِنْكِر الموضوع"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:منكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "arz-wfa",
+  "rasm": "وفى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَفَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be faithful; to be reliable",
+            "deu": "treu sein; vertrauenswürdig sein"
+          }
+        }
+      ],
+      "ipa": "wafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ف ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَفَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْفِى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَفَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fulfil; to complete"
+          }
+        }
+      ],
+      "ipa": "waffa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَفَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَفِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.wafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

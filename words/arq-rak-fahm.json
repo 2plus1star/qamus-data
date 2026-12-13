@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-rak-fahm",
+  "rasm": "راك فاهم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "راك فاهم",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية شائعة و واسعة الاستعمال في الحديث اليومي , تضاف في اخر الكلام للفت انتباه المُخَاطَبْ الى ما يريد المتكلم الوصول اليه بكلامه .\nالترجمة الحرفية : هل فهمت ماذا احاول قوله ؟ , المعنى : هل ترى الى أين أريد الوصول بكلامي هاذا ؟ هل فهمت المغزى من كلامي ؟\nأصبحت العبارة مشهورة خارج الجزائر و تستعمل عادة بنية السخرية بفضل منانوك (يوتوبر جزائري مشهور)\nمرادفات أخرى شائعة : رَاكْ شَايَفْ؟ (هل ترى ما الذي اريد قوله؟ ) و هذه تستعمل خصوصا في الجزائر العاصمة و ضواحيها"
+          },
+          "examples": [
+            {
+              "text": "حَسْبُونَا جْيَّاحْ مَا نَمَرْقُوشْ بِيهُمْ رَاكْ فَاهَمْ = إعتقدوا انهم يتعاملون مع اغبياء لا يستطيعون كشف امرهم , هل فهمت ماذا احاول قوله ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:راك فاهم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

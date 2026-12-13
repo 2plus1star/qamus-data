@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-mz",
+  "rasm": "مز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِزّ",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "م ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "bitter (and slightly sour)",
+            "arb": "مُر"
+          },
+          "examples": [
+            {
+              "text": "ليش التفاح مِز أول مرة بيكون طعمه هيك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَزّ",
+      "pos": "verb",
+      "root": "م ز ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "pull; drag; pass",
+            "arb": "يَشِد؛ يمُر"
+          },
+          "examples": [
+            {
+              "text": "ما تسمحيله يمِز شعرك"
+            },
+            {
+              "text": "مز عالبيت بس تخلص شغل خلينا نشوفك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمِزّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مِزّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

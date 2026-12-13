@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-aghna-2",
+  "rasm": "أغنى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَغْنَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make rich",
+            "deu": "reich machen",
+            "spa": "enriquecer"
+          }
+        }
+      ],
+      "ipa": "ʔaɣna",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "غ ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَغْنَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْنِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.aghna_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

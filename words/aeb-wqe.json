@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-wqe",
+  "rasm": "وقع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وْقَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to occur; to take place; to proceed; to happen (event)",
+            "deu": "vor sich gehen; eintreffen (Ereignis; Geschehen); geschehen",
+            "fra": "se passer; se réaliser; survenir (événement)"
+          }
+        }
+      ],
+      "ipa": "wqaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ق ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْقَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَاقَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وْقَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fall (down)",
+            "deu": "(hin)fallen",
+            "fra": "tomber"
+          }
+        }
+      ],
+      "ipa": "wqaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ق ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وْقَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوقَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 61, p. 355 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 75 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.wqac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

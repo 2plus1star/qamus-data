@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hadha-makan",
+  "rasm": "هاذا ماكان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هاذا ماكان",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح في الدارجة الجزائرية يعني : هاذا فقط ."
+          },
+          "examples": [
+            {
+              "text": "حَبِّيتْ نْسَقْسِي عْلِيكْ هَاذَا مَاكَانْ = أردت أن أستفسر عن أحوالك فقط ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:هاذا ماكان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-rsh",
+  "rasm": "رش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَشّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "sprinkle; spray; spraying the crops with pesticides; lavishing money and gifts on sb"
+          },
+          "examples": [
+            {
+              "text": "بس تخلِّص رَش هالمنطقة تعاللي هون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "رَشّ",
+      "pos": "verb",
+      "root": "ر ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "sprinkle; spray; spray the crops with pesticides; lavish money and gifts on sb",
+            "arb": "يَرُشْ؛ يرش مبيد حشري على الزرع؛ يُغْدِق على شخص بالمال والهدايا"
+          },
+          "examples": [
+            {
+              "text": "وينتا بلال ناوي يرُش أرض بلعا؟"
+            },
+            {
+              "text": "رُش شوية مي هون"
+            },
+            {
+              "text": "بنتهم الكبيرة رَشّت عليهم رَش تقالت بس. همي أصْلاً ما شافوا المصاري والهدايا غير عزمنها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرُشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رُشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

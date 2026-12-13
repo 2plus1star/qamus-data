@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ylaly",
+  "rasm": "يلالي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يلالي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يلمع, يبرق, يومض, يتوهج...\nو يستعمل مجازا للإشارة الى شيء ظاهر لا يمكن أن تخطئه العين.\nأصله من اللغة العربية : يتلألأ.\nمرادف آخر في الدارجة الجزائرية : يْصَادِي."
+          },
+          "examples": [
+            {
+              "text": "عْلَامْ الدْزَايَرْ فَالسّْمَا يْلَالِي = علم الجزائر يلمع شامخا في السماء.\nمَنْ بْعِيدْ يْلَالِي = يظهر واضحا من مسافة بعيدة."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يلالي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shbrq",
+  "rasm": "شبرق",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شبرق",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح في الدارجة الجزائرية و بالتحديد في لهجة الجزائر العاصمة يطلق على الشباب الضائع الذي يتعاطى المخدرات و المهلوسات و يمتهن السرقة و الاعتداء على الاخرين .\nتنطق القاف كالجيم المصرية (گ) و لا تتغير الكلمة بتغيير الجنس . جمعها : شْبَارَقْ .\nأصلها من اللغة العربية : شبارق بمعنى ممزق والشبرقة هي القطعة من الثوب .\nمرادفات اخرى في الدارجة الجزائرية :\nمْقَطَّع, قَهْؤِي, قِيقِي, عُرْيَانْ (عْرَايَا) ."
+          },
+          "examples": [
+            {
+              "text": "الحُومَاتْ تَاعْ العَاصِيمَة طْغَاوْ عْلِيهُمْ الشْبَارَقْ = الأحياء الشعبية في العاصمة إستولى عليها الشباب الضائع ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شبرق",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

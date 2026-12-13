@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fd",
+  "rasm": "فض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَضّ",
+      "pos": "verb",
+      "root": "ف ض ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "put an end to sth; deflower"
+          },
+          "examples": [
+            {
+              "text": "قامت طوشة بالجامعة اجت الشرطة فَضّت الاشتباكات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَضّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفُضّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فُضّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

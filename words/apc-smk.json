@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "slug": "apc-smk",
+  "rasm": "سمك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمَك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س م ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "fish",
+            "arb": "سَمَك"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سُمْك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س م ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "thickness"
+          },
+          "examples": [
+            {
+              "text": "لو تشوف سُمْك العجينة، والله لو تخبطها بالحيط غير تهده!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَمَّك",
+      "pos": "verb",
+      "root": "س م ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "thicken"
+          },
+          "examples": [
+            {
+              "text": "خليها تسمِّكها شوي والله كثير رقيقة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَمِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَمِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سمك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "slug": "apc-hrsh-2",
+  "rasm": "هرش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هِرِش",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "old; big",
+            "arb": "كبيرة بالعمر أو الحجم"
+          },
+          "examples": [
+            {
+              "text": "إِجى الهِرِش الكبير يسلم علينا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَرِش",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "scratching",
+            "arb": "حًكَّة"
+          },
+          "examples": [
+            {
+              "text": "عندك دهون للهَرِش؟ ذبحني الهسهس"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَرَش",
+      "pos": "verb",
+      "root": "ه ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "scratch",
+            "arb": "يَحُك"
+          },
+          "examples": [
+            {
+              "text": "تعبت وأنا أهْرُش أعطيني حل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُهْرُش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُهْرُش"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَرَّش",
+      "pos": "verb",
+      "root": "ه ر ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "get old; stiffen"
+          },
+          "examples": [
+            {
+              "text": "خلاص أنا هَرَّشت وراحت علي. الدور عالشباب!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَرَّش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَرِّش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَرِّش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هرش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

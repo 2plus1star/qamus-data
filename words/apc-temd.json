@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-temd",
+  "rasm": "تعمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَمَّد",
+      "pos": "verb",
+      "root": "ع م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "do sth intentionally/on purpose"
+          },
+          "examples": [
+            {
+              "text": "أنت تْعَمَّدِت تهينني قدام أهلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَمَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَمَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَمَّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعمد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

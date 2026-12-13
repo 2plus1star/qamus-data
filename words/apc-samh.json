@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-samh",
+  "rasm": "سامح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَامِح",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "active participle, masculine singular"
+      },
+      "root": "س م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "permitting; allowing"
+          },
+          "examples": [
+            {
+              "text": "المعلِّم مش سامِحلي أطلع هسّا عشان المحل عجقة زباين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَامَح",
+      "pos": "verb",
+      "root": "س م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "forgive",
+            "arb": "يُسامِح"
+          },
+          "examples": [
+            {
+              "text": "من شان الله سامِحني والله مابعيدها مرة ثانية"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَامَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَامِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَامِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سامح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

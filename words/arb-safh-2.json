@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-safh-2",
+  "rasm": "صافح",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَافَحَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to shake hands (with s.b.)",
+            "deu": "die Hand reichen (j.m.)"
+          }
+        }
+      ],
+      "ipa": "sˤaːfaħa",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ص ح ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَافَحَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُصَافِحُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saafaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

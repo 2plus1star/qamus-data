@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arb-ksr-2",
+  "rasm": "كسر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَسَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break (st)",
+            "deu": "brechen (etw.); zerbrechen (etw.)"
+          }
+        }
+      ],
+      "ipa": "kasara",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَكْسِرُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَسَّرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to break in pieces (sth.); to smash (sth.)",
+            "deu": "in Stücke brechen (etw.)"
+          }
+        }
+      ],
+      "ipa": "kassara",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ك س ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَسَّرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُكَسِّرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.kasara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

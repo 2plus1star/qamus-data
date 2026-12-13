@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kash",
+  "rasm": "كاش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كاش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كَاشْ أو كَانْشْ هي كلمة جزائرية تأتي من إدماج عبارة \"كاين شي\" .\nبصيغة السؤال تعني : هل من؟ , أ هناك ؟\nتستعمل أيضا بصيغة : كَاشْ مَا (كَاشْمَا) للسؤال عن شيء ما .\nعباؤة كَاشْ حَاجَة = شيء ما ."
+          },
+          "examples": [
+            {
+              "text": "كَاشْ جْدِيدْ ؟ = أ هناك أخبار جديدة ؟\nكَاشْ وَاحَدْ يْجِي مْعَايَا ؟ = هل من شخص ليأتي معي ؟\nكَاشْ خَرْجَة وْلَّا وَالُو ؟ = هل من سفر ام لا ؟\nشُوفْ كَاشْ خَدْمَة مَا بِيدْمَا تَفْرِيهَا = إبحث عن عمل ما ريثما تضبط امورك .\nأَعْطِينِي كَاشْ حَاجَة نْدِيرْهَا = أعطني شيئا ما اعمله .\nكَاشْ مَا خَصَّكْ ؟ = هل ينقصك شيء ما ؟ , أ تحتاج شيئا ؟\nإيلَا كَاشْ مَا كَايَنْ خَبَّرْنِي = إذا كان هناك شيء ما أخبرني .\nكَاشْ مَا سْتْحَقِيتْ رَانِي هْنَا = إذا احتجت إلى شيء ما أنا في الخدمة .\nكَاشْ مَا صْرَى ؟ =هل حدث شيئ ما ؟\nكَاشْ مَا قَالُولَكْ عْلِيَّا ؟ = هل قالوا لك شيئا ما بخصوصي ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كاش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

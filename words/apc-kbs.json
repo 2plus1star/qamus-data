@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-kbs",
+  "rasm": "كبس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَبِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ب س",
+      "senses": [
+        {
+          "def": {
+            "eng": "heavy rain",
+            "arb": "مُطر غزير"
+          },
+          "examples": [
+            {
+              "text": "الجو برا كبس من الصبح وهي تشتي"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَبَس",
+      "pos": "verb",
+      "root": "ك ب س",
+      "senses": [
+        {
+          "def": {
+            "eng": "compress; press down; press (olives) in order to make pickled olives"
+          },
+          "examples": [
+            {
+              "text": "اِكْبِس منيح عالكبسة"
+            },
+            {
+              "text": "الحمدلله كَبَسنا الزيتونات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْبِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِكْبِس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "كَبَّس",
+      "pos": "verb",
+      "root": "ك ب س",
+      "senses": [
+        {
+          "def": {
+            "eng": "compress; press down (repeatedly)"
+          },
+          "examples": [
+            {
+              "text": "يا الله هذا الزنخ الصغير زيد مسك الريموت وضله يكَبِّس فيه لحد ما خرب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَبَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكَبِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كَبِّس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كبس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

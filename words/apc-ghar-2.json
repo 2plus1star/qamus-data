@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-ghar-2",
+  "rasm": "غار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَارْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be jealous",
+            "deu": "eifersüchtig sein",
+            "spa": "estar celoso"
+          }
+        }
+      ],
+      "ipa": "ɣaːr",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ي ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَارْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَارْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غَارْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "laurel",
+            "deu": "Lorbeer",
+            "spa": "laurel"
+          }
+        }
+      ],
+      "ipa": "ɣaːr",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "غ و ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.ghaar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

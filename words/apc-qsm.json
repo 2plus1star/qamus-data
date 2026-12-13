@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "apc-qsm",
+  "rasm": "قسم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قِسِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "section; part",
+            "arb": "قِسْم"
+          },
+          "examples": [
+            {
+              "text": "كل الأقْسام بهالجامعة أسخم من بعض ما اجتش عالمحاسبة يعني"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَقْسَام"
+      }
+    },
+    {
+      "form": "قَسَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "oath",
+            "arb": "قَسَم"
+          },
+          "examples": [
+            {
+              "text": "الموضوع مش بسيط حبيبي فيه قَسَم وشهود ومحكمة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَسَّم",
+      "pos": "verb",
+      "root": "ق س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "divide up sth",
+            "arb": "يُقَسِّم"
+          },
+          "examples": [
+            {
+              "text": "مش ناوين يقَسموا الميراث هلا؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَسَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَسِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَسِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قسم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-zhb",
+  "rasm": "زهب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَهَّب",
+      "pos": "verb",
+      "root": "ز ه ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "buy the trousseau of the bride; buy the necessary clothes and stuff that the bride needs",
+            "arb": "يشتري للعروس جِهازها"
+          },
+          "examples": [
+            {
+              "text": "زَهَّبتوا عروستنا الحلوة ولا لسة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَهَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَهِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَهِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زهب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

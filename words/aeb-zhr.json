@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "aeb-zhr",
+  "rasm": "ظهر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظْهَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "back",
+            "deu": "Rücken",
+            "fra": "dos"
+          }
+        }
+      ],
+      "ipa": "ðˤharˤ",
+      "root": "ظ ه ر",
+      "noun": {
+        "plural": "ظْهُورْ"
+      }
+    },
+    {
+      "form": "ظْهُرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to appear; to become visible; to seem",
+            "deu": "sichtbar werden; erscheinen; sich zeigen; scheinen",
+            "fra": "apparaître; paraître; se montrer; sembler"
+          }
+        },
+        {
+          "def": {
+            "eng": "it seems (to me/you/him etc.)",
+            "deu": "wie es scheint; nach dem Augenschein; mir/dir/ihm etc. scheint",
+            "fra": "il (me/te/lui etc.) semble"
+          }
+        }
+      ],
+      "ipa": "ðˤhurˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ظ ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظْهُرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُظْهُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ظْهَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "orange blossoms",
+            "deu": "Orangenblüten",
+            "fra": "fleurs d’oranger"
+          }
+        }
+      ],
+      "ipa": "ðˤharˤ",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ز ه ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 102, p. 502, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 346, p. 669 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 44 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhhar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

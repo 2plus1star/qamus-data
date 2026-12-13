@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-atjdd",
+  "rasm": "اتجدد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْجَدِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be renewed"
+          },
+          "examples": [
+            {
+              "text": "البَسْبَورْ اِجَّدِّدْ خَلَاصْ.",
+              "tr": {
+                "eng": "The passport has been renewed already."
+              }
+            },
+            {
+              "text": "مَعَة مُرُورْ الوَأْتْ الجَامِعْ اِتْهَمِّلْ وِتْجَدِّدْ أَكْتَرْ مِنْ مَرَّى.",
+              "tr": {
+                "eng": "The mosque was neglected over time and was renovated more than once."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itgaddid",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْجَدِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْجَدِّدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itgaddid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-fasl-2",
+  "rasm": "فاصل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاصَلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to separate (from); to be separated (from s.o.); to part company (with)",
+            "deu": "sich trennen (von); getrennt werden (von)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to haggle (with about); to bargain (with s-b for st)",
+            "deu": "feilschen (mit j-m über etw.); handeln (mit j-m über etw.)"
+          }
+        }
+      ],
+      "ipa": "faːsˤala",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ف ص ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاصَلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفَاصِلُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.sid_27321",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-qdr-2",
+  "rasm": "قدر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَدَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to value; to appreciate",
+            "deu": "etw. gutheißen",
+            "spa": "valorar; apreciar"
+          }
+        }
+      ],
+      "ipa": "ʔaddar",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَدَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَدِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِدِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "can",
+            "deu": "können",
+            "spa": "poder"
+          }
+        }
+      ],
+      "ipa": "ʔəder",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قِدِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْدِرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَدَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "destiny",
+            "deu": "Schicksal",
+            "spa": "destino"
+          }
+        }
+      ],
+      "ipa": "qadar",
+      "root": "ق د ر",
+      "noun": {
+        "plural": "قَقْدَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.addar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

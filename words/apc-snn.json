@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-snn",
+  "rasm": "سنن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَنَّن",
+      "pos": "verb",
+      "root": "س ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "teethe",
+            "arb": "يُسَنِّن"
+          },
+          "examples": [
+            {
+              "text": "الله يعين الصغار لما يبلشوا يسَِنِّنوا بجننوا أهاليهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَنَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَنِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَنِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سنن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

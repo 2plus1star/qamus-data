@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-astahl",
+  "rasm": "استاهل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَاهِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to deserve"
+          },
+          "examples": [
+            {
+              "text": "كُنْتْ فَكِرْهَة حَاجَة جَمِيلَة، بَسّ طِلْعِءَ حَاجَة مَتِسْتَهِلْشْ الإِرْشْ.",
+              "tr": {
+                "eng": "I remembered it as something beautiful, but it turned out to be something not worth a penny."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istaːhil",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَاهِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَاهِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istaahil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

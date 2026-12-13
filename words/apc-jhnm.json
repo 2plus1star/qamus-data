@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-jhnm",
+  "rasm": "جهنم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جْهَنَّم",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ج ه ن م",
+      "senses": [
+        {
+          "def": {
+            "eng": "very hot",
+            "arb": "حار جداً"
+          },
+          "examples": [
+            {
+              "text": "الجو اليوم عنا جْهَنَّم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جْهَنَّم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ج ه ن م",
+      "senses": [
+        {
+          "def": {
+            "eng": "hell",
+            "arb": "الجَحِيم"
+          },
+          "examples": [
+            {
+              "text": "ان شاء الله بروحوا كلهم عجْهَنَّم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَهْنَم",
+      "pos": "verb",
+      "root": "ج ه ن م",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost",
+            "arb": "ينصرف؛ يغرب عن وجه"
+          },
+          "examples": [
+            {
+              "text": "بس شاف أخوها هو جَهْنَم عطول"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَهْنَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَهْنِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَهْنِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جهنم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

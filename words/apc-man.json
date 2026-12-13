@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-man",
+  "rasm": "مان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَان",
+      "pos": "verb",
+      "root": "م و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be dear sb's heart in which you can request anything"
+          },
+          "examples": [
+            {
+              "text": "أنا بمونش عحدا بالوكالة يدبرلك شغل لابنك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَان",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمُون",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مُون"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

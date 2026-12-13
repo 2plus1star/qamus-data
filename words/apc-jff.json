@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-jff",
+  "rasm": "جفف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَفَّف",
+      "pos": "verb",
+      "root": "ج ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "dry out",
+            "arb": "يُجَفِّف"
+          },
+          "examples": [
+            {
+              "text": "جَفَّفنا باقي الزعترات وهيهن ما أحلاهِن"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَفَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَفِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَفِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جفف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

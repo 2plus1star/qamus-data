@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-lada",
+  "rasm": "لادى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَادى",
+      "pos": "verb",
+      "root": "ل د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "throw; stone at sb",
+            "arb": "يرمي"
+          },
+          "examples": [
+            {
+              "text": "الولد قاعد بيلادي حجار عاليهود"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَادى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَادِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَادِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لادى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

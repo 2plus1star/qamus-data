@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-bas",
+  "rasm": "باس",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَاسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kiss",
+            "deu": "küssen"
+          },
+          "examples": [
+            {
+              "text": "بَاسِءَ اِدَيهْ.",
+              "tr": {
+                "eng": "She kissed his hands."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baːs",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب و س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَاسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبُوسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.baas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

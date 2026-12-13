@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-emd",
+  "rasm": "عمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَمْد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "see phrases"
+          }
+        }
+      ]
+    },
+    {
+      "form": "عَمَّد",
+      "pos": "verb",
+      "root": "ع م د",
+      "senses": [
+        {
+          "def": {
+            "eng": "baptize",
+            "arb": "يُعَمِّد"
+          },
+          "note": {
+            "eng": "Christian"
+          }
+        },
+        {
+          "def": {
+            "eng": "agree with a vendor or a labourer and pay a deposit"
+          },
+          "examples": [
+            {
+              "text": "عَمَّدت من الكهربجي عشان يحط التوصيلات الأسبوع الجاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَمَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَمِّد، يعََمِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَمِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عمد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-frsh",
+  "rasm": "فرش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to spread",
+            "deu": "ausbreiten"
+          }
+        },
+        {
+          "def": {
+            "eng": "to furnish",
+            "deu": "möblieren"
+          },
+          "examples": [
+            {
+              "text": "اِحْنَة عَيْزِينْ شَأَّى مَفْرُوشَة.",
+              "tr": {
+                "eng": "We need a furnished flat.",
+                "deu": "Wir brauchen eine möblierte Wohnung."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faraʃ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ر ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرِشْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَرْشْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "furniture; furnishing",
+            "deu": "Möbel"
+          }
+        }
+      ],
+      "ipa": "farʃ",
+      "root": "ف ر ش"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.farash_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

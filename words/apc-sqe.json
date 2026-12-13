@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-sqe",
+  "rasm": "سقع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِقِع",
+      "pos": "verb",
+      "root": "س ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "get cold; feel cold",
+            "arb": "يَبْرُد؛ يصبح بارد"
+          },
+          "examples": [
+            {
+              "text": "سِقِع الشّاي روح كِبُّه واعمللنا بقرج جديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِقِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْقَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْقَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَقَّع",
+      "pos": "verb",
+      "root": "س ق ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth cold; get cold",
+            "arb": "يُبَرِّد؛ يصبح بارد"
+          },
+          "examples": [
+            {
+              "text": "سَقَّعت القهوة وينكم؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَقَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَقِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَقِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سقع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

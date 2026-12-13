@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-aetql",
+  "rasm": "اعتقل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَقَل",
+      "pos": "verb",
+      "root": "ع ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "arrest; detain",
+            "arb": "يَعْتَقِل"
+          },
+          "examples": [
+            {
+              "text": "أخوها شب محترم اِعْتَقلوه اليهود بتهمة إِنه حماس قبل 10 سنين ولليوم هو بالحبس مسكين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَقَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِقِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتِقِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اعتقل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

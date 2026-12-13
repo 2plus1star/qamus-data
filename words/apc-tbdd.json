@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tbdd",
+  "rasm": "تبدد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَدَّد",
+      "pos": "verb",
+      "root": "ب د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "disappear",
+            "arb": "يختفِي"
+          },
+          "examples": [
+            {
+              "text": "رح نضل مكاننا ورح يِتْبَدَّد الظلم الواقع علينا يوما ما"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَدَّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبدد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

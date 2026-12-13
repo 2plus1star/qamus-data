@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-drde",
+  "rasm": "دردع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْدَع",
+      "pos": "verb",
+      "root": "د ر د ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "quaff; chug",
+            "arb": "يشرب كميَّة كبيرة من السوائل"
+          },
+          "examples": [
+            {
+              "text": "الحقي ابنك نازل يدَرْدِع بهالمي ويكبكب عالأرض"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرْدَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَرْدِع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَرْدِع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دردع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

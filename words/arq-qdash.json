@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-qdash",
+  "rasm": "قداش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قداش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سؤال بمعنى كم ؟ و بقداش تعني بكم ؟"
+          },
+          "examples": [
+            {
+              "text": "قداش تلبس في الصباط ؟ كم تلبس في حذاءك ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:قداش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-hsh",
+  "rasm": "حش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَشّ",
+      "pos": "verb",
+      "root": "ح ش ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "prune; gossip; devour large quantities of food",
+            "arb": "يُقَلِّم؛ يَغْتاب؛ يَلْتَهِم كمِّيات كبيرة من الطعام"
+          },
+          "examples": [
+            {
+              "text": "دخلت عليه سمعته بيحِش علي أنا واياها"
+            },
+            {
+              "text": "حِش كل شي حتى السروات الصغار."
+            },
+            {
+              "text": "حَشّينا شاورما تقلنا بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَشّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحِشّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حِشّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

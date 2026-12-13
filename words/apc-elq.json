@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-elq",
+  "rasm": "علق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عِلِق",
+      "pos": "verb",
+      "root": "ع ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "get stuck",
+            "arb": "يَعْلَق"
+          },
+          "examples": [
+            {
+              "text": "عْلِقِت بأزمة قلنديا ساعة توصلت عدار المعلمين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِلِق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْلَق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْلَق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَلَّق",
+      "pos": "verb",
+      "root": "ع ل ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "comment on sth; stand on feet"
+          },
+          "examples": [
+            {
+              "text": "مدُورِخ مش قادِر أعلِّق على رجلي"
+            },
+            {
+              "text": "خالي عَلَّق تعليق مش لطيف وقتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَلَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَلِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَلِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:علق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

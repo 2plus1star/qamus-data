@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-wn",
+  "rasm": "ون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَنّ",
+      "pos": "verb",
+      "root": "و ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hum",
+            "arb": "يسمع طَنين"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وِنّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَنّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "hum",
+            "arb": "طَنين"
+          },
+          "examples": [
+            {
+              "text": "والله في شي بيوِن وَن بذاني"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

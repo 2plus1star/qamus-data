@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "slug": "apc-ltm",
+  "rasm": "لطم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَطِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "slapping one's face"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لَطَم",
+      "pos": "verb",
+      "root": "ل ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "slap one's face"
+          },
+          "examples": [
+            {
+              "text": "لما شفت شعرها لونه نهدي صرت ألْطُم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُلْطُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُلْطُم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَطَّم",
+      "pos": "verb",
+      "root": "ل ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "do sth that has bad consequences"
+          },
+          "examples": [
+            {
+              "text": "شو لَطَّمت عندهم بالصحة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَطَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَطِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَطِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لطم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

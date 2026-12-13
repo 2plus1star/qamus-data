@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "apc-hyd",
+  "rasm": "حيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَيَّد",
+      "pos": "verb",
+      "root": "ح ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "step aside",
+            "arb": "تنحى"
+          },
+          "examples": [
+            {
+              "text": "حَيِّد من طريقي بلاش اهبدك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "make a way; make sth neutral",
+            "arb": "يُفْسِح الطريق؛ يجعل شيء مُحايِد"
+          },
+          "examples": [
+            {
+              "text": "لازم تحَيْدِي مشاعرك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَيَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَيِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَيِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حيد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

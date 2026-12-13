@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-vyza-2",
+  "rasm": "ڤيزى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ڤِيزَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to aim at; to target",
+            "deu": "zielen auf",
+            "fra": "viser"
+          }
+        }
+      ],
+      "ipa": "viːza",
+      "root": "ڤ ز ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ڤِيزَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْڤِيزِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.viiza_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

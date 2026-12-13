@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-sl",
+  "rasm": "سل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِلّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "Tuberculosis (TB)",
+            "arb": "مرض السِّل"
+          },
+          "examples": [
+            {
+              "text": "اجاه سِل ومات يا حرام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَلّ",
+      "pos": "verb",
+      "root": "س ل ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "pig out on sth",
+            "arb": "يبتلع طعام بكميات كبيرة بكل لقمة"
+          },
+          "examples": [
+            {
+              "text": "لشو بتمزمز قاعد ولك سِلها عوقعة وحدة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسِلّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِلّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

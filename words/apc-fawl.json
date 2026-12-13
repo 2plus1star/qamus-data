@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-fawl",
+  "rasm": "فاول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاوَل",
+      "pos": "verb",
+      "root": "ف ء ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "foretell misfortune"
+          },
+          "examples": [
+            {
+              "text": "تضلكاش تْفاوِل عليه."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاوَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَاوِل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَاوِل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فاول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

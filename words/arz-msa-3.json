@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-msa-3",
+  "rasm": "مسى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make somebody spend the evening"
+          },
+          "examples": [
+            {
+              "text": "مَسَاءْ الخَيرْ! أَلَّاهْ يِمَسِّيكْ بِالخَيرْ.",
+              "tr": {
+                "eng": "Good evening! - Good evening to you!"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to spend the evening"
+          }
+        }
+      ],
+      "ipa": "massa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَسِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.massa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

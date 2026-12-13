@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-dys",
+  "rasm": "ديس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ديس",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الذقن ، اسفل الوجه"
+          },
+          "examples": [
+            {
+              "text": "قال أحد شعراء الباديه من الزّياديّه :\nأم ديساً للكِتاف رَدَمِي\nبِشرِّك للجّمــل بِرمِي\nأم دِيساً كيف حبال دوِّر\nالخَلّت قلبي دي يشوِّر\nفهي معناها مختلف عن المعنى الذي يعرفه أهل الخليج العربي ديس"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ديس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "aeb-haj",
+  "rasm": "حاج",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاجْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "erlangen"
+          }
+        }
+      ],
+      "ipa": "ħaːʒ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح و ج",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاجْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحُوجْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَاجّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Mekka pilgrim",
+            "deu": "Pilger; Mekkapilger",
+            "fra": "pèlerin à la Mecque"
+          }
+        }
+      ],
+      "ipa": "ħaːʒʒ",
+      "root": "ح ج ج",
+      "noun": {
+        "plural": "حُجَّاجْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 357 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 519, p. 589 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.haazh_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

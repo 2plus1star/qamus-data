@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "arz-eawz",
+  "rasm": "عاوز",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاوِزْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "to want",
+            "deu": "wollen"
+          },
+          "examples": [
+            {
+              "text": "عَاوِزْ أَشْرَبْ حَاجَة سَأْعَة.",
+              "tr": {
+                "eng": "I want to drink something cold.",
+                "deu": "Ich möchte etwas Kaltes trinken."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to need"
+          },
+          "examples": [
+            {
+              "text": "أَمِيرَة عَوْزَة أَلَمْ رُصَاصْ.",
+              "tr": {
+                "eng": "Amira needs a pencil.",
+                "deu": "Amira braucht einen Bleistift."
+              }
+            },
+            {
+              "text": "الكِتَابْ الأَدِيمْ دَا عَايِزْ تَجْلِيدْ.",
+              "tr": {
+                "eng": "This old book needs binding."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to allow; to be possible"
+          },
+          "examples": [
+            {
+              "text": "المَلَفَّاتْ دِي مِشْ عَيْزَة تِتْمِسِحْ مِالكُمْبِيُوتَرْ.",
+              "tr": {
+                "eng": "These files cannot be deleted from the computer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːwiz",
+      "root": "ع و ز",
+      "noun": {
+        "plural": "عَاوْزِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caawiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

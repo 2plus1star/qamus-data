@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "arz-fkr",
+  "rasm": "فكر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَكَّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to think (of); to remember",
+            "deu": "denken (an); sich erinnern (an)"
+          },
+          "examples": [
+            {
+              "text": "بَفَكَّرْ أَبِيعْ الوَرْشَة وَجَرَّبْ حَظِّي فِالتِّجَارَة.",
+              "tr": {
+                "eng": "I am thinking of selling the workshop to try my luck in commerce.",
+                "deu": "Ich denke darüber nach den Betrieb zu verkaufen; um mein Glück im Handel zu versuchen."
+              }
+            },
+            {
+              "text": "العَبْدْ فِالتَّفْكِيرْ، وِالرَّبّ فِالتَّدْبِيرْ.",
+              "tr": {
+                "eng": "The servant thinks, and the Lord directs.; Man proposes, God disposes.",
+                "deu": "Der Mensch denkt, Gott lenkt."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to remind"
+          },
+          "examples": [
+            {
+              "text": "الإِصَّة فَكَّرِتْهَة بِلِّي حَصَلْ هِنَاكْ.",
+              "tr": {
+                "eng": "The story reminded her of what happened there."
+              }
+            },
+            {
+              "text": "فَكَّرْهَة بِوَجِبْهَة.",
+              "tr": {
+                "eng": "He reminded her of her duties."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "fakkarˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَكَّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَكَّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.fakkar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "arz-bhth",
+  "rasm": "بحث",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحَثْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to investigate; to research"
+          },
+          "examples": [
+            {
+              "text": "حَيِبْحَسُو المَسْأَلَة.",
+              "tr": {
+                "eng": "They will investigate the problem."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baħas",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحَثْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْحَثْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَحْثْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "research; study"
+          },
+          "examples": [
+            {
+              "text": "البَحِسِينْ دَولْ بْيِعْمِلُو بُحُوسْ فِالطُّيُورْ المِهَجْرَة.",
+              "tr": {
+                "eng": "These researchers conduct research on migratory birds."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "investigation"
+          },
+          "examples": [
+            {
+              "text": "المَسْأَلَة دِي عَيْزَة بَحْسْ.",
+              "tr": {
+                "eng": "This matter needs an investigation"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "search"
+          },
+          "examples": [
+            {
+              "text": "السِّرّ فِي حَاجَة زَيّ كِدَة هِيَّة الأَلْجُرِزْمْ اِلِّي بِيِشْتَغَلْ بِيهْ البَحْسْ.",
+              "tr": {
+                "eng": "The secret in this is the algorithm with which the search works."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "baħs",
+      "noun": {
+        "plural": "بُحُوثْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.bahas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

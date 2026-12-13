@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hdra-yhdr",
+  "rasm": "هدرة يهدر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هدرة يهدر",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "الهَدْرَة هي الكلام .\nيَهْدَرْ : يتكلم ، يخاطب ."
+          },
+          "examples": [
+            {
+              "text": "رَانِي نَهْدَرْ مْعَاكْ : انني اتكلم معك\nبَرْكَا مَالْهَدْرَة الزَايْدَة : توقف عن الكلام الذي ليس في محله ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:هدرة يهدر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-ghta-6",
+  "rasm": "غطى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَطَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cover",
+            "deu": "bedecken; zudecken; abdecken",
+            "spa": "cubrir; tapar"
+          }
+        }
+      ],
+      "ipa": "ɣatˤtˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "غ ط و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَطَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَطِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.ghatta_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

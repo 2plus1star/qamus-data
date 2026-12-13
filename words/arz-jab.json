@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "arz-jab",
+  "rasm": "جاب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَابْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to bring; to take",
+            "deu": "bringen; holen"
+          },
+          "examples": [
+            {
+              "text": "بَدَلْ العَيشْ أَحْمَدْ جَابْ حَلِيبْ.",
+              "tr": {
+                "eng": "Instead of bread Ahmad brought milk.",
+                "deu": "Ahmad brachte statt Brot Milch."
+              }
+            },
+            {
+              "text": "جَابْ كُلّ حَاجَة.",
+              "tr": {
+                "eng": "He brought everything.",
+                "deu": "Er brachte alles."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get"
+          },
+          "examples": [
+            {
+              "text": "حَوْلِءَ تِجِيبْ طِفْلْ عَنْ طَرِيئْ التَّلْقِيحْ الصِّنَاعِي.",
+              "tr": {
+                "eng": "She tried to have a child through artificial insemination."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gaːb",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ج ي ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَابْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجِيبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gaab_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

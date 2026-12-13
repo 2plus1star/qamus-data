@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alhanwt",
+  "rasm": "الحانوت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الحانوت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحَانُوتْ و جمعه حَوانِيتْ و معناه المتجر أو المحّل باللغة العربية."
+          },
+          "examples": [
+            {
+              "text": "- سأشتري من الحَانُوتْ أي سأشتري من المتجر.\n- الحَانُوتْ راه مبلّع أي المتجر مُغلق."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الحانوت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

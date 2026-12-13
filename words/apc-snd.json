@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-snd",
+  "rasm": "سند",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَنَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ن د",
+      "senses": [
+        {
+          "def": {
+            "eng": "support",
+            "arb": "دَعْم"
+          },
+          "examples": [
+            {
+              "text": "الأخ سَنَد وعزوة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَنَد",
+      "pos": "verb",
+      "root": "س ن د",
+      "senses": [
+        {
+          "def": {
+            "eng": "support",
+            "arb": "يَدْعَم"
+          },
+          "examples": [
+            {
+              "text": "بدي رجال يِسْنِدني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَنَد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْنِد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْنِد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَنَّد",
+      "pos": "verb",
+      "root": "س ن د",
+      "senses": [
+        {
+          "def": {
+            "eng": "rest on sth; lean on sth; ascend; go up",
+            "arb": "يَتِّكِئ؛ يَصْعَد"
+          },
+          "examples": [
+            {
+              "text": "سِنِّد وخذ راحتك البيت بيتك"
+            },
+            {
+              "text": "سَنَّد الطَّلعة لحاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَنَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَنِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَنِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سند",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

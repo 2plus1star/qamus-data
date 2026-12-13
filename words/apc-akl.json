@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-akl",
+  "rasm": "أكل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَكِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ك ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "food; meal",
+            "arb": "طَعام؛ وَجْبَة"
+          },
+          "examples": [
+            {
+              "text": "حاسس حالي مَبْعوج بعد الأكل بدي أمدلي شوي عالحصيرة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَكَل",
+      "pos": "verb",
+      "root": "ء ك ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "eat; get punished; sting; bite; kiss violently",
+            "arb": "يَأْكُل؛ يتم معاقبته؛ يَقْرُص؛ يُقَبِّل"
+          },
+          "examples": [
+            {
+              "text": "الغبي مش راضي يوكل مسخَّن قال بينفخه"
+            },
+            {
+              "text": "ولك كُل خلصني!"
+            },
+            {
+              "text": "بَلهدت من كثر ما أكلت اليوم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَكَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَوكِل، يَاكُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كُل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أكل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

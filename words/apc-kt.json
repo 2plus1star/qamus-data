@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-kt",
+  "rasm": "كت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَتّ",
+      "pos": "verb",
+      "root": "ك ت ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "dust sth off; excrete",
+            "arb": "يمسح الغبار عن شخص"
+          },
+          "examples": [
+            {
+              "text": "كِت بنطلونك عليه غبرة"
+            },
+            {
+              "text": "أحمد فش زيه. دخل الحمام وكَتّها بسرعة وطلع. مش زيكم بتدخلوا الحمام وبتموتوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَتّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكِتّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كِتّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

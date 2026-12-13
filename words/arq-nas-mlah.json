@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-nas-mlah",
+  "rasm": "ناس ملاح",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ناس ملاح",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة جزائرية مركبة من جزءين : نَاسْ = أشخاص , مْلَاحْ = طيبون . تستعمل لوصف فرد واحد أو جماعة و لا تتغير حسب الجنس أو الكم ."
+          },
+          "examples": [
+            {
+              "text": "هَاذَاكْ السْيَّدْ نَاسْ-مْلَاحْ = ذالك الشخص طيب .\nهِيَّ نَاسْ-مْلَاحْ وَاشْنُو مْنَارْفْيَة بْزَّافْ = هي طيبة لكنها عصبية جدا .\nالدْزِيرَيِّينْ نَاسْ-مْلَاحْ و قَلْبْهُمْ بْيَضْ = الجزائريون طيبون و قلبهم أبيض ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ناس ملاح",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "acm-hl",
+  "rasm": "حل",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to untie; to dissolve; to solve (problem)",
+            "deu": "lösen (Knoten, Problem); auflösen",
+            "spa": "solucionar"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحِلّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "solution",
+            "deu": "Lösung",
+            "spa": "solución"
+          }
+        }
+      ],
+      "ipa": "ħall",
+      "root": "ح ل ل",
+      "noun": {
+        "plural": "حُلُولْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.hall_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

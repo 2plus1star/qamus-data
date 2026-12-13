@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-whm",
+  "rasm": "وهم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَهِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "delusion"
+          },
+          "examples": [
+            {
+              "text": "ضلك عايشة بأوْهامك أنت"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَوْهَام"
+      }
+    },
+    {
+      "form": "وَهَّم",
+      "pos": "verb",
+      "root": "و ه م",
+      "senses": [
+        {
+          "def": {
+            "eng": "delude",
+            "arb": "يوهِم"
+          },
+          "examples": [
+            {
+              "text": "حاول يوَهِّم أهله إِنه معه مصاري وطلع بالآخر حرامي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَهَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَهِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَهِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وهم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

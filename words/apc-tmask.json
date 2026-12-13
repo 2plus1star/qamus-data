@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tmask",
+  "rasm": "تماسك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَاسَك",
+      "pos": "verb",
+      "root": "م س ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "be consistent; take hold of oneself",
+            "arb": "يَتَماسَك"
+          },
+          "examples": [
+            {
+              "text": "اِتْماسَك أنا جنبك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَاسَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَاسَك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْمَاسَك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تماسك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-mmw",
+  "rasm": "ممو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ممو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة بالجزائرية تعني :\n1- حلمة الثدي.\n2- بؤبؤ العين.\nو تستعمل مجازا لوصف الطفل الرضيع لأنه قرة عين أمه و كذا كل شيء مدبب مثل الحلمة.\nأصلها من اللغة التركية العثمانية : meme بمعنى حلمة الثدي."
+          },
+          "examples": [
+            {
+              "text": "نْتِي مَمُّو عَيْنِيَا = أنت بؤبؤ عيني (عبارة للغزل).\nمَمُّو فِي حُجْرْ مُّو = رضيع في حضن أمه (إسم طبق شهير من مطبخ مدينة الجزائر العاصمة)."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ممو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

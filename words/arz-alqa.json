@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "arz-alqa",
+  "rasm": "القى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَلْقَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to recite; to deliver",
+            "deu": "to drop; to throw down"
+          },
+          "examples": [
+            {
+              "text": "رَئِيسْ الجُمْهُرِيَّة أَلْقَة خِطَابْ مُهِمّ فِمَجْلِسْ الشَّعْبْ.",
+              "tr": {
+                "eng": "The president of the republic delivered an important speech in parliament."
+              }
+            },
+            {
+              "text": "أَلْقَة القَبْضْ عَلَيهْ.",
+              "tr": {
+                "eng": "He arrested him.",
+                "deu": "Er nahm ihn fest."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔalqa",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ل ق ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَلْقَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُلْقِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.alqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

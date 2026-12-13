@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bydma",
+  "rasm": "بيدما",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بيدما",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "بِيدْمَا أو مَابِيدْمَا , كلمة جزائرية تعني : بينما أو ريثما ."
+          },
+          "examples": [
+            {
+              "text": "أقْعُدْ هْنَا بِيدْمَا نَقْضِي شْغَالِي وَ نْوَلِّيلَكْ = إجلس هنا بينما أُنهي عملي و أعود إليك.\nقَارَعْلِي بِيدْمَا نْوَجَّدْ الكَابَة وَ نْرُوحُو = إنتطرني بينما أحضر الحقيبة و سنذهب .\nرَانِي شَادَة اليَدْ بْهَاذْ الخَدْمَة مَابِيدْمَا تْبَانِلِي شُوفَة خِيرْ = أنا أمْلَؤُ الفراغ بهاذا العمل ريثما أجد شيئا افضل ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بيدما",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

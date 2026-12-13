@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "slug": "aeb-khlq",
+  "rasm": "خلق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "creatures (people)",
+            "deu": "Geschöpfe (Menschen)",
+            "fra": "créatures (gens)"
+          }
+        }
+      ],
+      "ipa": "xalq",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "خ ل ق"
+    },
+    {
+      "form": "خْلَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to create",
+            "deu": "erschaffen",
+            "fra": "créer"
+          }
+        }
+      ],
+      "ipa": "xlaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَخْلَقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خْلُقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be created; to be born",
+            "deu": "erschaffen werden; geboren werden",
+            "fra": "être créé; être né"
+          }
+        }
+      ],
+      "ipa": "xluq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ل ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خْلُقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُخْلُقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 499 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 332 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 346, p. 400 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.xalq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

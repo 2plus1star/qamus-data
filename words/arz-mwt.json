@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-mwt",
+  "rasm": "موت",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَوتْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "death",
+            "deu": "Tod"
+          }
+        }
+      ],
+      "ipa": "moːt",
+      "root": "م و ت"
+    },
+    {
+      "form": "مَوِّتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kill",
+            "deu": "töten"
+          }
+        }
+      ],
+      "ipa": "mawwit",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "م و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَوِّتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمَوِّتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.mot_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-thml",
+  "rasm": "تحمل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَحَمُّل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "bearing; standing",
+            "arb": "اِسْتِحْمال"
+          },
+          "examples": [
+            {
+              "text": "بطل عندي قدرة تَحَمُّل زي أول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تْحَمَّل",
+      "pos": "verb",
+      "root": "ح م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "stand; bear",
+            "arb": "يَسْتَحْمِل"
+          },
+          "examples": [
+            {
+              "text": "مش قادرة أتحَمَّل العيشة مع أهلك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْحَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْحَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْحَمَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تحمل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

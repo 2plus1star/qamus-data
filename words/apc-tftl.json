@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tftl",
+  "rasm": "تفتل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْفَتَّل",
+      "pos": "verb",
+      "root": "ف ت ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "go around; promenade",
+            "arb": "يلف ويدور ويتمشى"
+          },
+          "examples": [
+            {
+              "text": "تْفَتَّلْت شوي بالمطبخ والصالة قبل ما يجوا الجماعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْفَتَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتْفَتَّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تْفَتَّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تفتل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

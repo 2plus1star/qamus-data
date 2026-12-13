@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-te",
+  "rasm": "تع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعّ",
+      "pos": "verb",
+      "root": "ت ع ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "relax; vomit",
+            "arb": "يَسْتَرْخِي؛ يتقَيَّأ"
+          },
+          "examples": [
+            {
+              "text": "أعطيه مخدِّة يتِع عليها شوي"
+            },
+            {
+              "text": "أول ما شرب كاسة الميرامية من كثر ما كانت بتحرق تَعّ كل اللي ببطنه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتِعّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تِعّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "arz-trd",
+  "rasm": "طرد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drive away; to through out; to dismiss"
+          },
+          "examples": [
+            {
+              "text": "اِتْفَضَّلْ بِسُرْعَة، مِنْ غَيرْ مَطْرُودْ!",
+              "tr": {
+                "eng": "Please leave quickly before I through you out!"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤarˤad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْرُدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَطْرُودْ"
+        }
+      }
+    },
+    {
+      "form": "طَرْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "parcel"
+          },
+          "examples": [
+            {
+              "text": "اِسْتَلَمْنَة الطَّرْدْ اِلِّي بَعَتُو أَحْمَدْ.",
+              "tr": {
+                "eng": "We received the parcel which Ahmad had sent."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "tˤard",
+      "noun": {
+        "plural": "طُرُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.tarad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

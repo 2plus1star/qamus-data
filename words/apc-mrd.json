@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-mrd",
+  "rasm": "مرض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَرَض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "illness",
+            "arb": "مَرَض"
+          },
+          "examples": [
+            {
+              "text": "كل مَرَض بيجيها بتهبط بالسرير مسكينة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَمْرَاض"
+      }
+    },
+    {
+      "form": "مِرِض",
+      "pos": "verb",
+      "root": "م ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "get sick",
+            "arb": "يَمْرَض"
+          },
+          "examples": [
+            {
+              "text": "خليه يلبس الجبة بلاش مايِمْرَض الدنيا ثلج برة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِرِض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْرَض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْرَض"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَرَّض",
+      "pos": "verb",
+      "root": "م ر ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb ill (causative); nurse (the sick)",
+            "arb": "يُمَرِّض"
+          },
+          "examples": [
+            {
+              "text": "تقلبات الجو مَرَّضتني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَرَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَرِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَرِّض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مرض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

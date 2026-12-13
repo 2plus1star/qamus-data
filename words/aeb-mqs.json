@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "aeb-mqs",
+  "rasm": "مقص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَقَّصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to trip up",
+            "deu": "ein Bein stellen",
+            "fra": "faire un croche-pied"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get sth. off sb.; to wrangle sth. off sb.",
+            "deu": "j-m etw. abknöpfen; j-m etw. abluchsen",
+            "fra": "taxer qc. de qn.; carotter qc. à qn."
+          }
+        }
+      ],
+      "ipa": "maqqasˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ص ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَقَّصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْمَقَّصْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مْقَصّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "scissors",
+            "deu": "Schere",
+            "fra": "ciseaux"
+          }
+        },
+        {
+          "def": {
+            "eng": "crossroads",
+            "deu": "Wegkreuzung; Straßenkreuzung",
+            "fra": "carrefour; croisement"
+          }
+        }
+      ],
+      "ipa": "mqasˤsˤ",
+      "root": "ق ص ص",
+      "noun": {
+        "plural": "مْقَصَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 209, p. 229, p. 460, p. 567, p. 594 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.maqqas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

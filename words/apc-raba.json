@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-raba",
+  "rasm": "رابى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَابى",
+      "pos": "verb",
+      "root": "ر ب ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "practise usury",
+            "arb": "يرُابِي"
+          },
+          "examples": [
+            {
+              "text": "عيلة الله يستر علينا وعليها. الأب بيرابِي من وهو 10 سنين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَابى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَابِي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَابِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رابى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

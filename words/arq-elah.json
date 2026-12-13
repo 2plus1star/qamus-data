@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-elah",
+  "rasm": "علاه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "علاه",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "لماذا .\nأنظر : علاش"
+          },
+          "examples": [
+            {
+              "text": "لَاهْ رَاكْ تْخْزْرْ فِيَّا ؟: لماذا تنظر إليْ؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:علاه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

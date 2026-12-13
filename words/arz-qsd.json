@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-qsd",
+  "rasm": "قصد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَصَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to intend; to mean",
+            "deu": "beabsichtigen; meinen"
+          },
+          "examples": [
+            {
+              "text": "الأَبُكَاتُو المُحْتَرَمْ أَكِيدْ يُؤْصُدْ اِنُّو مَعَنْدُوشْ وَلَة جِنَيهْ مَصْرِي.",
+              "tr": {
+                "eng": "The esttemed abbacato surely means that he doesn't have a single Egyptian pound."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔasˤad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ص د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَصَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْصُدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَصْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "intention; purpose",
+            "deu": "Absicht"
+          },
+          "examples": [
+            {
+              "text": "كَسَرِءَ الشِّبَّاكْ بِالأَصْضْ.",
+              "tr": {
+                "eng": "She broke the window on purpose."
+              }
+            },
+            {
+              "text": "مِشْ فَاهِمْ أَصْدَكْ إَي.",
+              "tr": {
+                "eng": "I don’t understand what you mean."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔasˤd",
+      "root": "ق ص د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.asad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

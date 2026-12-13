@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-drn",
+  "rasm": "درن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرَّن",
+      "pos": "verb",
+      "root": "د ر ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "develop small swellings or abcess; have root-knot disease"
+          },
+          "examples": [
+            {
+              "text": "دير بالك بلش يدَرِّن الشجر"
+            },
+            {
+              "text": "جلده دَرَّن مسكين لازم نشوفله حكيم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدَرِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دَرِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:درن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

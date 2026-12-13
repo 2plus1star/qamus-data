@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-astnbt",
+  "rasm": "استنبط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَنْبَط",
+      "pos": "verb",
+      "root": "ن ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "infer; gather; deduce"
+          },
+          "examples": [
+            {
+              "text": "اللي بسْتَنْبِطه من القصة هو انه لازم كل واحد يضل ورا حلمه ويشتغلله كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَنْبَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَنْبِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَنْبِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استنبط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

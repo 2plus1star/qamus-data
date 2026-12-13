@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "aeb-sdr-2",
+  "rasm": "سدر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْدِرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "breast; man's chest; torso",
+            "deu": "Brust; Männerbrust; Oberkörper",
+            "fra": "poitrine; poitrine d'homme; torse"
+          }
+        }
+      ],
+      "ipa": "sdir",
+      "root": "ص د ر",
+      "noun": {
+        "plural": "سْدُورْ"
+      }
+    },
+    {
+      "form": "سْدِرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "wilde Jujube(nbeeren); Ziziphus; eine bestimmte Speise"
+          }
+        }
+      ],
+      "ipa": "sdir",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "س د ر"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 91, p. 119, p. 143, p. 160, p. 166, p. 229, p. 232, p. 242, p. 507, p. 584 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 448sq., p. 507 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sdir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

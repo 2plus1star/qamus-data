@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tknkta",
+  "rasm": "تكنكتى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْكُنِّكْتَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to log in; to be online",
+            "deu": "sich einloggen; online sein",
+            "fra": "se connecter; être en ligne"
+          }
+        }
+      ],
+      "ipa": "tkonnekta",
+      "root": "ك ن ك ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْكُنِّكْتَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكُنِّكْتَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tkonnekta_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

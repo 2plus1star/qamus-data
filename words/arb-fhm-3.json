@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "arb-fhm-3",
+  "rasm": "فهم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَهَّمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make understand (sb st); to teach (sb st); to explain (to sb st)",
+            "deu": "verstehen lassen (jdn etw.); beibringen (jdm. etw.); erklären (jdm. etw.)"
+          }
+        }
+      ],
+      "ipa": "fahhama",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ه م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَهَّمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفَهِّمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَهِمْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "intelligent; quick in the uptake",
+            "deu": "intelligent; von schneller Auffassung"
+          }
+        }
+      ],
+      "ipa": "fahim",
+      "root": "ف ه م"
+    },
+    {
+      "form": "فَهِمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to understand; to comprehend",
+            "deu": "verstehen; begreifen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to take note; to learn; to realize",
+            "deu": "erfahren"
+          }
+        }
+      ],
+      "ipa": "fahima",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ه م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَهِمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْهَمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَهْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "understanding; grasp; comprehension",
+            "deu": "Verständnis; Auffassungsgabe; Begriffsvermögen"
+          }
+        },
+        {
+          "def": {
+            "eng": "intelligence; mind",
+            "deu": "Intelligenz; Verstand"
+          }
+        }
+      ],
+      "ipa": "fahm",
+      "root": "ف ه م",
+      "noun": {
+        "plural": "أَفْهَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.fahhama_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

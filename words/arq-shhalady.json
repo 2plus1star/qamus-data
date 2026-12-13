@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shhalady",
+  "rasm": "شحالادي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شحالادي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "شحال هادي أو شحالادي تعني :\n1:كم ثمن هذه.\n2: منذ مدة طويلة ."
+          },
+          "examples": [
+            {
+              "text": "1:\n-الفتى و عنيناه تحدق برف الطماطم فبه يسأل صاحب المحل و يده تؤشر نحو الطماطم : \"شحال هادي ؟\".\n2:\n-محمد يلتقي بصديقه عماد بعد فراق طويل :\n-محمد : ( يناديه بصوت عالي ) عماد !\n-عماد : (مبتسما) محمد ! شحال هادي ما تلاقينا . أش خبارك ؟\n-محمد: لاباس بِخِير ، شكرا ! و كيف حالك نتا واش بِخِير ؟\n-عماد: تا أنا بخير الحمدلله و الشكر للله ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شحالادي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

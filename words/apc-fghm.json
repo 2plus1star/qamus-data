@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-fghm",
+  "rasm": "فغم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَغِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "biting into sth",
+            "arb": "قَضِم"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَغَم",
+      "pos": "verb",
+      "root": "ف غ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bite into sth",
+            "arb": "يقضم"
+          },
+          "examples": [
+            {
+              "text": "ماهي صغيرة خليه يِفْغَمها فَغِم."
+            },
+            {
+              "text": "اِفْغَمها فَغِم تقدش هسعيات تعملي حالك فيها راقي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَغَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْغَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْغَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فغم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

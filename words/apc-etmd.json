@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-etmd",
+  "rasm": "عتمد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عْتَمَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be based on",
+            "deu": "basieren auf",
+            "spa": "basarse en; estar basado en"
+          }
+        }
+      ],
+      "ipa": "ʕtamad",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ع م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عْتَمَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِمِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.ctamad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "slug": "apc-khrb",
+  "rasm": "خرب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خِرِب",
+      "pos": "verb",
+      "root": "خ ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "break down",
+            "arb": "يَعْطَل"
+          },
+          "examples": [
+            {
+              "text": "من شان الله اِخْرَب عشان أبوي يجيبلنا واحد جديد"
+            },
+            {
+              "text": "خِرِب المسجِّل قد مابعبصتوا فيه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِرِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْرَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْرَب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَرَّب",
+      "pos": "verb",
+      "root": "خ ر ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "ruin; make sth break down",
+            "arb": "يُفْسِد"
+          },
+          "examples": [
+            {
+              "text": "إِذا بِتخَرِّبلي إِياه ياويلك!"
+            },
+            {
+              "text": "أختك خَرَّبَت علاقتي بصاحباتي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَرِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَرِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خرب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

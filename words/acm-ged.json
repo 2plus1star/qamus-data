@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "acm-ged",
+  "rasm": "گعد",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "گَعَّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to seat sb.; to wake sb. up",
+            "deu": "j-n setzen; j-n aufwecken",
+            "spa": "sentar (a alguien)"
+          }
+        }
+      ],
+      "ipa": "gaʕʕad",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "گَعَّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْگَعِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "گِعَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sit; to sit down",
+            "deu": "sitzen; sich setzen",
+            "spa": "sentarse"
+          }
+        },
+        {
+          "def": {
+            "eng": "to get up from sleep",
+            "deu": "aufstehen (vom Schlafen)"
+          }
+        }
+      ],
+      "ipa": "giʕad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ع د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "گِعَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُگْعُدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.accad_004",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

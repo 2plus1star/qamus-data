@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "slug": "apc-net",
+  "rasm": "نعت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَعِت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ع ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "adjective; description"
+          },
+          "examples": [
+            {
+              "text": "هذا نَعِت قاسي كثير علي!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَعَت",
+      "pos": "verb",
+      "root": "ن ع ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "describe",
+            "arb": "يَصِف"
+          },
+          "examples": [
+            {
+              "text": "سيدي القاضي. هذا المتهم نَعَت موكلي بال\"حمار\" و\"كلب السلطة\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَعَت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْعَت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْعَت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نعت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

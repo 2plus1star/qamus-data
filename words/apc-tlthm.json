@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tlthm",
+  "rasm": "تلثم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْلَثَّم",
+      "pos": "verb",
+      "root": "ل ث م",
+      "senses": [
+        {
+          "def": {
+            "eng": "wear a mask; wear a veil",
+            "arb": "يرتدي لِثام"
+          },
+          "examples": [
+            {
+              "text": "أنت اِتْلَثَّم وما عليك ان شاء الله ماحدش يعرفك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْلَثَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْلَثَّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْلَثَّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تلثم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

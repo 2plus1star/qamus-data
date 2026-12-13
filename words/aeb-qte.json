@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "aeb-qte",
+  "rasm": "قطع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to tear (up); to tear apart; to cut (up); to rip (up)",
+            "deu": "zerreißen; zerschneiden",
+            "fra": "déchirer; découper"
+          }
+        }
+      ],
+      "ipa": "qatˤtˤaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَطَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قْطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut; to chop off; to interrupt",
+            "deu": "abschneiden; abhauen; unterbrechen",
+            "fra": "couper; trancher; interrompre"
+          }
+        }
+      ],
+      "ipa": "qtˤaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قْطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْطَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 332 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qattac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

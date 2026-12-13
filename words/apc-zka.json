@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-zka",
+  "rasm": "زكى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَكَّى",
+      "pos": "verb",
+      "root": "ز ك ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "pay Zakat (give a form of alms); recommend; make sth taste more delicious",
+            "arb": "يدفع الزَّكاة؛ يمنح شخص تزكِية؛ يجعل طعم شيء أكثر لِذَّة"
+          },
+          "examples": [
+            {
+              "text": "بس سألوا عنه شيخ المسجد مارضي يزَكِّيه"
+            },
+            {
+              "text": "زَكِّي عن ابنك الصغير حتى"
+            },
+            {
+              "text": "بالك السماق المرشوش عليه من فوق زَكّاه كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَكَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَكِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَكِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زكى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ahah",
+  "rasm": "اهاه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اهاه",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "وهي تعني \" لا أو غير موجود أو لم أرى"
+          },
+          "examples": [
+            {
+              "text": "هل ذهب أبوك ؟ الجواب : اهأه\nهل عندك ما تأكله ؟ الجواب : أهأه"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:اهاه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

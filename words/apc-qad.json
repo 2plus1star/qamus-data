@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-qad",
+  "rasm": "قاد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاد",
+      "pos": "verb",
+      "root": "ق و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "lead",
+            "arb": "يَقُود"
+          },
+          "examples": [
+            {
+              "text": "بنت فصعونة قادت مدرسة كاملة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقُود",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قُود"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قاد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

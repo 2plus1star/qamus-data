@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "slug": "arz-astna",
+  "rasm": "استنى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَنَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to wait",
+            "deu": "warten"
+          },
+          "examples": [
+            {
+              "text": "مُمْكِنْ تِسْتَنَّانِي أُدَّامْ المَدْرَسَة؟",
+              "tr": {
+                "eng": "Can you wait for me in front of the school?",
+                "deu": "Kannst du vor der Schule auf mich warten?"
+              }
+            },
+            {
+              "text": "اِسْتَنَّة شْوَيَّة!",
+              "tr": {
+                "eng": "Wait a second!",
+                "deu": "Warte ein bisschen!"
+              }
+            },
+            {
+              "text": "اِسْتَنَّينَة الغَايِءَ لَمَّة سَمِيرَة حَضَّرِتْلِنَة العَشَة.",
+              "tr": {
+                "eng": "We waited until Samira prepared for us the dinner."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "istanna",
+      "root": "ء ن ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَنَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَنَّى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِسْتَنِّى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.istanna_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

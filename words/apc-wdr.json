@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-wdr",
+  "rasm": "ودر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَدَّر",
+      "pos": "verb",
+      "root": "و د ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose sth",
+            "arb": "يفقِد؛ يُضَيِّع"
+          },
+          "examples": [
+            {
+              "text": "وين وَدَّرتها لعاد؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَدَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَدِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَدِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ودر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

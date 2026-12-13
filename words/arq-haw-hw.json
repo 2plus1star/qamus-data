@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-haw-hw",
+  "rasm": "حاو حو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حاو حو",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة \"حاو\" أو \"حو\" هي كلمة دارجة تقال عند الدهشة.\nموطنها:كان يستعملها قديما سكان التيطري و الزواوة، واليوم بقيت إنتشارها محدود عند سكان شرق ولاية المدية ومدينة تابلاط وما جاورها خاصتا.\nأصلها والغرض منها: كانت كلمة \"حو\" تستعمل سابقا لتوجيه قطيع الماشية، وقيل أنما كانت تستعمل لطرد الخنازير البرية عند رأيتها فوق المحاصيل الزراعية أو أمام البيوت، ولكن من المأكد أنها تستعمل اليوم بالكثرة عند الإندهاش أو التعجب."
+          },
+          "examples": [
+            {
+              "text": "حاو هك (أي إبتعد من هنا)\nحو ! هو لي ربح؟ (أي عجبا هو من فاز)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حاو حو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "arz-aktshf",
+  "rasm": "اكتشف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِكْتَشَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to discover"
+          },
+          "examples": [
+            {
+              "text": "اِكْتَشَفُو كِتَابَاتْ هِرُغْلِفِيَّة عَلَة الجُدْرَانْ دَاخِلْ المَعَابِدْ.",
+              "tr": {
+                "eng": "They discovered hieroglyphic inscriptions on walls inside the temples."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to find out"
+          },
+          "examples": [
+            {
+              "text": "اِكْتَشَفْ عَلِي اِنّ عَمُّو هُوَّة الوَصِي عَلَة السَّرْوَة بْتَعْتُو.",
+              "tr": {
+                "eng": "Ali discovered that his uncle was the guardian of his wealth."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iktaʃaf",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِكْتَشَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِكْتِشِفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.iktashaf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

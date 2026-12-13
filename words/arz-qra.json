@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "arz-qra",
+  "rasm": "قرأ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرَأ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to read",
+            "deu": "lesen"
+          },
+          "examples": [
+            {
+              "text": "مَحَدِّشْ يِئْرَى الكِتَابْ دَى دِلْوَأْتِي.",
+              "tr": {
+                "eng": "No one reads this book now."
+              }
+            },
+            {
+              "text": "أَرَينَة الفَصْلْ الأَوِّلْ مِنْ المَسْرَحِيَّة بْتَاعِءَ الكَاتِبْ المَعْرُوفْ.",
+              "tr": {
+                "eng": "We read the first act of the play of the famous writer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔarˤa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرَأ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقْرَأ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَقْرِى",
+          "اسم الفاعل": "قارِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shyat",
+  "rasm": "شيات",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شيات",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "إنسان منافق يعمل على تلميع صورة الحاكم أو المدير أو المسؤول مهما كانت أخطاءه."
+          },
+          "examples": [
+            {
+              "text": "خليك من الشيتة بمعني دعك من النفاق"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شيات",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

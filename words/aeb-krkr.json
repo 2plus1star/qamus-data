@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "aeb-krkr",
+  "rasm": "كركر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَرْكَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drag; to trail; to dawdle",
+            "deu": "nachschleppen; nachziehen; herumtrödeln",
+            "fra": "traîner"
+          }
+        },
+        {
+          "def": {
+            "eng": "to tow (car)",
+            "deu": "abschleppen (Auto)",
+            "fra": "remorquer (véhicule)"
+          }
+        }
+      ],
+      "ipa": "karˤkarˤ",
+      "root": "ك ر ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَرْكَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَرْكَرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.karkar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

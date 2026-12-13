@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "apc-ns-2",
+  "rasm": "نص",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَصّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ص ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "text",
+            "arb": "نَص"
+          },
+          "examples": [
+            {
+              "text": "أعطانا الأستاذ نُصُوص أدبية نحللها بالدار"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "نُصُوص"
+      }
+    },
+    {
+      "form": "نَصّ",
+      "pos": "verb",
+      "root": "ن ص ص",
+      "senses": [
+        {
+          "def": {
+            "eng": "state; make a stipulation"
+          },
+          "examples": [
+            {
+              "text": "الدستور عنا صار بينُص انه زواج البنت اللي ما وفَّت ال18 سنة ممنوع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَصّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينُصّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نُصّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نُصّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "quantifier, masculine singular"
+      },
+      "root": "ن ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "half",
+            "arb": "نِصْف"
+          },
+          "examples": [
+            {
+              "text": "طب مس اللي جايب أنْصاص بتنجبر وبتصير واحد ولا لا؟"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَنْصَاص"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نص",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

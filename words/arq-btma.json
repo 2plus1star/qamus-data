@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-btma",
+  "rasm": "بطمة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بطمة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة ..بطمة .. بضم الباء وإسكان الطاء وفتح الميم .في مدينة سطيف الجزائرية تعني النقطة السوداء الصغيرةالتي تظهر في الوجه..او في أي موضع من الجسم"
+          },
+          "examples": [
+            {
+              "text": "مثال..\nعندو بطمة في خدو.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بطمة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

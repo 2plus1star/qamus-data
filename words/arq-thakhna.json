@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-thakhna",
+  "rasm": "ثاخنة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ثاخنة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "هي كلمة قبايلية حاشاكم تعني القزوحة د الختك\nو القزوحة ادا لم تفهمها زيد فيه بسرعة و ابحث عنها في الموقع"
+          },
+          "examples": [
+            {
+              "text": "ثاخنة دي معطوب\nخليل احشم غطي ثاخنة تاعك او ما نحويكش"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ثاخنة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

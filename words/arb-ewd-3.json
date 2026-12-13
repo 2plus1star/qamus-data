@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-ewd-3",
+  "rasm": "عود",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَوَّدَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to accustom (s.o. to s.th.)",
+            "deu": "gewöhnen (j-n an etw.)"
+          }
+        }
+      ],
+      "ipa": "ʕawwada",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَوَّدَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعَوِّدُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.cawwada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

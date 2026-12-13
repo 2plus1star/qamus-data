@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-hlm",
+  "rasm": "حلم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْلِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dream",
+            "deu": "träumen",
+            "fra": "rêver"
+          }
+        }
+      ],
+      "ipa": "ħlim",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ل م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْلِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 58 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hlim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

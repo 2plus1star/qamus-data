@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-rska",
+  "rasm": "رسكى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَسْكَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fare-dodge; to sneak in without a ticket",
+            "deu": "schwarz fahren; ohne Eintrittskarte betreten; benützen",
+            "fra": "resquiller"
+          }
+        }
+      ],
+      "ipa": "raska",
+      "root": "ر س ك ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَسْكَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْرَسْكِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 402 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.raska_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

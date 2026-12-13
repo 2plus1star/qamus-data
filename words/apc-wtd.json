@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "slug": "apc-wtd",
+  "rasm": "وتد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَتَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ت د",
+      "senses": [
+        {
+          "def": {
+            "eng": "stake; peg; stick"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَوْتَاد"
+      }
+    },
+    {
+      "form": "وَتّد",
+      "pos": "verb",
+      "root": "و ت د",
+      "senses": [
+        {
+          "def": {
+            "eng": "stand still"
+          },
+          "examples": [
+            {
+              "text": "وَتّد كأنه حيط وما حكى ولا كلمة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَتّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَتِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَتِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وتد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

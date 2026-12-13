@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "arz-eam",
+  "rasm": "عام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to swim",
+            "deu": "schwimmen"
+          },
+          "examples": [
+            {
+              "text": "اِزَى كَانْ البَحْرْ هَايِجْ، مَيِئْدَرُوشْ يِعُومُو.",
+              "tr": {
+                "eng": "If the sea is wild, they can't swim."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ع و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعُومْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَامْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "year"
+          },
+          "examples": [
+            {
+              "text": "النِّيلْ بِيْسِئِي الأَرَاضِي عَلَة مَدَارْ العَامْ.",
+              "tr": {
+                "eng": "The Nile irrigates the land throughout the year."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːm",
+      "noun": {
+        "plural": "اَعْوَامْ"
+      }
+    },
+    {
+      "form": "عَامّ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "public; general"
+          },
+          "examples": [
+            {
+              "text": "الاِنْفِلْوَنْزَة هُوَّة مَرَضْ مُعْدِي بِتْسَبِّبُو فِرُسَاتْ تِهَاجِمْ الأَنْفْ وِالحَلْءْ وِالجِهَازْ التَّنَفُّسِي بِشَكْلْءْ عَامّ.",
+              "tr": {
+                "eng": "Influenza is an infectious disease caused by viruses that attack the nose, throat, and respiratory system in general."
+              }
+            },
+            {
+              "text": "حَصَلُو عَلَة الاِسْتِئْلَالْ عَنْ المَمْلَكَة المُتَّحِدَة عَنْ طَرِيئْ تَصْوِيتْ فِالجَمْعِيَّة العَامَّة لِالأُمَمْ المُتَّحِدَة.",
+              "tr": {
+                "eng": "They gained independence from the United Kingdom through a vote in the United Nations General Assembly."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʕaːmm"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.caam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

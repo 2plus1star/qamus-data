@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-enwn",
+  "rasm": "عنون",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَنْوَن",
+      "pos": "verb",
+      "root": "ع ن و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "give a title to sth"
+          },
+          "examples": [
+            {
+              "text": "عَنْوِن عندك \"نساء تحت الأنقاض!\". هيك رح يكون العنوان الجاي لكتابنا."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَنْوَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَنْوِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَنْوِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عنون",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

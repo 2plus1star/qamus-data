@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-trwly",
+  "rasm": "طرولي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طرولي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الطْرُولِي هي الحافلة غالباً من الحجم الكبير، وهيَ مشتقة منَ الكلمة الانجليزية Trolleybus."
+          },
+          "examples": [
+            {
+              "text": "اسْمَحْ لِي خُويَا، وَاشْ مْنْ طّرُولِي لِي رَاهِي رَايْحَة لبَشّار؟\n(من فضلك أخي، أي حافلة تذهب حالياً لمدينة بشار ؟)"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طرولي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

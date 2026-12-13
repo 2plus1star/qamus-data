@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-hakm",
+  "rasm": "حاكم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاكِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ك م",
+      "senses": [
+        {
+          "def": {
+            "eng": "king; president; potentate; ruler",
+            "arb": "حاكِم؛ رئيس"
+          },
+          "examples": [
+            {
+              "text": "وقتها كل الحُكّام العرب أعربوا عن قلقهم وبس"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "حُكَّام"
+      }
+    },
+    {
+      "form": "حَاكَم",
+      "pos": "verb",
+      "root": "ح ك م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bring sb to justice; go on trial; take sb to the court",
+            "arb": "يُحاكَم"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاكَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَاكِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَاكِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حاكم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

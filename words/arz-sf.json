@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-sf",
+  "rasm": "سف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to gobble up; to eat quickly"
+          },
+          "examples": [
+            {
+              "text": "سَفُّو الأَكْلْ كُلُّو وِمِشْيُو.",
+              "tr": {
+                "eng": "They wolfed down all the food and left."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to use up; to consume excessively"
+          },
+          "examples": [
+            {
+              "text": "الشَّأَّة دِي بِتْسِفّ فِلُوسْ كِتِيرْ.",
+              "tr": {
+                "eng": "The flat uses up a lot of money."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "saff",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س ف ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.saff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

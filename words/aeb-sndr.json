@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-sndr",
+  "rasm": "سندر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَنْدِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to knock the ash off (a cigarette); to throw one’s cigarette stub (in)",
+            "deu": "(Zigarette) abaschen; seinen Zigarettenstummel wegwerfen (in)",
+            "fra": "jeter/faire tomber le cendre (d’une cigarette); jeter son mégot (dans)"
+          }
+        }
+      ],
+      "ipa": "sandir",
+      "root": "س ن د ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَنْدِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَنْدِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sandir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tbethr",
+  "rasm": "تبعثر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَعْثَر",
+      "pos": "verb",
+      "root": "ب ع ث ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "be scattered",
+            "arb": "يَتَبَعْثَر"
+          },
+          "examples": [
+            {
+              "text": "كل الأغراض صارت تِتْبَعْثَر حواليه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَعْثَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَعْثَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْبَعْثَر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تبعثر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

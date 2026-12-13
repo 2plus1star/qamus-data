@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astqdm",
+  "rasm": "استقدم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَقْدَم",
+      "pos": "verb",
+      "root": "ق د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "invite; summon (visa)",
+            "arb": "يَسْتَقْدِم"
+          },
+          "examples": [
+            {
+              "text": "هو عمر بيقدر يِسْتَقْدِم مرته عالامارات عادي ولا صعب؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَقْدَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَقْدِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَقْدِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استقدم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

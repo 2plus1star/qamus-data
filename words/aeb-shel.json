@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "slug": "aeb-shel",
+  "rasm": "شعل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to light; to put/switch/turn on (the light); to ignite; to kindle",
+            "deu": "anzünden; (das Licht) einschalten; entfachen; entzünden",
+            "fra": "allumer; enflammer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to stir up (e.g. discord)",
+            "deu": "schüren (z.B. einen Konflikt)",
+            "fra": "allumer (p.ex. la discorde)"
+          }
+        }
+      ],
+      "ipa": "ʃaʕʕil",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ع ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشَعِّلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شْعِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to go on (light); to become inflamed; to burn (intr.); to shine; to kindle",
+            "deu": "angehen (Licht); sich entzünden; brennen (intr.); leuchten; scheinen",
+            "fra": "s'allumer; s'enflammer; être allumé; éclairer; briller"
+          }
+        },
+        {
+          "def": {
+            "eng": "to be lit",
+            "deu": "entzündet werden",
+            "fra": "être allumé"
+          }
+        },
+        {
+          "def": {
+            "eng": "to erupt (e.g. discord)",
+            "deu": "aufbrechen (z.B. ein Konflikt)",
+            "fra": "s'allumer (p. ex. la discorde)"
+          }
+        }
+      ],
+      "ipa": "ʃʕil",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ع ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شْعِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْعِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shaccil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

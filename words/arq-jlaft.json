@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-jlaft",
+  "rasm": "جلافط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جلافط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "جلافط : غالبا يقصد فيها بقايا الأكل"
+          },
+          "examples": [
+            {
+              "text": "أكلت عليا كل شي ماعاد خليت لي الا الجلافط : أي اكلت كل الطعام ولم تبق لي الا الفتات او بقاياك"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جلافط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

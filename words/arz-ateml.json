@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "slug": "arz-ateml",
+  "rasm": "اتعمل",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْعَمَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be done; to be made"
+          },
+          "examples": [
+            {
+              "text": "الاِجْتِمَاعْ اِتْعَمَلْ الشَّهْرْ اِلِّي فَاتْ.",
+              "tr": {
+                "eng": "The meeting was held last month."
+              }
+            },
+            {
+              "text": "الوَرَأْ هُوَّة مَدَّة رَئِيئَة بِتِتْعِمِلْ مِنْ الأَلْيَافْ النَّبَتِيَّة غَالِبَنْ عَشَانْ يِتْكِتِبْ عَلَيهَة.",
+              "tr": {
+                "eng": "Paper is a thin material made from plant fibers, usually for writing on it."
+              }
+            },
+            {
+              "text": "مَيِنْفَعْشْ يِتْعِمِلْ مَهْرَجَانْ لِالطَّمَاطِمْ فِبَلَدْ مِشْ بِتِنْتِجْ طَمَاطِمْ.",
+              "tr": {
+                "eng": "It does not make sense that a tomato festival is made in a country which doies not produce tomatoes."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʕamal",
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْعَمَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعِمِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itcamal_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

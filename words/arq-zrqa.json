@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zrqa",
+  "rasm": "زرقا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زرقا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "زَرْقَا (تنطق زَرْگَا بالكاف الفارسية أو حرف G الأعجمي) تعني باللهجة الجزائرية الفتاة السمراء ."
+          },
+          "examples": [
+            {
+              "text": "لَزْرَقْ سْعَانِي = الأسمر ملكني . [ أغنية راي جزائري للشاب مامي]\nالزَرْقَا قَلْبِي بْغَاكْ نْقْطَّعْ اللّْيفْرِي وْ نْرْقُدْ حْذَاكْ = ايتها الفتاة السمراء لقد احبك قلبي سوف امزق دفتر العائلة (سأطلق زوجتي) و اتي لانام بجانبك . [مقطع راي جزائري مشهور من اغنية الزَرْقَا قَلْبِي بْغَاكْ لملك الراي العاطفي : المرحوم الشاب حسني]"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زرقا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

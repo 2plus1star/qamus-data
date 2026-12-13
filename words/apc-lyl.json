@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-lyl",
+  "rasm": "ليل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَيل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ل ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "night time"
+          }
+        }
+      ]
+    },
+    {
+      "form": "لَيَّل",
+      "pos": "verb",
+      "root": "ل ي ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "night fall",
+            "arb": "يَحِل الليل"
+          },
+          "note": {
+            "eng": "Feminine only"
+          },
+          "examples": [
+            {
+              "text": "لَيَّلت الدنا يللا روِّح بسرعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَيَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَيِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَيِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ليل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

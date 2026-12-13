@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "aeb-enq",
+  "rasm": "عنق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَنَّقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hug; to embrace; prendre dans les bras qn.",
+            "deu": "umarmen; j-m um den Hals fallen"
+          }
+        }
+      ],
+      "ipa": "ʕannaq",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ن ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَنَّقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَنَّقْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عُنْقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "nape; neck",
+            "deu": "Nacken; Hals",
+            "fra": "nuque; cou"
+          }
+        }
+      ],
+      "ipa": "ʕunq",
+      "root": "ع ن ق",
+      "noun": {
+        "plural": "عْنَاقْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 373 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 154, p. 165, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cannaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

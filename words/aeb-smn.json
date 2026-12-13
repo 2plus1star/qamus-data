@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "slug": "aeb-smn",
+  "rasm": "سمن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْمَنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "clarified butter; ghee",
+            "deu": "Butterschmalz",
+            "fra": "beurre fondu; beurre clarifié"
+          }
+        }
+      ],
+      "ipa": "sman",
+      "root": "س م ن"
+    },
+    {
+      "form": "سْمِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become fat",
+            "deu": "dick werden; fett werden",
+            "fra": "devenir gros"
+          }
+        }
+      ],
+      "ipa": "smin",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "س م ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْمِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 65, p. 149 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 66, p. 342, p. 396 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sman_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

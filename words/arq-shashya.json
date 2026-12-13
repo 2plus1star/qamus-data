@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shashya",
+  "rasm": "شاشية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شاشية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "قبعة من الصوف ."
+          },
+          "examples": [
+            {
+              "text": "اْلبَسْ شَاشِيَة رَاهُو لْبَرْدْ بَرّاَ : ارتدي قبعة الصوف الجو بارد في الخارج."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شاشية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-wta",
+  "rasm": "وطى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَطَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lower; to make decline",
+            "deu": "kleiner machen (Flamme)"
+          }
+        }
+      ],
+      "ipa": "watˤtˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ط ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَطَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَطِّى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِطِى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become lower; to decrease"
+          }
+        }
+      ],
+      "ipa": "witˤi",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وِطِى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوْطَى"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "وَاطِى"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.watta_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

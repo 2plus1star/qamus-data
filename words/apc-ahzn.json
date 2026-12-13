@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ahzn",
+  "rasm": "أحزن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَحْزَن",
+      "pos": "verb",
+      "root": "ح ز ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadden",
+            "arb": "يُحْزِن"
+          },
+          "examples": [
+            {
+              "text": "هاي العمايل بطلعت تِحْزِنني"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَحْزَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزِن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْزِن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أحزن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

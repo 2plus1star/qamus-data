@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-tnh",
+  "rasm": "تنح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تِنِح",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ن ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "stubborn; obstinate; headstrong",
+            "arb": "عِنيد؛ مصمم على رأيه"
+          },
+          "examples": [
+            {
+              "text": "هاي عيلة تِنْحَة شو بدك فيها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "تَنَّح",
+      "pos": "verb",
+      "root": "ت ن ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "insist on doing sth stubbornly",
+            "arb": "يُعانِد"
+          },
+          "examples": [
+            {
+              "text": "هو يم تَنَّح يدوش غير أبوه يجي يوصله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَنَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَنِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَنِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تنح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

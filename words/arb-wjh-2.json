@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "arb-wjh-2",
+  "rasm": "وجه",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَجَّهَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to direct; to aim",
+            "deu": "j-n verweisen an; lenken (j.n/etw. auf); richten (j.n/etw. auf)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to send (s.o. to); to dispatch (s.o. to s.o.)",
+            "deu": "senden (j.n. zu); schicken (j.n. zu)"
+          }
+        }
+      ],
+      "ipa": "wadʒdʒaha",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "و ج ه",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَجَّهَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوَجِّهُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَجْهْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "face",
+            "deu": "Gesicht"
+          }
+        }
+      ],
+      "ipa": "wadʒh",
+      "root": "و ج ه",
+      "noun": {
+        "plural": "وُجُوهْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.waggaha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-smh",
+  "rasm": "سمح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِمِح",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "smiling",
+            "arb": "بشوش"
+          },
+          "examples": [
+            {
+              "text": "الله يخليلنا هالوجه السِّمِح"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سَمَح",
+      "pos": "verb",
+      "root": "س م ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "permit; allow",
+            "arb": "يَسْمَح"
+          },
+          "examples": [
+            {
+              "text": "خالي رح يِسْمَحلها تنام عنّا ليلة وحدة بس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْمَح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سمح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

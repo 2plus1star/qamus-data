@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-ybs-2",
+  "rasm": "يبس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يَبَّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dry (sth.)",
+            "deu": "trocknen (trans.)",
+            "spa": "secar (trans.)"
+          }
+        }
+      ],
+      "ipa": "jabbas",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ي ب س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "يَبَّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَّبِّسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000610",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

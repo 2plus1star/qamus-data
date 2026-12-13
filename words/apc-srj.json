@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-srj",
+  "rasm": "سرج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرْج",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "saddle (horse)",
+            "arb": "مكان مصمم لجلوس ممتطي الخيل"
+          },
+          "note": {
+            "eng": "animals"
+          }
+        }
+      ]
+    },
+    {
+      "form": "سَرَج",
+      "pos": "verb",
+      "root": "س ر ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "saddle",
+            "arb": "يضع السَّرج للفرَس"
+          },
+          "examples": [
+            {
+              "text": "تعا اِسْرُج هالفرس ياولد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْرُج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْرُج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سرج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

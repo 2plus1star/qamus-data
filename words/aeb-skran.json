@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-skran",
+  "rasm": "سكران",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِكْرَانْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "schwarzes Bilsenkraut (Hyoscyamus niger L.)"
+          }
+        }
+      ],
+      "ipa": "sikraːn",
+      "root": "س ك ر ن"
+    },
+    {
+      "form": "سُكْرَانْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "drunk",
+            "deu": "betrunken",
+            "fra": "ivre"
+          }
+        }
+      ],
+      "ipa": "sukrˤaːn",
+      "root": "س ك ر",
+      "noun": {
+        "plural": "سُكْرَانِينْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 67, p. 545 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 51, p. 67, p. 76, p. 93, p. 471, p. 552, p. 585 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.sikraan_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

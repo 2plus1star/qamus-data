@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-qtm-2",
+  "rasm": "قطم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَطَم",
+      "pos": "verb",
+      "root": "ق ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut sth off",
+            "arb": "يَقْطَع"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُقْطُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُقْطُم"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَطَّم",
+      "pos": "verb",
+      "root": "ق ط م",
+      "senses": [
+        {
+          "def": {
+            "eng": "cut sth off (repeatedly); cry bitterly and hurt oneself (by slapping one's face or body)"
+          },
+          "examples": [
+            {
+              "text": "ياحرام من لما سمعت بالخبر وهي بتقَطِّم بحالها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَطَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَطِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَطِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قطم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

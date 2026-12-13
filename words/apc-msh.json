@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-msh",
+  "rasm": "مسح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَسِح",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "brainless / dim-witted",
+            "arb": "ضعيفات استيعاب"
+          },
+          "examples": [
+            {
+              "text": "حد علمي بنات المدرسة أغلبهن مَسِح"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مَسَح",
+      "pos": "verb",
+      "root": "م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wipe; delete",
+            "arb": "يَمْسَح"
+          },
+          "examples": [
+            {
+              "text": "جيبي خرقَة امسحي فيها الطاولة والكراسي"
+            },
+            {
+              "text": "مَسَح رقمي من عنده"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسَح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْسَح"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَسَّح",
+      "pos": "verb",
+      "root": "م س ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "wipe repeatedly (with force); erase",
+            "arb": "يَمْسَح تكرارا"
+          },
+          "examples": [
+            {
+              "text": "مَسِّح اللوح ياولد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَّح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَسِّح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَسِّح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مسح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

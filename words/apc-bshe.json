@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-bshe",
+  "rasm": "بشع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِشِع",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ب ش ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "ugly",
+            "arb": "قبيح"
+          },
+          "examples": [
+            {
+              "text": "مافي حدا بِشِع كلنا خلقة الله"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بِشِع",
+      "pos": "verb",
+      "root": "ب ش ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "become ugly; become hideous"
+          },
+          "examples": [
+            {
+              "text": "الواحد كل ما نصح كل ما بيِبْشَع سبحان الله"
+            },
+            {
+              "text": "والله بِشعت بس صبغت شعرها أشقر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِشِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْشَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْشَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "بَشَّع",
+      "pos": "verb",
+      "root": "ب ش ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb ugly",
+            "arb": "يجعل شخص قبيح"
+          },
+          "examples": [
+            {
+              "text": "ضلك بَشِّع بحالك واعمل تسريحات هبلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَشَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَشِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَشِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بشع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

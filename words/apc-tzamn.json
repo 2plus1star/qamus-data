@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-tzamn",
+  "rasm": "تزامن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَزَامُن",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "synchronization; concurrence"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تْزَامَن",
+      "pos": "verb",
+      "root": "ز م ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "be concurrent; be simultaneous",
+            "arb": "يَتَزامَن"
+          },
+          "examples": [
+            {
+              "text": "الخطاب اللي ألقاه بالكلية عنا ييِتْزامَن مع عيد العمّال"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْزَامَن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْزَامَن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْزَامَن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تزامن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "slug": "apc-shms",
+  "rasm": "شمس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَمِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "feminine singular"
+      },
+      "root": "ش م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "sun",
+            "arb": "شَمْس"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَمَّس",
+      "pos": "verb",
+      "root": "ش م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "the sun (beats down/blazes down)"
+          }
+        },
+        {
+          "def": {
+            "eng": "the sun (beats down/blazes down); sunbathe; put sth in the sun in order to dry"
+          },
+          "note": {
+            "eng": "used in the feminine way"
+          },
+          "examples": [
+            {
+              "text": "الدنبا بقت زخ ورعد الصبح وهسه شَمَّست يعني بنقدر نطلع"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمَّس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَمِّس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَمِّس"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَمَس",
+      "pos": "verb",
+      "root": "ش م س",
+      "senses": [
+        {
+          "def": {
+            "eng": "the sun (beats down/blazes down)"
+          },
+          "examples": [
+            {
+              "text": "نفسي الجو يِشْمِس شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَمَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْمِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْمِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شمس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

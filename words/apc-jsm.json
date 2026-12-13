@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-jsm",
+  "rasm": "جسم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِسِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "body",
+            "arb": "جَسَد"
+          },
+          "examples": [
+            {
+              "text": "يختي أَجْسام الأجنبيات غير. طول وكسِم وبياض مش زينا!"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَجْسَام"
+      }
+    },
+    {
+      "form": "جَسَّم",
+      "pos": "verb",
+      "root": "ج س م",
+      "senses": [
+        {
+          "def": {
+            "eng": "exercise to have a good physique"
+          },
+          "examples": [
+            {
+              "text": "إذا بدك تجَسِّم صح، امشي كل يوم ساعة حوالين الدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَسَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَسِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَسِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جسم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

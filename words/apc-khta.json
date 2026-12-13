@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-khta",
+  "rasm": "خطأ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَطَأ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ط ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "fault; mistake",
+            "arb": "خَطَأ"
+          },
+          "examples": [
+            {
+              "text": "حد علمي إِنه عظمه إِزرق وبنساش أخْطاء غيره"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَخْطَاء"
+      }
+    },
+    {
+      "form": "خَطَّأ",
+      "pos": "verb",
+      "root": "خ ط ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "consider sb as wrong; attribute error to sb; admit that sb has made a mistake"
+          },
+          "examples": [
+            {
+              "text": "الواحد فيهم مستحيل يخَطِّئ حاله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَطَّأ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَطِّئ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَطِّئ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خطأ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

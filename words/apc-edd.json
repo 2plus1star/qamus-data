@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "apc-edd",
+  "rasm": "عدد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدَد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "number; issue",
+            "arb": "عَدَد (رقم أو إِصدار)"
+          },
+          "examples": [
+            {
+              "text": "قبلوا هالسنة أَعْداد مهولة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَعْدَاد"
+      }
+    },
+    {
+      "form": "عَدَّد",
+      "pos": "verb",
+      "root": "ع د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "enumerate; get married to more than one wife",
+            "arb": "يُعَدِّد (أشياء أو زوجات)"
+          },
+          "examples": [
+            {
+              "text": "الزلمة من حقه يعَدِّد مافي شي بيمنعه"
+            },
+            {
+              "text": "عَدِّد ألوان قوس قزح يافهيم ورح تشوف إِنه فش فيها لون نهدي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَدِّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَدِّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عدد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

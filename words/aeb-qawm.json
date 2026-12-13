@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-qawm",
+  "rasm": "قاوم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاوِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to resist; to withstand; to fight",
+            "deu": "Widerstand leisten; sich widersetzen; widerstehen; kämpfen",
+            "fra": "résister; combattre"
+          }
+        }
+      ],
+      "ipa": "qaːwim",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاوِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَاوِمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.qaawim_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

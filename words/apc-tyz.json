@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-tyz",
+  "rasm": "طيز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طِيز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ي ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "butt; buttocks"
+          },
+          "note": {
+            "eng": "taboo/very disapproving"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "طْيَاز"
+      }
+    },
+    {
+      "form": "طَيَّز",
+      "pos": "verb",
+      "root": "ط ي ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "ignore sb"
+          },
+          "note": {
+            "eng": "taboo/very disapproving"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَيَّز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَيِّز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَيِّز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طيز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

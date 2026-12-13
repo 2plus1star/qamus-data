@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-kmbs",
+  "rasm": "كمبص",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَمْبَصْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plan; to consider",
+            "deu": "planen; überlegen",
+            "fra": "planifier; réfléchir"
+          }
+        }
+      ],
+      "ipa": "kambasˤ",
+      "root": "ك م ب ص",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَمْبَصْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْكَمْبَصْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 401 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.kambas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

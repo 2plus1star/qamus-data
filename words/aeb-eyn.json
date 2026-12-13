@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "aeb-eyn",
+  "rasm": "عين",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَيِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "einfädeln (Nadel)"
+          }
+        },
+        {
+          "def": {
+            "deu": "(er)nennen; bestimmen"
+          }
+        }
+      ],
+      "ipa": "ʕajjin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ي ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَيِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَيِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِينْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "eye",
+            "deu": "Auge",
+            "fra": "oeil"
+          }
+        }
+      ],
+      "ipa": "ʕiːn",
+      "root": "ع ي ن",
+      "noun": {
+        "plural": "عِينِينْ"
+      }
+    },
+    {
+      "form": "عِينْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "spring (water)",
+            "deu": "Quelle",
+            "fra": "source; fontaine"
+          }
+        }
+      ],
+      "ipa": "ʕiːn",
+      "root": "ع ي ن",
+      "noun": {
+        "plural": "عْيُونْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 371 (cited by VICAV)"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 49, p. 174sq., p. 227, p. 444, p. 453sq., p. 458, p. 500, p. 506 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 133, p. 506, p. 584 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.cayyin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

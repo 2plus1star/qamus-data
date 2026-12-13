@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "slug": "arz-frh",
+  "rasm": "فرح",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَرَحْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "joy"
+          }
+        },
+        {
+          "def": {
+            "eng": "wedding ceremony; wedding feast",
+            "deu": "Hochzeit; Hochzeit(sfest)"
+          },
+          "examples": [
+            {
+              "text": "مَاشِي عَلَة فَينْ؟ رَايِحْ فَرَحْ وَاحِدْ زِمِيلِي.",
+              "tr": {
+                "eng": "Where are you going? - I am going to the wedding of a friend of mine.",
+                "deu": "Wohin gehst du? - Ich gehe zur Hochzeitsfeier eines Freundes von mir."
+              }
+            },
+            {
+              "text": "هِيَّة مِحْتَاجَة هُدُومْ جِدِيدَة عَشَانْ فَرَحْ أُخْتَهَة.",
+              "tr": {
+                "eng": "She needs new clothes for her sister’s wedding."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "farˤaħ",
+      "root": "ف ر ح",
+      "noun": {
+        "plural": "اَفْرَاحْ"
+      }
+    },
+    {
+      "form": "فَرَّحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make happy"
+          },
+          "examples": [
+            {
+              "text": "وَنَة رُخْرَة عَيْزَة أَؤُلَّكْ حَاجَة فَرَّحِتْنِي أَوِي.",
+              "tr": {
+                "eng": "I also want to tell you something that made me very happy."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "farˤrˤaħ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَرَّحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفَرَّحْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِفَرَّحْ",
+          "اسم الفاعل": "مِفَرَّحْ"
+        }
+      }
+    },
+    {
+      "form": "فِرِحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become happy"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة سِمْعُو الأَخْبَارْ دِي فِرْحُو أَوِي.",
+              "tr": {
+                "eng": "When they heard these news they were very happy."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "firiħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِرِحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْرَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.farah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

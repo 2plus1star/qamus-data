@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-hwl-2",
+  "rasm": "هول",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَول",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "adjective / noun"
+      },
+      "root": "ه و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "many/several/a lot of",
+            "arb": "الكثير من الشيئ"
+          },
+          "note": {
+            "eng": "Source: رام الله"
+          },
+          "examples": [
+            {
+              "text": "المدرسة فيها هول بنات ولا 500 بنت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَول",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "shock",
+            "arb": "صَدْمَة"
+          }
+        }
+      ],
+      "noun": {
+        "plural": "أَهْوَال"
+      }
+    },
+    {
+      "form": "هَوَّل",
+      "pos": "verb",
+      "root": "ه و ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "exaggerate",
+            "arb": "يُبالغ"
+          },
+          "examples": [
+            {
+              "text": "خالتو بديعة بتضلها تهَوِّل بالأمور لاصار مشكلة ولا سخام"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَوِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَوِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هول",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

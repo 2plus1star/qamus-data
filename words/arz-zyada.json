@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "slug": "arz-zyada",
+  "rasm": "زيادة",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِيَادَة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "increase"
+          },
+          "examples": [
+            {
+              "text": "التُّخْنْ هُوَّة زِيَدْتْ الدِّهْنْ فِالجِسْمْ.",
+              "tr": {
+                "eng": "Obesity is the increase of body fat."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zijaːda",
+      "root": "ز ي د",
+      "noun": {
+        "plural": "زِيَادَاتْ"
+      }
+    },
+    {
+      "form": "زِيَادَة",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "too much",
+            "deu": "zu viel"
+          }
+        }
+      ],
+      "ipa": "zijaːda",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "root": "ز ي د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ziyaada_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

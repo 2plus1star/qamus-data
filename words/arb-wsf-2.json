@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-wsf-2",
+  "rasm": "وصف",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصَفَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to describe (st/sb); to characterise (st/sb)",
+            "deu": "beschreiben; charakterisieren"
+          }
+        },
+        {
+          "def": {
+            "eng": "to prescribe (st for sb)",
+            "deu": "j-m etw. verschreiben"
+          }
+        }
+      ],
+      "ipa": "wasˤafa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "و ص ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَفَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَصِفُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.wasafa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

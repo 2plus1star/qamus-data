@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rhb",
+  "rasm": "رحب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَحَّب",
+      "pos": "verb",
+      "root": "ر ح ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "welcome",
+            "arb": "يُرَحِّب"
+          },
+          "examples": [
+            {
+              "text": "أول ما شافني صار يرَحِّب فيني ويحكيلي \"أنت بنت الغالي!\""
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَحَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَحِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَحِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رحب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

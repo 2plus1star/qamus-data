@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "slug": "apc-dhkr",
+  "rasm": "ذكر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَكَر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ذ ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "male",
+            "arb": "ذكر"
+          },
+          "examples": [
+            {
+              "text": "أنت مش رجال؟ أنت محسوب عالذكور"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "A wooden board with foreground jointed by a truss with two screws.",
+            "arb": "هو لوح خشبي مقدمته مربوطة بالوصلة (قطعة خشب) بطوق حديدي بواسطة برغيين."
+          },
+          "note": {
+            "eng": "Tools used in agriculture"
+          }
+        },
+        {
+          "def": {
+            "eng": "a type of olives"
+          },
+          "examples": [
+            {
+              "text": "الذكر زيته عكر عند لقاطه بتفكّر"
+            },
+            {
+              "text": "والذكر زيته عكر وعند القاطه بدكّر"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "ذُكُور"
+      }
+    },
+    {
+      "form": "ذَكَر",
+      "pos": "verb",
+      "root": "ذ ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "mention",
+            "arb": "يَذْكُر"
+          },
+          "examples": [
+            {
+              "text": "أوعَك تُذْكُر اسمي قدّامهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَكَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذْكُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِذْكُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذَكَّر",
+      "pos": "verb",
+      "root": "ذ ك ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "remind",
+            "arb": "يُذَكِّر"
+          },
+          "examples": [
+            {
+              "text": "حاول يذَكِّرني بحاله بس ماتذكرته للأسف"
+            },
+            {
+              "text": "ذَكِّرني قديش كانوا طالبين بالتنكة؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَكَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يذَكِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ذَكِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ذكر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

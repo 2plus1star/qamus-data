@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ahtj",
+  "rasm": "احتج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِحْتَجّ",
+      "pos": "verb",
+      "root": "ح ج ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "protest",
+            "arb": "يَحْتَج"
+          },
+          "examples": [
+            {
+              "text": "بس صدر قرار الضمان الإِجتماعي أحنا وقتها اِحْتَجِّينا عند دوار الساعة برام الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِحْتَجّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْتَجّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْتَجّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:احتج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

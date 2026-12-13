@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tet",
+  "rasm": "طعط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَعَّط",
+      "pos": "verb",
+      "root": "ط ع ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "blow the horn",
+            "arb": "يَضْغَط على الزامور"
+          },
+          "examples": [
+            {
+              "text": "طعط عليه عشان يبعد عن الطريق"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَعَّط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَعّط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَعّط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طعط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-hwa",
+  "rasm": "هواء",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَوَاء",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "air",
+            "deu": "Luft"
+          },
+          "examples": [
+            {
+              "text": "بِتِحْمِي أَأْنِعِءَ الوَجْهْ مِنْ التَّعَرُّضْ لِمُسَبِّبَاتْ الأَمْرَاضْ المَنْؤُولَة بِالهَوَة.",
+              "tr": {
+                "eng": "Face masks protect against exposure to airborne pathogens."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "weather; Wetter"
+          },
+          "examples": [
+            {
+              "text": "الهَوَة كُوَيِّسْ.",
+              "tr": {
+                "eng": "The weather is nice.",
+                "deu": "Das Wetter ist gut."
+              }
+            },
+            {
+              "text": "المَدِينَة دِي هَوَاهَة فِالصَّيفْ يِرُدّ الرَّوحْ.",
+              "tr": {
+                "eng": "The weather is very pleasant in this city in summer."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "breeze; wind; cold chill",
+            "deu": "Wind"
+          },
+          "examples": [
+            {
+              "text": "اِنَّهَرْدَة الهَوَة شِدِيدْ.",
+              "tr": {
+                "eng": "The wind is strong today."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hawa",
+      "root": "ه و ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hawa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

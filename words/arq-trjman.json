@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-trjman",
+  "rasm": "ترجمان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ترجمان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تُرْجُمَان ، الترجمان ، ترجمانة\nهو شخص لُغوي ، يقوم بترجمة او نقل معنًا من كلمة اجنبية الى لغة اخرى ، مستخدمًا اقرب مرادفةٍ من المعاجم في المعنى او من ما يحضر ذاكرته من كلمات.\nكثيراً ما يخلط الناس بين الترجمان والمعجمي ، والفرق هو ان الترجمان اقصاه ان يبحث في ما بين المرادفات في المعاجم يكون لها معنى قريب من الفكرة التي يريد ترجمتها ، على عكس المعجمي ، الذي يُضفي ويصقلُ اللغة ليجعلها تعبر عن المعنى بدقةٍ تامة بلا خلط او تشابهٍ في الماصدقـات ."
+          },
+          "examples": [
+            {
+              "text": "الترجمان العربي الجيد هو من يتجنب العَرَنْجِيَّة و الترجمة بالجمل (اي ان يترجم كلمة واحدة اجنبية ويصوغها بجملة بالعربية مما يُقيدنا ويمنعنا من تصريف الكلمة -مثل المفهوم الاقتصادي \"hoarding\" اكتناز في المعروض-."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ترجمان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "slug": "apc-msk",
+  "rasm": "مسك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مِسْك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "م س ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "musk",
+            "arb": "مِسْك"
+          },
+          "examples": [
+            {
+              "text": "وين هون ببيعوا مِسْك؟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "مِسِك",
+      "pos": "verb",
+      "root": "م س ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "catch; hold; grab; arrest",
+            "arb": "يُمْسِك"
+          },
+          "examples": [
+            {
+              "text": "اِمْسِك الرياع وما تتركه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مِسِك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْسِك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَسَك",
+      "pos": "verb",
+      "root": "م س ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "catch; hold; arrest",
+            "arb": "يُمْسِك"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِمْسِك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِمْسِك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "مَسَّك",
+      "pos": "verb",
+      "root": "م س ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb hold (causative); give sb authority in a job"
+          },
+          "examples": [
+            {
+              "text": "يا يابا بضبطش تمسكه الكاسه بعده صغير"
+            },
+            {
+              "text": "المدير اليوم مَسَّكني مشروع بالخليل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَسَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَسِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَسِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مسك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

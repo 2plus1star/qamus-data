@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-antj-2",
+  "rasm": "أنتج",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنْتَج",
+      "pos": "verb",
+      "root": "ن ت ج",
+      "senses": [
+        {
+          "def": {
+            "eng": "produce",
+            "arb": "يُنْتِج"
+          },
+          "examples": [
+            {
+              "text": "مصنع دورا كل يوم بيِنْتِج من 100 ل 200 قطعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنْتَج",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِج",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتِج"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أنتج",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-nha",
+  "rasm": "نحى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَحَّى",
+      "pos": "verb",
+      "root": "ن ح ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "put sb or sth aside",
+            "arb": "يُنَحِّي"
+          },
+          "examples": [
+            {
+              "text": "أنا نَحِّيته عجنب عشان أعطيه مجال يحكي ويعمل براحته"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَحَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَحِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَحِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نحى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "apc-hshs-3",
+  "rasm": "هسهس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هِسْهِس",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه س ه س",
+      "senses": [
+        {
+          "def": {
+            "eng": "mosquitos",
+            "arb": "بعوض"
+          },
+          "note": {
+            "eng": "Collective Noun"
+          },
+          "examples": [
+            {
+              "text": "البيت معبّا هَِسْهِس أكلني أكل"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَسْهَس",
+      "pos": "verb",
+      "root": "ه س ه س",
+      "senses": [
+        {
+          "def": {
+            "eng": "go crazy; become crazy"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَسْهَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَسْهِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَسْهِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هسهس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

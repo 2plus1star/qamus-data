@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ilf",
+  "rasm": "إلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "إِلِف",
+      "pos": "verb",
+      "root": "ء ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "be accustomed to; get used to; accept",
+            "arb": "يَأْلَف؛ يَعْتاد"
+          },
+          "examples": [
+            {
+              "text": "روح عالبلد شهرين زمان إِئْلَف المكان وارجع لعنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "إِلِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِئْلَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "إِئْلَف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:إلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

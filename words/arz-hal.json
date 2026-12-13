@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-hal",
+  "rasm": "حال",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "situation; condition",
+            "deu": "Zustand; Lage"
+          },
+          "examples": [
+            {
+              "text": "كُلّ يَومْ عَلَة دِي الحَالْ.",
+              "tr": {
+                "eng": "It’s the same every day.",
+                "deu": "Jeden Tag das gleiche."
+              }
+            },
+            {
+              "text": "عَمَلْتْ إَيهْ اِزَا",
+              "tr": {
+                "eng": "What would you do if the situation got worse?"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "health",
+            "deu": "Befinden; Gesundheit; Zustand"
+          },
+          "examples": [
+            {
+              "text": "اِزَّيّ حَالَكْ؟ كُوَيِّسْ، الحَمْدُو لِلَّاحْ.",
+              "tr": {
+                "eng": "How are you? - Thank you, fine.",
+                "deu": "Wie geht es Ihnen? - Danke, gut."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħaːl",
+      "root": "ح و ل",
+      "noun": {
+        "plural": "اَحْوَالْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

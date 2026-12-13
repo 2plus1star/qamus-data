@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-hma-3",
+  "rasm": "حما",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حْمَا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "mother-in-law",
+            "deu": "Schwiegermutter",
+            "fra": "belle-mère"
+          }
+        }
+      ],
+      "ipa": "ħmaː",
+      "root": "ح م و",
+      "noun": {
+        "plural": "حْمَاوَاتْ"
+      }
+    },
+    {
+      "form": "حْمَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to protect; to guard; to secure",
+            "deu": "schützen; beschützen",
+            "fra": "protéger"
+          }
+        }
+      ],
+      "ipa": "ħmaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح م ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْمَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَحْمِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 223, p. 439, p. 443, p. 513 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hmaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

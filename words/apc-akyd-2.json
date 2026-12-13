@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-akyd-2",
+  "rasm": "أكيد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أكيد",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "sure"
+          },
+          "note": {
+            "eng": "Certainty expression\nSame as Lebanese"
+          }
+        }
+      ]
+    },
+    {
+      "form": "أكيد؟",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "Are you sure?"
+          }
+        }
+      ]
+    }
+  ],
+  "other_in": [
+    {
+      "dialects": [
+        "ary"
+      ],
+      "forms": [
+        "بالتأكيد",
+        "واش متأكد؟"
+      ]
+    },
+    {
+      "dialects": [
+        "afb"
+      ],
+      "forms": [
+        "متأكد؟"
+      ]
+    },
+    {
+      "dialects": [
+        "arb"
+      ],
+      "forms": [
+        "بالتأكيد",
+        "هل أنت متأكد؟"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Salem Lahlou, ArabicDialectHub: A Cross-Dialectal Arabic Learning Resource and Platform (AbjadNLP @ EACL 2026), MIT",
+      "url": "https://arxiv.org/abs/2601.22987"
+    }
+  ],
+  "credits": [
+    "ArabicDialectHub (imported)"
+  ],
+  "imported": {
+    "source": "arabicdialecthub",
+    "id": "apc:أكيد",
+    "url": "https://arabic-dialect-hub.netlify.app"
+  }
+}

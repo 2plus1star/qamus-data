@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arb-bda-3",
+  "rasm": "بدا",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَدَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to appear; to show",
+            "deu": "scheinen; erscheinen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to become evident; to become clear; to become obvious; to come to light",
+            "deu": "sich zeigen; klar werden; offenbar werden"
+          }
+        },
+        {
+          "def": {
+            "eng": "to seem good (to s.o.); to appear acceptable (to s.o.); to seem fine (with s.o.)",
+            "deu": "gut erscheinen (j-m); akzeptabel sein (j-m)"
+          }
+        }
+      ],
+      "ipa": "badaː",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب د و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَدَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَبْدُو"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.badaa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

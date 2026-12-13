@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "arz-jh",
+  "rasm": "جه",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِهْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to come; to arrive",
+            "deu": "kommen"
+          },
+          "examples": [
+            {
+              "text": "تَعَالَة بَأَى!",
+              "tr": {
+                "eng": "Come on (then)!",
+                "deu": "Komm schon/doch!"
+              }
+            },
+            {
+              "text": "شُفْنَاهَة وِهِيَّة جَيَّة مِالسُّوؤْ.",
+              "tr": {
+                "eng": "We saw her coming from the market."
+              }
+            },
+            {
+              "text": "جِهْ كَزَة مَرَّى أَبْلْ كِدَة.",
+              "tr": {
+                "eng": "He has come several times before."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to get; to obtain; to have"
+          },
+          "examples": [
+            {
+              "text": "جَالِي جَوَابْ مِنْ أَخُوكْ.",
+              "tr": {
+                "eng": "I got a letter from your brother."
+              }
+            },
+            {
+              "text": "مِرَاتُو جَلْهَة وَلَدْ يِحْمِلْ اِسْمْ العَيلَة.",
+              "tr": {
+                "eng": "His wife got a son that carries the name of the family"
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to be afflicted by"
+          },
+          "examples": [
+            {
+              "text": "وِهُوَّة عَنْدُو تِسَعْ سِنِينْ جَتْلُو أَوِّلْ نَوبِءَ رَبْوْ وِفِضِلْ عَايِشْ بِيهْ طُولْ عُمْرُو لِحَدّ مَى مَاتْ.",
+              "tr": {
+                "eng": "When he was 9 years old, he had his first asthma attack and lived with it his whole life until he died."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gih",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِهْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِيجِي"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "جَايْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gih_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

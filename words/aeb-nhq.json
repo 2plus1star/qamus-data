@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-nhq",
+  "rasm": "نهق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْهَقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hee-haw; to bray (donkey)",
+            "deu": "iahen; schreien (Esel)",
+            "fra": "braire (âne)"
+          }
+        }
+      ],
+      "ipa": "nhaq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ه ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْهَقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْهَقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nhaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

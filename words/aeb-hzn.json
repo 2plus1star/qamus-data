@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "slug": "aeb-hzn",
+  "rasm": "حزن",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَزِّنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sadden; to grieve",
+            "deu": "traurig machen; bekümmern",
+            "fra": "attrister; déprimer; désoler"
+          }
+        }
+      ],
+      "ipa": "ħazzin",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ح ز ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَزِّنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَزِّنْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حُزْنْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "sadness; sorrow; grief; mourning",
+            "deu": "Traurigkeit; Trauer; Trauern; Traurigsein",
+            "fra": "tristesse; chagrin; deuil"
+          }
+        }
+      ],
+      "ipa": "ħuzn",
+      "root": "ح ز ن",
+      "noun": {
+        "plural": "حْزَانْ"
+      }
+    },
+    {
+      "form": "حْزِنْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "betrübt sein"
+          }
+        }
+      ],
+      "ipa": "ħzin",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ز ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حْزِنْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْزِنْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 154, p. 419, p. 509 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.hazzin_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

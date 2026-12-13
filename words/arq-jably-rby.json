@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-jably-rby",
+  "rasm": "جابلي ربي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جابلي ربي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : يتهيؤ لي, على ما أظن, يبدو لي, أظن أن, أشك أن .."
+          },
+          "examples": [
+            {
+              "text": "جَابْلِي رَبِّي البَابَ شِي شْكُونْ رَاهُو يْدَقْدَقْ فَالبَابْ = أظن أن احدا ما يطرق على الباب ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:جابلي ربي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

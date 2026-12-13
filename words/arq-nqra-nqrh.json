@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-nqra-nqrh",
+  "rasm": "نقرة نقره",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نقرة نقره",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "(نقرة / نقره): أصل هذه التسمية أمازيغي\nتعني: الفضة بالعربية"
+          },
+          "examples": [
+            {
+              "text": "بالدارجة المغربية: \" شريت خاتم ديال النقره \"\nبالعربية: اشتريت خاتما من الفضة\nبالإنجليزية: I bought a Silver ring\nبالفرنسية: J'ai acheté une bague en argent"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نقرة نقره",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

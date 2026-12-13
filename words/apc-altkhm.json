@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-altkhm",
+  "rasm": "التخم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِلْتَخَم",
+      "pos": "verb",
+      "root": "ل خ م",
+      "senses": [
+        {
+          "def": {
+            "eng": "be confused",
+            "arb": "يَتَشَوَّش"
+          },
+          "examples": [
+            {
+              "text": "ما بعرف إِيش صارلي بالامتحان اِلْتَخَمت وبطلت أعرف أجاوب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِلْتَخَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْتِخِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِلْتِخِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:التخم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

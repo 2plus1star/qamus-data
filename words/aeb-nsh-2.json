@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-nsh-2",
+  "rasm": "نصح",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نْصَحْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to advise sb. sth.; to give sb. advice",
+            "deu": "jdm. etw. raten; einen Rat geben",
+            "fra": "conseiller qc. à qn.; recommander qc. à qn."
+          }
+        }
+      ],
+      "ipa": "nsˤaħ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ص ح",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْصَحْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَنْصَحْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nsah_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

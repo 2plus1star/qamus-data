@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "arz-ashtka",
+  "rasm": "اشتكا",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِشْتَكَا",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to complain (about)",
+            "deu": "sich beklagen (über)"
+          }
+        }
+      ],
+      "ipa": "iʃtaka",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ش ك ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِشْتَكَا"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْتِكِى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ishtaka_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

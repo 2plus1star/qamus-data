@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "slug": "aeb-zad",
+  "rasm": "زاد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَادْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to continue",
+            "deu": "weitermachen",
+            "fra": "continuer"
+          }
+        },
+        {
+          "def": {
+            "eng": "to add",
+            "deu": "hinzufügen; dazugeben",
+            "fra": "ajouter"
+          }
+        },
+        {
+          "def": {
+            "eng": "to grow; to increase",
+            "deu": "wachsen; zunehmen",
+            "fra": "grandir; augmenter"
+          }
+        },
+        {
+          "def": {
+            "eng": "still",
+            "deu": "noch (weiter)",
+            "fra": "encore"
+          }
+        },
+        {
+          "def": {
+            "eng": "in addition (to this); on top of that; furthermore",
+            "deu": "noch dazu; darüber hinaus",
+            "fra": "en plus"
+          }
+        }
+      ],
+      "ipa": "zaːd",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز ي د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَادْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزِيدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 45, p. 69, p. 358 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zaad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

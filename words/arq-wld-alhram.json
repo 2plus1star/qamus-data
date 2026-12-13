@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-wld-alhram",
+  "rasm": "ولد الحرام",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ولد الحرام",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "تقال إذا شخص غاضبا من شخص آخر\nفعلا يعني إبن الزنا"
+          },
+          "examples": [
+            {
+              "text": "فين هذو الولد الحرام وعلاش مايجيش = أين هو ولماذا لا يأتي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ولد الحرام",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

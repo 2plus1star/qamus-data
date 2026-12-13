@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-anqra",
+  "rasm": "انقرا",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْقَرَا",
+      "pos": "verb",
+      "root": "ق ر ء",
+      "senses": [
+        {
+          "def": {
+            "eng": "be read",
+            "arb": "يُقْرأ"
+          },
+          "examples": [
+            {
+              "text": "خطُّه يِنْقَراش من كثر ماهو معفشك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْقَرَا",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْقَرَا",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْقَرَا"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انقرا",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

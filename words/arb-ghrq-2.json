@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-ghrq-2",
+  "rasm": "غرق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَرِقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sink; to drown; to go under",
+            "deu": "untergehen; versinken; ertrinken"
+          }
+        },
+        {
+          "def": {
+            "eng": "be completly absorbed (in s.th.)",
+            "deu": "vollständig vertieft sein (in etw.)"
+          }
+        }
+      ],
+      "ipa": "ɣariqa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ر ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَرِقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَغْرَقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ghariqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-jhl",
+  "rasm": "جهل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَهِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "ignorance",
+            "arb": "جَهْل"
+          },
+          "examples": [
+            {
+              "text": "لما تكون ببلد مبنية عالفساد اعرف انه البطالة والفقر والجَهِل فيها منتشرين وإِعرف كمان انه مافي مكان لا للعلم ولا للناس الشريفة فيها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَهَّل",
+      "pos": "verb",
+      "root": "ج ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb ignorant (causative)",
+            "arb": "يُجَهِّل؛ يجعل من شخص جاهِل"
+          },
+          "examples": [
+            {
+              "text": "هاي القنوات بتحاول تجَهِّل الناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَهَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَهِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَهِّل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جِهِل",
+      "pos": "verb",
+      "root": "ج ه ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "do not know; be ignorant",
+            "arb": "لا يعلم؛ يَجْهَل"
+          },
+          "examples": [
+            {
+              "text": "لا تآخذني عمو اللي مابيعرفك بيِجْهَلَك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جِهِل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْهَل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْهَل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جهل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

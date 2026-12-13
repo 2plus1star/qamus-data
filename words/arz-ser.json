@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-ser",
+  "rasm": "سعر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سِعْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "price",
+            "deu": "Preis"
+          },
+          "examples": [
+            {
+              "text": "عَنْدِنَة أَسْعَارْ سَبْتَة.",
+              "tr": {
+                "eng": "We have fixed prices.",
+                "deu": "Wir haben feste Preise."
+              }
+            },
+            {
+              "text": "بِيْتْلَعْبُو بِالأَسْعَارْ عَلَة طُولْ.",
+              "tr": {
+                "eng": "They manipulate the prices all the time."
+              }
+            },
+            {
+              "text": "الشِّرْكَة دِي بِتِصْنَعْ أَفْضَلْ مَطَبَّاتْ صِنَعِيَّة بِمَأَسَاتْ مُخْتَلْفَة وِئَسْعَارْ مُنَسْبَة.",
+              "tr": {
+                "eng": "ṭhis ʕompany produʕes the best speed bumps in different sizes at reasonable prices."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "siʕr",
+      "root": "س ع ر",
+      "noun": {
+        "plural": "اَسْعَارْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sicr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

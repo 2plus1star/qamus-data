@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-nq",
+  "rasm": "نق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "nagging; badgering"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَقّ",
+      "pos": "verb",
+      "root": "ن ق ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "keep nagging/badgering; use the beak for eating or picking up things (for birds)",
+            "arb": "يَتَذَمَّر كثيرا؛ يَلْتَقِم الطير بمنقاره"
+          },
+          "note": {
+            "eng": "birds"
+          },
+          "examples": [
+            {
+              "text": "العصفور من الجوع بكون بده ينُق أي شي مسكين"
+            },
+            {
+              "text": "بيضل ينُق بده يشوف شعري قبل كتب الكتاب"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينُقّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نُقّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-blbsh",
+  "rasm": "بلبش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَلْبَش",
+      "pos": "verb",
+      "root": "ب ل ب ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "burden; encumber",
+            "arb": "يثقل كاهِل شخص؛ يضيف عبء عليه"
+          },
+          "examples": [
+            {
+              "text": "بديش أبَلْبِشك بقصصي يا زلمة اللي فيك مكفيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَلْبَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبَلْبِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بَلْبِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بلبش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

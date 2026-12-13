@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-asthb",
+  "rasm": "اصطحب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِصْطَحَب",
+      "pos": "verb",
+      "root": "ص ح ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "escort",
+            "arb": "يَصْطِحِب"
+          },
+          "examples": [
+            {
+              "text": "كان دايما يِصْطِحِب معه ولد صغير عشان يدله عالطريق كونه أعمى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِصْطَحَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْطِحِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِصْطِحِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اصطحب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

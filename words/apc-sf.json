@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-sf",
+  "rasm": "سف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَفّ",
+      "pos": "verb",
+      "root": "س ف ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "devour; remove the dust and dirt; hit sb (by a car or any similar vehicle)",
+            "arb": "يَلتَهِم؛ يزيل الأوساخ"
+          },
+          "examples": [
+            {
+              "text": "تعال سِفّ الوسخ اللي هون"
+            },
+            {
+              "text": "أحمد بيسِفّ الصحن كله لحاله حتى مؤة شفته يسِف الزعتر اللي بالمرتبان"
+            },
+            {
+              "text": "راح ما تسِفُّه سيارة الحزين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَفّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسِفّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سِفّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

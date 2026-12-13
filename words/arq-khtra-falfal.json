@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-khtra-falfal",
+  "rasm": "خطرة فالفال",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خطرة فالفال",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالجزائرية تعني : نادرا, مرة في العمر, الّا فيما ندر.\nصيغة أخرى : حَسْنَة فِي سْنَة,"
+          },
+          "examples": [
+            {
+              "text": "وَلّينَا نَتْشَاوْفُو خَطْرَة فَالفَال = أصبحنا لا نلتقي الّا نادرا."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خطرة فالفال",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

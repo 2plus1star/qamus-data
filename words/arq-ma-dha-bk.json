@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ma-dha-bk",
+  "rasm": "ما ذا بك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ما ذا بك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "يعني يمكنك او تريد."
+          },
+          "examples": [
+            {
+              "text": "ما ذا بهم يسلّكو من هاذ المصيبة\nما ذا بك تورّيها لنا:يمكنك ان تعرضها لنا"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ما ذا بك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

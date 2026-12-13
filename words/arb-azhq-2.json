@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arb-azhq-2",
+  "rasm": "أزهق",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَزْهَقَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kill (sb/st); töten; to cause to vanish (s.th.)",
+            "deu": "auslöschen; verschwinden lassen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to bring down (sb/st); to ruin; to destroy (st); to annihilate (s.th.)",
+            "deu": "abschießen; zugrunde richten; zerstören; vernichten"
+          }
+        }
+      ],
+      "ipa": "ʔazhaqa",
+      "pos_note": {
+        "eng": "form IV"
+      },
+      "root": "ز ه ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَزْهَقَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُزْهِقُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.azhaqa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

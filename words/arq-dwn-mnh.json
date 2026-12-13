@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-dwn-mnh",
+  "rasm": "دون منه",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دون منه",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "دون منه تعنى اقل منه او اصغر منه او تحته"
+          },
+          "examples": [
+            {
+              "text": "عبد الله دون من سعد يعنى عبد الله اصغر منه سعد سنا * منزلى قبل دار البلديه يعنى بيتى دون البلديه"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:دون منه",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

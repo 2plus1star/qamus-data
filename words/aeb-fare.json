@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-fare",
+  "rasm": "فارع",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَارَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kid around with sb.",
+            "deu": "mit j-m herumalbern",
+            "fra": "disputer; batailler; combattre"
+          }
+        }
+      ],
+      "ipa": "faːraʕ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ف ر ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَارَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَارَعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 380 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.faarac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

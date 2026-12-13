@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hmm",
+  "rasm": "حمم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَمَّم",
+      "pos": "verb",
+      "root": "ح م م",
+      "senses": [
+        {
+          "def": {
+            "eng": "bathe"
+          },
+          "examples": [
+            {
+              "text": "ضايل علي أحمِّمك وأطعميك. لاتكون مفكرلي حالك بوبو لسة وبدك مين يرطِّل فيك؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَمَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَمِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَمِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حمم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

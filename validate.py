@@ -62,10 +62,12 @@ def _no_duplicates(pairs):
 
 
 class Validator:
-    def __init__(self, dialect_codes, etym_keys, pictures_dir):
+    def __init__(self, dialect_codes, etym_keys, pictures_dir, import_sources=None):
         self.codes = dialect_codes
         self.etym_keys = etym_keys
         self.pictures_dir = pictures_dir
+        # ids in imports/sources.json; None = don't check `imported.source`
+        self.import_sources = import_sources
 
     # ── helpers ──────────────────────────────────────────────────────────
     def err(self, path, msg):
@@ -156,7 +158,7 @@ class Validator:
                                    "readings", "sources"],
                          optional=["dialect_forms", "registers", "notes", "readings_note",
                                    "other_in", "other_note", "concept", "lookalikes",
-                                   "picture", "etym", "credits"]):
+                                   "picture", "etym", "credits", "imported"]):
             return self.errors
 
         if "schema" in e and (e["schema"] != SCHEMA_VERSION or isinstance(e["schema"], bool)):
@@ -242,7 +244,20 @@ class Validator:
         if "credits" in e:
             self.string_list(e["credits"], "$.credits", nonempty=False)
 
+        if "imported" in e:
+            self.imported(e["imported"], "$.imported")
+
         return self.errors
+
+    def imported(self, m, p):
+        if self.keys(m, p, required=["source", "id"], optional=["url"]):
+            if "source" in m and self.string(m["source"], p + ".source") \
+                    and self.import_sources is not None and m["source"] not in self.import_sources:
+                self.err(p + ".source", "%r is not a source in imports/sources.json" % m["source"])
+            if "id" in m:
+                self.string(m["id"], p + ".id")
+            if "url" in m and self.string(m["url"], p + ".url") and not URL_RE.match(m["url"]):
+                self.err(p + ".url", "%r is not an http(s) URL" % m["url"])
 
     def note_block(self, n, p):
         if self.keys(n, p, required=["text"], optional=["title"]):
@@ -466,15 +481,21 @@ def validate_file(validator, path):
     return ["%s: %s" % (shown, m) for m in validator.validate(entry, name)]
 
 
+def load_import_sources(path):
+    with open(path, encoding="utf-8") as f:
+        return set(json.load(f))
+
+
 def default_validator():
     return Validator(load_dialect_codes(os.path.join(HERE, "dialects.tsv")),
                      load_etym_keys(os.path.join(HERE, "etym.json")),
-                     os.path.join(HERE, "pictures"))
+                     os.path.join(HERE, "pictures"),
+                     load_import_sources(os.path.join(HERE, "imports", "sources.json")))
 
 
 # ── self-test ────────────────────────────────────────────────────────────
 def selftest():
-    v = Validator({"arq", "ary", "aeb", "arz"}, {"hbs"}, os.path.join(HERE, "pictures"))
+    v = Validator({"arq", "ary", "aeb", "arz"}, {"hbs"}, os.path.join(HERE, "pictures"), {"vicav-cairo"})
     base = {
         "schema": 1, "slug": "arq-ktb", "rasm": "كتب", "dialects": ["arq"],
         "status": "unreviewed",
@@ -539,6 +560,8 @@ def selftest():
         ("other_in bad dialect",  setp(["other_in"], [{"dialects": ["zzz"], "forms": ["x"]}]),
                                                                                "not in dialects.tsv"),
         ("dialect_forms outside", setp(["dialect_forms"], {"arz": "x"}),       "not one of this entry's dialects"),
+        ("unknown import source", setp(["imported"], {"source": "nope", "id": "1"}), "not a source in imports/sources.json"),
+        ("import without id",     setp(["imported"], {"source": "vicav-cairo"}),  "missing required key 'id'"),
     ]
     failures = 0
     errs = v.validate(base, "arq-ktb.json")

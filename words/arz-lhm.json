@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "arz-lhm",
+  "rasm": "لحم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَحَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to join; to patch",
+            "deu": "schweißen; kleben"
+          },
+          "examples": [
+            {
+              "text": "المِكَنِيكِي لَحَمْ الخُرُومْ.",
+              "tr": {
+                "eng": "The mechanic patched up the holes."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to heal"
+          },
+          "examples": [
+            {
+              "text": "اِجَّرْحْ لَحَمْ.",
+              "tr": {
+                "eng": "The wound healed up.",
+                "deu": "Die Wunde vernarbte."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "laħam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ح م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَحَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْحِمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "لَحْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "meat"
+          }
+        }
+      ],
+      "ipa": "laħm",
+      "noun": {
+        "plural": "لُحُومْ"
+      }
+    },
+    {
+      "form": "لَحْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "flesh; body"
+          }
+        }
+      ],
+      "ipa": "laħm"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.laham_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "arz-rfe",
+  "rasm": "رفع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَفَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to raise; to lift up",
+            "deu": "erheben; aufheben"
+          }
+        }
+      ],
+      "ipa": "rˤafaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ف ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَفَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْفَعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِفِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become thin"
+          }
+        }
+      ],
+      "ipa": "rifiʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِفِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْفَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "رَفْعَانْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.rafac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

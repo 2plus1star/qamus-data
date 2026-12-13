@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-lbk",
+  "rasm": "لبك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَبَّك",
+      "pos": "verb",
+      "root": "ل ب ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "confuse sb; stress sb out"
+          },
+          "examples": [
+            {
+              "text": "يا الله وجوده معي بنفس الغرفة لَبَّكني وحسيت حالي انعجقت كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَبَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يلَبِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "لَبِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لبك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

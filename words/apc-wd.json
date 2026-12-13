@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-wd",
+  "rasm": "ود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وِدّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "affectionate; friendly"
+          },
+          "examples": [
+            {
+              "text": "الحمدلله في بيننا وِد ومحبة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "وَدّ",
+      "pos": "verb",
+      "root": "و د د",
+      "senses": [
+        {
+          "def": {
+            "eng": "desire; show affection",
+            "arb": "يَرغَب؛ يَوِد"
+          },
+          "examples": [
+            {
+              "text": "الواحد بودِّه انه يطول أكثر عندكم والله لا يُمل يا عمي بس ظروف الشغل"
+            },
+            {
+              "text": "وِدي جوزك وحطيه بعيونك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوِدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وِدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ود",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

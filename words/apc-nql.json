@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "slug": "apc-nql",
+  "rasm": "نقل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَقِل",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "transportation"
+          }
+        },
+        {
+          "def": {
+            "eng": "sweets"
+          },
+          "examples": [
+            {
+              "text": "واحنا صغار بقوا يحطولنا تحت مخداتنا نَقِل ويغنولنا \"دايم، دايِم، تحت راس النايم\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَقَل",
+      "pos": "verb",
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "move; copy",
+            "arb": "يَنْتَقِل؛ ينسَخ"
+          },
+          "examples": [
+            {
+              "text": "وين بده أخوك يُنْقُل شغله؟"
+            },
+            {
+              "text": "اُنْقُل الواجب من علي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْقُل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْقُل"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَقَّل",
+      "pos": "verb",
+      "root": "ن ق ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb copy (causative); dictate; move"
+          },
+          "examples": [
+            {
+              "text": "تعا ولا نَقِّلني رقم خالتك"
+            },
+            {
+              "text": "نَقَّلنا عدار جديدة شرحة وكبيرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَقَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَقِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَقِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نقل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

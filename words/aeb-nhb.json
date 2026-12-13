@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "slug": "aeb-nhb",
+  "rasm": "نهب",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَهْبْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "plundering; looting",
+            "deu": "Plünderung",
+            "fra": "pillage"
+          }
+        }
+      ],
+      "ipa": "nahb",
+      "root": "ن ه ب",
+      "noun": {
+        "plural": "نَهْبَاتْ"
+      }
+    },
+    {
+      "form": "نْهِبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to plunder; to loot; to maraud",
+            "deu": "plündern; marodieren",
+            "fra": "piller; marauder"
+          }
+        }
+      ],
+      "ipa": "nhib",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ه ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نْهِبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْهِبْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.nahb_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

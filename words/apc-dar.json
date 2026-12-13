@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "slug": "apc-dar",
+  "rasm": "دار",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَار",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "house",
+            "arb": "منزِل"
+          },
+          "examples": [
+            {
+              "text": "كليل الدار رح يوقع"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دُور"
+      }
+    },
+    {
+      "form": "دَار",
+      "pos": "verb",
+      "root": "د و ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "turn; go; spill; pour linquid into a place",
+            "arb": "يلَف؛ يذهب؛ يسكُب"
+          },
+          "examples": [
+            {
+              "text": "دِير وجهك عني"
+            },
+            {
+              "text": "خليه يدِير مي هون عشان أقشط"
+            },
+            {
+              "text": "خالتك دارَت بكل السواق بطولكرم ومالقت فرامة التبولة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِير",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِير"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "دَار",
+      "pos": "verb",
+      "root": "د ي ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "go; go around; walk; run after"
+          },
+          "examples": [
+            {
+              "text": "دوري عبيوت المخيم بيت بيت واحكيلهم ماحدا يعطيها مصاري عشانها كذابة"
+            },
+            {
+              "text": "أنا ختيارة بآخر عمري بدك اياني أدور بالشوارع أدورلك على عروس من الشارع!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَار",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدُور",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دُور"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دار",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

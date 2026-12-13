@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "slug": "apc-etb",
+  "rasm": "عتب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَتَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "blame",
+            "arb": "لَوْم"
+          },
+          "examples": [
+            {
+              "text": "ما عندي أي عَتَب الك. بس طلِّقني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَتَّب",
+      "pos": "verb",
+      "root": "ع ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "step; tread",
+            "arb": "يطأ"
+          },
+          "examples": [
+            {
+              "text": "ممنوع يْعَتِّب دارنا لحد ما يجي يبوس ايد وراس أمي"
+            },
+            {
+              "text": "ما عتِّبْتِش دارهم من يوم المشكلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَتَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعَتِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عَتِّب"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِتِب",
+      "pos": "verb",
+      "root": "ع ت ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "blame",
+            "arb": "يلُوم"
+          },
+          "examples": [
+            {
+              "text": "اِعْتَب قد مابدك أنا مش سائلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عِتِب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتَب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْتَب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عتب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

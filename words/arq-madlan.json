@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-madlan",
+  "rasm": "مادلان",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مادلان",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "المَادْلاَنْ هو نوع من الكعك الذي يستهلك في الجزائر في المناسبات و في سائر الأيام و هو لفظ دارج مستمد من الفرنسية لكعك الكب كيك (cupcake)."
+          },
+          "examples": [
+            {
+              "text": "- شريت 5 حبات مَادْلاَنْ\nأي اشتريت 5 حبات كب كيك.\n- حُطْ المَادْلاَنْ للضياف.\nأي قَدِّمْ الكب كيك للضيوف."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مادلان",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "slug": "apc-tqm",
+  "rasm": "طقم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَقِم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ط ق م",
+      "senses": [
+        {
+          "def": {
+            "eng": "suite; set"
+          },
+          "note": {
+            "eng": "Source: الشمال"
+          },
+          "examples": [
+            {
+              "text": "كان لابس طَقِم أكابري"
+            },
+            {
+              "text": "بعت كل طْقومِة الذهب اللي عندي وخليلتلي بس مبرومتين"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَطْقُم، طْقُومِة"
+      }
+    },
+    {
+      "form": "طَقَّم",
+      "pos": "verb",
+      "root": "ط ق م",
+      "senses": [
+        {
+          "def": {
+            "eng": "match; colour match"
+          },
+          "note": {
+            "eng": "Source: الشمال"
+          },
+          "examples": [
+            {
+              "text": "بعرف أطَقِّم لون الشال علون الجلباب والقندرة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَقَّم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَقِّم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَقِّم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طقم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

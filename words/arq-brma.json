@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-brma",
+  "rasm": "برمة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "برمة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الْبُرْمَة = الْقِدْرْ.. وفي المعجم العربي: الْبُرْمَة = الْقِدْرْ (من الحجارة)"
+          },
+          "examples": [
+            {
+              "text": "طيبنا الماكلة في البرمة، جعلنا الأكل طيبا لما طهوناه في البرمة\nملاحظة : في الجزائر لهجات عربية كثير و كل منطقة لها لهجتها العربية الخاصة حسب القبيلة العربية التي سكنتها فهناك اختلافات، لكن تبقى اللهجات العربية للشرق الجزائري هي الأكثر وضوحا على عكس لهجات الغرب الجزائري التي هي لهجات عربية أصيلة و لكن جانبها الصوتي بجلعلها أصعب للفهم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:برمة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-ysde-alras",
+  "rasm": "يصدع الراس",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يصدع الراس",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة بالدارجة الجزائرية تعني : يثير الصداع و يسبب القلق و الإحباط.\nتستعمل مجازا بمعنى : يُزعج و أيضا يثير المتاعب أو المشاكل.\nنقول أيضا بالجزائرية : صْدَاعْ الرَّاسْ بمعنى : الهم و المشاكل.\nو نقول مْصَدَّعْ بمعنى : رأسه سينفجر."
+          },
+          "examples": [
+            {
+              "text": "سَاعَة وْ هُوَ يَهْدَرْ, صَدَّعْلِي رَاسِي = منذ ساعة و هو يتكلم, رأسي سينفجر.\nالحَسّْ كِي يْكُونْ قَاوِي بَزَّافْ يْصَدَّعْ الرَّاسْ = عندما يكون الصوت مرتفعا جدا يتسبب بالصداع.\nأَخْطُونِي, كْرَهْتْ مَنْ صْدَاعْ الرَّاسْ = أتركوني و شأني, مللت من المشاكل."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يصدع الراس",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

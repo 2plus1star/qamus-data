@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-mhmz",
+  "rasm": "مهمز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَهْمَز",
+      "pos": "verb",
+      "root": "م ه م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "hurry up!",
+            "arb": "يُسْرِع"
+          },
+          "note": {
+            "eng": "Usually used with animals"
+          },
+          "examples": [
+            {
+              "text": "مَهْمِز يللا ليش أحرَنِت!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "مَهْمَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يمَهْمِز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "مَهْمِز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:مهمز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

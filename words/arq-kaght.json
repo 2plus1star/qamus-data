@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-kaght",
+  "rasm": "كاغط",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كاغط",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "ورقة ، و أيضا تدل على الاوراق الرسمية.\nجمعها : كْوَاغَطْ (تنطق في بعض المناطق كَارَطْ و جمعها كْوَارَطْ) .\nأصلها تركي : kağıt (بمعنى ورق) و ليس من الفرنسية carte (بمعنى بطاقة) التي تعطينا كلمة كارطا في الدارجة.\nمرادف أخر فالدارجة : الكلمة الفرنسية papier ."
+          },
+          "examples": [
+            {
+              "text": "يْلَوِّيهَا فِي كَاغَطْ : يلفها في ورقة ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كاغط",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

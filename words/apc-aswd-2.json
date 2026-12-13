@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-aswd-2",
+  "rasm": "اسود",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْوَدّ",
+      "pos": "verb",
+      "root": "س و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "become black (blacken)",
+            "arb": "يصبح أسود"
+          },
+          "note": {
+            "eng": "progressive verb"
+          },
+          "examples": [
+            {
+              "text": "بس تقطعي الباتنجان تطوليش عليه بلاش ما يِسْوَد"
+            },
+            {
+              "text": "بس حطيته بالشمس حسيته اِسْوَدّ شوي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْوَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْوَدّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْوَدّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:اسود",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

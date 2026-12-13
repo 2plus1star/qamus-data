@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-stbra",
+  "rasm": "ستبرى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَبْرَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "gesund werden wollen; alles tun; um gesund zu werden"
+          }
+        }
+      ],
+      "ipa": "stabrˤa",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "ب ر ء",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَبْرَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَبْرَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 392 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.stabra_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

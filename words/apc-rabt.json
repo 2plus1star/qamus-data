@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "apc-rabt",
+  "rasm": "رابط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَابِط",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ر ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "bond",
+            "arb": "رابِط"
+          },
+          "examples": [
+            {
+              "text": "الروابِط الأسرية هاي دشرها عجنب وفكر بالعقل والمنطق والمستقبل"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "روَابِط"
+      }
+    },
+    {
+      "form": "رَابَط",
+      "pos": "verb",
+      "root": "ر ب ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "station oneself; settle oneself in place and never move"
+          },
+          "examples": [
+            {
+              "text": "هاي السِّت كانت بِترابِط بالمسجد الأقصى حتى وهي حامل وبطنها طولها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَابَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَابِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَابِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:رابط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

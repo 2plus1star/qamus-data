@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bash",
+  "rasm": "باش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "باش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تأتي بمعنى :لِكَيْ ،حتى .\nو بمعنى : بماذا ؟ بواسطة ماذا ؟"
+          },
+          "examples": [
+            {
+              "text": "نشري لقْمَاشْ بَاشْ نْخيَّطْ طَايور : اشتري القماس لأخيط ثوب ذو قطعتين.\nبَاشْ (بْوَاشْ) راك معَوَّلْ تروح؟ بالطونوبيل ولّا على رجلك؟ : بماذا تنوي ان تذهب ؟ بالسيارة ام على الاقدام؟"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:باش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

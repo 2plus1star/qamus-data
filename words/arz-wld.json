@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "slug": "arz-wld",
+  "rasm": "ولد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَلَدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "child",
+            "deu": "Kind"
+          },
+          "examples": [
+            {
+              "text": "بِتُفْطُمْ الوَلَدْ اليُمَينْ دَولْ.",
+              "tr": {
+                "eng": "She is weaning the child these days."
+              }
+            },
+            {
+              "text": "عَنْدَكْ كَامْ وَلَدْ؟ عَنْدِي بِنْتَينْ وْتَلَءَ وِلَادْ.",
+              "tr": {
+                "eng": "How many children do you (f.) have? – I have two daughters and three sons."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "boy",
+            "deu": "Junge"
+          },
+          "examples": [
+            {
+              "text": "الوَلَدْ بِيُؤْرُضْ فِضَوَفْرُو.",
+              "tr": {
+                "eng": "The boy chews his finger-nails."
+              }
+            },
+            {
+              "text": "جَلْهَة وَلَدْ هَيِوْرِسْ سَرْوِءَ أَبُوهْ.",
+              "tr": {
+                "eng": "She got a boy who will inherit the riches of his father."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "walad",
+      "root": "و ل د",
+      "noun": {
+        "plural": "اَوْلَادْ"
+      }
+    },
+    {
+      "form": "وَلِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to assist in childbirth"
+          }
+        },
+        {
+          "def": {
+            "eng": "to generate; to produce"
+          },
+          "examples": [
+            {
+              "text": "الطَّوَحِينْ الهَوَائِيَّة بِتُسْتَخْدَمْ فِتَوْلِيدْ الكَهْرَبَة.",
+              "tr": {
+                "eng": "Windmills are used to generate electricity."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wallid",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَلِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِوَلِّدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وِلْدْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "offspring",
+            "deu": "die Nachkommen"
+          },
+          "examples": [
+            {
+              "text": "أَعَزّ الوِلْدْ، وِلْدْ الوِلْدْ.",
+              "tr": {
+                "eng": "The favourite child, is the child of the child."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "wild",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "و ل د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.walad_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

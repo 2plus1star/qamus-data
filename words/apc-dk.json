@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-dk",
+  "rasm": "دك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَكّ",
+      "pos": "verb",
+      "root": "د ك ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "tighten; send sb to jail",
+            "arb": "يضيِّق؛ يسجن"
+          },
+          "examples": [
+            {
+              "text": "دِك البنطلون عشان مايضلوش يسحل"
+            },
+            {
+              "text": "المسكين دَكُّوه بالحبس شهرين تبلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَكّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِكّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِكّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

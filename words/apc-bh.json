@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-bh",
+  "rasm": "بح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَحّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ب ح ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "empty",
+            "arb": "فارغ"
+          },
+          "note": {
+            "eng": "لغة أطفال"
+          },
+          "examples": [
+            {
+              "text": "ماما مي بَحْ!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "بَحّ",
+      "pos": "verb",
+      "root": "ب ح ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "look at; wash (clothes) using soap",
+            "arb": "ينظر؛ يغسل الثياب بالصابون"
+          },
+          "examples": [
+            {
+              "text": "ضايل بس تبح القمصان"
+            },
+            {
+              "text": "بدي اياه يبِحهذول الصحون بالمية الزايدة"
+            },
+            {
+              "text": "بح علي لما أحكي معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَحّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يبِحّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "بِحّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

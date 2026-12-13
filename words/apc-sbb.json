@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-sbb",
+  "rasm": "سبب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَبَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "reason",
+            "arb": "سَبَب"
+          },
+          "examples": [
+            {
+              "text": "أنا مش شايف أي أَسْباب للطلاق"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "أَسْبَاب"
+      }
+    },
+    {
+      "form": "سَبَّب",
+      "pos": "verb",
+      "root": "س ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "cause",
+            "arb": "يُسَبِّب"
+          },
+          "examples": [
+            {
+              "text": "هو ما كانش قصدُه يسَبِّب مشكلة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَبَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَبِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَبِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سبب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

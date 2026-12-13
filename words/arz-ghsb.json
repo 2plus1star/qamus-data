@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "arz-ghsb",
+  "rasm": "غصب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَصَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to force"
+          },
+          "examples": [
+            {
+              "text": "غَصَبْهَا تَاكُلْ أَكْتَرْ.",
+              "tr": {
+                "eng": "He forced her to eat more."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ɣasˤab",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ص ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَصَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْصِبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَغْصُوبْ",
+          "اسم الفاعل": "غَاصِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ghasab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

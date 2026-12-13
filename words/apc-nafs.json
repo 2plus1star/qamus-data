@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-nafs",
+  "rasm": "نافس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَافَس",
+      "pos": "verb",
+      "root": "ن ف س",
+      "senses": [
+        {
+          "def": {
+            "eng": "compete (one participant initiates the event)",
+            "arb": "يُنافِس"
+          },
+          "examples": [
+            {
+              "text": "البضاعة التركية بتنافِس البضايع الأوروبية كلها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَافَس",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَافِس",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَافِس"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نافس",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "arz-srkh",
+  "rasm": "سرخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَرَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to scream (at); to shout (at); to yell (at)",
+            "deu": "schreien; brüllen"
+          },
+          "examples": [
+            {
+              "text": "صَاحُو بِصَوتْ صِرِخْهَة.",
+              "tr": {
+                "eng": "They woke through her screaming."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sˤarˤax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَرَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسْرُخْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِرِخْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "long and straight"
+          },
+          "examples": [
+            {
+              "text": "الكَوسَة دِي سِرْخَة.",
+              "tr": {
+                "eng": "This zucchini is long and straight."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "sirix"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sarax_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

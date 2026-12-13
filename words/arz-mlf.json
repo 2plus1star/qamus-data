@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "slug": "arz-mlf",
+  "rasm": "ملف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مَلَفّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "folder; portfolio; dossier"
+          }
+        },
+        {
+          "def": {
+            "eng": "file"
+          },
+          "examples": [
+            {
+              "text": "المَلَفَّاتْ دِي مِشْ عَيْزَة تِتْمِسِحْ مِالكُمْبِيُوتَرْ.",
+              "tr": {
+                "eng": "These files cannot be deleted from the computer."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "malaff",
+      "noun": {
+        "plural": "مَلَفَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.malaff_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

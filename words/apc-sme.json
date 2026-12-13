@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "slug": "apc-sme",
+  "rasm": "سمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَمَع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "س م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "hearing",
+            "arb": "سَمَع"
+          },
+          "examples": [
+            {
+              "text": "عنده مشكلة بالسَّمَع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "سِمِع",
+      "pos": "verb",
+      "root": "س م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "listen; hear",
+            "arb": "يَسْمَع"
+          },
+          "examples": [
+            {
+              "text": "صيحت عليه قام نَخ ولا سمعت صوته بعدها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سِمِع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْمَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْمَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سَمَّع",
+      "pos": "verb",
+      "root": "س م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth heard",
+            "arb": "يُسْمِع"
+          },
+          "examples": [
+            {
+              "text": "سَمِّعني صوتك ياخي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يسَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "سَمِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:سمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

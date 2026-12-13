@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "slug": "aeb-dhkr",
+  "rasm": "ذكر",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَكِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remind",
+            "deu": "j-n erinnern",
+            "fra": "rappeler"
+          }
+        }
+      ],
+      "ipa": "ðakkirˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ذ ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَكِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْذَكِّرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذْكَرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "male",
+            "deu": "Männchen; Mann",
+            "fra": "mâle"
+          }
+        }
+      ],
+      "ipa": "ðkarˤ",
+      "root": "ذ ك ر",
+      "noun": {
+        "plural": "ذْكُورَة"
+      }
+    },
+    {
+      "form": "ذْكَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to mention",
+            "deu": "erwähnen",
+            "fra": "mentionner"
+          }
+        }
+      ],
+      "ipa": "ðkarˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ذ ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذْكَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُذْكُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "ذَّكِّرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to remember; to recall",
+            "deu": "sich erinnern",
+            "fra": "se souvenir; se rappeler"
+          }
+        }
+      ],
+      "ipa": "ððakkirˤ",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ذ ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَّكِّرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذَّكِّرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 64, p. 189 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhakkar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

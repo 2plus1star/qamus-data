@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-ntf-3",
+  "rasm": "نتف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to pluck out; tear out (hair); to depilate",
+            "deu": "Haare entfernen; ausreißen",
+            "spa": "arrancar; depilar"
+          }
+        }
+      ],
+      "ipa": "nataf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن ت ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتِفْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَتَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to cut into pieces; to chop",
+            "deu": "in Stücke schneiden; hacken",
+            "spa": "hacer trozos"
+          }
+        }
+      ],
+      "ipa": "nattaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ن ت ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَتِّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.nataf_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-hlb",
+  "rasm": "حلب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَلَب",
+      "pos": "verb",
+      "root": "ح ل ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "milk; use sth to the max",
+            "arb": "يَحْلِب؛ يَسْتَخْدِم شيء لأقصى درجة"
+          },
+          "examples": [
+            {
+              "text": "احْلِب البقرة لحالك أنا بقرف من ريحتها"
+            },
+            {
+              "text": "حلبت النت حلِب آخر كم يوم الهم عشان أحلِّل المصاري اللي اندفعت عليه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَلَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْلِب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِحْلِب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حلب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

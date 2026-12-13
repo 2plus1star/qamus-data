@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "aeb-zaz",
+  "rasm": "زاز",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَازْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to enter; to pass",
+            "deu": "eintreten; passieren",
+            "fra": "entrer; passer"
+          }
+        }
+      ],
+      "ipa": "zaːz",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ز و ز",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَازْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْزُوزْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زَازْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "grünes Eisensulfat; Vitriol"
+          }
+        }
+      ],
+      "ipa": "zaːz",
+      "root": "ز ء ج"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 9, p. 49, p. 357 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 123, p. 501 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.zaaz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

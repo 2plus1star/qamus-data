@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "slug": "apc-nskh",
+  "rasm": "نسخ",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَسِخ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "copying; Naskh is a smaller, round script of Islamic calligraphy"
+          },
+          "examples": [
+            {
+              "text": "بعرف أكتب بخط النَّسِخ والرِّقعة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَسَخ",
+      "pos": "verb",
+      "root": "ن س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "copy",
+            "arb": "يَنْسَخ"
+          },
+          "examples": [
+            {
+              "text": "اِنْسَخ من صاحبك الواجب بتلحِّق معك للحصة الخامسة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْسَخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْسَخ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَسَّخ",
+      "pos": "verb",
+      "root": "ن س خ",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb copy sth (causative)"
+          },
+          "examples": [
+            {
+              "text": "المعلمة نَسَّختهم درس التفاحة الحمرا عشر مرّات عقابا الهم عكذبهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَسَّخ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَسِّخ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَسِّخ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نسخ",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

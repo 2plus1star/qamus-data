@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "arz-azdhr",
+  "rasm": "ازدهر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِزْدَهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to flourish; to bloom; to prosper"
+          },
+          "examples": [
+            {
+              "text": "الأَسْوَاءْ دِي كَانِءَ مُزْدَهِرَة فِالوَجْهْ البَحْرِي.",
+              "tr": {
+                "eng": "These markets were florishing in the north."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "izdaharˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِزْدَهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِزْدِهِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِزْدِهِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.izdahar_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

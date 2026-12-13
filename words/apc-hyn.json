@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-hyn",
+  "rasm": "حين",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِين",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "when"
+          },
+          "examples": [
+            {
+              "text": "عمرك سمعت أغنية \"حين التقيتط عاد قلبي نابضاََ\""
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "time"
+          },
+          "examples": [
+            {
+              "text": "بده اياني أكون جاهزة في كل حين"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَيَّن",
+      "pos": "verb",
+      "root": "ح ي ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "think that sb does not deserve anything or barely deserves a little thing"
+          },
+          "examples": [
+            {
+              "text": "جوزي حَيَّن فيني لبسة حقها خمسين شيكل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَيَّن",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَيِّن",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَيِّن"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حين",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-aetdhr",
+  "rasm": "اعتذر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِعْتَذَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to apologize (to for)",
+            "deu": "sich entschuldigen (bei j-m für)"
+          },
+          "examples": [
+            {
+              "text": "الأَمِيرْ اِعْتَزَرْلُو عَنْ قُبُولْ المَنْصَبْ وِرَشَحْ بَدَلْ عَنُّو أَخُوهْ الشِّئِيئْ.",
+              "tr": {
+                "eng": "The Prince apologized to him for accepting the position and nominated his brother instead."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "iʕtazarˤ",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِعْتَذَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْتِذِرْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ictazar_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "arb-ashthr-2",
+  "rasm": "اشتهر",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِشْتَهَرَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become famous (for); to be famous (for)",
+            "deu": "berühmt werden (für); berühmt sein (für)"
+          }
+        }
+      ],
+      "ipa": "ʔiʃtahara",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "ش ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِشْتَهَرَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَشْتَهِرُ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.ishtahara_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

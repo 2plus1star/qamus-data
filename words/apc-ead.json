@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "slug": "apc-ead",
+  "rasm": "عاد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَاد",
+      "pos": "particle",
+      "root": "ع و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "it is an expletive"
+          },
+          "examples": [
+            {
+              "text": "لا عاد! بربَّك! كيف هيك؟;بس عاد!;عاد هو حكى"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَاد",
+      "pos": "verb",
+      "root": "ع و د",
+      "senses": [
+        {
+          "def": {
+            "eng": "return",
+            "arb": "يَعُود"
+          },
+          "examples": [
+            {
+              "text": "الله يعوده علينا بالخير والبمن والبركات"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعُود",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عُود"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عَاد",
+      "pos": "verb",
+      "root": "ع ي د",
+      "senses": [
+        {
+          "def": {
+            "eng": "repeat",
+            "arb": "يُكَرِّر"
+          },
+          "examples": [
+            {
+              "text": "عِيد شو حكيت بالله عشان ماسمخت من صراخ الصغار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَاد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يعِيد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "عِيد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عاد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

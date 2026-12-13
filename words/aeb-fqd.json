@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "aeb-fqd",
+  "rasm": "فقد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فْقَدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to lose",
+            "deu": "verlieren",
+            "fra": "perdre"
+          }
+        }
+      ],
+      "ipa": "fqad",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ق د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْقَدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَفْقِدْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فْقِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "prüfen; inspizieren"
+          }
+        }
+      ],
+      "ipa": "fqid",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف ق د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فْقِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْقِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 343 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.fqad_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

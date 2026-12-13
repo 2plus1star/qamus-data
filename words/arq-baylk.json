@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-baylk",
+  "rasm": "بايلك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بايلك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تستعمل للدلالة على الأملاك العمومية و ايضا الدولة/الحكومة .\nأصل الكلمة تركية bayilik بمعنى وكلاء .\nالجزائر كانت إيالة عثمانية مقسمة الى 4 بايلكات : بايلك دار السلطان (العاصمة الجزائر و ضواحيها) ، بايلك التيطري في الوسط ، بايلك قسنطينة فالشرق، و بايلك الغرب."
+          },
+          "examples": [
+            {
+              "text": "دْرَاهَمْ الْبَايْلَكْ : اموال الدولة .\nسْبِيطَارْ تَاعْ لْبَايْلَكْ : مستشفى عمومي .\nخَدّامْ عَنْدْ الْبَايْلَكْ : موظف في القطاع العام ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بايلك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

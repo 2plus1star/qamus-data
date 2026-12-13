@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "arz-atslb",
+  "rasm": "اتصلب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْصَلِّبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become hard; to become stiff"
+          },
+          "examples": [
+            {
+              "text": "الحُمَّة الشَّوْكِيَّة أَعْرَضْهَة صُدَاعْ وِحُمَّة وْتَصَلُّبْ الرَّأَبَة.",
+              "tr": {
+                "eng": "The symptoms of meningitis are headache, fever and stiff neck."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itsˤallib",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْصَلِّبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْصَلِّبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْصَلِّبْ",
+          "اسم الفاعل": "مِتْصَلِّبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itsallib_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "slug": "apc-shr-6",
+  "rasm": "صهر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "صَهَرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to melt; to smelt",
+            "deu": "schmelzen; einschmelzen",
+            "spa": "derretir; fundir"
+          }
+        }
+      ],
+      "ipa": "sˤahar",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ص ه ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "صَهَرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِصْهُرْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "صِهْرْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "son-in-law; brother-in-law (husband of one’s sister)",
+            "deu": "Schwiegersohn; Schwager (Mann der Schwester)",
+            "spa": "yerno"
+          }
+        }
+      ],
+      "ipa": "sˤəhr",
+      "root": "ص ه ر",
+      "noun": {
+        "plural": "إِصْهْرَة"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.sahar_003",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

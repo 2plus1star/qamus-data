@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-htrf",
+  "rasm": "حترف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَتْرَف",
+      "pos": "verb",
+      "root": "ح ت ر ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "be stingy; skimp on; be penny-pinching",
+            "arb": "يَبْخَل"
+          },
+          "examples": [
+            {
+              "text": "أنا ما حَتْرَفتِش عالعمال اللي بالمعمل عندي. همي شردوا لحالهم."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَتْرَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْحَتْرِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَتْرِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حترف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

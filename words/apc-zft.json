@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-zft",
+  "rasm": "زفت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زِفْت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ف ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "tar; Asphalt; a bad condition; a bad person",
+            "arb": "أسفلت؛ وضع سيء"
+          },
+          "examples": [
+            {
+              "text": "وضعنا المادي زِفْت هالأيام ربنا يفرجها"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَفَّت",
+      "pos": "verb",
+      "root": "ز ف ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "pave; cover sth with asphalt; fail the exam",
+            "arb": "يُعبِّد؛ يرسُب بالامتحان"
+          },
+          "examples": [
+            {
+              "text": "زفَّتِت بالامتحان"
+            },
+            {
+              "text": "البلدية زفَّتَت الشارع الرئيسي أول امبارح"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَفَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَفِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَفِّت"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زفت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

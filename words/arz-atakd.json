@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "arz-atakd",
+  "rasm": "اتأكد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْأَكِّدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be sure off"
+          },
+          "examples": [
+            {
+              "text": "اِحْنَة مِشْ مِتْأَكِّدِينْ مِنْ كِدَة.",
+              "tr": {
+                "eng": "We are not sure of this."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to verify"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ نِتْأَكِّدْ مِنْ صِحِّءَ الخَبَرْ.",
+              "tr": {
+                "eng": "We have to verify the truth of the message."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to make sure; to confirm"
+          },
+          "examples": [
+            {
+              "text": "اِتْأَكِّدْ اِنّ الشِّبَّاكْ مِسَوجَرْ.",
+              "tr": {
+                "eng": "Make sure that the window is properly closed."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itʔakkid",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْأَكِّدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْأَكِّدْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مِتْأَكِّدْ",
+          "اسم الفاعل": "مِتْأَكِّدْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.it0akkid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

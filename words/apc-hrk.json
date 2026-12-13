@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-hrk",
+  "rasm": "حرك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حِرِك",
+      "pos": "adjective",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ح ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "hyperactive",
+            "arb": "كثير الحَرَكة"
+          },
+          "examples": [
+            {
+              "text": "ولادها اسم الله حِركين وكل مابيجوا عنا بتعفرتولهم هون وهون"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "حَرَّك",
+      "pos": "verb",
+      "root": "ح ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "move (causative); move quickly; stir sth",
+            "arb": "يُحَرِّك"
+          },
+          "examples": [
+            {
+              "text": "حَرِّك بسرعة ورانا سيارات بتستنى"
+            },
+            {
+              "text": "تعالي حَركي اللبن ياشهد عشاني بسِن في الثوم"
+            },
+            {
+              "text": "مين حَرَّك الكاسة من هون؟"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يحَرِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "حَرِّك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَرَك",
+      "pos": "verb",
+      "root": "ح ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "move around a lot",
+            "arb": "يَتَحَرَّك كثيراً"
+          },
+          "examples": [
+            {
+              "text": "ابنها اسم الله عليه بضل يُحْرُك بالدار"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَرَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْرُك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُحْرُك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:حرك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

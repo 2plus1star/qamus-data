@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "apc-hmz",
+  "rasm": "همز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمِز",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ه م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "backbiting; mocking at ab"
+          }
+        }
+      ]
+    },
+    {
+      "form": "هَمَز",
+      "pos": "verb",
+      "root": "ه م ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "backbite; mock at ab",
+            "arb": "يغتاب شخص ويهزأ به"
+          },
+          "examples": [
+            {
+              "text": "بصيرش يِهْمِز ويلمز عالناس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَز",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْمِز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِهْمِز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:همز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

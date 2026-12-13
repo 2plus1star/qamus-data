@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghlt",
+  "rasm": "غلط",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلِّطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to mislead",
+            "deu": "irreführen",
+            "fra": "induire en erreur"
+          }
+        }
+      ],
+      "ipa": "ɣallitˤ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "غ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَلِّطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَلِّطْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غْلَطْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "error; mistake",
+            "deu": "Irrtum",
+            "fra": "erreur; méprise"
+          }
+        }
+      ],
+      "ipa": "ɣlˤatˤ",
+      "root": "غ ل ط"
+    },
+    {
+      "form": "غْلُطْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be wrong; to be mistaken; to do sth. wrong; to make a mistake",
+            "deu": "sich irren; einen Fehler begehen",
+            "fra": "se tromper; fauter; commettre une erreur"
+          }
+        }
+      ],
+      "ipa": "ɣlutˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "غ ل ط",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غْلُطْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُغْلُطْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 55 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 347 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghallit_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

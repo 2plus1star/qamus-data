@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-yetyk-alsha",
+  "rasm": "يعطيك الصحة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يعطيك الصحة",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "الصيغة الجزائرية النموذجية أو المعيارية لقول : شكرا. و تستعمل مجازا بمعنى : برافو, أحسنت !\nوهي في الأصل إختصار لعبارة \"رَبِّي يَعْطِيكْ الصَحَّة\" أي ادعو الله أن يمدك بالصحة و العافية.\nو يختصرها الجزائريون أكثر فيقولون غالبا : صَحَّة بمعنى شكرا. و هته الأخيرة يمكن تصريفها مع الضمائر مثلا :\nصَحِّيتْ للمخاطب المذكر, صَحِّيتي للمخاطب المؤنث, صَحِّيتُو للمخاطب الجمع (مذكر و مؤنث على حد السواء).\nصيغة أخرى لقول شكرا : مَارْسِي عْلِيكْ. من الفرنسية : Merci."
+          },
+          "examples": [
+            {
+              "text": "دَرْتْ فِيَّا خِيرْ كْبِيرْ يَعْطِيكْ الصَحَّة = لقد ساعدتني كثيرا فشكرا جزيلا.\nمَا رَاكْشْ قَاعْ تْحَلَّبْ يَعْطِيكْ الصَحَّة, نَسْتَعْرَفْ بِيكْ = لقد أصبحت تتجاهل من هم دونك برافو, أرفع لك القبّعة."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يعطيك الصحة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

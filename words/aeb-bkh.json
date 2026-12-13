@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "aeb-bkh",
+  "rasm": "بخ",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بَخّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "besprengen"
+          }
+        }
+      ],
+      "ipa": "baxx",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ب خ خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بَخّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْبُخّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 57 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.baxx_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

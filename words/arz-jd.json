@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-jd",
+  "rasm": "جد",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جِدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "grandfather",
+            "deu": "Großvater"
+          },
+          "examples": [
+            {
+              "text": "جِدِّي فِضِلْ يِشْرَبْ سَجَايِرْ خَمْسِينْ سَنَة وِلَمَّة بَطَّلْهَة مَاتْ.",
+              "tr": {
+                "eng": "My grandfather smoked cigarettes for 50 years and then died when he quit."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gidd",
+      "root": "ج د د",
+      "noun": {
+        "plural": "جُدُودْ"
+      }
+    },
+    {
+      "form": "جِدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "ancestor",
+            "deu": "Vorfahre"
+          }
+        }
+      ],
+      "ipa": "gidd",
+      "root": "ج د د",
+      "noun": {
+        "plural": "اَجْدَادْ"
+      }
+    },
+    {
+      "form": "جَدّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "seriousness",
+            "deu": "Ernst"
+          }
+        }
+      ],
+      "ipa": "gadd",
+      "root": "ج د د"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gidd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

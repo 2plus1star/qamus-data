@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-zn-3",
+  "rasm": "ظن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَنّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to think",
+            "deu": "glauben; vermuten",
+            "spa": "pensar (que); creer (que)"
+          }
+        }
+      ],
+      "ipa": "zˤann",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ظ ن ن",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَنّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.zann_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

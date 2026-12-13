@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shaba",
+  "rasm": "شابة",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شابة",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري يستعمل إمّا بمعنى :\n1- جميلة . (وصف الأشخاص و الأشياء)\nأو :\n2- جيّدة , ممتازة . (وصف الأشياء حصرا)\nمذكر : شْبَابْ\nالجمع : شَابَاتْ , شَابِينْ , شُبَّانْ"
+          },
+          "examples": [
+            {
+              "text": "مْرَا شَابَّة = إمرأة جميلة\nخَدْمَة شَابَّة = عمل جيّد .\nحْوَايْجْ شُبَّانْ = ملابس جميلة .\nالشَّابَة بَنْتْ بْلَادِي = الجميلة هي إبنة الجزائر [أغنية راي جزائري لعميد الرّاي المرحوم \"أحمد زرقي\" و أعادها \"الشاب خالد\"]"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شابة",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

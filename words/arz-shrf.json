@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "slug": "arz-shrf",
+  "rasm": "شرف",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَفْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "honour",
+            "deu": "Ehre"
+          },
+          "examples": [
+            {
+              "text": "تِعْرَفْ الدُّكْتَورْ عَبْدِالحَمِيدْ؟ لَأْ، لِسَّة مَحَصَلْشْ الشَّرَفْ.",
+              "tr": {
+                "eng": "Do you know Dr. Abdalhamid? - NO, I haven't had the honour yet."
+              }
+            },
+            {
+              "text": "دَا شَرَفْ عَظِيمْ لِيَّة.",
+              "tr": {
+                "eng": "This is a great honour to me."
+              }
+            },
+            {
+              "text": "المَلْحَمَة قَصِيدَة قِصَصِيَّة طَوِيلَة وِبِتِتِّسِمْ أَحْدَسْهَة بِالعِزَّة وِالشَّرَفْ.",
+              "tr": {
+                "eng": "An epic is a long narrative poem whose events are characterized by glory and honor."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃarˤaf",
+      "root": "ش ر ف"
+    },
+    {
+      "form": "شَرَّفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to honour",
+            "deu": "ehren; jem. beehren"
+          },
+          "examples": [
+            {
+              "text": "شَرَّفْتُونَة. أَلَّاهْ يِشَرَّفْ مِئْدَارَكْ.",
+              "tr": {
+                "eng": "You have honoured us (i.e. visiting us). - God may honour your worth."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to honour; to arrive; to come",
+            "deu": "beehren; (an)kommen"
+          },
+          "examples": [
+            {
+              "text": "حَتْشَرَّفِينَة السَّاعَة كَامْ؟",
+              "tr": {
+                "eng": "When will you (f.) come?"
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʃarˤrˤaf",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ش ر ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشَرَّفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sharaf_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

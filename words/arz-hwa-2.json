@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-hwa-2",
+  "rasm": "هوى",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَوَى",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "love; temperament; inclination",
+            "deu": "Liebe; Temperament; Neigung"
+          }
+        }
+      ],
+      "ipa": "hawa",
+      "root": "ه و ي ي"
+    },
+    {
+      "form": "هَوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be devoted to"
+          }
+        }
+      ],
+      "ipa": "hawa",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهْوَى"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "هَوَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to air; to ventilate"
+          },
+          "examples": [
+            {
+              "text": "لَازِمْ تِهَوِّي الأَوضَة.",
+              "tr": {
+                "eng": "You have to air the room."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "hawwa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَوَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِهَوِّى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hawa_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

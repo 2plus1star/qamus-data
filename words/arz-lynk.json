@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "slug": "arz-lynk",
+  "rasm": "لينك",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لِينْكْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "link",
+            "deu": "Link"
+          },
+          "examples": [
+            {
+              "text": "الفَيْلَاتْ بِتْكُنْ مُرْتَبِطَة بِبَعْضَهَا عَنْ طَرِقْ لِنْكَاتْ.",
+              "tr": {
+                "eng": "The files are connected to each other via links."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "link",
+      "noun": {
+        "plural": "لِينْكَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.link_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

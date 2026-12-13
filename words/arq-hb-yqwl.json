@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-hb-yqwl",
+  "rasm": "حب يقول",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حب يقول",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الدارجة الجزائرية تستعمل بمعنى : معناه, يعني, نستنتج منه أن .\nمرادفات اخرى : مَعْنَتْهَا, يَتْسَمَّا, صَافِي."
+          },
+          "examples": [
+            {
+              "text": "مَا رَاهُوشْ يْبَانْ حَبْ يْقُولْ أخْطُونِي = أصبح لا يظهر كثيرا و هاذا يعني أنه يرغب في البقاء لوحده ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حب يقول",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

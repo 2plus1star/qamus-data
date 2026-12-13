@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-tajr",
+  "rasm": "تاجر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَاجِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "merchant",
+            "arb": "تاجِر"
+          },
+          "examples": [
+            {
+              "text": "تُجّار البلد كلهم دشعوا عليها عشان يشتروها"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "تُجَّار"
+      }
+    },
+    {
+      "form": "تَاجَر",
+      "pos": "verb",
+      "root": "ت ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "trade; sell and buy",
+            "arb": "يُتاجِر"
+          },
+          "examples": [
+            {
+              "text": "أبوه بقى يْتاجِر بالأواعي بتركيا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَاجَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْتَاجِر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَاجِر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تاجر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

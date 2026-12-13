@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "slug": "apc-khlf",
+  "rasm": "خلف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَلْف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "خ ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "back"
+          }
+        }
+      ]
+    },
+    {
+      "form": "خَلَف",
+      "pos": "verb",
+      "root": "خ ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "break (a promise); go back on (a promise)",
+            "arb": "يَحْنِث"
+          },
+          "examples": [
+            {
+              "text": "ضلك اوعِد واِخْلِف تنشوف شو آخرتها معك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْلِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خِلِف",
+      "pos": "verb",
+      "root": "خ ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "succeed sb",
+            "arb": "يَخْلُف شخص"
+          },
+          "examples": [
+            {
+              "text": "اللي خِلْفُه بالبلدية واحد لسة أحقر وأوسخ من كل اللي كانوا قبل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خِلِف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِخْلَف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِخْلِف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "خَلَّف",
+      "pos": "verb",
+      "root": "خ ل ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "give birth; have children",
+            "arb": "يُنْجِب؛ تَلِد"
+          },
+          "examples": [
+            {
+              "text": "بس خَلَّفِت ابني الكبير تعبت وضليتني شهر بالمستشفى"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَلَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يخَلِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "خَلِّف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:خلف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

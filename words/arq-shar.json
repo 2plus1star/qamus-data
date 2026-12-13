@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shar",
+  "rasm": "سحار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سحار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "سَحَّارْ بتخفيف الحاء هو الساحر أو المشعوذ .\nالمؤنث : سَحَّارَة . الجمع : سَحَّارِينْ و سَحَّارَاتْ .\nمرادف آخر : قَزَّانْ (Gazzan) و مؤنثه : قَزَّانَة (Gazzana)."
+          },
+          "examples": [
+            {
+              "text": "هَاذَاكْ مَاشِي رَاقِي رَاهْ سَحَّارْ بَالَاكْ مَنُّو = ذلك ليس براقٍ إنما ساحر فإحذر منه ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:سحار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

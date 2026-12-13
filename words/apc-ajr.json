@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "slug": "apc-ajr",
+  "rasm": "أجر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أُجِر",
+      "pos": "verb",
+      "root": "ء ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "earn Hasanat",
+            "arb": "يكسب حسنات"
+          },
+          "note": {
+            "eng": "Passive Only"
+          },
+          "examples": [
+            {
+              "text": "عفكرة همي هيك رح يُؤْجَرُوا عكل شجرة بيجي حدا يقعد تحتها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أُجِر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُؤْجَر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُؤْجَر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "أَجِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ء ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "Hasanat (Credit for good deeds, which Allah weighs up against one's bad deeds at the final judgement after death)"
+          },
+          "examples": [
+            {
+              "text": "حُطّ جنب هالحمامات صحن مي وصحن خبز مفتفت واكسب أجِر فيهن"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "أَجَّر",
+      "pos": "verb",
+      "root": "ء ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "rent",
+            "arb": "يؤجِّر"
+          },
+          "examples": [
+            {
+              "text": "أَجِّر الدار الفوقانية وتْرَزَّق منها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَجَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤجِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَجِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أجر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

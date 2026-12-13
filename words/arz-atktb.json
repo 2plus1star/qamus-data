@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "slug": "arz-atktb",
+  "rasm": "اتكتب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِتْكَتَبْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be written"
+          },
+          "examples": [
+            {
+              "text": "الكِتَابْ دَى تْكَتَبْ مِنْ تَلَءَ سِنِينْ.",
+              "tr": {
+                "eng": "This book was written three years ago.",
+                "deu": "Dieses Buch wurde vor drei jahren geschrieben."
+              }
+            },
+            {
+              "text": "الوَرَأْ هُوَّة مَدَّة رَئِيئَة بِتِتْعِمِلْ مِنْ الأَلْيَافْ النَّبَتِيَّة غَالِبَنْ عَشَانْ يِتْكِتِبْ عَلَيهَة.",
+              "tr": {
+                "eng": "Paper is a thin material made from plant fibers, usually for writing on it."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "itkatab",
+      "root": "ك ت ب",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِتْكَتَبْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْكِتِبْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِتْكِتِبْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.itkatab_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

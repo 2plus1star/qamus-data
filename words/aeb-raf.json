@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-raf",
+  "rasm": "رأف",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رْأَفْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to take pity; to show compassion",
+            "deu": "Mitleid haben; Mitgefühl zeigen",
+            "fra": "avoir pitié; montrer de la compassion"
+          }
+        }
+      ],
+      "ipa": "rˤʔaf",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ء ف",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رْأَفْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَرْأَفْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.r_af_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

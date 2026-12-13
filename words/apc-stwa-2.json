@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "slug": "apc-stwa-2",
+  "rasm": "ستوى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَوَى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be cooked; to be done",
+            "deu": "gar sein; durch sein; fertig gekocht sein",
+            "spa": "estar cocinado; estar hecho (un guiso)"
+          }
+        },
+        {
+          "def": {
+            "eng": "ripen; to get ripe",
+            "deu": "reifen; reif werden (Früchte)"
+          }
+        }
+      ],
+      "ipa": "stawa",
+      "pos_note": {
+        "eng": "form VIII"
+      },
+      "root": "س و ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَوَى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتِوِي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.stawa_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

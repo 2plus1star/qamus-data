@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "slug": "apc-nbd",
+  "rasm": "نبض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَبِض",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن ب ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "palpitation; beat; pulse",
+            "arb": "نَبْض"
+          },
+          "examples": [
+            {
+              "text": "المس ايده وحِس اذا في نَبِضو لا لا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "نَبَض",
+      "pos": "verb",
+      "root": "ن ب ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "palpitate; beat; pulse",
+            "arb": "يَنْبِض"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَبَض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْبُض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْبُض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نبض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

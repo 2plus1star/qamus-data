@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "slug": "apc-anhash",
+  "rasm": "انحاش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِنْحَاش",
+      "pos": "verb",
+      "root": "ح و ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "run away"
+          },
+          "note": {
+            "eng": "Source: رماضين"
+          },
+          "examples": [
+            {
+              "text": "اِنْحاش من سعوة!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِنْحَاش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْحَاش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْحَاش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:انحاش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

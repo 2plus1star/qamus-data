@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-hya",
+  "rasm": "حية",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حية",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحيّة تأتي بأكثر من معنى:\n1- الحيّة أو اللَّفْعى ويراد بها الحيوان وقد يشبّه بها المرء أو يوصف بها ويُراد شيء مما تعارفوا على صفاتها كالخبث.\n2- كما يقال حيّة ويراد \"الشيء\" المجهول أو غير المحدد."
+          },
+          "examples": [
+            {
+              "text": "- وش هذي الحيّة! = ما هذا الشيء الغربب!\n- اتقلبت الحيّة = انقلب الأمر"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:حية",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

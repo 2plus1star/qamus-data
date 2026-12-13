@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-tmrmd",
+  "rasm": "تمرمد",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْمَرْمِدْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to have a hard time; to go through hell; to suffer; to be cursed by blind fate",
+            "deu": "es schwer haben; durch die Hölle gehen; leiden; vom Schicksal gebeutelt sein",
+            "fra": "avoir des difficultés; dérouiller; souffrir; être accablé par les coups du destin"
+          }
+        }
+      ],
+      "ipa": "tmarmid",
+      "root": "م ر م د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْمَرْمِدْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْمَرْمِدْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tmarmid_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

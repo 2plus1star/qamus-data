@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ynwm",
+  "rasm": "ينوم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ينوم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "فعل في الدارجة الجزائرية يعني : يحلم.\nمْنَامْ = حلم."
+          },
+          "examples": [
+            {
+              "text": "نَمْتْ رُوحِي تْرَفَهْتْ = لقد حلمت أنني أصبحت غنيا.\nنَامْ مْنَامْ مَاشِي مْلِيحْ = رأى حلما سيئا."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:ينوم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "slug": "apc-tehd",
+  "rasm": "تعهد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْعَهَّد",
+      "pos": "verb",
+      "root": "ع ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "undertake; promise"
+          },
+          "examples": [
+            {
+              "text": "رحت عند أبوه وتْعَهَّدلي بدفع كل مستحقاتي قبل نهاية السنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَهَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَهَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْعَهَّد"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَعَهُّد",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع ه د",
+      "senses": [
+        {
+          "def": {
+            "eng": "responsibility; commitment; obligation"
+          },
+          "examples": [
+            {
+              "text": "كتبت تَعَهُّد ما أعيدها مرة ثانية"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تعهد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

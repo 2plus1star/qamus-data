@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-hawl",
+  "rasm": "حاول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَاوِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to try",
+            "deu": "versuchen"
+          },
+          "examples": [
+            {
+              "text": "حَوِلْتْ أَفْهَمْ بِالظَّبْطْ إَيهْ اِلِّي حَصَلْ.",
+              "tr": {
+                "eng": "I tried to understand exactly what happened."
+              }
+            },
+            {
+              "text": "حَوِلْتْ أَسْتَبْدِلْ الأَجْزَاءْ العَطْلَانَة.",
+              "tr": {
+                "eng": "I tried to replace the broken parts."
+              }
+            },
+            {
+              "text": "الرَّئِيسْ اِتْحَكَمْ عَلَيهْ بِعِشْرِينْ سَنَة عَشَانْ كَانْ مِتْوَرَّطْ فِمُحَوْلِءَ اِنْقِلَابْ عَسْكَرِي.",
+              "tr": {
+                "eng": "The president was sentenced to 20 years because he was involved in an attempted military coup."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħaːwil",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ه و ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَاوِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَاوِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.haawil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "apc-fda-7",
+  "rasm": "فضى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَضَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to empty; to void",
+            "deu": "leeren; ausleeren",
+            "spa": "vaciar"
+          }
+        }
+      ],
+      "ipa": "fadˤdˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ض و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَضَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَضِّي"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَضَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to empty",
+            "deu": "leeren; ausleeren",
+            "spa": "vaciar"
+          }
+        }
+      ],
+      "ipa": "fadˤdˤa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ض ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَضَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَضِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000202",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

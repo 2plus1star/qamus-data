@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "aeb-ay",
+  "rasm": "أي",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَيْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "right then; well; yes!",
+            "deu": "(na) dann; also; doch!; jawohl (so ist's)! sehr wohl!",
+            "fra": "bon; alors; si (fait)!"
+          }
+        }
+      ],
+      "ipa": "aj",
+      "root": "ء ي ي"
+    },
+    {
+      "form": "أَيّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "yes",
+            "deu": "ja",
+            "fra": "oui"
+          }
+        }
+      ],
+      "ipa": "ajj",
+      "pos_note": {
+        "eng": "response particle"
+      },
+      "root": "ء ي"
+    },
+    {
+      "form": "أَيّ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "any",
+            "deu": "irgendeine; irgendeiner; irgendeines",
+            "fra": "n'importe quel; n'importe quelle"
+          }
+        }
+      ],
+      "ipa": "ajj",
+      "pos_note": {
+        "eng": "indefinite"
+      },
+      "root": "ء ي ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 726sq. (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ay_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

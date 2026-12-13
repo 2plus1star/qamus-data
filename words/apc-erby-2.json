@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-erby-2",
+  "rasm": "عربي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرَبِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arab",
+            "deu": "Araber",
+            "spa": "árabe"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب",
+      "noun": {
+        "plural": "عَرَبْ"
+      }
+    },
+    {
+      "form": "عَرَبِي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arabic",
+            "deu": "Arabisch",
+            "spa": "árabe"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب"
+    },
+    {
+      "form": "عَرَبِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "Arab",
+            "deu": "arabisch",
+            "spa": "árabe; arábigo"
+          }
+        }
+      ],
+      "ipa": "ʕarabi",
+      "root": "ع ر ب",
+      "noun": {
+        "plural": "عَرَبْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.carabi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

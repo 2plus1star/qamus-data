@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-twalm",
+  "rasm": "توالم",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "توالم",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الدارجة الجزائرية مشتقة من الفعل : يْوَالَم , و الذي يعني : يلائم, يناسب.\nتْوَالَم تستعمل بمعنى : يبدو أنه من الأحسن أن, من الأفضل أن ."
+          },
+          "examples": [
+            {
+              "text": "تْوَالَم الوَاحَدْ يُخْرَجْ ضرْكَا قْبَلْ مَا تْزِيدْ السْخَانَة بَرَّا = يبدو انه من الأفضل الخروج الآن قبل أن ترتفع درجة الحرارة خارجا ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:توالم",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-eandk",
+  "rasm": "عاندك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عاندك",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تعني في اللهجة المغربية بالإضافة إلى معنى \"عِندك\" المعروف معنى \" إياك \" أيضا ، و كذالك تستعمل كأداة للتحذير و التنبيه ، و كذلك عندها معنى للتعبير على القدرة او الموهبة."
+          },
+          "examples": [
+            {
+              "text": "عاندك شي بوطا.\nهل تملك قنينة غاز.\n-عاندك الحق .\nانت على حق.\n-عاندك ماتجيشي .\nإياك أن لا تأتي .\n-عاندك طيح .\nانتبه قد تسقط.\n-واش عاندك معا الراسْم .\nهل تجيد الرسم."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عاندك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

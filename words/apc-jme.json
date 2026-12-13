@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "slug": "apc-jme",
+  "rasm": "جمع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَمِع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "collecting",
+            "arb": "جَمْع؛ تَجْمِيع"
+          },
+          "examples": [
+            {
+              "text": "عنده هواية جَمِع العملات القديمة والأشياء العتيقة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَمَع",
+      "pos": "verb",
+      "root": "ج م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "collect; reunite; add",
+            "arb": "يَجْمَع؛ يلم شمل؛ يقوم بالجَمْع الحسابي"
+          },
+          "examples": [
+            {
+              "text": "الله يِجْمَعكم على خير وسلامة"
+            },
+            {
+              "text": "اجْمَع هالأرقام والناتج اقسمه عثنين"
+            },
+            {
+              "text": "هو جَمَع الملايات القديمة وخباها بالقوس"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَمَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِجْمَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِجْمَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "جَمَّع",
+      "pos": "verb",
+      "root": "ج م ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "collect; compile",
+            "arb": "يَجْمع؛ يُجَمِّع"
+          },
+          "examples": [
+            {
+              "text": "لو أنا منَّك بجَمِّعلي شوية مصاري وبفتح مشروع أكل بالبلد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَمَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَمِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَمِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جمع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

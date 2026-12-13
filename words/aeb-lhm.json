@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "slug": "aeb-lhm",
+  "rasm": "لحم",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لْحَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "meat; flesh",
+            "deu": "Fleisch",
+            "fra": "viande"
+          }
+        }
+      ],
+      "ipa": "lħam",
+      "pos_note": {
+        "eng": "collective noun"
+      },
+      "root": "ل ح م",
+      "noun": {
+        "plural": "لْحُومْ"
+      }
+    },
+    {
+      "form": "لْحَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to solder; to braze",
+            "deu": "schweißen; löten",
+            "fra": "souder"
+          }
+        }
+      ],
+      "ipa": "lħam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ل ح م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لْحَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلْحَمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 46, p. 148, p. 166sq., p. 448, p. 463, p. 502 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.lham_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

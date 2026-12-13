@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-ldm",
+  "rasm": "لضم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَضَم",
+      "pos": "verb",
+      "root": "ل ض م",
+      "senses": [
+        {
+          "def": {
+            "eng": "thread needle"
+          },
+          "examples": [
+            {
+              "text": "بدي حدا يُلْضُملي الإِبرة والله انعل قلبي وأنا بحاول ألْضُمها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَضَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُلْضُم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُلْضُم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:لضم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

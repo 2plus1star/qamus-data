@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-bqy",
+  "rasm": "بقي",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بِقِي",
+      "pos": "verb",
+      "root": "ب ق ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "remain; stay",
+            "arb": "يَبْقَى"
+          },
+          "examples": [
+            {
+              "text": "أنا رح أبقَى عالوعد"
+            },
+            {
+              "text": "بِقِي من الحساب عشرة شيكل بدك اياهم"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "بِقِي",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِبْقَى",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِبْقَى"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:بقي",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

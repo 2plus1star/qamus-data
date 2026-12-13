@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-eamra-khra",
+  "rasm": "عامرة خرا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عامرة خرا",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عامرة خرا تعني في اللهجة المغربية ان الطرمة او المؤخرة الكبيرة مثقلة بالكاكا الجاهزة للقذف و الاطلاق كالمدافع في الطواليط او دورات المياه فيكون تارة صوت قوي كدوي الرعد و تارة اخرى لحن موسيقي خافت مع سماع بعض الاهات و التاوهات مثل ااااه ااااه وححح وححح"
+          },
+          "examples": [
+            {
+              "text": "لبنى ابيضار دارت كاكا من الطرمة الخانزة ديالها و ختها تشم و تقول اففففف افففففف اويلي خانزة بزاف\nالقايدة غيتة قعمزت فوق الطواليط البلدية و طرمتها عامرة خرا و دارت كاكا طررر طررررر"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عامرة خرا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

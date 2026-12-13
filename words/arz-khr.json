@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "arz-khr",
+  "rasm": "خر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to drip; to leak; to trickle",
+            "deu": "tropfen"
+          },
+          "examples": [
+            {
+              "text": "اِلِّي شَايِلْ أُفَّة مَخْرُومَة، تْخُرّ عَلَة رَاصُو.",
+              "tr": {
+                "eng": "Who carries an basket with a whole, gets water on their head."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "xarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "خ ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "خَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "تِخُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.xurr_0",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

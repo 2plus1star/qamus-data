@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-nyk-babak",
+  "rasm": "نيك باباك",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نيك باباك",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة تشتم بها اب صديقك او احد ازعجك"
+          },
+          "examples": [
+            {
+              "text": "شخص غير معروف ضربك\nانت : نيك باباك وشبيك ؟"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:نيك باباك",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

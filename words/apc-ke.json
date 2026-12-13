@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "slug": "apc-ke",
+  "rasm": "كع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كِعّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ك ع ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "disguesting!",
+            "arb": "مُقْرِف!"
+          },
+          "examples": [
+            {
+              "text": "بابا كِع! سيبه!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "كَعّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ك ع ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "toil",
+            "arb": "عَمَل بجِد"
+          }
+        }
+      ]
+    },
+    {
+      "form": "كَعّ",
+      "pos": "verb",
+      "root": "ك ع ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "toil; step aside",
+            "arb": "يعمل بجد؛ يَتَنَحَّى"
+          },
+          "note": {
+            "eng": "Source: جنين > قرى"
+          },
+          "examples": [
+            {
+              "text": "كِع لغاد خليني اشوف شو القصة"
+            },
+            {
+              "text": "والله كَعِّيت كَع بهالسنتين ربنا وحده يعلم فيها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "كَعّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يكُعّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "كُعّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:كع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

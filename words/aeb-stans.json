@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "slug": "aeb-stans",
+  "rasm": "ستانس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سْتَانِسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get used to; to get into the habit of",
+            "deu": "sich gewöhnen an; sich etw. angewöhnen",
+            "fra": "s'habituer à; prendre l'habitude de"
+          }
+        }
+      ],
+      "ipa": "staːnis",
+      "pos_note": {
+        "eng": "form X"
+      },
+      "root": "ء ن س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سْتَانِسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَانِسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 390 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.staanis_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-fylaj-allft",
+  "rasm": "فيلاج اللفت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فيلاج اللفت",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "فيلاج اللفت هو حي مخصص للدعارة في الجزائر، تم بناؤه اثناء الاحتلال الفرنسي لدعارة الجزائريات ولا يزال مختصا في الدعارة إلى اليوم\nهناك تقارير صحفية و وثائقيات حول الموضوع يمكن ايجادها على الأنترنيت لمعلومات اكثر"
+          },
+          "examples": [
+            {
+              "text": "أمي راحت و خلاتني في فيلاج اللفت أمتهن قنص الرجال"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فيلاج اللفت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

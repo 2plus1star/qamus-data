@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ejar",
+  "rasm": "عجار",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عجار",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "كلمة.. عجار..تعني في مدينة سطيف الجزائرية ..ما تستر به المرأة وجهها..وهذه الكلمة مذكورة في حديث عائشة -رضي الله عنها-في شأن تستر النساء.."
+          },
+          "examples": [
+            {
+              "text": "تقول المرأة عندنا ..تعجرت وخرجت.."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عجار",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "aeb-slsl",
+  "rasm": "سلسل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَلْسِلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chain; to enchain; to put in chains; to chain up",
+            "deu": "fesseln; in Ketten legen; anketten",
+            "fra": "enchaîner"
+          }
+        }
+      ],
+      "ipa": "salsil",
+      "root": "س ل س ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَلْسِلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْسَلْسِلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.salsil_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

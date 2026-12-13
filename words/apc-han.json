@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "slug": "apc-han",
+  "rasm": "هان",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَان",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "adverb"
+      },
+      "senses": [
+        {
+          "def": {
+            "eng": "here",
+            "arb": "هنا"
+          },
+          "examples": [
+            {
+              "text": "اقعد هان!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "هَان",
+      "pos": "verb",
+      "root": "ه و ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "insult",
+            "arb": "يُهِين"
+          },
+          "examples": [
+            {
+              "text": "هينها وقصقصلها أجنحتها عشان تخاف ترجع تحكي معك"
+            },
+            {
+              "text": "مابيصير يهين امها هيك"
+            },
+            {
+              "text": "كيف هان عليك تنام وانت كاسر خاطري هيك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "become of little value"
+          },
+          "examples": [
+            {
+              "text": "كله بيهون قدام الخيانة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَان",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهُون، يهِين",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هِين"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:هان",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-tshr",
+  "rasm": "تسحر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْسَحَّر",
+      "pos": "verb",
+      "root": "س ح ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "have the last meal taken before daybreak during Ramadan",
+            "arb": "يَتَسَحَّر"
+          },
+          "examples": [
+            {
+              "text": "تعا اِتْسَحَّر معنا عالأقل كلَّك قطعة جبنة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْسَحَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْسَحَّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْسَحَّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تسحر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

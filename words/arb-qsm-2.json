@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "slug": "arb-qsm-2",
+  "rasm": "قسم",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَسَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "oath"
+          }
+        }
+      ],
+      "ipa": "qasam",
+      "root": "ق س م",
+      "noun": {
+        "plural": "أَقْسَامْ"
+      }
+    },
+    {
+      "form": "قَسَمَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to divide; to distribute; to split; to allot; to portion"
+          }
+        },
+        {
+          "def": {
+            "eng": "to arrange; to assign"
+          }
+        },
+        {
+          "def": {
+            "eng": "to decree; to destine"
+          }
+        }
+      ],
+      "ipa": "qasama",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق س م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَسَمَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يَقْسِمُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قِسْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "part",
+            "deu": "Teil"
+          }
+        },
+        {
+          "def": {
+            "eng": "department",
+            "deu": "Abteilung"
+          }
+        }
+      ],
+      "ipa": "qism",
+      "root": "ق س م",
+      "noun": {
+        "plural": "أَقْسَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.qasam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

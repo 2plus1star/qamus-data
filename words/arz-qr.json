@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "slug": "arz-qr",
+  "rasm": "قر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to confess",
+            "deu": "zugeben"
+          },
+          "examples": [
+            {
+              "text": "المُهَنْدِسْ أَرّ بِكُلّ الجَرَايِمْ.",
+              "tr": {
+                "eng": "The engineer confessed all the crimes."
+              }
+            },
+            {
+              "text": "مِنْ أَرّ بْزَنْبُو غَفَرْلُو رَبُّو.",
+              "tr": {
+                "eng": "God forgives those who admit their guilt."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقِرّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "قَرّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to jinx"
+          }
+        },
+        {
+          "def": {
+            "eng": "to nag; to grouse; to grumble"
+          }
+        }
+      ],
+      "ipa": "ʔarˤrˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ق ر ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَرّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِقُرّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.qarr_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

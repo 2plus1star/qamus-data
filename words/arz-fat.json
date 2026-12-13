@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "slug": "arz-fat",
+  "rasm": "فات",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَاتْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to leave; to leave behind"
+          }
+        },
+        {
+          "def": {
+            "eng": "to pass"
+          },
+          "examples": [
+            {
+              "text": "خَلَاصْ، اِلِّي فَاتْ مَاتْ.",
+              "tr": {
+                "eng": "Ok, let bygones be bygones."
+              }
+            },
+            {
+              "text": "السَّنَة لِّي فَاتِءَ كَانْ عَنْدِنَة مَشَاكِلْ كِتِيرْ.",
+              "tr": {
+                "eng": "Last year we had many problems."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to pass (by); to travel (through)",
+            "deu": "vorbeischauen (bei)"
+          },
+          "examples": [
+            {
+              "text": "فُوتْ عَلَينَة بُكْرَة!",
+              "tr": {
+                "eng": "Drop in tomorrow!"
+              }
+            },
+            {
+              "text": "وْهُوَّة رَايِحْ الخَرْطُومْ، فَاتْ عَلَة مَصْرْ.",
+              "tr": {
+                "eng": "Going to Khartoum, he passed by Cairo."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "faːt",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ف و ت",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَاتْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفُوتْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.faat_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

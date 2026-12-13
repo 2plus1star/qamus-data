@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-ndh",
+  "rasm": "نده",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدَه",
+      "pos": "verb",
+      "root": "ن د ه",
+      "senses": [
+        {
+          "def": {
+            "eng": "call sb",
+            "arb": "ينادي شخص"
+          },
+          "examples": [
+            {
+              "text": "انْدَه عأخوك يا ولد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَه",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْدَه",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْدَه"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نده",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

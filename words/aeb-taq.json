@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "slug": "aeb-taq",
+  "rasm": "طاق",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَاقْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "floor; storey",
+            "deu": "Stockwerk; Stock; Etage; Obergeschoß",
+            "fra": "étage"
+          }
+        },
+        {
+          "def": {
+            "eng": "layer",
+            "deu": "Schicht; Lage",
+            "fra": "couche"
+          }
+        }
+      ],
+      "ipa": "tˤaːq",
+      "root": "ط و ق",
+      "noun": {
+        "plural": "طِيقَانْ"
+      }
+    },
+    {
+      "form": "طَاقْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "deu": "ertragen; untergehen (e. Behandlung)"
+          }
+        }
+      ],
+      "ipa": "tˤaːq",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ط و ق",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَاقْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْطِيقْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 93, p. 172, p. 450, p. 501, p. 591 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 359 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.taaq_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

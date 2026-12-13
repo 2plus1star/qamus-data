@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "slug": "aeb-zha",
+  "rasm": "ظحى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ظَحَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sacrifice",
+            "deu": "opfern",
+            "fra": "sacrifier"
+          }
+        }
+      ],
+      "ipa": "ðˤaħħa",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ض ح ي",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ظَحَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْظَحِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.dhahha_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

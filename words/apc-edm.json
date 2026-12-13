@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-edm",
+  "rasm": "عدم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَدَم",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ع د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "destitution; poverty",
+            "arb": "فقر مُطْقِع"
+          },
+          "examples": [
+            {
+              "text": "عيشتنا عيشِة عَدَمالحمدلله بس والله ماعمره حدا فينا سرق أو نصب عحدا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَدَم",
+      "pos": "verb",
+      "root": "ع د م",
+      "senses": [
+        {
+          "def": {
+            "eng": "lose",
+            "arb": "يَفْقِد"
+          },
+          "examples": [
+            {
+              "text": "عَدَمت صحتي وعافيتي بالشغل هذا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَدَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِعْدَم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِعْدَم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عدم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

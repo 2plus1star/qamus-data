@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "arz-kam",
+  "rasm": "كام",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَامْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "how many; how much",
+            "deu": "wie viele?"
+          },
+          "examples": [
+            {
+              "text": "بَآلَكْ كَامْ سَنَة سَاكِنْ هِنَة.",
+              "tr": {
+                "eng": "How many years have you lived here?."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kaːm",
+      "pos_note": {
+        "eng": "interrogative"
+      },
+      "root": "ك م"
+    },
+    {
+      "form": "كَامْ",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "some; several",
+            "deu": "einige"
+          },
+          "examples": [
+            {
+              "text": "رَاحْ هِنَاكْ مِنْ كَامْ يَومْ.",
+              "tr": {
+                "eng": "He went there a couple of days ago."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "kaːm",
+      "pos_note": {
+        "eng": "quantifier"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.kaam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

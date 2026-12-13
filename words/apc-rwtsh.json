@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-rwtsh",
+  "rasm": "روتش",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَوتَش",
+      "pos": "verb",
+      "root": "ر ت ش",
+      "senses": [
+        {
+          "def": {
+            "eng": "move a little bit!",
+            "arb": "يتحرك قليلا"
+          },
+          "examples": [
+            {
+              "text": "روتش لك شوي لليمين"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَوتَش",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يرَوتِش",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "رَوتِش"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:روتش",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

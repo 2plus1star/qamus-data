@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "aeb-ghla-2",
+  "rasm": "غلى",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَلَّى",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to make more expensive; to raise/increase the price",
+            "deu": "verteuern; den Preis erhöhen; renchérir; rendre plus cher; augmenter le prix"
+          }
+        }
+      ],
+      "ipa": "ɣalla",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "غ ل و",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَلَّى"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْغَلِّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.ghalla_002",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

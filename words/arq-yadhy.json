@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-yadhy",
+  "rasm": "يآذي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يآذي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يْآذِي = يضر و يؤذي جسديا أو معنويا .\nمن اللغة العربية : يُؤْذِي ."
+          },
+          "examples": [
+            {
+              "text": "قَطْ عَاقَلْ يَلْعَبْ مْعَا الذْرَارِي بْلَا مَا يْآذِيهُمْ = قط لطيف يلعب مع الأطفال بدون أن يؤذيهم ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يآذي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

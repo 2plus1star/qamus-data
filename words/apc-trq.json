@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "slug": "apc-trq",
+  "rasm": "طرق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طَرَق",
+      "pos": "verb",
+      "root": "ط ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "knock; go somewhere",
+            "arb": "يَطْرُق؛ يذهب إِلى مكان"
+          },
+          "examples": [
+            {
+              "text": "خليه يتعلم يُطْرُق الباب قبل مايدخل بيت ناس"
+            },
+            {
+              "text": "اُطْرُق مشوار عالداخلية بعينك الله"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُطْرُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُطْرُق"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "طَرَّق",
+      "pos": "verb",
+      "root": "ط ر ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb go somewhere"
+          },
+          "examples": [
+            {
+              "text": "طَرَّقني مشوار عرام الله عالفاضي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "طَرَّق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يطَرِّق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "طَرِّق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:طرق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

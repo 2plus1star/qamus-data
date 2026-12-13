@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-sheb",
+  "rasm": "شعب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَعِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "people",
+            "arb": "شَعْب"
+          },
+          "examples": [
+            {
+              "text": "المصريين كشَعِب بيجنن وبلدهم حلوة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "شَعَّب",
+      "pos": "verb",
+      "root": "ش ع ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sth ramify; make sth diverge",
+            "arb": "يُشَعِّب"
+          },
+          "examples": [
+            {
+              "text": "هو قاصِد يشعِّب الموضوع عشان كل حدا فيكم يشتغل عنوع شِكِل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَعَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَعِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَعِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شعب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

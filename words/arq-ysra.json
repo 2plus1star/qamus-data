@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ysra",
+  "rasm": "يصرا",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "يصرا",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "يحدث ، يقع .\nالماضي : صْرَا .\nالمضارع : يْصْرَا .\nالمستقبل : (رَاحْ/غَادِي) يْصْرَا ."
+          },
+          "examples": [
+            {
+              "text": "وَاشْ صْرَا ؟ = ماذا حدث ؟\nيَا النَايْمْ جَانِي خَبْرْكْ كِيمَا صْرَالْكْ صْرَالِي = أيها الغافل لقد وصلتني اخبارك و حدث لك كما حدث لي .\n[مقطع مشهور من أغنية \"يالرّايح\" للفنان الجزائري الراحل دحمان الحراشي]"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:يصرا",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

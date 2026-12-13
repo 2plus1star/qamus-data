@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-qate-2",
+  "rasm": "قاطع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَاطَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to interrupt sb.",
+            "deu": "j-n unterbrechen",
+            "spa": "interrumpir (a alguien)"
+          }
+        }
+      ],
+      "ipa": "ʔaːtˤaʕ",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ق ط ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَاطَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْقَاطِعْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.aatac_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

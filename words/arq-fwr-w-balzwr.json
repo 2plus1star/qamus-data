@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-fwr-w-balzwr",
+  "rasm": "فور و بالزور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فور و بالزور",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تستعمل خصوصا في مناطق الوسط (الجزائر العاصمة, البليدة و ضواحيهما) بمعنى : جيد جدّا, في قمّة الروعة .\nفُورْ = جيّد . و أصلها من الفرنسية : fort (قويّ)\nبَالزُّورْ = بقوّة . وأصلها من التركية : zor (قوّة) .\nأنظر : فور و بالزور"
+          },
+          "examples": [
+            {
+              "text": "نَاسْ البْلِيدَة فُورْ وْ بَالزُّورْ = سكّان ولاية البليدة أشخاص في القمّة ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:فور و بالزور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

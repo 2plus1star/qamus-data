@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-twed",
+  "rasm": "توعد",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْوَعَّد",
+      "pos": "verb",
+      "root": "و ع د",
+      "senses": [
+        {
+          "def": {
+            "eng": "threaten",
+            "arb": "يُهَدِّد"
+          },
+          "examples": [
+            {
+              "text": "طبعاً لما آية شافتني لابسة بلوزتها. توعَّدتني انها تدعس ببطني بس يروحوا الجماعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْوَعَّد",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْوَعَّد",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْوَعَّد"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:توعد",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

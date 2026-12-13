@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "arb-sjl-2",
+  "rasm": "سجل",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "سَجَّلَ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to write down; to put down; to document"
+          }
+        },
+        {
+          "def": {
+            "eng": "to register (for)"
+          }
+        },
+        {
+          "def": {
+            "eng": "to score",
+            "deu": "erzielen"
+          }
+        },
+        {
+          "def": {
+            "eng": "to capture (sth on); to record (sth with)"
+          }
+        }
+      ],
+      "ipa": "sadʒdʒala",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "س ج ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "سَجَّلَ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُسَجِّلُ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "سِجِلّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "register; list; index; Register; Index",
+            "deu": "Liste"
+          }
+        }
+      ],
+      "ipa": "sidʒill",
+      "root": "س ج ل",
+      "noun": {
+        "plural": "سِجِلَّاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.saggala_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

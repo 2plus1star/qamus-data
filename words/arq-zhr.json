@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-zhr",
+  "rasm": "زهر",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زهر",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الحظ . من اللغة التركية : zar بنفس المعنى : حظ / بخت.\nzar تعني أيضا لعبة النرد او الطاولة (لعبة الحظ)."
+          },
+          "examples": [
+            {
+              "text": "مَا عَنْدِيشْ الزْهَرْ = حظي سيئ\nرْبَحْتْ زْهَرْ = ربحت بضربة حظ ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:زهر",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

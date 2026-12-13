@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "slug": "apc-fhm-4",
+  "rasm": "فهم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَهَّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to explain",
+            "deu": "erklären",
+            "spa": "hacer entender; explicar"
+          }
+        }
+      ],
+      "ipa": "fahham",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ف ه م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَهَّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْفَهِّمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فِهْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "understanding",
+            "deu": "Verstehen",
+            "spa": "entendimiento; el hecho de entender"
+          }
+        }
+      ],
+      "ipa": "fəhm",
+      "root": "ف ه م"
+    },
+    {
+      "form": "فِهِمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to understand",
+            "deu": "verstehen",
+            "spa": "entender"
+          }
+        }
+      ],
+      "ipa": "fəhem",
+      "root": "ف ه م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فِهِمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِفْهَمْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.entry_000805",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

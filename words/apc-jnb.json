@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "slug": "apc-jnb",
+  "rasm": "جنب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَنْب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ن ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "next to",
+            "arb": "بِجانِب"
+          },
+          "examples": [
+            {
+              "text": "بدي أنام جَنبك الليلِة"
+            },
+            {
+              "text": "تعال أقعد جَنْبي. أنت مين مزعلك"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَنَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ج ن ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "next to",
+            "arb": "جانِب"
+          },
+          "examples": [
+            {
+              "text": "بتلاقيها مزتوتة عجَنَب التخت"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "جَنَّب",
+      "pos": "verb",
+      "root": "ج ن ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb avoid"
+          },
+          "examples": [
+            {
+              "text": "من شان الله جَنِّبني القعدة معه والله بتزوف معدتي كل ما أشوفه!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "جَنَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يجَنِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "جَنِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:جنب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

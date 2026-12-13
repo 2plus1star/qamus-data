@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "slug": "apc-ndb",
+  "rasm": "ندب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَدِب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ن د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "scar; bewailing"
+          }
+        }
+      ]
+    },
+    {
+      "form": "نَدَب",
+      "pos": "verb",
+      "root": "ن د ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "bewail sb's luck"
+          },
+          "examples": [
+            {
+              "text": "أكثر شي بكرهه فيها هو انه بتضلها تِنْدُب حظها زحظ اللي جابها"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَدَب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُنْدُب، يِنْدُب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُنْدُب، اِنْدُب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ندب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

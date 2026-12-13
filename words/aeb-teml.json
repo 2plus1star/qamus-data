@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-teml",
+  "rasm": "تعمل",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَعْمَلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to be done; to be made",
+            "deu": "getan werden; gemacht werden",
+            "fra": "être fait"
+          }
+        }
+      ],
+      "ipa": "taʕmal",
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَعْمَلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعْمَلْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تْعَمِّلْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rely on; to count on",
+            "deu": "sich verlassen auf; zählen auf; sich stützen auf",
+            "fra": "compter sur; s'appuyer sur"
+          }
+        }
+      ],
+      "ipa": "tʕammil",
+      "pos_note": {
+        "eng": "form V"
+      },
+      "root": "ع م ل",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْعَمِّلْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْعَمِّلْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 365 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.tacmal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

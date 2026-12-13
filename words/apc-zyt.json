@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "slug": "apc-zyt",
+  "rasm": "زيت",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "زَيت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "oil",
+            "arb": "زَيت"
+          },
+          "examples": [
+            {
+              "text": "الزِّيت هذا أنا أعطيتكم اياه عشان توكلوه مع الزعتر مش تليطوه عوجوهكم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "زَيَّت",
+      "pos": "verb",
+      "root": "ز ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "be oily; produce oil; apply oil to sth"
+          },
+          "examples": [
+            {
+              "text": "بس تشوفيه مصدِّي هيك حاولي زيتيه واستني عليه"
+            },
+            {
+              "text": "يا الله وجهي زَيَّت!"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "زَيَّت",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يزَيِّت",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "زَيِّت"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "زِيت",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ز ي ت",
+      "senses": [
+        {
+          "def": {
+            "eng": "oil",
+            "arb": "زَيت"
+          },
+          "note": {
+            "eng": "Source: رماضين"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:زيت",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

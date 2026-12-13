@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-hml-2",
+  "rasm": "همل",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "هَمَّل",
+      "pos": "verb",
+      "root": "ه م ل",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb down-and-out and good for nothing"
+          },
+          "examples": [
+            {
+              "text": "هو شو هَمَّله غير السكنة مع خواله الهمل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "هَمَّل",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يهَمِّل",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "هَمِّل"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:همل",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "slug": "arz-lahz",
+  "rasm": "لاحظ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "لَاحِظْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to observe; to notice"
+          },
+          "examples": [
+            {
+              "text": "لَمَّة كَانْ بِيْحَلَّأْ عَلَة اِرْتِفَاعْ كِلُمِتْرَينْ، الطَّيَّارْ لَاحِظْ شَيئْ صُغَيَّرْ بِيِتْحَرَّكْ أُرَيِّبْ مِنْ الطَّيَّارَة."
+            }
+          ]
+        }
+      ],
+      "ipa": "laːħizˤ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "لَاحِظْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِلَاحِظْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِلَاحِظْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.laahiz_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-shre",
+  "rasm": "شرع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرْع",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ش ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "Sharia; Islamic law"
+          }
+        }
+      ]
+    },
+    {
+      "form": "شَرَع",
+      "pos": "verb",
+      "root": "ش ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "set out; begin; undertake",
+            "arb": "يبدَأ"
+          },
+          "examples": [
+            {
+              "text": "بدهم يِشْرَعوا بتطبيق هالقانون الشهر الجاي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِشْرَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِشْرَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَرَّع",
+      "pos": "verb",
+      "root": "ش ر ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "legalize; open the door widely",
+            "arb": "يفتح الباب على مصراعيه"
+          },
+          "examples": [
+            {
+              "text": "الحق القواريط شَرَّعُوا الباب وراحوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يشَرِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "شَرِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:شرع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

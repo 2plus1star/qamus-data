@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "apc-qshb",
+  "rasm": "قشب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَشَب",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ق ش ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "drought",
+            "arb": "جفاف"
+          },
+          "examples": [
+            {
+              "text": "ادهن دهون يشبل القَشَب"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "قَشَّب",
+      "pos": "verb",
+      "root": "ق ش ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "dry out; chap; become chapped",
+            "arb": "يَجِف"
+          },
+          "examples": [
+            {
+              "text": "ثمي قَشَّب من قلة المي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَشَّب",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَشِّب",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَشِّب"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قشب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

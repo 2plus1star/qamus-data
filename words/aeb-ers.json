@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "slug": "aeb-ers",
+  "rasm": "عرس",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَرِّسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to get married",
+            "deu": "heiraten",
+            "fra": "se marier"
+          }
+        }
+      ],
+      "ipa": "ʕarris",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "root": "ع ر س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَرِّسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْعَرِّسْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "عِرْسْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "marriage; wedding",
+            "deu": "Heiraten; Hochzeit; Hochzeitsfeier",
+            "fra": "mariage"
+          }
+        }
+      ],
+      "ipa": "ʕirs",
+      "root": "ع ر س",
+      "noun": {
+        "plural": "عْرُوسَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Ritt-Benmimoun 2014 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 419, p. 433, p. 463, p. 505 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.carris_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

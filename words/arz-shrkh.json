@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "slug": "arz-shrkh",
+  "rasm": "شرخ",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَرَخْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "crack"
+          }
+        }
+      ],
+      "ipa": "ʃarax",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ر خ",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَرَخْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُشْرُخْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sharax_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

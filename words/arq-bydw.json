@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-bydw",
+  "rasm": "بيدو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بيدو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "و هي كلمة مشتقة من \"بيده\"\nو المقصود بها هو \"بنفسه\" او \"هو ايضا\"\nتستخدم في شمال المغرب و بعض المناطق في الجزائر .\nمرادف براسو في المغرب .\nو بروحو في الجزائر ."
+          },
+          "examples": [
+            {
+              "text": "راه هاتجبرو تا هو بيدو عمرو ما شافا\n= أي ستجده حتى هو بنفسه لم يرها قط ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بيدو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

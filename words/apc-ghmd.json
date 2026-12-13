@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "slug": "apc-ghmd",
+  "rasm": "غمض",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "غَمَّض",
+      "pos": "verb",
+      "root": "غ م ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "close (the eyes)"
+          },
+          "examples": [
+            {
+              "text": "غَمِّض عيونك جايبيتلك مفاجأة رح تعجبك كثير"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غَمَّض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يغَمِّض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "غَمِّض"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "غِمِض",
+      "pos": "verb",
+      "root": "غ م ض",
+      "senses": [
+        {
+          "def": {
+            "eng": "close (the eyes); become vague"
+          },
+          "examples": [
+            {
+              "text": "الموضوع كل ماله بيِغْمَض عن أول"
+            },
+            {
+              "text": "طول الليل وعيني ما غِمْضت وأنا بفكر فيك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "غِمِض",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِغْمَض",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِغْمَض"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:غمض",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

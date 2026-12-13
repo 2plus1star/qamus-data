@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "slug": "arz-dhakr",
+  "rasm": "ذاكر",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "ذَاكِرْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to study",
+            "deu": "studieren"
+          },
+          "examples": [
+            {
+              "text": "مَأْدَرْشْ أَزَاكِرْ عَشَانْ لَازِمْ أَشْتَغِلْ.",
+              "tr": {
+                "eng": "I cannot study because I have to work."
+              }
+            },
+            {
+              "text": "أَخُويَة مَشْغُولْ أَوِي فِالمُزَكْرَة الأَيَّمْدِي.",
+              "tr": {
+                "eng": "My brother is very busy with his studies these days."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to negotiate"
+          },
+          "examples": [
+            {
+              "text": "المُزَكْرَاتْ دِي مَهِّدِءَ الطَّرِيئْ الاِشْتِبَكَاتْ عَنِيفَة وِكَانِءَ بِمَسَابِءَ مُقَدِّمَة لِحَرْبْ العَلَمِيَّة الأُولَة.",
+              "tr": {
+                "eng": "These negotiations paved the way for clashes and was like a prelude to the First World War."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "zaːkir",
+      "pos_note": {
+        "eng": "form III"
+      },
+      "root": "ذ ك ر",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "ذَاكِرْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِذَاكِرْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِذَاكِرْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.zaakir_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

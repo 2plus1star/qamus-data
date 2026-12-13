@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-baldhrae",
+  "rasm": "بالذراع",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "بالذراع",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة جزائرية تعني : إجباريا أو غصبا او رغما عن إرادة الشخص .\nب = حرف جر أما الذراع فكناية عن القوة التي تُخْضِعْ الاخر و تُجْبِرُهُ على الطاعة .\nصيغة اخرى : ذْرَاعْ (بدون حرف الجر) .\nمرادف أكثر شيوعا : بالسيف"
+          },
+          "examples": [
+            {
+              "text": "يَا تَعْطِيهَالِي يَا نَدِّيهَا بَالذْرَاعْ = إمّا ان تعطيني اياها عن طيب خاطر أو سآخذها رغما عند ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:بالذراع",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "slug": "arz-awl",
+  "rasm": "اول",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَوِّلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "beginning",
+            "deu": "Anfang"
+          },
+          "examples": [
+            {
+              "text": "هُمَّة سَكْنِينْ فِي أَوِّلْ الشَّارِعْ.",
+              "tr": {
+                "eng": "They live at the beginning of the street.",
+                "deu": "Sie wohnen am Anfang der Straße."
+              }
+            },
+            {
+              "text": "زُرْنَاهْ أَوِّلْ الشَّهْرْ.",
+              "tr": {
+                "eng": "We visited him at the beginning of the month.",
+                "deu": "Wir besuchten ihn am Anfang des Monats."
+              }
+            },
+            {
+              "text": "يَاخُدْ نُصّ المَبْلَغْ كَاشْ عَنْدْ تَوْقِيعْ العَأْدْ وِالبَائِي دُفَعَاتْ فِئَوِّلْ كُلّ شَهْرْ.",
+              "tr": {
+                "eng": "He takes half of the sum in cash upon conclusion of the contract and the rest in installments at the beginning of every month."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔawwil",
+      "root": "ء و ل",
+      "noun": {
+        "plural": "أَوَائِلْ"
+      }
+    },
+    {
+      "form": "أَوِّلْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "first",
+            "deu": "erste(r, -s)"
+          },
+          "examples": [
+            {
+              "text": "اِمْبَارِحْ كَانْ أَوِّلْ يَومْ العِيدْ.",
+              "tr": {
+                "eng": "Yesterday was the first day of the feast."
+              }
+            },
+            {
+              "text": "المُزَكْرَاتْ دِي مَهِّدِءَ الطَّرِيئْ الاِشْتِبَكَاتْ عَنِيفَة وِكَانِءَ بِمَسَابِءَ مُقَدِّمَة لِحَرْبْ العَلَمِيَّة الأُولَة.",
+              "tr": {
+                "eng": "These negotiations paved the way for clashes and was like a prelude to the First World War."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ʔawwil",
+      "pos_note": {
+        "eng": "ordinal"
+      },
+      "noun": {
+        "plural": "أَوَاِيلْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.awwil_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

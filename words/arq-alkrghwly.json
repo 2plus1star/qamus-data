@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-alkrghwly",
+  "rasm": "الكرغولي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "الكرغولي",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "مصطلح جزائري، دو اصل عثماني جمعها الكراغلة ، و هم احفاد الجنود الاتراك الذين ولدوا تحت الحكم العثماني من امهات شمال افريقيات تحديدا في المملكة الفاطمية (الجزائر حاليا) و من اشهر الكراغلة نجد خير الدين باباعروج (بارباروس) و ايضا خزير باشا الذين كان لهم تأثير كبير في ازمة 1629 او ما يطلق عليه انتفاضة الكراغلة."
+          },
+          "examples": [
+            {
+              "text": "ثار الكرغولي بسبب ظلم العثمانين."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:الكرغولي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

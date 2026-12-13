@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "slug": "apc-nte",
+  "rasm": "نتع",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَتَع",
+      "pos": "verb",
+      "root": "ن ت ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "carry",
+            "arb": "يَحْمِل"
+          },
+          "examples": [
+            {
+              "text": "تعال اِنْتَع معي هالبرميل"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِنْتَع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِنْتَع"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "نَتَّع",
+      "pos": "verb",
+      "root": "ن ت ع",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb carry (causative)"
+          },
+          "examples": [
+            {
+              "text": "نَتَّعني هالشنطة من آخر الدنيا وبالأخير صادروها اليهود"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَتَّع",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "ينَتِّع",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "نَتِّع"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:نتع",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

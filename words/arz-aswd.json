@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "arz-aswd",
+  "rasm": "اسود",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْوَدّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to turn black",
+            "deu": "schwarz werden"
+          }
+        }
+      ],
+      "ipa": "iswadd",
+      "pos_note": {
+        "eng": "form IX"
+      },
+      "root": "س و د",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْوَدّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْوَدّ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِسْوِدّ"
+        }
+      }
+    },
+    {
+      "form": "اِسْوِدْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "black",
+            "deu": "schwarz"
+          }
+        }
+      ],
+      "ipa": "iswid",
+      "root": "س و د",
+      "noun": {
+        "plural": "سُودْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.iswadd_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

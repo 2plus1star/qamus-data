@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "slug": "arz-jwab",
+  "rasm": "جواب",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "جَوَابْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "letter",
+            "deu": "Brief"
+          },
+          "examples": [
+            {
+              "text": "كَتَبْتْ جَوَابْ.",
+              "tr": {
+                "eng": "I wrote a letter."
+              }
+            },
+            {
+              "text": "جَالِي جَوَابْ مِنْ أَخُوكْ.",
+              "tr": {
+                "eng": "I got a letter from your brother."
+              }
+            },
+            {
+              "text": "بَعَتْلِي جَوَابْ مِسَوجَرْ.",
+              "tr": {
+                "eng": "He sent me a registered letter.",
+                "deu": "Er schickte mir einen eingeschriebenen Brief."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "gawaːb",
+      "root": "ج و ب",
+      "noun": {
+        "plural": "جَوَابَاتْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.gawaab_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

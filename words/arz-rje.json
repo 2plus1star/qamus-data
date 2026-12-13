@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "slug": "arz-rje",
+  "rasm": "رجع",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَجَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to dissuade (from)"
+          },
+          "examples": [
+            {
+              "text": "حَوِلْنَة نِرْجِعْهَة عَنْ عَزْمَهَة.",
+              "tr": {
+                "eng": "We tried to dissuade her from her decision."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ragaʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ج ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَجَعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْجِعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رَجَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to return; to give back"
+          },
+          "examples": [
+            {
+              "text": "رَجَّعْ الكِتَابْ اِلِّي سْتَلَفُو مِنْ المَكْتَبَة الاِسْبُوعْ اِلِّي فَاتْ.",
+              "tr": {
+                "eng": "He returned the book which he lent from the library last week."
+              }
+            },
+            {
+              "text": "مِشْ عَاوِزْ يِرَجَّعْ الكِتَابْ اِلِّي اِشْتَرَيتُو الاِسْبُوعْ اِلِّي فَاتْ.",
+              "tr": {
+                "eng": "He does not want to return the book that I had bought last week."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "raggaʕ",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رَجَّعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرَجَّعْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "رِجِعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to return",
+            "deu": "zurückkehren"
+          },
+          "examples": [
+            {
+              "text": "رِجِعْ أَبْلْ الضُّهْرْ.",
+              "tr": {
+                "eng": "He returned before noon.",
+                "deu": "Er kam am Vormittag zurück."
+              }
+            },
+            {
+              "text": "لَازِمْ أَرْجَعْ بَلَدِي.",
+              "tr": {
+                "eng": "I have to return to my country."
+              }
+            },
+            {
+              "text": "المَلِكْ صَرَّحْلُهْ بِالرُّجُوعْ لِالقَاهِرَة بَعْدْ خَمَسْ سِنِينْ.",
+              "tr": {
+                "eng": "The king gave him permission to return to Cairo after five years."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "to date back"
+          },
+          "examples": [
+            {
+              "text": "تَرِيخْ مُحَفْظِءَ دُمْيَاطْ بِيِرْجَاعْ لِالعَصْرْ الفِرْعَونِي.",
+              "tr": {
+                "eng": "The history of Damietta Governorate dates back to the Pharaonic era."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "rigiʕ",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ر ج ع",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "رِجِعْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِرْجَعْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "رَاجِعْ"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.ragac_000",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

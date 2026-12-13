@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "slug": "apc-tz",
+  "rasm": "تز",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَزّ",
+      "pos": "verb",
+      "root": "ت و ز",
+      "senses": [
+        {
+          "def": {
+            "eng": "catch",
+            "arb": "إِلتقط؛ يَمْسِك"
+          },
+          "note": {
+            "eng": "also \"t oo z\"; Source: الناصرة"
+          },
+          "examples": [
+            {
+              "text": "أحمد! توز الطابة قبل ما تقع"
+            },
+            {
+              "text": "توز الطابة بس أرميها عليك"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَزّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتُوز",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تُوز"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:تز",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

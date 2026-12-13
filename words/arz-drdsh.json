@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "slug": "arz-drdsh",
+  "rasm": "دردش",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دَرْدِشْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to chat",
+            "deu": "plaudern"
+          }
+        }
+      ],
+      "ipa": "dardiʃ",
+      "root": "د ر د ش",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَرْدِشْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِدَرْدِشْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.sid_0256",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

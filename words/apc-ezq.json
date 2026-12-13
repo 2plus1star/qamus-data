@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "slug": "apc-ezq",
+  "rasm": "عزق",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عَزَق",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ع ز ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "OMG!"
+          },
+          "note": {
+            "eng": "euphemistic expression"
+          },
+          "examples": [
+            {
+              "text": "عَزَق! هذا وينتا صار"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "form": "عَزَق",
+      "pos": "verb",
+      "root": "ع ز ق",
+      "senses": [
+        {
+          "def": {
+            "eng": "tie sth tightly; insert sth by force",
+            "arb": "يَرْبُط شيء بقوة؛ يُدْخِل بالقوة"
+          },
+          "examples": [
+            {
+              "text": "خلوا أبو طه يُعْزُق السلاك مليح بلاش ما يفلتن"
+            },
+            {
+              "text": "خذ هذول الشرايط واُعْزُقهن بالمزراب بلاش يضل ينِز مي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "عَزَق",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُعْزُق",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُعْزُق"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:عزق",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

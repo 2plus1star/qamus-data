@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "aeb-shk",
+  "rasm": "شك",
+  "dialects": [
+    "aeb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شَكّ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to doubt of/about sth./sb.",
+            "deu": "zweifeln an etw./j-m",
+            "fra": "douter de qc./qn."
+          }
+        }
+      ],
+      "ipa": "ʃakk",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ش ك ك",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "شَكّ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْشُكّ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "شَكّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "doubt",
+            "deu": "Zweifel",
+            "fra": "doute"
+          }
+        }
+      ],
+      "ipa": "ʃakk",
+      "root": "ش ك ك",
+      "noun": {
+        "plural": "شْكُوكْ"
+      }
+    },
+    {
+      "form": "شُكّ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "deu": "Zopf (Zwiebeln; Knoblauch; Paprika; Fleischstücke)"
+          }
+        }
+      ],
+      "ipa": "ʃukk",
+      "root": "ش ك ك"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, The TUNICO Dictionary (Tunis Arabic); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+    },
+    {
+      "text": "Singer 1984, p. 130, p. 500 (cited by VICAV)"
+    },
+    {
+      "text": "Singer 1984, p. 509 (cited by VICAV)"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-tunis",
+    "id": "TUDA.shakk_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_tunico.xml"
+  }
+}

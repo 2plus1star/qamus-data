@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "slug": "apc-wsf",
+  "rasm": "وصف",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "وَصِف",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "و ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "description; location"
+          }
+        }
+      ]
+    },
+    {
+      "form": "وَصَّف",
+      "pos": "verb",
+      "root": "و ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "give the address; send the location; prescribe"
+          },
+          "examples": [
+            {
+              "text": "وَصِّفلي مكان المصنع الجديد"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَّف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يوَصِّف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "وَصِّف"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "وَصَف",
+      "pos": "verb",
+      "root": "و ص ف",
+      "senses": [
+        {
+          "def": {
+            "eng": "describe; prescribe"
+          },
+          "examples": [
+            {
+              "text": "الدكتور هالمرة مارضي يوصِفلي نفس الدوا القديم"
+            },
+            {
+              "text": "اُوصِفلي شعورك بكلمة."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "وَصَف",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُوصِف",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اُوصِف"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:وصف",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

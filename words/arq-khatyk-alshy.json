@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-khatyk-alshy",
+  "rasm": "خاطيك الشي",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "خاطيك الشي",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "عبارة في الجزائرية ترجمتها الحرفية : لا يخصك الأمر .\nتستعمل إمّا بنفس المعنى الحرفي : لا تتدخل في ما لا يعنيك .\nأو بمعنى : لا تقلق سأهتم بالأمر .\nعبارة مرادفة : خَاطِيكْ الشْغُلْ ."
+          },
+          "examples": [
+            {
+              "text": "صَايِي خَاطِيكْ الشّْي, آنَا نَفْرِيهَا = لا داعي للقلق حول الموضوع, انا سأهتم بالأمر .\nخَاطِيكْ الشّي, مَا تْدَخَّلْشْ رُوحَكْ = الأمر لا يعنيك, لا تتدخل ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:خاطيك الشي",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

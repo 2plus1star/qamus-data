@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "arb-rhal-2",
+  "rasm": "رحال",
+  "dialects": [
+    "arb"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "رَحَّالْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "traveller; explorer",
+            "deu": "Reisender; Entdecker"
+          }
+        },
+        {
+          "def": {
+            "eng": "nomad",
+            "deu": "Nomade"
+          }
+        }
+      ],
+      "ipa": "raħħaːl",
+      "root": "ر ح ل",
+      "noun": {
+        "plural": "رَحَّالَة"
+      }
+    },
+    {
+      "form": "رَحَّالْ",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "roaming; peregrinating",
+            "deu": "herumziehend; umherstreifend"
+          }
+        },
+        {
+          "def": {
+            "eng": "wandering; nomadic",
+            "deu": "wandernd; nomadisierend"
+          }
+        },
+        {
+          "def": {
+            "eng": "migratory",
+            "deu": "Wander-"
+          }
+        }
+      ],
+      "ipa": "raħħaːl",
+      "root": "ر ح ل",
+      "noun": {
+        "plural": "رِحَلْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Lea Müller-Funk, Karlheinz Mörth, A Machine-readable Dictionary of Modern Standard Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Lea Müller-Funk",
+    "Karlheinz Mörth"
+  ],
+  "imported": {
+    "source": "vicav-msa",
+    "id": "VAED.rahhaal_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_ar_en_publ.xml"
+  }
+}

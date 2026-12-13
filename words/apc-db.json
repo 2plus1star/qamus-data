@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "slug": "apc-db",
+  "rasm": "دب",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "دُبّ",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "د ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "bear; a fat person",
+            "arb": "دُبْ؛ شخص سمين"
+          },
+          "examples": [
+            {
+              "text": "إِخواته كلهن دِبَبَة"
+            }
+          ]
+        }
+      ],
+      "noun": {
+        "plural": "دُبَب، دِبَبَة"
+      }
+    },
+    {
+      "form": "دَبّ",
+      "pos": "verb",
+      "root": "د ب ب",
+      "senses": [
+        {
+          "def": {
+            "eng": "drop",
+            "arb": "يُسْقِط"
+          },
+          "examples": [
+            {
+              "text": "هياته القرد ابنك دَبّ المحقان بالبلوعة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "دَبّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يدِبّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "دِبّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:دب",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

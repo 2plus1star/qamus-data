@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-nam-3",
+  "rasm": "نام",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "نَامْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to sleep; to fall asleep; to go to bed",
+            "deu": "schlafen; einschlafen; sich (zum Schlafen) hinlegen; schlafen gehen; zu Bett gehen",
+            "spa": "dormir; dormirse; irse a dormir"
+          }
+        }
+      ],
+      "ipa": "naːm",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ن و م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "نَامْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْنَامْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.naam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

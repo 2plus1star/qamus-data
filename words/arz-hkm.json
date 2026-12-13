@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "slug": "arz-hkm",
+  "rasm": "حكم",
+  "dialects": [
+    "arz"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "حَكَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to judge (sb.); to condemn (sb.)",
+            "deu": "urteilen (über j-n); verurteilen (j-n)"
+          }
+        }
+      ],
+      "ipa": "ħakam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ك م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُحْكُمْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم المفعول": "مَحْكُومْ"
+        }
+      }
+    },
+    {
+      "form": "حَكَمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to rule; to govern; to control",
+            "deu": "beherrschen"
+          }
+        }
+      ],
+      "ipa": "ħakam",
+      "pos_note": {
+        "eng": "form I"
+      },
+      "root": "ح ك م",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكَمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحْكِمْ"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "حَكَمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "referee; umpire"
+          }
+        }
+      ],
+      "ipa": "ħakam",
+      "noun": {
+        "plural": "حُكَّامْ"
+      }
+    },
+    {
+      "form": "حَكِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to appoint as a judge"
+          }
+        },
+        {
+          "def": {
+            "eng": "to insist"
+          }
+        }
+      ],
+      "ipa": "ħakkim",
+      "pos_note": {
+        "eng": "form II"
+      },
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "حَكِّمْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِحَكِّمْ"
+            ]
+          }
+        ],
+        "participles": {
+          "اسم الفاعل": "مِحَكِّمْ"
+        }
+      }
+    },
+    {
+      "form": "حُكْمْ",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "eng": "judgement; sentence",
+            "deu": "Urteil"
+          },
+          "examples": [
+            {
+              "text": "هِيَّة خَدِءَ حُكْمْ خَمَسْ سَنَوَاتْ.",
+              "tr": {
+                "eng": "She was sentenced to five years."
+              }
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "rule"
+          },
+          "examples": [
+            {
+              "text": "الاِشْتِرَكِيَّة كَانِءَ نُفُهَا جَامِدْ أَوِي وِوِصْلِءَ لِالحُكْمْ بَعْدْ سَوْرَاتْ فِبَعْضْ بِلَادْ المَنْطِئَة.",
+              "tr": {
+                "eng": "Socialism had a very strong influence and came to power after revolutions in some countries in the region."
+              }
+            },
+            {
+              "text": "الضَّرُورَة لِيهَة أَحْكَامْ.",
+              "tr": {
+                "eng": "Necessity knows no law."
+              }
+            }
+          ]
+        }
+      ],
+      "ipa": "ħukm",
+      "root": "ح ك م",
+      "noun": {
+        "plural": "اَحْكَامْ"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Karlheinz Mörth, Tarek Eltayeb, The VICAV Dictionary of Egyptian Arabic (Cairo); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Karlheinz Mörth",
+    "Tarek Eltayeb"
+  ],
+  "imported": {
+    "source": "vicav-cairo",
+    "id": "VDEA.hakam_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_arz_eng_publ.xml"
+  }
+}

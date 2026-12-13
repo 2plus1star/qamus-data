@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-thramyt",
+  "rasm": "تحراميت",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تحراميت",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تَحْرَامِيتْ أو تَحْرَايْمِيتْ هو مصطلح في الدارجة الجزائرية يعني : الخبث و المكر.\nالمصطلح مركّب من كلمة حْرَايْمِي و هو بالجزائرية النصّاب و أصلها عثماني تركي : harami (الرسم العثماني : حرامي) بمعنى لص.\nمرادفات أخرى في الدارجة الجزائرية :\nتسْتَاتِيتْ (من سَتُّوتْ أي خبيث و ماكر و أصلها إسباني astuto بمعنى واسع الحيلة), دْغِيلْ, تْخُوبِيثْ, تْشِيطِينْ, يْدِيرْ الحِيلَة, يْدِيرْ مَلْعُوبْ ..."
+          },
+          "examples": [
+            {
+              "text": "بَالَاكْ مَنْ هَاذْ السْيّْدْ, رَاهْ غِيرْ تَاعْ تَحْرَامِيتْ = إنتبه من هاذا الشخص, إنه خبيث و ماكر."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:تحراميت",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

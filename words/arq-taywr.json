@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-taywr",
+  "rasm": "طايور",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "طايور",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "تعني :\n1- الخيّاط .\n2- لباس نسائي من قطعتين (سترة+تنورة) من نفس القماش.\nالكلمتان من الفرنسية : tailleur ."
+          },
+          "examples": [
+            {
+              "text": "1- رُحْتْ لْعَنْدْ الطَّايُورْ بَاشْ نْخَيَّطْ طَايُورْ : ذهبت عند الخياط كي يخيط لي \"سترة+تنورة\" ."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:طايور",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "slug": "apc-trk",
+  "rasm": "ترك",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تَرِك",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ت ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "leaving; abandoning"
+          }
+        }
+      ]
+    },
+    {
+      "form": "تَرَك",
+      "pos": "verb",
+      "root": "ت ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "leave; abandon sb; give sb up",
+            "arb": "يَتْرُك؛ يتخلَّى عن"
+          },
+          "examples": [
+            {
+              "text": "امسك الرياع وما تتركه"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَرَك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْرُك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِتْرُك"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "تَرَّك",
+      "pos": "verb",
+      "root": "ت ر ك",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb leave (causative)",
+            "arb": "يجبر شخص على ترك شيء"
+          },
+          "examples": [
+            {
+              "text": "بس تجوزنا تَرَّكني شغلي"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تَرَّك",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يتَرِّك",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "تَرِّك"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:ترك",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

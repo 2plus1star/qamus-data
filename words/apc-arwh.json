@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "slug": "apc-arwh",
+  "rasm": "أروح",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَرْوَح",
+      "pos": "verb",
+      "root": "ر و ح",
+      "senses": [
+        {
+          "def": {
+            "eng": "get lost"
+          },
+          "note": {
+            "eng": "Source: جنين > قرى"
+          },
+          "examples": [
+            {
+              "text": "يلا يلا إِروح من هون بلاش اضربك"
+            }
+          ]
+        },
+        {
+          "def": {
+            "eng": "go",
+            "arb": "يذهب"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَرْوَح",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يْأَرْوِح",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "إِرْوِح"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أروح",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

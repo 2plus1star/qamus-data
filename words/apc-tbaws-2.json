@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "apc-tbaws-2",
+  "rasm": "تباوس",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "تْبَاوَسْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to kiss each other",
+            "deu": "einander küssen",
+            "spa": "besarse (mutuamente)"
+          }
+        }
+      ],
+      "ipa": "tbaːwas",
+      "pos_note": {
+        "eng": "form VI"
+      },
+      "root": "ب و س",
+      "verb": {
+        "persons": [
+          "هو"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "تْبَاوَسْ"
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِتْبَاوَسْ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Carmen Berlinches Ramos, Stephan Procházka, A digital dictionary of Damascus Arabic (VICAV); VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Carmen Berlinches Ramos",
+    "Stephan Procházka"
+  ],
+  "imported": {
+    "source": "vicav-damascus",
+    "id": "DDDA.tbaawas_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_apc_eng_publ.xml"
+  }
+}

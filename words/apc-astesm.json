@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "slug": "apc-astesm",
+  "rasm": "استعصم",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "اِسْتَعْصَم",
+      "pos": "verb",
+      "root": "ع ص م",
+      "senses": [
+        {
+          "def": {
+            "eng": "adhere to; stick to",
+            "arb": "يتمسَّك"
+          },
+          "examples": [
+            {
+              "text": "اسْتَعْصِموا بحبل الله ولا تفرقوا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "اِسْتَعْصَم",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يِسْتَعْصِم",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِسْتَعْصِم"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:استعصم",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

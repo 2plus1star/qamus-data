@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "slug": "apc-qlet",
+  "rasm": "قلعط",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "قَلْعَط",
+      "pos": "verb",
+      "root": "ق ل ع ط",
+      "senses": [
+        {
+          "def": {
+            "eng": "make sb fee disgusted"
+          },
+          "examples": [
+            {
+              "text": "طول وما احنا بنوكل وهو بيلحوس الأكل والله قَلْعَطنا"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "قَلْعَط",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يقَلْعِط",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "قَلْعِط"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:قلعط",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

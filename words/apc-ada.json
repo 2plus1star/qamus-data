@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "slug": "apc-ada",
+  "rasm": "أدى",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَدَّى",
+      "pos": "verb",
+      "root": "ء د ي",
+      "senses": [
+        {
+          "def": {
+            "eng": "perform; lead to",
+            "arb": "يؤدِّي"
+          },
+          "examples": [
+            {
+              "text": "شو فايدة تغير الطريقة إِذا هيك هيك رح يؤدِّي لنفس النتيجة"
+            },
+            {
+              "text": "الحمدلله أدِّينا العمرة وهياتنا طالعين عالمدينة"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَدَّى",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يؤدِّي",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "أَدَّي"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أدى",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

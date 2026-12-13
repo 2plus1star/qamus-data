@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-msmn",
+  "rasm": "مسمن",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "مسمن",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "الْمْسَمَّنْ هو من المأكولات التقليدية الشعبية في المغرب العربي و الجزائر خصوصا، تحضره النساء -شابات أو عجائز- في الأعياد و الأفراح و في سائر الأيام و هو عبارة عن فطيرة مربعة صفراء اللون مكونة من مكونات بسيطة و طريقة تحضيره سريعة و سهلة و المكون الرئيسي فيه هو السميد أو/و الفرينة بالإضافة إلى الزيت و الماء الدافئ ،يمكنك إضافة الزبدة أو المربى إليه، و يستهلك مع كوب قهوة أو كوب شاي مع النعناع."
+          },
+          "examples": [
+            {
+              "text": "- دارتلنا الشيبانية مْسَمَّنْ بنين.\nأي حضرت لنا الوالدة مْسَمَّنْ لذيذ.\n- شربت آتاي مع مْسَمَّنْ حاميين.\nأي شربت كوب شاي مع مْسَمَّنْ ساخنين."
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:مسمن",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

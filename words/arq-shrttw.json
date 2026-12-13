@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-shrttw",
+  "rasm": "شرططو",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "شرططو",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "شرططو (كما ينطق غالبًا) أو تشاترتون (كما ينطق بالأصل) هوَ شريط عازل لاصق أسود يستخدمُ في الكهرباء، مكون من مركب تشاترتون وَهو مركب عازل لاصق مقاوم للماء كان يُستخدم في كابلات التلغراف البحرية القديمة. وقد حصل جون تشاترتون John Chatterton وَويلوبي سميث Willoughby Smith على براءة اختراعه في عام 1859. تكوينه كالتالي:\n3 أجزاء طبرخي\n1 من القلفونية\n1 من قطران ستوكهولم\nيختلفُ عن الشريط العازل المستخدم حديثًا من ناحية التركيبة لكن في بعض البلدان مثل فرنسا والجزائر لاتزال التسمية كما هيَ."
+          },
+          "examples": [
+            {
+              "text": "دير شرططو\nضع الشريط العازل"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:شرططو",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

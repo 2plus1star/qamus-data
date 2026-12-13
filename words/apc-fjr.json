@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "slug": "apc-fjr",
+  "rasm": "فجر",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "فَجِر",
+      "pos": "noun",
+      "pos_note": {
+        "eng": "masculine singular"
+      },
+      "root": "ف ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "Fajr; dawn",
+            "arb": "الفَجْر؛ الصباح الباكر"
+          }
+        }
+      ]
+    },
+    {
+      "form": "فَجَر",
+      "pos": "verb",
+      "root": "ف ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "act licentiously",
+            "arb": "يَفْجُر"
+          },
+          "examples": [
+            {
+              "text": "ابنها بعد ماراح عالغربة فَجَر"
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَجَر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يُفْجُر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "اِفْجُر"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "form": "فَجَّر",
+      "pos": "verb",
+      "root": "ف ج ر",
+      "senses": [
+        {
+          "def": {
+            "eng": "explode; denotate",
+            "arb": "يُفَجِّر"
+          }
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "فَجَّر",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يفَجِّر",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "فَجِّر"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:فجر",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

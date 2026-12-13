@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "slug": "arq-kyrak-dayr",
+  "rasm": "كيراك داير",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كيراك داير",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "arb": "كيراك كلمة امازيغية بلهجة صنهاجية الأمازيغية\nمعناها : كيف حالك ويمكن ان تنطقها( كيراك داير).أي كي حال أفعالك\nKirak dayer"
+          },
+          "examples": [
+            {
+              "text": "كما كيراك داير : أخي كيف أحوالك أو افعالك\nتكتب بلاتينية kema kirak dayer\nكيراك تنقسم الى كلمتين كي راك (راك للمخاطب انت -راكي للمخاطب أنت مؤنت -راني للمخاطب متكلم أنا)\nكي و كيما كي داير تعني كيف أفعالك ki dayer\nكيما راك تعني مثلما أنك kimarak\nراك تعني إنك مثل راك غايا أو راك مليح rak ghaya\nلكن جمع هذه كلمتين له معنى آخر. كي راك : كيف حالك"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:كيراك داير",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}

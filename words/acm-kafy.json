@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "slug": "acm-kafy",
+  "rasm": "كافي",
+  "dialects": [
+    "acm"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "كَافِي",
+      "pos": "particle",
+      "senses": [
+        {
+          "def": {
+            "eng": "Enough!; Stop!",
+            "deu": "Genug!; Es reicht!; Stopp!",
+            "spa": "¡Basta!"
+          }
+        }
+      ],
+      "ipa": "kaːfi",
+      "pos_note": {
+        "eng": "interjection"
+      },
+      "root": "ك ف ي"
+    },
+    {
+      "form": "كَافِي",
+      "pos": "adjective",
+      "senses": [
+        {
+          "def": {
+            "eng": "sufficient",
+            "deu": "genug; genügend"
+          }
+        }
+      ],
+      "ipa": "kaːfi",
+      "root": "ك ف ي"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stephan Procházka, Fady Yousuf, VICAV Dictionary of Baghdad Arabic; VICAV, ACDH-CH, Austrian Academy of Sciences; CC BY-SA 4.0",
+      "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+    }
+  ],
+  "credits": [
+    "VICAV (imported)",
+    "Stephan Procházka",
+    "Fady Yousuf"
+  ],
+  "imported": {
+    "source": "vicav-baghdad",
+    "id": "VDBA.kaafi_001",
+    "url": "https://github.com/acdh-oeaw/vicav-content/blob/master/vicav_dicts/dc_acm_baghdad_eng_001.xml"
+  }
+}

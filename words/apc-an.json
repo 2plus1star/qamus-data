@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "slug": "apc-an",
+  "rasm": "أن",
+  "dialects": [
+    "apc"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "أَنّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "conjunction"
+      },
+      "root": "ء ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "introduces a verb clause (يريد أن يقرأ); it introduces the perfective verb (بعد أن أكلت)"
+          }
+        }
+      ]
+    },
+    {
+      "form": "أَنّ",
+      "pos": "particle",
+      "pos_note": {
+        "eng": "pseudo-verb"
+      },
+      "root": "ء ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "(to) want sth"
+          }
+        }
+      ]
+    },
+    {
+      "form": "أَنّ",
+      "pos": "verb",
+      "root": "ء ن ن",
+      "senses": [
+        {
+          "def": {
+            "eng": "moan",
+            "arb": "يئِن"
+          },
+          "examples": [
+            {
+              "text": "يا حرام ضل يئِن طول الليل. لا نام ولا خلَّى حدا يعرف ينام."
+            }
+          ]
+        }
+      ],
+      "verb": {
+        "persons": [
+          "هو",
+          "إنتَ"
+        ],
+        "tenses": [
+          {
+            "name": "الماضي",
+            "forms": [
+              "أَنّ",
+              ""
+            ]
+          },
+          {
+            "name": "المضارع",
+            "forms": [
+              "يئِنّ",
+              ""
+            ]
+          },
+          {
+            "name": "الأمر",
+            "forms": [
+              "",
+              "ئِنّ"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "Maknuune: a Palestinian Arabic lexicon (Dibas et al.), CC BY-SA 4.0",
+      "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+    }
+  ],
+  "credits": [
+    "Maknuune (imported)"
+  ],
+  "imported": {
+    "source": "maknuune",
+    "id": "apc:أن",
+    "url": "https://sites.google.com/nyu.edu/palestine-lexicon/download"
+  }
+}

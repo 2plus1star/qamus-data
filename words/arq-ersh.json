@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "slug": "arq-ersh",
+  "rasm": "عرش",
+  "dialects": [
+    "arq"
+  ],
+  "status": "unreviewed",
+  "readings": [
+    {
+      "form": "عرش",
+      "pos": "noun",
+      "senses": [
+        {
+          "def": {
+            "arb": "1- عرّش براء مرققة مشددة بمعنى تعالى واخشوشن في الحديث معنّفا.\n2- عرّش بمعنى تسلّق أو اتخّذ مكان عاليا.\nأنظر بخَص"
+          },
+          "examples": [
+            {
+              "text": "- واش بيك تعرش علي = أي لماذا تعنّفني في الحديث.\n- مافريتهاش حتّى عرشتلهم ثَم = أي لم أقضي حاجتي حتى وبختهم وعنفتهم (رافعا من حدة صوتي).\n- وعلاه راك معرّش ثَم = لماذا أنت معلق ثَم"
+            }
+          ]
+        }
+      ],
+      "pos_note": {
+        "arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
+        "eng": "Part of speech not given by the source."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "text": "awras, Algerian Darija Dictionary v1 (Hugging Face), CC BY 4.0",
+      "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+    }
+  ],
+  "credits": [
+    "awras Algerian Darija Dictionary (imported)"
+  ],
+  "imported": {
+    "source": "awras-arq",
+    "id": "arq:عرش",
+    "url": "https://huggingface.co/datasets/awras/algerian-darija-dictionary-v1"
+  }
+}
