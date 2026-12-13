@@ -8,6 +8,25 @@
   "status": "unreviewed",
   "readings": [
     {
+      "form": "شَبَّعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to fill, satisfy, sate hunger"
+          },
+          "examples": [
+            {
+              "text": "الماكلة هاذي تشبّع",
+              "tr": {
+                "eng": "That food fills you up."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "form": "شَبَّعْ",
       "pos": "verb",
       "senses": [
@@ -25,12 +44,39 @@
           ]
         }
       ]
+    },
+    {
+      "form": "شْبَعْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to become full, eat until you're full"
+          },
+          "examples": [
+            {
+              "text": "كلى برشا حتى لين شبع",
+              "tr": {
+                "eng": "He ate a lot until he was full."
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
     {
       "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
+      "url": "https://derja.ninja/e/5cc2799b-5c09-4826-8ced-831744232204"
+    },
+    {
+      "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
       "url": "https://derja.ninja/e/763e7899-010f-4c64-bd3a-d2ba3cc316c6"
+    },
+    {
+      "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
+      "url": "https://derja.ninja/e/a9936ddb-f3b1-4d25-9d01-1dfba074bbd9"
     }
   ],
   "credits": [
@@ -39,6 +85,6 @@
   "imported": {
     "source": "derja-ninja",
     "id": "aeb:شبع",
-    "url": "https://derja.ninja/e/763e7899-010f-4c64-bd3a-d2ba3cc316c6"
+    "url": "https://derja.ninja/e/5cc2799b-5c09-4826-8ced-831744232204"
   }
 }

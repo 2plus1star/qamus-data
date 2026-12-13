@@ -110,10 +110,11 @@ def text_of(fragment):
 
 LABEL = {"N": "noun", "V": "verb", "ADJ": "adjective", "ADV": "adverb", "PREP": "preposition",
          "CONJ": "conjunction", "PRON": "pronoun", "INTERJ": "interjection", "NUM": "numeral",
-         "PHR": "phrase"}
+         "PHR": "phrase", "DET": "determiner"}
 POS = {"noun": "noun", "verb": "verb", "adjective": "adjective", "numeral": "noun",
        "phrase": "phrase", "adverb": "particle", "preposition": "particle",
-       "conjunction": "particle", "pronoun": "particle", "interjection": "particle"}
+       "conjunction": "particle", "pronoun": "particle", "interjection": "particle",
+       "determiner": "particle"}
 NO_POS = {"arb": "قِسمُ الكلام غيرُ مذكورٍ في المصدر.",
           "eng": "Part of speech not given by the source."}
 

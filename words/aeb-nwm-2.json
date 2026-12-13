@@ -8,6 +8,25 @@
   "status": "unreviewed",
   "readings": [
     {
+      "form": "نَوِّمْ",
+      "pos": "verb",
+      "senses": [
+        {
+          "def": {
+            "eng": "to put to sleep"
+          },
+          "examples": [
+            {
+              "text": "نوّم ولدي بكري و حطو في الفرش",
+              "tr": {
+                "eng": "He put my son to sleep early and put him in bed."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "form": "نُومْ",
       "pos": "noun",
       "senses": [
@@ -25,12 +44,39 @@
           ]
         }
       ]
+    },
+    {
+      "form": "نوّم",
+      "pos": "phrase",
+      "senses": [
+        {
+          "def": {
+            "eng": "to hypnotize"
+          },
+          "examples": [
+            {
+              "text": "السَّحَّارْ نَوِّمْنِي مِغْنَاطِيسِيَّا",
+              "tr": {
+                "eng": "The magician hypnotized me."
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
     {
       "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
+      "url": "https://derja.ninja/e/87b2826e-1e48-4e81-853d-10c04a58ed49"
+    },
+    {
+      "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
       "url": "https://derja.ninja/e/9ef8dec6-75d0-482c-ba35-02531c7dd0e7"
+    },
+    {
+      "text": "Derja.Ninja, Tunisian Arabic–English dictionary, CC BY-SA 4.0",
+      "url": "https://derja.ninja/e/dcf739c4-65c7-4f03-ae60-86a62a8fddec"
     }
   ],
   "credits": [
@@ -39,6 +85,6 @@
   "imported": {
     "source": "derja-ninja",
     "id": "aeb:نوم",
-    "url": "https://derja.ninja/e/9ef8dec6-75d0-482c-ba35-02531c7dd0e7"
+    "url": "https://derja.ninja/e/87b2826e-1e48-4e81-853d-10c04a58ed49"
   }
 }
